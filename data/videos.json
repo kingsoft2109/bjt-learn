@@ -8153,6 +8153,135 @@
      "vi": "trao đổi, xin ý kiến"
     }
    ]
+  },
+  {
+   "slug": "omimai-no-kotoba",
+   "date": "2026-11-30",
+   "duration_sec": 66,
+   "category": "aisatsu-reigi",
+   "situation": {
+    "jp": "お見舞いの言葉 ― 体調の悪い同僚を訪ね、仕事の引き継ぎを話す",
+    "vi": "Lời thăm người ốm: đến thăm đồng nghiệp đang ốm và bàn việc bàn giao",
+    "en": "Visiting a sick colleague: asking after their health and arranging cover work"
+   },
+   "dialogue": [
+    {
+     "speaker": "misaki",
+     "jp": "健太さん、今日はお見舞いに来ました。体調はいかがですか。",
+     "vi": "Kenta, hôm nay tôi đến thăm anh. Anh thấy trong người thế nào ạ?",
+     "en": "Kenta, I've come to visit you today. How are you feeling?"
+    },
+    {
+     "speaker": "kenta",
+     "jp": "あ、美咲さん。わざわざありがとう。少しずつ良くなってきたよ。",
+     "vi": "À, Misaki. Cảm ơn em đã cất công đến. Anh đang dần khá hơn rồi.",
+     "en": "Oh, Misaki. Thank you for coming all this way. I'm getting a little better."
+    },
+    {
+     "speaker": "misaki",
+     "jp": "それは良かったです。無理はなさらないでくださいね。",
+     "vi": "Thế thì tốt quá ạ. Anh đừng cố quá nhé.",
+     "en": "That's good to hear. Please don't push yourself."
+    },
+    {
+     "speaker": "kenta",
+     "jp": "ええ、ありがとう。医者にも休養を取るように言われたよ。",
+     "vi": "Ừ, cảm ơn em. Bác sĩ cũng dặn anh phải nghỉ ngơi tĩnh dưỡng.",
+     "en": "Yes, thank you. The doctor also told me to rest and recover."
+    },
+    {
+     "speaker": "misaki",
+     "jp": "はい。実は、来週の会議のメモをお持ちしました。",
+     "vi": "Vâng. Thật ra em mang đến bản ghi chú cho cuộc họp tuần sau ạ.",
+     "en": "Yes. Actually, I've brought the notes for next week's meeting."
+    },
+    {
+     "speaker": "kenta",
+     "jp": "ああ、ありがとう。様子を見ながら、代理でお願いできるかな。",
+     "vi": "À, cảm ơn em. Em xem tình hình rồi làm thay anh được không?",
+     "en": "Ah, thank you. Could you cover for me while watching how things go?"
+    },
+    {
+     "speaker": "misaki",
+     "jp": "はい、もちろんです。私が代理で対応いたします。",
+     "vi": "Vâng, tất nhiên ạ. Em sẽ thay anh xử lý ạ.",
+     "en": "Yes, of course. I'll handle it in your place."
+    },
+    {
+     "speaker": "kenta",
+     "jp": "助かるよ。具合が良くなったら、すぐ復帰するから。",
+     "vi": "Cứu anh rồi. Khi nào khỏe hơn anh sẽ quay lại làm ngay.",
+     "en": "That helps a lot. Once I feel better, I'll be right back at work."
+    },
+    {
+     "speaker": "misaki",
+     "jp": "お大事にしてください。回復したら、また一緒に頑張りましょう。",
+     "vi": "Anh giữ gìn sức khỏe nhé. Khi nào bình phục, chúng ta lại cùng cố gắng nhé.",
+     "en": "Please take good care of yourself. Once you've recovered, let's work hard together again."
+    },
+    {
+     "speaker": "kenta",
+     "jp": "ありがとう。来週、会社で会いましょう。",
+     "vi": "Cảm ơn em. Tuần sau gặp nhau ở công ty nhé.",
+     "en": "Thank you. See you at the office next week."
+    }
+   ],
+   "vocabulary": [
+    {
+     "jp": "お見舞い",
+     "reading": "おみまい",
+     "vi": "thăm người ốm",
+     "en": "visiting a sick person"
+    },
+    {
+     "jp": "体調",
+     "reading": "たいちょう",
+     "vi": "tình trạng sức khỏe",
+     "en": "physical condition"
+    },
+    {
+     "jp": "無理",
+     "reading": "むり",
+     "vi": "cố quá sức",
+     "en": "overexertion, pushing oneself"
+    },
+    {
+     "jp": "休養",
+     "reading": "きゅうよう",
+     "vi": "nghỉ ngơi tĩnh dưỡng",
+     "en": "rest and recuperation"
+    },
+    {
+     "jp": "様子",
+     "reading": "ようす",
+     "vi": "tình hình, diễn biến",
+     "en": "state of things, how things go"
+    },
+    {
+     "jp": "代理",
+     "reading": "だいり",
+     "vi": "làm thay",
+     "en": "acting on someone's behalf, substitute"
+    },
+    {
+     "jp": "具合",
+     "reading": "ぐあい",
+     "vi": "tình trạng (sức khỏe)",
+     "en": "condition (of health)"
+    },
+    {
+     "jp": "お大事に",
+     "reading": "おだいじに",
+     "vi": "giữ gìn sức khỏe nhé",
+     "en": "take care of yourself"
+    },
+    {
+     "jp": "回復",
+     "reading": "かいふく",
+     "vi": "bình phục",
+     "en": "recovery"
+    }
+   ]
   }
  ]
 }
