@@ -1064,7 +1064,7 @@
       "explain_en": "The photo shows the man opening the meeting room window, so sentence 2 matches the photo.",
       "explain_ja": "写真では男性が会議室の窓を開けているので、2の文が写真と合う。",
       "img": "assets/mock1-practice-l1-scene.jpg",
-      "label": "第1部 聴解 — 第1セクション 場面把握",
+      "label": "パート1 聴解 — 第1セクション 場面把握",
       "lines": [
         "練習。絵を見て、4つの文を聞いてください。",
         "1。",
@@ -1138,7 +1138,7 @@
       "explain_en": "The materials are finished and have been placed on the desk; sentence 3 answers the boss's question politely and with the correct content.",
       "explain_ja": "資料は完成して机の上に置かれている。3の文は、上司の質問に丁寧に、正しい内容で答えている。",
       "img": null,
-      "label": "第1部 聴解 — 第2セクション 発言聴解",
+      "label": "パート1 聴解 — 第2セクション 発言聴解",
       "lines": [
         "練習。発言を聞いて、質問に答えてください。",
         "明日の会議の資料はできているかな。",
@@ -1220,7 +1220,7 @@
       "explain_en": "Because the canteen will be crowded at 12 o'clock, the two of them decide to go early at half past eleven.",
       "explain_ja": "12時には食堂が混むため、2人は11時半に早めに行くことにした。",
       "img": null,
-      "label": "第1部 聴解 — 第3セクション 総合聴解",
+      "label": "パート1 聴解 — 第3セクション 総合聴解",
       "lines": [
         "練習。会話を聞いて、質問に答えてください。",
         "12時になると食堂は混むね。",
@@ -1310,7 +1310,7 @@
       "explain_en": "The memo says 10 o'clock, but the call changed it to 11 o'clock, so you must follow the latest information in the audio.",
       "explain_ja": "メモには10時とあるが、電話で11時に変更されたため、音声の最新情報に従う。",
       "img": null,
-      "label": "第2部 聴読解 — 第1セクション 状況把握",
+      "label": "パート2 聴読解 — 第1セクション 状況把握",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "すみません、金曜日の会議ですが、10時から11時に変更になりました。",
@@ -1364,7 +1364,7 @@
       "explain_en": "Both the working-hours table and the audio confirm that on Saturday the counter is only open until 12 o'clock.",
       "explain_ja": "勤務時間表と音声のどちらも、土曜日は窓口が12時までしか開いていないことを確認している。",
       "img": null,
-      "label": "第2部 聴読解 — 第2セクション 資料聴読解",
+      "label": "パート2 聴読解 — 第2セクション 資料聴読解",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "すみません、土曜日の午後も開いていますか。",
@@ -1418,7 +1418,7 @@
       "explain_en": "The email says 50 volumes, but the call changed it to 80 volumes, so the correct quantity is 80.",
       "explain_ja": "メールには50冊とあるが、電話で80冊に変更されたため、正しい数量は80である。",
       "img": null,
-      "label": "第2部 聴読解 — 第3セクション 総合聴読解",
+      "label": "パート2 聴読解 — 第3セクション 総合聴読解",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "先ほどのメールですが、ノートは50冊ではなく、80冊に変更してください。",
@@ -1472,7 +1472,7 @@
       "explain_en": "The fixed phrase 「締め切りを守る」 means to comply with a deadline, and fits the context of the sentence.",
       "explain_ja": "決まり文句「締め切りを守る」は締め切りを守るという意味で、文の文脈に合う。",
       "img": null,
-      "label": "第3部 読解 — 第1セクション 語彙・文法",
+      "label": "パート3 読解 — 第1セクション 語彙・文法",
       "lines": [
         "仕事は締め切りを守って、計画どおりに進めることが大切だ。"
       ],
@@ -1506,7 +1506,7 @@
       "explain_en": "The fixed closing of a thank-you letter is 「今後ともよろしくお願いいたします」.",
       "explain_ja": "手紙のお礼の締めの決まり文句は「今後ともよろしくお願いいたします」である。",
       "img": null,
-      "label": "第3部 読解 — 第2セクション 表現読解",
+      "label": "パート3 読解 — 第2セクション 表現読解",
       "lines": [
         "先日は商品を送っていただき、ありがとうございました。",
         "おかげさまで、無事に届きました。",
@@ -1548,7 +1548,7 @@
       "explain_en": "The notice clearly states that on Saturday there is cleaning, so you cannot enter the office.",
       "explain_ja": "お知らせには、土曜日は清掃のためオフィスに入れないと明記されている。",
       "img": null,
-      "label": "第3部 読解 — 第3セクション 総合読解",
+      "label": "パート3 読解 — 第3セクション 総合読解",
       "lines": [
         "来週の土曜日、事務所の清掃を行います。",
         "その日は事務所に入れませんので、必要な物は金曜日までに持ち帰ってください。"
