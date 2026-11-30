@@ -654,9 +654,9 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     <p>BJTは3つのパート、合計100問で構成され、制限時間は約120分です。聞く力と読む力を組み合わせて、ビジネス場面への対応力を測ります。</p>
     <table class="level-table">
       <tr><th>パート</th><th>セクションと内容</th><th>問題数</th></tr>
-      <tr><td>第1部 聴解</td><td>場面把握（写真を見て、場面に合う発言を選ぶ）／発言聴解（短い発言を聞いて、適切な応答を選ぶ）／総合聴解（会話や説明を聞いて、内容について答える）</td><td>35問（10・10・15）</td></tr>
-      <tr><td>第2部 聴読解</td><td>描写問題（写真や図表などの資料について、音声の説明と合うものを選ぶ）／聴読解問題（資料を読みながら音声を聞き、両方の情報を合わせて答える）</td><td>30問（15・15）</td></tr>
-      <tr><td>第3部 読解</td><td>語彙・文法／表現読解（文の意味や働きに合う表現を選ぶ）／総合読解（メールやお知らせ、記事などの文章を読んで答える）</td><td>35問（10・10・15）</td></tr>
+      <tr><td>パート1 聴解</td><td>場面把握（写真を見て、場面に合う発言を選ぶ）／発言聴解（短い発言を聞いて、適切な応答を選ぶ）／総合聴解（会話や説明を聞いて、内容について答える）</td><td>35問（10・10・15）</td></tr>
+      <tr><td>パート2 聴読解</td><td>描写問題（写真や図表などの資料について、音声の説明と合うものを選ぶ）／聴読解問題（資料を読みながら音声を聞き、両方の情報を合わせて答える）</td><td>30問（15・15）</td></tr>
+      <tr><td>パート3 読解</td><td>語彙・文法／表現読解（文の意味や働きに合う表現を選ぶ）／総合読解（メールやお知らせ、記事などの文章を読んで答える）</td><td>35問（10・10・15）</td></tr>
     </table>
     <p>なお、各セクションの最初には、採点対象外の練習問題が1問あり、問題の形式を確認してから本番の問題に進めます。このサイトの模擬テストでも、本番と同じこの流れを再現しています。</p>
   </section>
@@ -692,7 +692,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     <h2 data-i18n="guideHowto">このサイトの使い方</h2>
     <ul>
       <li><strong>日別の練習問題</strong> — 画面上部のメニューから問題を選びます。同じ資料に属する問題は1つの画面にまとめて表示され、本番と同じように資料を見ながら解けます。聴解では各セクションの初めに練習問題があり、各問題には場面の写真やイラストと、問題ごとの音声が付いています。</li>
-      <li><strong>模擬テスト</strong> — 第1部から第3部までを通して解く、本番形式のテストです。パートごとに提出してロックされる流れも、本番同様に再現しています。</li>
+      <li><strong>模擬テスト</strong> — パート1からパート3までを通して解く、本番形式のテストです。パートごとに提出してロックされる流れも、本番同様に再現しています。</li>
       <li><strong>状況ビデオ</strong> — 動画ライブラリでは、ビジネスの場面ごとの短い会話ビデオを、日本語・ベトナム語・英語の字幕と単語解説付きで見られます。聞き取れなかった表現は、セリフと単語で確認できます。</li>
       <li><strong>単語カード</strong> — 884語のカードを学習日ごとにまとめています。カードをめくると、読み方、意味、一緒に使う表現が表示されます。すき間時間の復習に最適です。</li>
     </ul>
@@ -935,8 +935,8 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <main class="wrap hidden" id="examMock3">
   <div class="cbt-head">
     <div>
-      <h1>模擬試験 BJT 03 — 80問の完全模擬試験</h1>
-      <div class="sub">本番と同じ形式：80問 · 3部連続 · 合計約105分</div>
+      <h1>BJT模擬テスト03 — 80問の完全模擬試験</h1>
+      <div class="sub">本番と同じ形式：80問 · 3パート連続 · 合計約105分</div>
       <div class="mode-row">
         <span class="lbl" data-i18n="mode">モード：</span>
         <button class="mode-btn active" id="mk3ModeReal" onclick="setModeMk3('real')">本番モード — 音声は1回のみ</button>
@@ -950,13 +950,13 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </div>
 
   <div class="mk-stepper" id="mk3Stepper" aria-label="3部の進み具合">
-    <div class="mk-step" id="mk3Step1"><b class="jp">第1部 — 聴解</b>25問 · 45分<span class="st" id="mk3StepSt1" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk3Step2"><b class="jp">第2部 — 聴読解</b>25問 · 30分<span class="st" id="mk3StepSt2" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk3Step3"><b class="jp">第3部 — 読解</b>30問 · 30分<span class="st" id="mk3StepSt3" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk3Step1"><b class="jp">パート1 — 聴解</b>25問 · 45分<span class="st" id="mk3StepSt1" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk3Step2"><b class="jp">パート2 — 聴読解</b>25問 · 30分<span class="st" id="mk3StepSt2" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk3Step3"><b class="jp">パート3 — 読解</b>30問 · 30分<span class="st" id="mk3StepSt3" data-i18n="notStarted">未開始</span></div>
   </div>
 
   <section class="start-panel" id="mk3Start">
-    <h2>模擬試験の説明 — 始める前にルールをよく読んでください</h2>
+    <h2>模擬テストの案内 — 開始前にルールをよく読んでください</h2>
     <div class="start-grid">
       <div>
         <ul>
@@ -964,19 +964,19 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
           <li><strong>部のロック（本番と同じ）：</strong>各部にそれぞれ制限時間があります。<strong>時間切れ</strong>になるか、<strong>部を提出</strong>すると、その部は<strong>すぐにロック</strong>され、次の部へ進みます — <strong>前の部には戻れません</strong>。答えを見直すこともできません。</li>
           <li>各部では、同じセット（同じ音声・資料）の問題が<strong>1つの画面にまとめて</strong>表示されます。<strong>問題一覧</strong>から問題へ移動したり、<strong>← 前の問題 / 次の問題 →</strong>ボタンや<kbd>←</kbd> <kbd>→</kbd>キーで移動したり、<kbd>A</kbd>–<kbd>D</kbd>キーで答えを選んだりできます。各問題は<strong>1つ</strong>だけ選んでください。自信がない問題は<strong>⚑ 印を付ける</strong>を押してください。</li>
           <li>音声は録音済みのMP3ファイルで、<strong>話者の名前は読み上げません</strong>。<strong>本番モード</strong>では、各音声は<strong>1回のみ</strong>再生できます。<strong>練習モード</strong>ではくり返し聞けます。</li>
-          <li><strong>答え、解説、トランスクリプトは第3部を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
+          <li><strong>答え、解説、トランスクリプトはパート3を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
         </ul>
         <div class="mk-partcards">
-          <div class="mk-partcard"><b class="jp">第1部 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
-          <div class="mk-partcard"><b class="jp">第2部 — 聴読解</b><p>25問 · 30分<br>請求書・グラフ・メールを見ながら聞く</p></div>
-          <div class="mk-partcard"><b class="jp">第3部 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 社内メール・報告書・手順書を読む</p></div>
+          <div class="mk-partcard"><b class="jp">パート1 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
+          <div class="mk-partcard"><b class="jp">パート2 — 聴読解</b><p>25問 · 30分<br>請求書・グラフ・メールを見ながら聞く</p></div>
+          <div class="mk-partcard"><b class="jp">パート3 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 社内メール・報告書・手順書を読む</p></div>
         </div>
-        <p style="margin-top:14px"><button class="btn btn-primary" id="mk3StartBtn" type="button" style="font-size:16px" onclick="startMock3()">第1部 — 聴解を始める</button></p>
+        <p style="margin-top:14px"><button class="btn btn-primary" id="mk3StartBtn" type="button" style="font-size:16px" onclick="startMock3()">パート1 — 聴解を始める</button></p>
         <p class="start-status" id="mk3StartStatus" role="status" aria-live="polite"></p>
         <p class="note js-warn" id="mk3JsWarn">読み込み中です。「<strong>始める</strong>」ボタンが反応しない場合は、数秒待ってページの読み込みが終わるのを待つか、Chrome / Safariでこのページを開いてもう一度押してください。</p>
       </div>
       <div>
-        <div class="candidate" aria-label="模擬試験 BJT 03の情報">
+        <div class="candidate" aria-label="BJT模擬テスト03の情報">
           <div><span>試験</span><b class="jp">BJT — 模擬試験 03</b></div>
           <div><span data-i18n="qCount">問題数</span><b>80問 · 3部</b></div>
           <div><span data-i18n="timeLabel">時間</span><b>約105分（45 + 30 + 30）</b></div>
@@ -993,7 +993,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <section id="mk3Exam" class="hidden">
     <div class="cbt-layout">
       <aside class="palette" aria-label="現在の部の問題一覧">
-        <h3 id="mk3PalTitle">問題一覧 — 第1部</h3>
+        <h3 id="mk3PalTitle">問題一覧 — パート1</h3>
         <div class="count" id="mk3PalCount">回答済み 0 / 25</div>
         <div class="pal-grid" id="mk3PalGrid"></div>
         <div class="legend">
@@ -1022,7 +1022,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 
   <section class="result-panel" id="mk3Result">
     <div class="big" id="mk3ScoreBig">0 / 80</div>
-    <h2 id="mk3ScoreTitle">模擬試験 BJT 03の結果</h2>
+    <h2 id="mk3ScoreTitle">BJT模擬テスト03の結果</h2>
     <div class="mk-scoregrid" id="mk3ScoreGrid"></div>
     <p id="mk3ScoreDetail"></p>
     <p style="font-size:14px" data-i18n="resultNoteAlt">答え、解説、トランスクリプトと各問題の訳はすぐ下にあります。</p>
@@ -1030,13 +1030,13 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </section>
   <div id="mk3Review"></div>
 
-  <p class="footer-note">模擬試験 BJT 03 — 本番と同じ形式の80問（3部連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
+  <p class="footer-note">BJT模擬テスト03 — 本番と同じ形式の80問（3パート連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
 </main>
 <main class="wrap hidden" id="examMock4">
   <div class="cbt-head">
     <div>
-      <h1>模擬試験 BJT 04 — 80問の完全模擬試験</h1>
-      <div class="sub">本番と同じ形式：80問 · 3部連続 · 合計約105分</div>
+      <h1>BJT模擬テスト04 — 80問の完全模擬試験</h1>
+      <div class="sub">本番と同じ形式：80問 · 3パート連続 · 合計約105分</div>
       <div class="mode-row">
         <span class="lbl" data-i18n="mode">モード：</span>
         <button class="mode-btn active" id="mk4ModeReal" onclick="setModeMk4('real')">本番モード — 音声は1回のみ</button>
@@ -1050,13 +1050,13 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </div>
 
   <div class="mk-stepper" id="mk4Stepper" aria-label="3部の進み具合">
-    <div class="mk-step" id="mk4Step1"><b class="jp">第1部 — 聴解</b>25問 · 45分<span class="st" id="mk4StepSt1" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk4Step2"><b class="jp">第2部 — 聴読解</b>25問 · 30分<span class="st" id="mk4StepSt2" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk4Step3"><b class="jp">第3部 — 読解</b>30問 · 30分<span class="st" id="mk4StepSt3" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk4Step1"><b class="jp">パート1 — 聴解</b>25問 · 45分<span class="st" id="mk4StepSt1" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk4Step2"><b class="jp">パート2 — 聴読解</b>25問 · 30分<span class="st" id="mk4StepSt2" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk4Step3"><b class="jp">パート3 — 読解</b>30問 · 30分<span class="st" id="mk4StepSt3" data-i18n="notStarted">未開始</span></div>
   </div>
 
   <section class="start-panel" id="mk4Start">
-    <h2>模擬試験の説明 — 始める前にルールをよく読んでください</h2>
+    <h2>模擬テストの案内 — 開始前にルールをよく読んでください</h2>
     <div class="start-grid">
       <div>
         <ul>
@@ -1064,19 +1064,19 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
           <li><strong>部のロック（本番と同じ）：</strong>各部にそれぞれ制限時間があります。<strong>時間切れ</strong>になるか、<strong>部を提出</strong>すると、その部は<strong>すぐにロック</strong>され、次の部へ進みます — <strong>前の部には戻れません</strong>。答えを見直すこともできません。</li>
           <li>各部では、同じセット（同じ音声・資料）の問題が<strong>1つの画面にまとめて</strong>表示されます。<strong>問題一覧</strong>から問題へ移動したり、<strong>← 前の問題 / 次の問題 →</strong>ボタンや<kbd>←</kbd> <kbd>→</kbd>キーで移動したり、<kbd>A</kbd>–<kbd>D</kbd>キーで答えを選んだりできます。各問題は<strong>1つ</strong>だけ選んでください。自信がない問題は<strong>⚑ 印を付ける</strong>を押してください。</li>
           <li>音声は録音済みのMP3ファイルで、<strong>話者の名前は読み上げません</strong>。<strong>本番モード</strong>では、各音声は<strong>1回のみ</strong>再生できます。<strong>練習モード</strong>ではくり返し聞けます。</li>
-          <li><strong>答え、解説、トランスクリプトは第3部を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
+          <li><strong>答え、解説、トランスクリプトはパート3を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
         </ul>
         <div class="mk-partcards">
-          <div class="mk-partcard"><b class="jp">第1部 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
-          <div class="mk-partcard"><b class="jp">第2部 — 聴読解</b><p>25問 · 30分<br>見積書・グラフ・メールを見ながら聞く</p></div>
-          <div class="mk-partcard"><b class="jp">第3部 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 手紙・お知らせ・社内規則を読む</p></div>
+          <div class="mk-partcard"><b class="jp">パート1 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
+          <div class="mk-partcard"><b class="jp">パート2 — 聴読解</b><p>25問 · 30分<br>見積書・グラフ・メールを見ながら聞く</p></div>
+          <div class="mk-partcard"><b class="jp">パート3 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 手紙・お知らせ・社内規則を読む</p></div>
         </div>
-        <p style="margin-top:14px"><button class="btn btn-primary" id="mk4StartBtn" type="button" style="font-size:16px" onclick="startMock4()">第1部 — 聴解を始める</button></p>
+        <p style="margin-top:14px"><button class="btn btn-primary" id="mk4StartBtn" type="button" style="font-size:16px" onclick="startMock4()">パート1 — 聴解を始める</button></p>
         <p class="start-status" id="mk4StartStatus" role="status" aria-live="polite"></p>
         <p class="note js-warn" id="mk4JsWarn">読み込み中です。「<strong>始める</strong>」ボタンが反応しない場合は、数秒待ってページの読み込みが終わるのを待つか、Chrome / Safariでこのページを開いてもう一度押してください。</p>
       </div>
       <div>
-        <div class="candidate" aria-label="模擬試験 BJT 04の情報">
+        <div class="candidate" aria-label="BJT模擬テスト04の情報">
           <div><span>試験</span><b class="jp">BJT — 模擬試験 04</b></div>
           <div><span data-i18n="qCount">問題数</span><b>80問 · 3部</b></div>
           <div><span data-i18n="timeLabel">時間</span><b>約105分（45 + 30 + 30）</b></div>
@@ -1093,7 +1093,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <section id="mk4Exam" class="hidden">
     <div class="cbt-layout">
       <aside class="palette" aria-label="現在の部の問題一覧">
-        <h3 id="mk4PalTitle">問題一覧 — 第1部</h3>
+        <h3 id="mk4PalTitle">問題一覧 — パート1</h3>
         <div class="count" id="mk4PalCount">回答済み 0 / 25</div>
         <div class="pal-grid" id="mk4PalGrid"></div>
         <div class="legend">
@@ -1122,7 +1122,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 
   <section class="result-panel" id="mk4Result">
     <div class="big" id="mk4ScoreBig">0 / 80</div>
-    <h2 id="mk4ScoreTitle">模擬試験 BJT 04の結果</h2>
+    <h2 id="mk4ScoreTitle">BJT模擬テスト04の結果</h2>
     <div class="mk-scoregrid" id="mk4ScoreGrid"></div>
     <p id="mk4ScoreDetail"></p>
     <p style="font-size:14px" data-i18n="resultNoteAlt">答え、解説、トランスクリプトと各問題の訳はすぐ下にあります。</p>
@@ -1130,13 +1130,13 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </section>
   <div id="mk4Review"></div>
 
-  <p class="footer-note">模擬試験 BJT 04 — 本番と同じ形式の80問（3部連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
+  <p class="footer-note">BJT模擬テスト04 — 本番と同じ形式の80問（3パート連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
 </main>
 <main class="wrap hidden" id="examMock5">
   <div class="cbt-head">
     <div>
-      <h1>模擬試験 BJT 05 — 80問の完全模擬試験</h1>
-      <div class="sub">本番と同じ形式：80問 · 3部連続 · 合計約105分</div>
+      <h1>BJT模擬テスト05 — 80問の完全模擬試験</h1>
+      <div class="sub">本番と同じ形式：80問 · 3パート連続 · 合計約105分</div>
       <div class="mode-row">
         <span class="lbl" data-i18n="mode">モード：</span>
         <button class="mode-btn active" id="mk5ModeReal" onclick="setModeMk5('real')">本番モード — 音声は1回のみ</button>
@@ -1150,13 +1150,13 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </div>
 
   <div class="mk-stepper" id="mk5Stepper" aria-label="3部の進み具合">
-    <div class="mk-step" id="mk5Step1"><b class="jp">第1部 — 聴解</b>25問 · 45分<span class="st" id="mk5StepSt1" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk5Step2"><b class="jp">第2部 — 聴読解</b>25問 · 30分<span class="st" id="mk5StepSt2" data-i18n="notStarted">未開始</span></div>
-    <div class="mk-step" id="mk5Step3"><b class="jp">第3部 — 読解</b>30問 · 30分<span class="st" id="mk5StepSt3" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk5Step1"><b class="jp">パート1 — 聴解</b>25問 · 45分<span class="st" id="mk5StepSt1" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk5Step2"><b class="jp">パート2 — 聴読解</b>25問 · 30分<span class="st" id="mk5StepSt2" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk5Step3"><b class="jp">パート3 — 読解</b>30問 · 30分<span class="st" id="mk5StepSt3" data-i18n="notStarted">未開始</span></div>
   </div>
 
   <section class="start-panel" id="mk5Start">
-    <h2>模擬試験の説明 — 始める前にルールをよく読んでください</h2>
+    <h2>模擬テストの案内 — 開始前にルールをよく読んでください</h2>
     <div class="start-grid">
       <div>
         <ul>
@@ -1164,19 +1164,19 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
           <li><strong>部のロック（本番と同じ）：</strong>各部にそれぞれ制限時間があります。<strong>時間切れ</strong>になるか、<strong>部を提出</strong>すると、その部は<strong>すぐにロック</strong>され、次の部へ進みます — <strong>前の部には戻れません</strong>。答えを見直すこともできません。</li>
           <li>各部では、同じセット（同じ音声・資料）の問題が<strong>1つの画面にまとめて</strong>表示されます。<strong>問題一覧</strong>から問題へ移動したり、<strong>← 前の問題 / 次の問題 →</strong>ボタンや<kbd>←</kbd> <kbd>→</kbd>キーで移動したり、<kbd>A</kbd>–<kbd>D</kbd>キーで答えを選んだりできます。各問題は<strong>1つ</strong>だけ選んでください。自信がない問題は<strong>⚑ 印を付ける</strong>を押してください。</li>
           <li>音声は録音済みのMP3ファイルで、<strong>話者の名前は読み上げません</strong>。<strong>本番モード</strong>では、各音声は<strong>1回のみ</strong>再生できます。<strong>練習モード</strong>ではくり返し聞けます。</li>
-          <li><strong>答え、解説、トランスクリプトは第3部を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
+          <li><strong>答え、解説、トランスクリプトはパート3を提出した後に表示されます。</strong>結果には各部の点数、全問の点数（/80）と、800点満点への<strong>推定</strong>換算点と目安のレベルが表示されます。</li>
         </ul>
         <div class="mk-partcards">
-          <div class="mk-partcard"><b class="jp">第1部 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
-          <div class="mk-partcard"><b class="jp">第2部 — 聴読解</b><p>25問 · 30分<br>グラフ・メール・スケジュール表を見ながら聞く</p></div>
-          <div class="mk-partcard"><b class="jp">第3部 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 新聞記事・掲示・議事録を読む</p></div>
+          <div class="mk-partcard"><b class="jp">パート1 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解（会話・お知らせ）</p></div>
+          <div class="mk-partcard"><b class="jp">パート2 — 聴読解</b><p>25問 · 30分<br>グラフ・メール・スケジュール表を見ながら聞く</p></div>
+          <div class="mk-partcard"><b class="jp">パート3 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 新聞記事・掲示・議事録を読む</p></div>
         </div>
-        <p style="margin-top:14px"><button class="btn btn-primary" id="mk5StartBtn" type="button" style="font-size:16px" onclick="startMock5()">第1部 — 聴解を始める</button></p>
+        <p style="margin-top:14px"><button class="btn btn-primary" id="mk5StartBtn" type="button" style="font-size:16px" onclick="startMock5()">パート1 — 聴解を始める</button></p>
         <p class="start-status" id="mk5StartStatus" role="status" aria-live="polite"></p>
         <p class="note js-warn" id="mk5JsWarn">読み込み中です。「<strong>始める</strong>」ボタンが反応しない場合は、数秒待ってページの読み込みが終わるのを待つか、Chrome / Safariでこのページを開いてもう一度押してください。</p>
       </div>
       <div>
-        <div class="candidate" aria-label="模擬試験 BJT 05の情報">
+        <div class="candidate" aria-label="BJT模擬テスト05の情報">
           <div><span>試験</span><b class="jp">BJT — 模擬試験 05</b></div>
           <div><span data-i18n="qCount">問題数</span><b>80問 · 3部</b></div>
           <div><span data-i18n="timeLabel">時間</span><b>約105分（45 + 30 + 30）</b></div>
@@ -1193,7 +1193,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <section id="mk5Exam" class="hidden">
     <div class="cbt-layout">
       <aside class="palette" aria-label="現在の部の問題一覧">
-        <h3 id="mk5PalTitle">問題一覧 — 第1部</h3>
+        <h3 id="mk5PalTitle">問題一覧 — パート1</h3>
         <div class="count" id="mk5PalCount">回答済み 0 / 25</div>
         <div class="pal-grid" id="mk5PalGrid"></div>
         <div class="legend">
@@ -1222,7 +1222,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 
   <section class="result-panel" id="mk5Result">
     <div class="big" id="mk5ScoreBig">0 / 80</div>
-    <h2 id="mk5ScoreTitle">模擬試験 BJT 05の結果</h2>
+    <h2 id="mk5ScoreTitle">BJT模擬テスト05の結果</h2>
     <div class="mk-scoregrid" id="mk5ScoreGrid"></div>
     <p id="mk5ScoreDetail"></p>
     <p style="font-size:14px" data-i18n="resultNoteAlt">答え、解説、トランスクリプトと各問題の訳はすぐ下にあります。</p>
@@ -1230,7 +1230,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   </section>
   <div id="mk5Review"></div>
 
-  <p class="footer-note">模擬試験 BJT 05 — 本番と同じ形式の80問（3部連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
+  <p class="footer-note">BJT模擬テスト05 — 本番と同じ形式の80問（3パート連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800の点数は正答率からの推定換算であり、正式な採点方法ではありません。</p>
 </main>
 <main class="wrap wrap-narrow hidden" id="examDemo">
   <div class="hero">
@@ -1418,7 +1418,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <script>
 /* ============ TAB SWITCH + URL TAG (deep link) ============
    Each exam has its own link tag so a shared link opens exactly that exam:
-     ngay-1 … ngay-14 · de-thi-thu (Đề thi thử BJT 01) · de-thi-thu-2 (Đề thi thử BJT 02) · de-thi-thu-3 (Đề thi thử BJT 03) · de-thi-thu-4 (模擬試験 BJT 04) · de-thi-thu-5 (模擬試験 BJT 05) · de-mau (Đề mẫu 01)
+     ngay-1 … ngay-14 · de-thi-thu (Đề thi thử BJT 01) · de-thi-thu-2 (Đề thi thử BJT 02) · de-thi-thu-3 (Đề thi thử BJT 03) · de-thi-thu-4 (BJT模擬テスト04) · de-thi-thu-5 (BJT模擬テスト05) · de-mau (Đề mẫu 01)
    Supported deep-link forms on the public URL:
      ?de=ngay-4   (query parameter — primary form; ?exam=ngay-4 also works)
      #ngay-4      (hash — kept for in-app use)
@@ -3538,7 +3538,7 @@ function mk3RenderStepper(){
 function startMock3(){
   if(mk3Started) return;
   var status = document.getElementById('mk3StartStatus');
-  if(status) status.textContent = '第1部を開いています…';
+  if(status) status.textContent = 'パート1を開いています…';
   mk3Started = true;
   var sp = document.getElementById('mk3Start');
   if(sp){ sp.classList.add('hidden'); sp.style.display = 'none'; }
@@ -3834,7 +3834,7 @@ function mk3UpdateHint(){
   if(el) el.textContent = done === total
     ? 'この部の' + done + ' / ' + total + '問すべてに回答しました —「この部を提出する」を押して部をロックし、次へ進んでください。'
     : 'この部は' + done + ' / ' + total + '問に回答しました — あと' + (total - done) + '問未回答です。提出することもできます（未回答は不正解になります）。提出すると部がロックされます。';
-  var lbl = mk3Part===3 ? '第3部を提出 — 結果を見る' : ('第' + mk3Part + '部を提出 — 第' + (mk3Part+1) + '部へ');
+  var lbl = mk3Part===3 ? 'パート3を提出 — 結果を見る' : ('第' + mk3Part + '部を提出 — 第' + (mk3Part+1) + '部へ');
   var s1 = document.getElementById('mk3SubmitBtnSide'), s2 = document.getElementById('mk3SubmitBtnBottom');
   if(s1) s1.textContent = lbl;
   if(s2) s2.textContent = lbl;
@@ -4022,10 +4022,10 @@ function mk3Finish(auto){
   box.classList.add('show');
   document.getElementById('mk3ScoreBig').textContent = grand + ' / 80';
   document.getElementById('mk3ScoreTitle').textContent =
-    pct>=66 ? '模擬試験 BJT 03の結果 — J1レベルに到達（推定）' :
-    pct>=54 ? '模擬試験 BJT 03の結果 — J2レベル（推定）' :
-    pct>=45 ? '模擬試験 BJT 03の結果 — J3レベル（推定）' :
-               '模擬試験 BJT 03の結果 — もっと練習しましょう';
+    pct>=66 ? 'BJT模擬テスト03の結果 — J1レベルに到達（推定）' :
+    pct>=54 ? 'BJT模擬テスト03の結果 — J2レベル（推定）' :
+    pct>=45 ? 'BJT模擬テスト03の結果 — J3レベル（推定）' :
+               'BJT模擬テスト03の結果 — もっと練習しましょう';
   var cells = '';
   for(var q=1;q<=3;q++){
     var pp = mk3Parts[q-1], tt = pp.to - pp.from + 1;
@@ -4033,7 +4033,7 @@ function mk3Finish(auto){
   }
   cells += '<div class="mk-scorecell"><div class="v">≈ ' + est + ' / 800</div><div class="k">正答率からの推定換算（' + pct + '%）· 目安のレベル：' + level + '</div></div>';
   document.getElementById('mk3ScoreGrid').innerHTML = cells;
-  document.getElementById('mk3ScoreDetail').textContent = (auto ? '⏱ 第3部の時間切れ — 自動で提出されました。' : '')
+  document.getElementById('mk3ScoreDetail').textContent = (auto ? '⏱ パート3の時間切れ — 自動で提出されました。' : '')
     + '全問：正解 ' + grand + '/80（' + pct + t('estNote2');
   var rv = document.getElementById('mk3Review'); rv.innerHTML = '';
   var shownTr = {};
@@ -4135,7 +4135,7 @@ function mk4RenderStepper(){
 function startMock4(){
   if(mk4Started) return;
   var status = document.getElementById('mk4StartStatus');
-  if(status) status.textContent = '第1部を開いています…';
+  if(status) status.textContent = 'パート1を開いています…';
   mk4Started = true;
   var sp = document.getElementById('mk4Start');
   if(sp){ sp.classList.add('hidden'); sp.style.display = 'none'; }
@@ -4431,7 +4431,7 @@ function mk4UpdateHint(){
   if(el) el.textContent = done === total
     ? 'この部の' + done + ' / ' + total + '問すべてに回答しました —「この部を提出する」を押して部をロックし、次へ進んでください。'
     : 'この部は' + done + ' / ' + total + '問に回答しました — あと' + (total - done) + '問未回答です。提出することもできます（未回答は不正解になります）。提出すると部がロックされます。';
-  var lbl = mk4Part===3 ? '第3部を提出 — 結果を見る' : ('第' + mk4Part + '部を提出 — 第' + (mk4Part+1) + '部へ');
+  var lbl = mk4Part===3 ? 'パート3を提出 — 結果を見る' : ('第' + mk4Part + '部を提出 — 第' + (mk4Part+1) + '部へ');
   var s1 = document.getElementById('mk4SubmitBtnSide'), s2 = document.getElementById('mk4SubmitBtnBottom');
   if(s1) s1.textContent = lbl;
   if(s2) s2.textContent = lbl;
@@ -4619,10 +4619,10 @@ function mk4Finish(auto){
   box.classList.add('show');
   document.getElementById('mk4ScoreBig').textContent = grand + ' / 80';
   document.getElementById('mk4ScoreTitle').textContent =
-    pct>=66 ? '模擬試験 BJT 04の結果 — J1レベルに到達（推定）' :
-    pct>=54 ? '模擬試験 BJT 04の結果 — J2レベル（推定）' :
-    pct>=45 ? '模擬試験 BJT 04の結果 — J3レベル（推定）' :
-               '模擬試験 BJT 04の結果 — もっと練習しましょう';
+    pct>=66 ? 'BJT模擬テスト04の結果 — J1レベルに到達（推定）' :
+    pct>=54 ? 'BJT模擬テスト04の結果 — J2レベル（推定）' :
+    pct>=45 ? 'BJT模擬テスト04の結果 — J3レベル（推定）' :
+               'BJT模擬テスト04の結果 — もっと練習しましょう';
   var cells = '';
   for(var q=1;q<=3;q++){
     var pp = mk4Parts[q-1], tt = pp.to - pp.from + 1;
@@ -4630,7 +4630,7 @@ function mk4Finish(auto){
   }
   cells += '<div class="mk-scorecell"><div class="v">≈ ' + est + ' / 800</div><div class="k">正答率からの推定換算（' + pct + '%）· 目安のレベル：' + level + '</div></div>';
   document.getElementById('mk4ScoreGrid').innerHTML = cells;
-  document.getElementById('mk4ScoreDetail').textContent = (auto ? '⏱ 第3部の時間切れ — 自動で提出されました。' : '')
+  document.getElementById('mk4ScoreDetail').textContent = (auto ? '⏱ パート3の時間切れ — 自動で提出されました。' : '')
     + '全問：正解 ' + grand + '/80（' + pct + t('estNote2');
   var rv = document.getElementById('mk4Review'); rv.innerHTML = '';
   var shownTr = {};
@@ -4732,7 +4732,7 @@ function mk5RenderStepper(){
 function startMock5(){
   if(mk5Started) return;
   var status = document.getElementById('mk5StartStatus');
-  if(status) status.textContent = '第1部を開いています…';
+  if(status) status.textContent = 'パート1を開いています…';
   mk5Started = true;
   var sp = document.getElementById('mk5Start');
   if(sp){ sp.classList.add('hidden'); sp.style.display = 'none'; }
@@ -5028,7 +5028,7 @@ function mk5UpdateHint(){
   if(el) el.textContent = done === total
     ? 'この部の' + done + ' / ' + total + '問すべてに回答しました —「この部を提出する」を押して部をロックし、次へ進んでください。'
     : 'この部は' + done + ' / ' + total + '問に回答しました — あと' + (total - done) + '問未回答です。提出することもできます（未回答は不正解になります）。提出すると部がロックされます。';
-  var lbl = mk5Part===3 ? '第3部を提出 — 結果を見る' : ('第' + mk5Part + '部を提出 — 第' + (mk5Part+1) + '部へ');
+  var lbl = mk5Part===3 ? 'パート3を提出 — 結果を見る' : ('第' + mk5Part + '部を提出 — 第' + (mk5Part+1) + '部へ');
   var s1 = document.getElementById('mk5SubmitBtnSide'), s2 = document.getElementById('mk5SubmitBtnBottom');
   if(s1) s1.textContent = lbl;
   if(s2) s2.textContent = lbl;
@@ -5216,10 +5216,10 @@ function mk5Finish(auto){
   box.classList.add('show');
   document.getElementById('mk5ScoreBig').textContent = grand + ' / 80';
   document.getElementById('mk5ScoreTitle').textContent =
-    pct>=66 ? '模擬試験 BJT 05の結果 — J1レベルに到達（推定）' :
-    pct>=54 ? '模擬試験 BJT 05の結果 — J2レベル（推定）' :
-    pct>=45 ? '模擬試験 BJT 05の結果 — J3レベル（推定）' :
-               '模擬試験 BJT 05の結果 — もっと練習しましょう';
+    pct>=66 ? 'BJT模擬テスト05の結果 — J1レベルに到達（推定）' :
+    pct>=54 ? 'BJT模擬テスト05の結果 — J2レベル（推定）' :
+    pct>=45 ? 'BJT模擬テスト05の結果 — J3レベル（推定）' :
+               'BJT模擬テスト05の結果 — もっと練習しましょう';
   var cells = '';
   for(var q=1;q<=3;q++){
     var pp = mk5Parts[q-1], tt = pp.to - pp.from + 1;
@@ -5227,7 +5227,7 @@ function mk5Finish(auto){
   }
   cells += '<div class="mk-scorecell"><div class="v">≈ ' + est + ' / 800</div><div class="k">正答率からの推定換算（' + pct + '%）· 目安のレベル：' + level + '</div></div>';
   document.getElementById('mk5ScoreGrid').innerHTML = cells;
-  document.getElementById('mk5ScoreDetail').textContent = (auto ? '⏱ 第3部の時間切れ — 自動で提出されました。' : '')
+  document.getElementById('mk5ScoreDetail').textContent = (auto ? '⏱ パート3の時間切れ — 自動で提出されました。' : '')
     + '全問：正解 ' + grand + '/80（' + pct + t('estNote2');
   var rv = document.getElementById('mk5Review'); rv.innerHTML = '';
   var shownTr = {};
