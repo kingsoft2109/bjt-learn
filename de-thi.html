@@ -506,7 +506,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <div class="exam-picker">
     <label for="examSelect" data-i18n="pickExam">問題を選ぶ</label>
     <select id="examSelect" aria-label="問題を選ぶ" onchange="switchExam(this.value)">
-      <option value="mock1" selected>BJT模擬テスト01 — 40問 · 3パート</option>
+      <option value="mock1" selected>BJT模擬テスト01（短縮版）— 40問 · 3パート</option>
       <option value="mock2">BJT模擬テスト02 — 80問 · 3パート</option>
       <option value="mock3">模擬試験 BJT 03 — 80問 · 3部</option>
       <option value="mock4">模擬試験 BJT 04 — 80問 · 3部</option>
@@ -515,7 +515,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     </select>
   </div>
   <div class="tabs" role="tablist" aria-label="問題を選ぶ">
-    <button class="tab" id="tabMock1" onclick="switchExam('mock1')">BJT模擬テスト01 — 40問 · 3パート</button>
+    <button class="tab" id="tabMock1" onclick="switchExam('mock1')">BJT模擬テスト01（短縮版）— 40問 · 3パート</button>
     <button class="tab" id="tabMock2" onclick="switchExam('mock2')">BJT模擬テスト02 — 80問 · 3パート</button>
     <button class="tab" id="tabMock3" onclick="switchExam('mock3')">模擬試験 BJT 03 — 80問 · 3部</button>
     <button class="tab" id="tabMock4" onclick="switchExam('mock4')">模擬試験 BJT 04 — 80問 · 3部</button>
@@ -1277,10 +1277,10 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <main class="wrap hidden" id="vocabCards">
   <div class="vid-head">
     <h1 data-i18n="vocabTitle">単語カード — BJT 884語リスト</h1>
-    <p class="sub" data-i18n-html="vocabSub">すべて <strong>884語</strong> BJT単語リストのうち、日々の学習進度どおりに分けられています · 学習済み： <strong>131語</strong> （第11回–第17回）· 「これから学ぶ」グループは1日24語のペースで続きます。下の行から日を選んでその日のカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。</p>
+    <p class="sub" data-i18n-html="vocabSub">すべて <strong>884語</strong> のBJT単語リストを、<strong>10語ずつ89グループ</strong> に分けました。自分のペースで学べます — 例えば1日1〜2グループ（10〜20語）。下の行からグループを選んでそのグループのカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。</p>
     <div class="vid-filters" id="vocabDays" role="group" aria-label="単語学習の日を選ぶ"></div>
   </div>
-  <h2 class="section-title" id="vocabGroupTitle">第17回</h2>
+  <h2 class="section-title" id="vocabGroupTitle">グループ 1</h2>
   <p class="section-sub" id="vocabGroupSub"></p>
   <div class="fc-grid" id="vocabGrid"></div>
   <p class="footer-note" data-i18n="vocabNote">BJT単語カード — 元の884語リストに基づくベトナム語の意味。一緒に使う表現は、仕事の文体での典型的な使い方です。</p>
@@ -5610,7 +5610,7 @@ if(vidTab) vidTab.addEventListener('click', function(){ try{ userPickedExam = tr
    Ngày 16: 84–107 · Ngày 17: 108–131 · Ngày 18: 132–155 · từ 156 trở đi
    chia tiếp 24 từ/nhóm, đánh dấu «sắp học». Mặc định mở Ngày 17 (ngày
    mới nhất đã học). Mỗi thẻ: [từ, cách đọc, nghĩa, cụm đi kèm]. */
-var vocabDayIdx = 6; /* Ngày 17 */
+var vocabDayIdx = 0; /* グループ 1 */
 function renderVocabDays(){
   var host = document.getElementById('vocabDays');
   if(!host) return;
