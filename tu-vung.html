@@ -1881,6 +1881,9 @@ window.VOCAB_DAYS = [];
         window.EXAM_DAYS[cfg.id] = cfg;
       }));
     });
+    jobs.push(loadJSON('data/exams/mock6.json').then(function(cfg){
+      window.EXAM_DAYS[cfg.id] = cfg;
+    }));
     MOCK_FILES.forEach(function(id){
       var pfx = 'mk' + (id === 'mock1' ? '' : id.slice(4));
       jobs.push(loadMock(id, pfx));
@@ -5237,7 +5240,6 @@ function mk5Reset(){
 <!-- Exam day data files -->
 
 <!-- Exam engine -->
-<script src="data/exams/mock6-inline.js"></script>
 <script src="js/exam-engine.js"></script>
 
 <!-- Initialize all exams after data + engine are loaded -->
