@@ -3,7 +3,7 @@
     {
       "num": 1,
       "jp": "聴解",
-      "name": "第1部 — 聴解",
+      "name": "パート1 — 聴解",
       "time": 2700,
       "from": 1,
       "to": 25
@@ -11,7 +11,7 @@
     {
       "num": 2,
       "jp": "聴読解",
-      "name": "第2部 — 聴読解",
+      "name": "パート2 — 聴読解",
       "time": 1800,
       "from": 26,
       "to": 50
@@ -19,7 +19,7 @@
     {
       "num": 3,
       "jp": "読解",
-      "name": "第3部 — 読解",
+      "name": "パート3 — 読解",
       "time": 1800,
       "from": 51,
       "to": 80
@@ -2225,7 +2225,7 @@
       "explain_en": "In the picture, the man is carrying documents in the corridor; no one is talking on the phone, making documents on a computer, or giving a presentation.",
       "explain_ja": "写真では、男性が廊下で資料を運んでいます。電話で話したり、パソコンで資料を作ったり、プレゼンテーションをしたりしている人はいません。",
       "img": "assets/mock3-practice-l1-scene.jpg",
-      "label": "第1部 聴解 — 第1セクション 場面把握",
+      "label": "パート1 聴解 — 第1セクション 場面把握",
       "lines": [
         "練習。絵を見て、4つの文を聞いてください。",
         "1。",
@@ -2299,7 +2299,7 @@
       "explain_en": "When the person being called is absent, the correct way to answer the phone is to report the absence and promise to call back when that person returns; 2 makes the customer call back themselves, 1 and 4 are both impolite.",
       "explain_ja": "呼ばれた人が不在の場合、正しい電話応対は、不在であることを伝え、その人が戻ったら折り返し電話すると約束することです。2はお客様に自分でかけ直させ、1と4はいずれも失礼です。",
       "img": null,
-      "label": "第1部 聴解 — 第2セクション 発言聴解",
+      "label": "パート1 聴解 — 第2セクション 発言聴解",
       "lines": [
         "練習。発言を聞いて、質問に答えてください。",
         "おはようございます。営業部の田中さんをお願いします。",
@@ -2381,7 +2381,7 @@
       "explain_en": "In the conversation, the staff member says that pressing the green button starts the photocopying.",
       "explain_ja": "会話では、社員が、緑のボタンを押すとコピーが始まると言っています。",
       "img": null,
-      "label": "第1部 聴解 — 第3セクション 総合聴解",
+      "label": "パート1 聴解 — 第3セクション 総合聴解",
       "lines": [
         "練習。会話を聞いて、質問に答えてください。",
         "新しいプリンターの使い方を教えてください。",
@@ -2475,7 +2475,7 @@
       "explain_en": "The document states departure at 8 a.m., but the audio announces a change to 9 a.m.; when the audio differs from the document, the audio is taken as correct.",
       "explain_ja": "資料には出発は午前8時とありますが、音声では午前9時に変更すると知らせています。音声が資料と異なる場合は、音声を正しいものとします。",
       "img": null,
-      "label": "第2部 聴読解 — 第1セクション 状況把握",
+      "label": "パート2 聴読解 — 第1セクション 状況把握",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "明日の出張ですが、出発時刻が変更になりました。午前8時ではなく、午前9時に出発します。集合場所は本社前のままです。",
@@ -2525,7 +2525,7 @@
       "explain_en": "The first hour is 300 yen, the additional 1 hour is 2 times 30 minutes × 100 yen = 200 yen, for a total of 500 yen.",
       "explain_ja": "最初の1時間は300円、追加の1時間は30分×100円が2回で200円、合計500円です。",
       "img": null,
-      "label": "第2部 聴読解 — 第2セクション 資料聴読解",
+      "label": "パート2 聴読解 — 第2セクション 資料聴読解",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "すみません、車を2時間止めたいのですが、料金はいくらですか。",
@@ -2579,7 +2579,7 @@
       "explain_en": "Out of a total of 50 people, subtracting the 30 satisfied people and the 15 normal people in the audio leaves 5 dissatisfied people, matching the summary table.",
       "explain_ja": "合計50人から、音声にある満足30人と普通15人を引くと、不満が5人残り、集計表と合います。",
       "img": null,
-      "label": "第2部 聴読解 — 第3セクション 総合聴読解",
+      "label": "パート2 聴読解 — 第3セクション 総合聴読解",
       "lines": [
         "練習。資料を見ながら、音声を聞いてください。",
         "アンケートの結果を報告します。回答者は50名で、満足が30名、普通が15名でした。",
@@ -2629,7 +2629,7 @@
       "explain_en": "When stock runs low, you must 発注 (order more); 納品 is delivering goods, 返品 is returning goods, 廃棄 is disposing of them, none of which fit the context.",
       "explain_ja": "在庫が少なくなったら発注（追加注文）しなければなりません。納品は商品を届けること、返品は商品を返すこと、廃棄は処分することで、いずれも文脈に合いません。",
       "img": null,
-      "label": "第3部 読解 — 第1セクション 語彙・文法",
+      "label": "パート3 読解 — 第1セクション 語彙・文法",
       "lines": [
         "在庫が少なくなってきたので、新しい商品を発注しました。"
       ],
@@ -2663,7 +2663,7 @@
       "explain_en": "To open an apology about a specific incident, use このたびは (this time); おかげさまで is used when giving thanks, ところで・さて are used to change the topic.",
       "explain_ja": "具体的な出来事についての謝罪の冒頭にはこのたびは（今回）を使います。おかげさまで は感謝するときに使い、ところで・さては話題を変えるときに使います。",
       "img": null,
-      "label": "第3部 読解 — 第2セクション 表現読解",
+      "label": "パート3 読解 — 第2セクション 表現読解",
       "lines": [
         "件名：納品の遅れについて",
         "山田様",
@@ -2713,7 +2713,7 @@
       "explain_en": "The notice states that during the inspection the elevator cannot be used and to use the stairs.",
       "explain_ja": "お知らせには、点検中はエレベーターが使えないので階段を使ってくださいとあります。",
       "img": null,
-      "label": "第3部 読解 — 第3セクション 総合読解",
+      "label": "パート3 読解 — 第3セクション 総合読解",
       "lines": [
         "お知らせ：エレベーター点検について",
         "明日、午前10時から12時まで、エレベーターの点検を行います。",
