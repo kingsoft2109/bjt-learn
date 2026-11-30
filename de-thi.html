@@ -1300,10 +1300,10 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <main class="wrap hidden" id="vocabCards">
   <div class="vid-head">
     <h1 data-i18n="vocabTitle">単語カード — BJT 884語リスト</h1>
-    <p class="sub" data-i18n-html="vocabSub">すべて <strong>884語</strong> のBJT単語リストを、<strong>10語ずつ89グループ</strong> に分けました。自分のペースで学べます — 例えば1日1〜2グループ（10〜20語）。下の行からグループを選んでそのグループのカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。</p>
+    <p class="sub" data-i18n-html="vocabSub">すべて <strong>884語</strong> のBJT単語リストを、<strong>10語ずつ</strong> に分けました。自分のペースで学べます — 例えば1日10〜20語。下の行から<strong>単語番号の範囲（1–10、11–20 …）</strong>を選んでカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。</p>
     <div class="vid-filters" id="vocabDays" role="group" aria-label="単語学習の日を選ぶ"></div>
   </div>
-  <h2 class="section-title" id="vocabGroupTitle">グループ 1</h2>
+  <h2 class="section-title" id="vocabGroupTitle">1–10</h2>
   <p class="section-sub" id="vocabGroupSub"></p>
   <div class="fc-grid" id="vocabGrid"></div>
   <div class="vex-bar">
@@ -5638,7 +5638,7 @@ if(vidTab) vidTab.addEventListener('click', function(){ try{ userPickedExam = tr
    Ngày 16: 84–107 · Ngày 17: 108–131 · Ngày 18: 132–155 · từ 156 trở đi
    chia tiếp 24 từ/nhóm, đánh dấu «sắp học». Mặc định mở Ngày 17 (ngày
    mới nhất đã học). Mỗi thẻ: [từ, cách đọc, nghĩa, cụm đi kèm]. */
-var vocabDayIdx = 0; /* グループ 1 */
+var vocabDayIdx = 0; /* 1–10 */
 function renderVocabDays(){
   var host = document.getElementById('vocabDays');
   if(!host) return;
@@ -5660,7 +5660,7 @@ function renderVocabCards(){
   var sub = document.getElementById('vocabGroupSub');
   if(!g || !grid) return;
   if(title) title.textContent = g.day + ' — ' + g.cards.length + ' 枚';
-  if(sub) sub.textContent = g.note + ' · カードをクリックしてめくり、読み方 + 意味 + 一緒に使う表現を見ましょう。';
+  if(sub) sub.textContent = (g.note ? g.note + ' · ' : '') + 'カードをクリックしてめくり、読み方 + 意味 + 一緒に使う表現を見ましょう。';
   grid.innerHTML = '';
   g.cards.forEach(function(c, i){
     var b = document.createElement('button');
