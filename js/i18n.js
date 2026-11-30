@@ -165,7 +165,7 @@
     guideScoreH:   {ja:'スコアとレベルの目安', vi:'Điểm số và các cấp độ', en:'Scores and level guide'},
     resultNoteMk:  {ja:'答え、ベトナム語の解説、トランスクリプト、各文の翻訳はすぐ下にあります。', vi:'Đáp án, giải thích, transcript và bản dịch từng câu ở ngay bên dưới.', en:'Answers, explanations, transcripts and sentence-by-sentence translations are just below.'},
     resultNoteAlt: {ja:'答え、解説、トランスクリプトと各問題の訳はすぐ下にあります。', vi:'Đáp án, giải thích, transcript và bản dịch từng câu ở ngay bên dưới.', en:'Answers, explanations, transcripts and translations for each question are just below.'},
-    videoLibSub:   {ja:'オフィスの状況ビデオ64本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。', vi:'64 video tình huống văn phòng, phân loại theo chủ đề. Bấm phát để xem ngay trong trang. Nút <strong>Phóng to</strong> nằm ngay dưới trình phát, giúp xem lớn trong trang — mỗi video có lời thoại 3 ngôn ngữ (Nhật – Việt – Anh) và bảng từ vựng ở phần mở rộng bên dưới trình phát.', en:'64 office situation videos, grouped by theme. Press play to watch right on the page. The <strong>Expand</strong> button sits just below the player for a large in-page view — every video has dialogue in 3 languages (Japanese – Vietnamese – English) and a vocabulary table in the expandable section below the player.'},
+    videoLibSub:   {ja:'オフィスの状況ビデオ66本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。', vi:'66 video tình huống văn phòng, phân loại theo chủ đề. Bấm phát để xem ngay trong trang. Nút <strong>Phóng to</strong> nằm ngay dưới trình phát, giúp xem lớn trong trang — mỗi video có lời thoại 3 ngôn ngữ (Nhật – Việt – Anh) và bảng từ vựng ở phần mở rộng bên dưới trình phát.', en:'66 office situation videos, grouped by theme. Press play to watch right on the page. The <strong>Expand</strong> button sits just below the player for a large in-page view — every video has dialogue in 3 languages (Japanese – Vietnamese – English) and a vocabulary table in the expandable section below the player.'},
     vocabSub:      {ja:'すべて <strong>884語</strong> のBJT単語リストを、<strong>10語ずつ89グループ</strong> に分けました。自分のペースで学べます — 例えば1日1〜2グループ（10〜20語）。下の行からグループを選んでそのグループのカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。', vi:'Toàn bộ <strong>884 từ</strong> trong danh sách từ vựng BJT, chia thành <strong>89 nhóm, mỗi nhóm 10 từ</strong>. Học theo nhịp của riêng bạn — ví dụ 1–2 nhóm mỗi ngày (10–20 từ). Chọn một nhóm ở hàng dưới để xem thẻ của nhóm đó — bấm vào thẻ để lật xem cách đọc, nghĩa tiếng Việt và cụm từ thường đi kèm.', en:'All <strong>884 words</strong> of the BJT word list, divided into <strong>89 groups of 10 words</strong>. Study at your own pace — for example 1–2 groups a day (10–20 words). Pick a group below to see its cards — click a card to flip it for the reading, the Vietnamese meaning and common collocations.'},
     videoLibNote:  {ja:'BJT状況ビデオ — 日本語・ベトナム語・英語の3言語字幕がビデオに埋め込まれています。', vi:'Video tình huống BJT — phụ đề 3 ngôn ngữ Nhật・Việt・Anh được gắn sẵn trong video.', en:'BJT situation videos — subtitles in Japanese, Vietnamese and English are embedded in the videos.'},
     vocabNote:     {ja:'BJT単語カード — 元の884語リストに基づくベトナム語の意味。一緒に使う表現は、仕事の文体での典型的な使い方です。', vi:'Thẻ từ vựng BJT — nghĩa tiếng Việt dựa trên danh sách 884 từ gốc. Các cụm từ đi kèm là cách dùng điển hình trong văn phong công việc.', en:'BJT vocab cards — Vietnamese meanings based on the original 884-word list. Collocations show typical usage in business style.'},
@@ -174,7 +174,18 @@
     vocabTitle:    {ja:'単語カード — BJT 884語リスト', vi:'Thẻ từ vựng — Danh sách 884 từ BJT', en:'Vocab cards — BJT 884-word list'},
     allFilter:     {ja:'すべて', vi:'Tất cả', en:'All'},
     expandWord:    {ja:'拡大', vi:'Phóng to', en:'Expand'},
-    learnedWord:   {ja:'学習済み', vi:'Đã học', en:'Learned'}
+    learnedWord:   {ja:'学習済み', vi:'Đã học', en:'Learned'},
+    /* --- vocab fill-in exercises --- */
+    vexStart:      {ja:'✎ このグループの穴埋め練習', vi:'✎ Luyện điền từ của nhóm này', en:'✎ Fill-in practice for this group'},
+    vexBarNote:    {ja:'カードで覚えたら、穴埋め問題で確認しましょう。選ぶとその場で採点されます。', vi:'Học thẻ xong, kiểm tra lại bằng bài điền từ. Chọn đáp án là chấm điểm ngay.', en:'After the cards, check yourself with fill-in questions. Answers are graded instantly.'},
+    vexTitle:      {ja:'穴埋め練習', vi:'Luyện điền vào chỗ trống', en:'Fill-in-the-blank practice'},
+    vexScore:      {ja:'スコア', vi:'Điểm', en:'Score'},
+    vexProgress:   {ja:'回答済み', vi:'Đã trả lời', en:'Answered'},
+    vexCorrect:    {ja:'⭕ 正解！', vi:'⭕ Đúng!', en:'⭕ Correct!'},
+    vexWrong:      {ja:'❌ 不正解', vi:'❌ Chưa đúng', en:'❌ Not quite'},
+    vexAnswerIs:   {ja:'正解：', vi:'Đáp án đúng: ', en:'Correct answer: '},
+    vexReview:     {ja:'このグループの単語まとめ', vi:'Ôn nhanh các từ trong nhóm', en:"Quick review — this group's words"},
+    vexLoadErr:    {ja:'問題データを読み込めませんでした。通信環境を確認して、もう一度お試しください。', vi:'Không tải được dữ liệu bài tập. Kiểm tra kết nối rồi thử lại nhé.', en:'Could not load the exercise data. Check your connection and try again.'}
   };
 
   function t(key){
