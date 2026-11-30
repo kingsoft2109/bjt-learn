@@ -28,6 +28,14 @@ function ExamEngine(cfg){
   this.submitted = false;
   this.mode = 'real';
   this.singleQ = (cfg.singleQ === true);
+  // Optional 練習 (unscored practice) items, one per section — only exams whose
+  // data carries cfg.practice (e.g. mock6). Daily Days have none: no effect.
+  this.practice = (cfg.practice && cfg.practice.length) ? cfg.practice : null;
+  if(this.practice){
+    this.practiceBySection = {};
+    this.practice.forEach(function(pr, i){ this.practiceBySection[pr.section] = { item: pr, idx: i }; }.bind(this));
+    this.pracPlays = {};
+  }
   this.remain = cfg.timeSeconds;
   this.timerId = null;
 
@@ -110,6 +118,7 @@ ExamEngine.prototype.buildGroups = function(){
   var self = this;
   var cfg = this.cfg;
   var isReading = (cfg.type === 'dokkai');
+  var seenSections = {};
 
   this.segNums.forEach(function(segNum){
     var seg = cfg.segments[segNum];
@@ -155,6 +164,11 @@ ExamEngine.prototype.buildGroups = function(){
 
     cfg.questions.forEach(function(item){
       if(item.seg !== segNum) return;
+      if(self.practice && !seenSections[item.section]){
+        seenSections[item.section] = 1;
+        var prEntry = self.practiceBySection[item.section];
+        if(prEntry) group.appendChild(self.buildPracticeCard(prEntry.item, prEntry.idx));
+      }
       var card = document.createElement('div');
       card.className = 'qcard'; card.id = self.p + 'qcard-' + item.n;
 
@@ -203,6 +217,94 @@ ExamEngine.prototype.buildGroups = function(){
   for(var i=1;i<=this.qCount;i++) this.updateQuestion(i);
   this.markActiveCard();
   if(this.hasAudio) this.refreshPlayUI();
+};
+
+// Builds one 練習 (practice) card: a worked example shown at the start of a
+// section, with its correct answer marked and its explanation visible. It is
+// never scored and never enters cfg.questions, the palette, or the counters.
+ExamEngine.prototype.buildPracticeCard = function(item, idx){
+  var self = this;
+  var card = document.createElement('div');
+  card.className = 'qcard practice-card'; card.id = this.p + 'pcard-' + idx;
+  card.style.cssText = 'border:2px dashed var(--accent)';
+
+  var meta = document.createElement('div'); meta.className = 'q-meta';
+  var qn = document.createElement('span'); qn.className = 'q-num';
+  qn.textContent = item.title + '（採点対象外）· ' + item.section;
+  meta.appendChild(qn);
+  card.appendChild(meta);
+
+  if(item.desc){
+    var ds = document.createElement('p'); ds.className = 'q-text jp';
+    ds.style.cssText = 'font-size:15px;color:var(--muted);margin:10px 22px 0';
+    ds.textContent = item.desc;
+    card.appendChild(ds);
+  }
+  if(item.img){
+    var qimg = document.createElement('div');
+    qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
+    var qim = document.createElement('img');
+    qim.src = item.img; qim.alt = '場面の絵';
+    qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
+    qimg.appendChild(qim); card.appendChild(qimg);
+  }
+  if(this.hasAudio && item.audio){
+    var qarow = document.createElement('div'); qarow.className = 'audio-row';
+    var qpb = document.createElement('button');
+    qpb.type = 'button'; qpb.className = 'play-btn'; qpb.id = this.p + 'pPlayBtn' + idx;
+    qpb.innerHTML = '<span class="tri">▶</span><span>' + t('audioOfQ') + '練習）</span>';
+    (function(i){ qpb.addEventListener('click', function(){ self.playPractice(i); }); })(idx);
+    var qps = document.createElement('span'); qps.className = 'play-state'; qps.id = this.p + 'pPlayState' + idx;
+    qarow.appendChild(qpb); qarow.appendChild(qps);
+    card.appendChild(qarow);
+  }
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+  card.appendChild(qt);
+
+  var opts = document.createElement('div'); opts.className = 'options';
+  var letters = ['1','2','3','4'];
+  item.opts.forEach(function(opt, oi){
+    var b = document.createElement('div');
+    b.className = 'd1opt' + (letters[oi] === item.ans ? ' correct' : '');
+    b.innerHTML = '<span class="letter">' + letters[oi] + '</span><span class="jp"></span>';
+    b.querySelector('.jp').textContent = opt;
+    if(letters[oi] === item.ans){
+      var ck = document.createElement('span');
+      ck.textContent = ' ✓ 正解';
+      ck.style.cssText = 'margin-left:8px;font-weight:700;color:var(--ok)';
+      b.appendChild(ck);
+    }
+    opts.appendChild(b);
+  });
+  card.appendChild(opts);
+
+  var ansLine = document.createElement('p');
+  ansLine.style.cssText = 'margin:12px 22px 0;font-weight:700';
+  ansLine.appendChild(document.createTextNode('正解：' + item.ans + ' — '));
+  var as = document.createElement('span'); as.className = 'jp';
+  as.textContent = item.opts['1234'.indexOf(item.ans)] || '';
+  ansLine.appendChild(as);
+  card.appendChild(ansLine);
+
+  var ex = document.createElement('p');
+  ex.style.cssText = 'margin:8px 22px 16px';
+  ex.textContent = (typeof pickExpl === 'function') ? pickExpl(item) : (item.explain || '');
+  if(typeof regExpl === 'function') ex.setAttribute('data-expl-idx', regExpl(item));
+  card.appendChild(ex);
+
+  if(item.lines && item.lines.length){
+    var tr = document.createElement('div'); tr.className = 'transcript jp';
+    tr.style.margin = '0 22px 12px';
+    tr.innerHTML = '<strong>Transcript:</strong>\n' + item.lines.join('\n');
+    card.appendChild(tr);
+    if(typeof viTrHtml === 'function'){
+      var holder = document.createElement('div');
+      holder.innerHTML = viTrHtml(item, 'Transcript の翻訳');
+      var vt = holder.firstChild;
+      if(vt){ vt.style.margin = '0 22px 16px'; card.appendChild(vt); }
+    }
+  }
+  return card;
 };
 
 ExamEngine.prototype.renderPalette = function(){
@@ -260,6 +362,13 @@ ExamEngine.prototype.markActiveCard = function(){
     this.segNums.forEach(function(s){
       var g = el(this.p + 'SegGroup' + s);
       if(g) g.style.display = (s === curSeg) ? '' : 'none';
+    }.bind(this));
+  }
+  if(this.practice){
+    var curQ = this.cfg.questions[this.current-1];
+    this.practice.forEach(function(pr, idx){
+      var pc = el(this.p + 'pcard-' + idx);
+      if(pc) pc.style.display = this.singleQ ? ((curQ && curQ.n === pr.beforeN) ? '' : 'none') : '';
     }.bind(this));
   }
 };
@@ -494,6 +603,7 @@ ExamEngine.prototype.reset = function(){
     this.speaking = false;
     this.stopAudio();
   }
+  if(this.practice) this.pracPlays = {};
   var t = el(this.p+'Timer'); t.textContent = fmtT(this.remain); t.classList.remove('warn');
   el(this.p+'Result').classList.remove('show');
   el(this.p+'Review').innerHTML = '';
@@ -513,10 +623,46 @@ ExamEngine.prototype.refreshPlayUI = function(){
   var self = this;
   this.segNums.forEach(function(s){ self.refreshOnePlayUI(s); });
   this.cfg.questions.forEach(function(q){ if(q.audio) self.refreshOneQPlayUI(q.n); });
+  if(this.practice) this.practice.forEach(function(pr, idx){ if(pr.audio) self.refreshPracPlayUI(idx); });
+};
+
+ExamEngine.prototype.refreshPracPlayUI = function(idx){
+  var btn = el(this.p + 'pPlayBtn' + idx), st = el(this.p + 'pPlayState' + idx);
+  if(!btn || !st) return;
+  if(this.speaking && this.audioQ===-(idx+1)){ btn.disabled = true; st.textContent = '練習問題の音声を再生中…'; return; }
+  btn.disabled = false;
+  if(this.speaking){ st.textContent = this.currentAudioLabel() + t('playingNow'); return; }
+  st.textContent = (this.pracPlays[idx]||0)>0 ? (t('playedTimes') + this.pracPlays[idx] + t('timesSuffix') + t('replaySuffix')) : '練習問題の音声はまだ再生していません。何回でも聞けます。';
+};
+
+ExamEngine.prototype.setPracPlayState = function(idx, msg){
+  var st = el(this.p + 'pPlayState' + idx);
+  if(st) st.textContent = msg;
+};
+
+// Practice audio is replayable in both modes (it is a worked example, and its
+// own track announces the answer). Marked with a negative audioQ so the
+// per-question play UI never confuses it with a scored question's audio.
+ExamEngine.prototype.playPractice = function(idx){
+  if(!this.hasAudio || !this.practice) return;
+  var item = this.practice[idx];
+  if(!item || !item.audio) return;
+  if(this.speaking && this.audioQ===-(idx+1)) return;
+  this.audioQ = -(idx+1);
+  this.audioSeg = 0;
+  var self = this;
+  this._play({
+    url: item.audio,
+    retryKey: this.id + '-prac' + idx,
+    loadingLabel: '練習問題の音声',
+    count: function(){ self.pracPlays[idx] = (self.pracPlays[idx]||0)+1; },
+    setState: function(m){ self.setPracPlayState(idx, m); }
+  });
 };
 
 ExamEngine.prototype.currentAudioLabel = function(){
-  if(this.audioQ) return '問題 ' + this.audioQ + ' の音声';
+  if(this.audioQ > 0) return '問題 ' + this.audioQ + ' の音声';
+  if(this.audioQ < 0) return '練習問題の音声';
   return '音声 ' + this.audioSeg;
 };
 
