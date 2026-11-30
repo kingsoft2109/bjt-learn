@@ -229,6 +229,31 @@ table.log th{background:var(--chip);font-weight:700}
 .section-title{margin:34px 0 6px;font-size:21px}
 .section-sub{color:var(--muted);margin:0 0 14px;font-size:14.5px}
 .fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.vex-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 4px}
+.vex-bar-note{color:var(--muted);font-size:13.5px}
+.vex{margin-top:14px}
+.vex-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.vex-title{font-weight:800;font-size:17px;color:var(--navy)}
+@media (prefers-color-scheme: dark){.vex-title{color:var(--navy2)}}
+.vex-score{font-weight:700;font-size:14.5px}
+.vex-q{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.vex-q-head{font-weight:700;font-size:13px;color:var(--muted);margin-bottom:6px}
+.vex-sentence{font-size:17px;line-height:1.7;margin-bottom:10px}
+.vex-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.vex-opt{display:block;width:100%;text-align:left;cursor:pointer;border:1.5px solid var(--line);background:none;border-radius:10px;padding:9px 12px;font-size:15.5px;color:inherit}
+.vex-opt:hover{border-color:var(--navy)}
+.vex-opt:disabled{cursor:default;opacity:.8}
+.vex-opt.ok{border-color:#1a9e54;background:rgba(26,158,84,.13);font-weight:700;opacity:1}
+.vex-opt.ng{border-color:#d43a2f;background:rgba(212,58,47,.12);font-weight:700;opacity:1}
+.vex-fb{margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;font-size:14.5px;line-height:1.65}
+.vex-fb .mark{font-weight:800}
+.vex-fb .ok{color:#1a9e54}
+.vex-fb .ng{color:#d43a2f}
+.vex-fb .word{font-weight:700}
+.vex-fb .expl{display:block;margin-top:4px}
+.vex-summary{border:2px solid var(--navy);border-radius:12px;padding:14px 16px;margin:16px 0}
+.vex-summary .big{font-size:19px;font-weight:800}
+.vex-actions{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
 .fc{display:block;width:100%;cursor:pointer;background:none;border:0;padding:0;text-align:left}
 .fc-inner{display:block}
 .fc-face{border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:16px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:150px;height:100%;word-break:break-word}
@@ -500,8 +525,6 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     <option value="en">English</option>
   </select>
   <button class="fs-btn" id="fsBtn" type="button" onclick="cycleFontSize()" title="解答エリアの文字サイズを変更" data-i18n="fontSize">A＋ 文字サイズ</button>
-  <button class="fs-btn" id="videoLibBtn" type="button" title="状況ビデオライブラリを開いて復習" data-i18n="videoLibrary">▶ 動画ライブラリ</button>
-  <button class="fs-btn" id="vocabBtn" type="button" title="単語カードを開く — 884語を日別に分類" data-i18n="vocabCards">🃏 単語カード</button>
   <button class="fs-btn" id="homeBtn" type="button" onclick="try{userPickedExam=true;}catch(e){} showHome()" title="ホーム（トップページ）に戻る" data-i18n="home">🏠 ホーム</button>
   <div class="exam-picker">
     <label for="examSelect" data-i18n="pickExam">問題を選ぶ</label>
@@ -1257,7 +1280,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <main class="wrap hidden" id="videoLibrary">
   <div class="vid-head">
     <h1 data-i18n="videoLibTitle">BJT状況ビデオライブラリ</h1>
-    <p class="sub" data-i18n-html="videoLibSub">オフィスの状況ビデオ64本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。</p>
+    <p class="sub" data-i18n-html="videoLibSub">オフィスの状況ビデオ66本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。</p>
     <div class="vid-filters" id="vidFilters" role="group" aria-label="テーマ別にビデオを絞り込む"></div>
   </div>
   <div id="vidCats"></div>
@@ -1274,6 +1297,11 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <h2 class="section-title" id="vocabGroupTitle">グループ 1</h2>
   <p class="section-sub" id="vocabGroupSub"></p>
   <div class="fc-grid" id="vocabGrid"></div>
+  <div class="vex-bar">
+    <button class="btn btn-primary" id="vocabExBtn" type="button" data-i18n="vexStart">✎ このグループの穴埋め練習</button>
+    <span class="vex-bar-note" data-i18n="vexBarNote">カードで覚えたら、穴埋め問題で確認しましょう。選ぶとその場で採点されます。</span>
+  </div>
+  <section id="vocabExercise" class="vex hidden" aria-live="polite"></section>
   <p class="footer-note" data-i18n="vocabNote">BJT単語カード — 元の884語リストに基づくベトナム語の意味。一緒に使う表現は、仕事の文体での典型的な使い方です。</p>
 </main>
 <div class="modal-overlay" id="mkModal" role="dialog" aria-modal="true" aria-labelledby="mkModalTitle">
@@ -1336,7 +1364,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
      #ngay-4      (hash — kept for in-app use)
    A valid tag in the URL wins over the default (newest exam, Ngày 22);
    switching exams on the page updates the hash to match. */
-var EXAM_TAGS = { day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',videos:'thu-vien-video', vocab:'the-tu-vung' };
+var EXAM_TAGS = { day30:'ngay-30', day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',videos:'thu-vien-video', vocab:'the-tu-vung' };
 var TAG_EXAMS = {};
 Object.keys(EXAM_TAGS).forEach(function(k){ TAG_EXAMS[EXAM_TAGS[k]] = k; });
 /* The published page is displayed inside the Muse shell, and the #tag
@@ -1432,7 +1460,7 @@ function syncExamHash(which){
     try{ window.location.hash = tag; }catch(e2){}
   }
 }
-var currentExam = 'day29';
+var currentExam = 'day30';
 /* Captured now, before wireTabs writes the default exam's tag into the
    URL: true only when the reader arrived with an explicit exam tag/link
    (deep link). A plain visit lands on the home/content view instead. */
@@ -1529,7 +1557,7 @@ function showHome(){
 function switchExam(which){
   bjtHomeActive = false;
   try{ bjtAdsOnAppView(); }catch(e){}
-  if(!EXAM_TAGS[which]) which = 'day29';
+  if(!EXAM_TAGS[which]) which = 'day30';
   currentExam = which;
   syncExamHash(which);
   var seoL = document.getElementById('seoLanding');
@@ -1830,7 +1858,7 @@ window.mk5Parts = []; window.mk5Groups = []; window.mk5Questions = []; window.mk
 window.VIDEO_LIBRARY = null;
 window.VOCAB_DAYS = [];
 (function(){
-  var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29"];
+  var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29","day30"];
   var MOCK_FILES = ["mock1","mock2","mock3","mock4","mock5"];
   function loadJSON(url){
     return fetch(url).then(function(r){
@@ -2779,7 +2807,7 @@ window.resetDay21 = resetDay21;
 window.cbtPrev21 = cbtPrev21;
 window.cbtNext21 = cbtNext21;
 (function wireTabs(){
-  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabDemo:'demo' };
+  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabDay30:'day30', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabDemo:'demo' };
   Object.keys(map).forEach(function(id){
     var el = document.getElementById(id);
     if(el) el.addEventListener('click', function(){ userPickedExam = true; switchExam(map[id]); });
@@ -5640,6 +5668,118 @@ function renderVocabCards(){
 }
 renderVocabDays();
 renderVocabCards();
+/* ===== 単語 穴埋め練習 — vocab fill-in exercises =====
+   Data: data/vocab-exercises.json (fetched lazily on first use) — 89 groups
+   in the same order as VOCAB_DAYS (group N = VOCAB_DAYS[N-1]); one fill-in
+   question per word, 4 numbered options, instant grading per question,
+   feedback shows reading + meaning + collocation + the Vietnamese
+   explanation stored in the data. UI labels follow the language switcher
+   via t(); the explanation text itself is Vietnamese by data design. */
+var VEX_DATA = null, vexState = null;
+function vexEsc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function vexGroupFor(idx){
+  if(!VEX_DATA) return null;
+  for(var i = 0; i < VEX_DATA.length; i++){ if(VEX_DATA[i].group === idx + 1) return VEX_DATA[i]; }
+  return VEX_DATA[idx] || null;
+}
+function vexLoad(done){
+  if(VEX_DATA){ done(); return; }
+  fetch('data/vocab-exercises.json').then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){ VEX_DATA = d; done(); })
+    .catch(function(){
+      var host = document.getElementById('vocabExercise');
+      if(host){ host.classList.remove('hidden'); host.innerHTML = '<p class="vex-fb"><span class="mark ng">' + vexEsc(t('vexLoadErr')) + '</span></p>'; }
+    });
+}
+function vexStart(){
+  var g = vexGroupFor(vocabDayIdx);
+  if(!g) return;
+  vexState = { groupIdx: vocabDayIdx, group: g, picked: [], score: 0 };
+  for(var i = 0; i < g.questions.length; i++) vexState.picked.push(-1);
+  vexRender();
+  var host = document.getElementById('vocabExercise');
+  if(host && host.scrollIntoView) host.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function vexRender(){
+  var host = document.getElementById('vocabExercise');
+  if(!host || !vexState) return;
+  var g = vexState.group, qs = g.questions, total = qs.length;
+  var answered = 0;
+  vexState.picked.forEach(function(p){ if(p >= 0) answered++; });
+  var h = '<div class="vex-head"><span class="vex-title">' + vexEsc(t('vexTitle')) + ' — ' + vexEsc(g.range || '') + '</span>'
+    + '<span class="vex-score">' + vexEsc(t('vexScore')) + ': ' + vexState.score + ' / ' + total
+    + ' · ' + vexEsc(t('vexProgress')) + ' ' + answered + ' / ' + total + '</span></div>';
+  qs.forEach(function(q, qi){
+    var picked = vexState.picked[qi];
+    h += '<div class="vex-q" data-vex-q="' + qi + '">'
+      + '<div class="vex-q-head">' + vexEsc(t('questionWord')) + ' ' + (qi + 1) + ' / ' + total + '</div>'
+      + '<div class="vex-sentence jp">' + vexEsc(q.sentence) + '</div>'
+      + '<div class="vex-opts">';
+    q.options.forEach(function(opt, oi){
+      var cls = 'vex-opt';
+      if(picked >= 0){
+        if(oi === q.answer - 1) cls += ' ok';
+        else if(oi === picked) cls += ' ng';
+      }
+      h += '<button type="button" class="' + cls + '" data-vex-opt="' + oi + '"' + (picked >= 0 ? ' disabled' : '') + '>' + (oi + 1) + '．' + vexEsc(opt) + '</button>';
+    });
+    h += '</div>';
+    if(picked >= 0){
+      var correct = picked === q.answer - 1;
+      var head = correct
+        ? '<span class="mark ok">' + vexEsc(t('vexCorrect')) + '</span> '
+        : '<span class="mark ng">' + vexEsc(t('vexWrong')) + '</span> ' + vexEsc(t('vexAnswerIs'));
+      h += '<div class="vex-fb">' + head
+        + '<span class="word jp">' + vexEsc(q.word) + '</span>（<span class="jp">' + vexEsc(q.reading) + '</span>） — ' + vexEsc(q.meaning_vi)
+        + '<br>一緒に使う表現：<b class="jp">「' + vexEsc(q.collocation) + '」</b>'
+        + '<span class="expl">' + vexEsc(q.explain_vi) + '</span></div>';
+    }
+    h += '</div>';
+  });
+  if(answered === total){
+    h += '<div class="vex-summary"><span class="big">' + vexEsc(t('result')) + ' — ' + vexEsc(t('vexScore')) + ': ' + vexState.score + ' / ' + total + '</span>'
+      + '<div class="vid-vocab-title">' + vexEsc(t('vexReview')) + '</div>'
+      + '<table class="vid-vocab"><thead><tr><th>単語</th><th>ベトナム語の意味</th><th></th></tr></thead><tbody>';
+    qs.forEach(function(q, qi){
+      h += '<tr><td><span class="w jp">' + vexEsc(q.word) + '</span><span class="r jp">' + vexEsc(q.reading) + '</span></td><td>' + vexEsc(q.meaning_vi) + '<br>「<span class="jp">' + vexEsc(q.collocation) + '</span>」</td><td>' + (vexState.picked[qi] === q.answer - 1 ? '⭕' : '❌') + '</td></tr>';
+    });
+    h += '</tbody></table>'
+      + '<div class="vex-actions"><button type="button" class="btn btn-primary" id="vexRetry">' + vexEsc(t('retry')) + '</button></div></div>';
+  }
+  host.innerHTML = h;
+  host.classList.remove('hidden');
+  var opts = host.querySelectorAll('[data-vex-opt]');
+  for(var i = 0; i < opts.length; i++){
+    opts[i].addEventListener('click', function(){
+      var qDiv = this.closest ? this.closest('[data-vex-q]') : this.parentNode.parentNode;
+      vexAnswer(+qDiv.getAttribute('data-vex-q'), +this.getAttribute('data-vex-opt'));
+    });
+  }
+  var rt = document.getElementById('vexRetry');
+  if(rt) rt.addEventListener('click', vexStart);
+}
+function vexAnswer(qi, oi){
+  if(!vexState || vexState.picked[qi] >= 0) return;
+  vexState.picked[qi] = oi;
+  if(oi === vexState.group.questions[qi].answer - 1) vexState.score++;
+  vexRender();
+}
+function vexReset(){
+  vexState = null;
+  var host = document.getElementById('vocabExercise');
+  if(host){ host.innerHTML = ''; host.classList.add('hidden'); }
+}
+var vexBtn = document.getElementById('vocabExBtn');
+if(vexBtn) vexBtn.addEventListener('click', function(){ vexLoad(vexStart); });
+/* Switching the word group closes any open exercise. */
+var _vexRenderCards = renderVocabCards;
+renderVocabCards = function(){ _vexRenderCards(); vexReset(); };
+/* Re-render an open exercise when the UI language changes (answers kept). */
+if(window.setUILang && !window.__vexLangHook){
+  var _vexSetLang = window.setUILang;
+  window.setUILang = function(v){ _vexSetLang(v); if(vexState) vexRender(); };
+  window.__vexLangHook = true;
+}
 var svc = document.getElementById('seoVocabCount');
 if(svc && typeof VOCAB_DAYS !== 'undefined'){
   var total = 0; VOCAB_DAYS.forEach(function(g){ total += g.cards.length; });

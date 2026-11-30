@@ -10,8 +10,8 @@
      permanently disabled for the session once any exam/library/card view
      is opened (ads must never appear on exam or navigation screens). -->
 <link rel="icon" href="data:,">
-<title>BJT状況ビデオライブラリ — ビジネス日本語の会話動画64本 | BJT対策</title>
-<meta name="description" content="ビジネス日本語の状況ビデオ64本をテーマ別に収録。日本語・ベトナム語・英語の字幕、セリフ全文と単語カード付きで、聞き取りと語彙を同時に鍛えられます。">
+<title>BJT状況ビデオライブラリ — ビジネス日本語の会話動画66本 | BJT対策</title>
+<meta name="description" content="ビジネス日本語の状況ビデオ66本をテーマ別に収録。日本語・ベトナム語・英語の字幕、セリフ全文と単語カード付きで、聞き取りと語彙を同時に鍛えられます。">
 <meta name="keywords" content="BJT, BJT対策, BJT問題, Business Japanese, 聴解, 読解, 聴読解, ビジネス日本語, JLPT, BJT online">
 <link rel="canonical" href="https://kingsoft2109.github.io/bjt-learn/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -525,18 +525,16 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     <option value="en">English</option>
   </select>
   <button class="fs-btn" id="fsBtn" type="button" onclick="cycleFontSize()" title="解答エリアの文字サイズを変更" data-i18n="fontSize">A＋ 文字サイズ</button>
-  <button class="fs-btn" id="videoLibBtn" type="button" title="状況ビデオライブラリを開いて復習" data-i18n="videoLibrary">▶ 動画ライブラリ</button>
-  <button class="fs-btn" id="vocabBtn" type="button" title="単語カードを開く — 884語を日別に分類" data-i18n="vocabCards">🃏 単語カード</button>
   <button class="fs-btn" id="homeBtn" type="button" onclick="try{userPickedExam=true;}catch(e){} showHome()" title="ホーム（トップページ）に戻る" data-i18n="home">🏠 ホーム</button>
   <div class="exam-picker">
     <label for="examSelect" data-i18n="pickExam">問題を選ぶ</label>
     <select id="examSelect" aria-label="問題を選ぶ" onchange="switchExam(this.value)">
-      <option value="videos" selected>動画ライブラリ — テーマ別状況ビデオ64本</option>
+      <option value="videos" selected>動画ライブラリ — テーマ別状況ビデオ66本</option>
     </select>
   </div>
   <div class="tabs" role="tablist" aria-label="問題を選ぶ">
     <button class="tab" id="tabDemo" style="display:none" aria-hidden="true"></button>
-    <button class="tab" id="tabVideos" onclick="switchExam('videos')">動画ライブラリ — 状況ビデオ64本</button>
+    <button class="tab" id="tabVideos" onclick="switchExam('videos')">動画ライブラリ — 状況ビデオ66本</button>
   </div>
 </div>
 
@@ -1282,7 +1280,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 <main class="wrap hidden" id="videoLibrary">
   <div class="vid-head">
     <h1 data-i18n="videoLibTitle">BJT状況ビデオライブラリ</h1>
-    <p class="sub" data-i18n-html="videoLibSub">オフィスの状況ビデオ64本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。</p>
+    <p class="sub" data-i18n-html="videoLibSub">オフィスの状況ビデオ66本、テーマ別に分類。再生を押してページ内ですぐ見られます。ボタンを押すと <strong>拡大</strong> プレーヤーのすぐ下にあり、ページ内で画面いっぱいに大きく見られます — 各ビデオには3言語（日本語 – ベトナム語 – 英語）のセリフと、プレーヤーの下の展開部分に単語表が付いています。</p>
     <div class="vid-filters" id="vidFilters" role="group" aria-label="テーマ別にビデオを絞り込む"></div>
   </div>
   <div id="vidCats"></div>
@@ -1366,7 +1364,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
      #ngay-4      (hash — kept for in-app use)
    A valid tag in the URL wins over the default (newest exam, Ngày 22);
    switching exams on the page updates the hash to match. */
-var EXAM_TAGS = { day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',videos:'thu-vien-video', vocab:'the-tu-vung' };
+var EXAM_TAGS = { day30:'ngay-30', day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',videos:'thu-vien-video', vocab:'the-tu-vung' };
 var TAG_EXAMS = {};
 Object.keys(EXAM_TAGS).forEach(function(k){ TAG_EXAMS[EXAM_TAGS[k]] = k; });
 /* The published page is displayed inside the Muse shell, and the #tag
@@ -1462,7 +1460,7 @@ function syncExamHash(which){
     try{ window.location.hash = tag; }catch(e2){}
   }
 }
-var currentExam = 'day29';
+var currentExam = 'day30';
 /* Captured now, before wireTabs writes the default exam's tag into the
    URL: true only when the reader arrived with an explicit exam tag/link
    (deep link). A plain visit lands on the home/content view instead. */
@@ -1559,7 +1557,7 @@ function showHome(){
 function switchExam(which){
   bjtHomeActive = false;
   try{ bjtAdsOnAppView(); }catch(e){}
-  if(!EXAM_TAGS[which]) which = 'day29';
+  if(!EXAM_TAGS[which]) which = 'day30';
   currentExam = which;
   syncExamHash(which);
   var seoL = document.getElementById('seoLanding');
@@ -1860,7 +1858,7 @@ window.mk5Parts = []; window.mk5Groups = []; window.mk5Questions = []; window.mk
 window.VIDEO_LIBRARY = null;
 window.VOCAB_DAYS = [];
 (function(){
-  var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29"];
+  var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29","day30"];
   var MOCK_FILES = ["mock1","mock2","mock3","mock4","mock5"];
   function loadJSON(url){
     return fetch(url).then(function(r){
@@ -2809,7 +2807,7 @@ window.resetDay21 = resetDay21;
 window.cbtPrev21 = cbtPrev21;
 window.cbtNext21 = cbtNext21;
 (function wireTabs(){
-  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabDemo:'demo' };
+  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabDay30:'day30', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabDemo:'demo' };
   Object.keys(map).forEach(function(id){
     var el = document.getElementById(id);
     if(el) el.addEventListener('click', function(){ userPickedExam = true; switchExam(map[id]); });
