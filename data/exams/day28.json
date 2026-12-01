@@ -11,10 +11,10 @@
   "questionCount": 12,
   "questions": [
     {
-      "ans": "3",
-      "explain": "「ご説明いたします」は謙譲語の正しい形 — 自分側（同じ会社）がお客様に説明するときの言い方。1「ご説明になります」は尊敬語（相手の行動）で方向が逆。2は動詞がなく文が未完成。4は依頼の尊敬語で、自分側の約束の言い方ではない。",
-      "explain_en": "「ご説明いたします」 is the correct humble form — the way to say it when your own side (the same company) explains something to a customer. 1「ご説明になります」 is respectful language (for the other person's action), so the direction is reversed. 2 has no verb, so the sentence is incomplete. 4 is a respectful form for a request, not the way to state your own side's promise.",
-      "explain_ja": "「ご説明いたします」は謙譲語の正しい形 — 自分側（同じ会社）がお客様に説明するときの言い方。1「ご説明になります」は尊敬語（相手の行動）で方向が逆。2は動詞がなく文が未完成。4は依頼の尊敬語で、自分側の約束の言い方ではない。",
+      "ans": "2",
+      "explain": "Câu gốc đã có sẵn 「いたします」 ngay sau chỗ trống, nên chỗ trống chỉ cần điền 「ご説明」 để hoàn thành cụm khiêm nhường 「ご説明いたします」 (bên mình giải thích cho khách hàng). 3 sai vì sẽ thành 「ご説明いたしますいたします」 — lặp động từ hai lần. 1「ご説明になります」 là tôn kính ngữ, dùng cho hành động của đối phương nên sai hướng. 4 là cách nói nhờ vả/tôn kính, không hợp với câu thông báo việc bên mình sẽ làm.",
+      "explain_en": "The stem already has 「いたします」 right after the blank, so the blank only needs 「ご説明」 to complete the humble form 「ご説明いたします」 (our side explaining to a customer). Option 3 would duplicate the verb — 「ご説明いたしますいたします」. Option 1 「ご説明になります」 is respectful language for the other party's action, the wrong direction. Option 4 is a request/respectful form, not a statement of what our side will do.",
+      "explain_ja": "文には空欄の直後に「いたします」が既にあります。だから空欄には「ご説明」だけを入れ、「ご説明いたします」という謙譲表現を完成させます（自社側がお客様に説明する言い方）。3を選ぶと「ご説明いたしますいたします」と動詞が重なってしまいます。1「ご説明になります」は尊敬語で相手の動作に使うため方向が逆です。4は依頼・尊敬の形で、自社側の行動を述べる文には合いません。",
       "n": 1,
       "opts": [
         "ご説明になります",
