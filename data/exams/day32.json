@@ -11,7 +11,7 @@
   "1": {
    "title": "第1問 — 状況把握（新製品の発売日を決める会議）",
    "mp3": "assets/ngay32-doan1.mp3",
-   "desc": "問題1–3 · 資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。新製品の発売日は12月21日月曜日に決まりました。サンプルは12月16日水曜日までに取引先に送ります。価格はまだ決まっていません。",
+   "desc": "資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。新製品の発売日は12月21日月曜日に決まりました。サンプルは12月16日水曜日までに取引先に送ります。価格はまだ決まっていません。",
    "lines": [
     "新製品の発売日について、今日の会議で決めましょう。12月21日月曜日はどうですか。",
     "はい、12月21日月曜日で問題ありません。サンプルは、12月16日水曜日までに取引先に送ります。",
@@ -40,7 +40,7 @@
   "2": {
    "title": "第2問 — 資料聴読解（新製品キャンペーンの見積書）",
    "mp3": "assets/ngay32-doan2.mp3",
-   "desc": "問題4–6 · 見積書を見ながら会話を聞いてください：会場費300,000円、チラシ印刷費150,000円、景品代80,000円、合計530,000円。500,000円以上のご注文は5%引きです。数字ごとに項目名（会場費・チラシ印刷費・景品代）を付けてから計算しましょう。見積書の状態に注意。",
+   "desc": "見積書を見ながら会話を聞いてください：会場費300,000円、チラシ印刷費150,000円、景品代80,000円、合計530,000円。500,000円以上のご注文は5%引きです。数字ごとに項目名（会場費・チラシ印刷費・景品代）を付けてから計算しましょう。見積書の状態に注意。",
    "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>見積書 — 新製品キャンペーン</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">項目</th><th style=\"border:1px solid #999;padding:4px 10px\">金額</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会場費</td><td style=\"border:1px solid #999;padding:4px 10px\">300,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チラシ印刷費</td><td style=\"border:1px solid #999;padding:4px 10px\">150,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">景品代</td><td style=\"border:1px solid #999;padding:4px 10px\">80,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\"><strong>合計</strong></td><td style=\"border:1px solid #999;padding:4px 10px\"><strong>530,000円</strong></td></tr></table><p style=\"margin-top:8px\">※500,000円以上のご注文は、合計金額から5%引きになります。</p></div>",
    "lines": [
     "新製品キャンペーンの見積書についてご連絡します。会場費は300,000円、チラシの印刷費は150,000円です。",
@@ -66,7 +66,7 @@
   "3": {
    "title": "第3問 — 資料聴読解（銀行からの融資のご案内メール）",
    "mp3": "assets/ngay32-doan3.mp3",
-   "desc": "問題7–9 · 融資のご案内のメールを見ながら会話を聞いてください：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日まで。必要書類は決算書と事業計画書です。日にちを他のセットの日と取り違えないこと。",
+   "desc": "融資のご案内のメールを見ながら会話を聞いてください：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日まで。必要書類は決算書と事業計画書です。日にちを他のセットの日と取り違えないこと。",
    "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：融資のご案内</strong><br>送信者：東京銀行 融資課 山田<br>宛先：営業部 田中様<p style=\"margin-top:8px\">田中様<br>お世話になっております。東京銀行融資課の山田です。<br>融資の件について、ご案内いたします。融資額は500万円、金利は年2.5%、返済期間は5年です。申し込みの期限は、12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。ご不明な点がございましたら、融資課までお問い合わせください。<br>東京銀行 融資課 山田</p></div>",
    "lines": [
     "融資の件でご連絡します。融資額は500万円、金利は年2.5%、返済期間は5年です。",
@@ -96,7 +96,7 @@
   "4": {
    "title": "第4問 — 総合聴読解（検査結果レポート＋営業部へのメール）",
    "mp3": "assets/ngay32-doan4.mp3",
-   "desc": "問題10–12 · 検査結果レポートと営業部へのメールの両方を見ながら会話を聞いてください。検査数は1,000個、不良品は25個、不良率は2.5%。再検査は12月15日火曜日、お客様への連絡は12月14日月曜日まで、出荷は再検査の結果が出てからです。数字はレポートから、行動と時期はメールから取りましょう。",
+   "desc": "検査結果レポートと営業部へのメールの両方を見ながら会話を聞いてください。検査数は1,000個、不良品は25個、不良率は2.5%。再検査は12月15日火曜日、お客様への連絡は12月14日月曜日まで、出荷は再検査の結果が出てからです。数字はレポートから、行動と時期はメールから取りましょう。",
    "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>検査結果レポート（12月10日木曜日）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">検査数</td><td style=\"border:1px solid #999;padding:4px 10px\">1,000個</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">不良品</td><td style=\"border:1px solid #999;padding:4px 10px\">25個（不良率 2.5%）</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">原因</td><td style=\"border:1px solid #999;padding:4px 10px\">部品の取り付けミス</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">対応</td><td style=\"border:1px solid #999;padding:4px 10px\">12月15日火曜日に再検査を行う</td></tr></table><p style=\"margin-top:10px\"><strong>営業部へのメール</strong><br>お客様への連絡は、12月14日月曜日までに品質管理部が行う。出荷は、再検査の結果が出てから行う。</p></div>",
    "lines": [
     "12月10日木曜日の検査の結果についてご報告します。1,000個のうち、不良品は25個でした。不良率は2.5%です。",
