@@ -567,6 +567,18 @@ ExamEngine.prototype.grade = function(auto){
     if(ansSpan) ansSpan.textContent = item.opts['1234'.indexOf(item.ans)];
     var ps = card.querySelectorAll('p');
     var __pe = ps[ps.length-1]; __pe.textContent = pickExpl(item); __pe.setAttribute('data-expl-idx', regExpl(item));
+    if(!isReading && item.lines && item.lines.length){
+      var qtr = document.createElement('div'); qtr.className = 'transcript jp';
+      qtr.style.margin = '10px 0 0';
+      qtr.innerHTML = '<strong>Transcript:</strong>\n' + item.lines.map(function(l){ return (typeof l === 'string') ? l : (l.text || ''); }).join('\n');
+      card.appendChild(qtr);
+      if(typeof viTrHtml === 'function'){
+        var qholder = document.createElement('div');
+        qholder.innerHTML = viTrHtml(item, 'Transcript の翻訳');
+        var qvt = qholder.firstChild;
+        if(qvt) card.appendChild(qvt);
+      }
+    }
     rv.appendChild(card);
   });
 
