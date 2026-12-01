@@ -1,361 +1,361 @@
 {
- "id": "day32",
- "type": "choudokkai",
- "title": "第32回 — 練習 <span class=\"jp\">聴読解</span>",
- "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（新製品の発売日） · <span class=\"jp\">資料聴読解</span>（見積書・融資のご案内メール） · <span class=\"jp\">総合聴読解</span>（検査結果レポート＋営業部へのメール） · 2026年12月1日（火）",
- "timeSeconds": 1800,
- "questionCount": 12,
- "segmentCount": 4,
- "segLabel": "セット",
- "segments": {
-  "1": {
-   "title": "第1問 — 状況把握（新製品の発売日を決める会議）",
-   "mp3": "assets/ngay32-doan1.mp3",
-   "desc": "資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。新製品の発売日は12月21日月曜日に決まりました。サンプルは12月16日水曜日までに取引先に送ります。価格はまだ決まっていません。",
-   "lines": [
-    "新製品の発売日について、今日の会議で決めましょう。12月21日月曜日はどうですか。",
-    "はい、12月21日月曜日で問題ありません。サンプルは、12月16日水曜日までに取引先に送ります。",
-    "分かりました。なお、価格については、まだ決まっていません。12月22日火曜日の会議で決めましょう。",
-    "はい、承知いたしました。"
-   ],
-   "vi": [
-    "Chúng ta hãy quyết định ngày phát hành sản phẩm mới trong cuộc họp hôm nay nhé. Thứ Hai ngày 21 tháng 12 thì sao?",
-    "Vâng, thứ Hai ngày 21 tháng 12 không có vấn đề gì ạ. Tôi sẽ gửi mẫu tới đối tác trước thứ Tư ngày 16 tháng 12 ạ.",
-    "Hiểu rồi. Ngoài ra, về giá thì vẫn chưa được quyết định. Chúng ta hãy quyết định trong cuộc họp thứ Ba ngày 22 tháng 12 nhé.",
-    "Vâng, tôi hiểu rồi ạ."
-   ],
-   "en": [
-    "Let's decide the launch date of the new product in today's meeting. How about Monday, December 21?",
-    "Yes, Monday, December 21 is fine. I will send the samples to our business partner by Wednesday, December 16.",
-    "Understood. By the way, the price has not been decided yet. Let's decide it at the meeting on Tuesday, December 22.",
-    "Yes, understood."
-   ],
-   "ja": [
-    "新製品の発売日について、今日の会議で決めましょう。12月21日月曜日はいかがでしょうか。",
-    "はい、12月21日月曜日で問題ありません。サンプルは12月16日水曜日までに取引先に送ります。",
-    "分かりました。なお、価格についてはまだ決まっていません。12月22日火曜日の会議で決めましょう。",
-    "はい、承知いたしました。"
-   ]
+  "id": "day32",
+  "type": "choudokkai",
+  "title": "第32回 — 練習 <span class=\"jp\">聴読解</span>",
+  "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（新製品の発売日） · <span class=\"jp\">資料聴読解</span>（見積書・融資のご案内メール） · <span class=\"jp\">総合聴読解</span>（検査結果レポート＋営業部へのメール） · 2026年12月1日（火）",
+  "timeSeconds": 1800,
+  "questionCount": 12,
+  "segmentCount": 4,
+  "segLabel": "セット",
+  "segments": {
+    "1": {
+      "title": "セット1 — 状況把握（新製品の発売日を決める会議）",
+      "mp3": "assets/ngay32-doan1.mp3",
+      "desc": "資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。新製品の発売日は12月21日月曜日に決まりました。サンプルは12月16日水曜日までに取引先に送ります。価格はまだ決まっていません。",
+      "lines": [
+        "新製品の発売日について、今日の会議で決めましょう。12月21日月曜日はどうですか。",
+        "はい、12月21日月曜日で問題ありません。サンプルは、12月16日水曜日までに取引先に送ります。",
+        "分かりました。なお、価格については、まだ決まっていません。12月22日火曜日の会議で決めましょう。",
+        "はい、承知いたしました。"
+      ],
+      "vi": [
+        "Chúng ta hãy quyết định ngày phát hành sản phẩm mới trong cuộc họp hôm nay nhé. Thứ Hai ngày 21 tháng 12 thì sao?",
+        "Vâng, thứ Hai ngày 21 tháng 12 không có vấn đề gì ạ. Tôi sẽ gửi mẫu tới đối tác trước thứ Tư ngày 16 tháng 12 ạ.",
+        "Hiểu rồi. Ngoài ra, về giá thì vẫn chưa được quyết định. Chúng ta hãy quyết định trong cuộc họp thứ Ba ngày 22 tháng 12 nhé.",
+        "Vâng, tôi hiểu rồi ạ."
+      ],
+      "en": [
+        "Let's decide the launch date of the new product in today's meeting. How about Monday, December 21?",
+        "Yes, Monday, December 21 is fine. I will send the samples to our business partner by Wednesday, December 16.",
+        "Understood. By the way, the price has not been decided yet. Let's decide it at the meeting on Tuesday, December 22.",
+        "Yes, understood."
+      ],
+      "ja": [
+        "新製品の発売日について、今日の会議で決めましょう。12月21日月曜日はいかがでしょうか。",
+        "はい、12月21日月曜日で問題ありません。サンプルは12月16日水曜日までに取引先に送ります。",
+        "分かりました。なお、価格についてはまだ決まっていません。12月22日火曜日の会議で決めましょう。",
+        "はい、承知いたしました。"
+      ]
+    },
+    "2": {
+      "title": "セット2 — 資料聴読解（新製品キャンペーンの見積書）",
+      "mp3": "assets/ngay32-doan2.mp3",
+      "desc": "見積書を見ながら会話を聞いてください：会場費300,000円、チラシ印刷費150,000円、景品代80,000円、合計530,000円。500,000円以上のご注文は5%引きです。数字ごとに項目名（会場費・チラシ印刷費・景品代）を付けてから計算しましょう。見積書の状態に注意。",
+      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>見積書 — 新製品キャンペーン</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">項目</th><th style=\"border:1px solid #999;padding:4px 10px\">金額</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会場費</td><td style=\"border:1px solid #999;padding:4px 10px\">300,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チラシ印刷費</td><td style=\"border:1px solid #999;padding:4px 10px\">150,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">景品代</td><td style=\"border:1px solid #999;padding:4px 10px\">80,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\"><strong>合計</strong></td><td style=\"border:1px solid #999;padding:4px 10px\"><strong>530,000円</strong></td></tr></table><p style=\"margin-top:8px\">※500,000円以上のご注文は、合計金額から5%引きになります。</p></div>",
+      "lines": [
+        "新製品キャンペーンの見積書についてご連絡します。会場費は300,000円、チラシの印刷費は150,000円です。",
+        "はい。景品代はいくらですか。",
+        "景品代は80,000円です。合計で530,000円になります。500,000円以上のご注文ですので、5%引きで503,500円になります。なお、こちらの見積書は、まだ部長の承認を得ていませんので、金額はまだ確定していません。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về báo giá cho chiến dịch sản phẩm mới. Tiền thuê hội trường là 300.000 yên, tiền in tờ rơi là 150.000 yên ạ.",
+        "Vâng. Tiền quà tặng là bao nhiêu ạ?",
+        "Tiền quà tặng là 80.000 yên ạ. Tổng cộng là 530.000 yên. Vì đơn hàng từ 500.000 yên trở lên nên được giảm 5%, còn 503.500 yên ạ. Ngoài ra, báo giá này vẫn chưa được trưởng bộ phận phê duyệt nên số tiền vẫn chưa được chốt ạ."
+      ],
+      "en": [
+        "I am contacting you about the estimate for the new product campaign. The venue cost is 300,000 yen, and the flyer printing cost is 150,000 yen.",
+        "Yes. How much is the cost of the prizes?",
+        "The prizes cost 80,000 yen. The total is 530,000 yen. Since this is an order of 500,000 yen or more, a 5% discount applies, making it 503,500 yen. Please note that this estimate has not yet received the department manager's approval, so the amount is not yet final."
+      ],
+      "ja": [
+        "新製品キャンペーンの見積書についてご連絡いたします。会場費は300,000円、チラシの印刷費は150,000円です。",
+        "はい。景品代はいくらですか。",
+        "景品代は80,000円です。合計で530,000円になります。500,000円以上のご注文ですので、5%引きで503,500円になります。なお、こちらの見積書はまだ部長の承認を得ていませんので、金額はまだ確定していません。"
+      ]
+    },
+    "3": {
+      "title": "セット3 — 資料聴読解（銀行からの融資のご案内メール）",
+      "mp3": "assets/ngay32-doan3.mp3",
+      "desc": "融資のご案内のメールを見ながら会話を聞いてください：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日まで。必要書類は決算書と事業計画書です。日にちを他のセットの日と取り違えないこと。",
+      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：融資のご案内</strong><br>送信者：東京銀行 融資課 山田<br>宛先：営業部 田中様<p style=\"margin-top:8px\">田中様<br>お世話になっております。東京銀行融資課の山田です。<br>融資の件について、ご案内いたします。融資額は500万円、金利は年2.5%、返済期間は5年です。申し込みの期限は、12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。ご不明な点がございましたら、融資課までお問い合わせください。<br>東京銀行 融資課 山田</p></div>",
+      "lines": [
+        "融資の件でご連絡します。融資額は500万円、金利は年2.5%、返済期間は5年です。",
+        "はい。申し込みの期限はいつまででしょうか。",
+        "12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。",
+        "分かりました。12月18日金曜日までに、決算書と事業計画書を提出いたします。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về khoản vay. Số tiền vay là 5 triệu yên, lãi suất 2,5%/năm, thời hạn trả là 5 năm ạ.",
+        "Vâng. Hạn nộp đơn là đến khi nào ạ?",
+        "Đến thứ Sáu ngày 18 tháng 12 ạ. Khi nộp đơn, xin vui lòng nộp báo cáo tài chính và kế hoạch kinh doanh ạ.",
+        "Tôi hiểu rồi ạ. Tôi sẽ nộp báo cáo tài chính và kế hoạch kinh doanh trước thứ Sáu ngày 18 tháng 12 ạ."
+      ],
+      "en": [
+        "I am contacting you about the loan. The loan amount is 5,000,000 yen, the interest rate is 2.5% per year, and the repayment period is 5 years.",
+        "Yes. When is the application deadline?",
+        "It is Friday, December 18. When applying, please submit your financial statements and business plan.",
+        "Understood. I will submit the financial statements and business plan by Friday, December 18."
+      ],
+      "ja": [
+        "融資の件でご連絡いたします。融資額は500万円、金利は年2.5%、返済期間は5年です。",
+        "はい。申し込みの期限はいつまででしょうか。",
+        "12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。",
+        "分かりました。12月18日金曜日までに、決算書と事業計画書を提出いたします。"
+      ]
+    },
+    "4": {
+      "title": "セット4 — 総合聴読解（検査結果レポート＋営業部へのメール）",
+      "mp3": "assets/ngay32-doan4.mp3",
+      "desc": "検査結果レポートと営業部へのメールの両方を見ながら会話を聞いてください。検査数は1,000個、不良品は25個、不良率は2.5%。再検査は12月15日火曜日、お客様への連絡は12月14日月曜日まで、出荷は再検査の結果が出てからです。数字はレポートから、行動と時期はメールから取りましょう。",
+      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>検査結果レポート（12月10日木曜日）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">検査数</td><td style=\"border:1px solid #999;padding:4px 10px\">1,000個</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">不良品</td><td style=\"border:1px solid #999;padding:4px 10px\">25個（不良率 2.5%）</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">原因</td><td style=\"border:1px solid #999;padding:4px 10px\">部品の取り付けミス</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">対応</td><td style=\"border:1px solid #999;padding:4px 10px\">12月15日火曜日に再検査を行う</td></tr></table><p style=\"margin-top:10px\"><strong>営業部へのメール</strong><br>お客様への連絡は、12月14日月曜日までに品質管理部が行う。出荷は、再検査の結果が出てから行う。</p></div>",
+      "lines": [
+        "12月10日木曜日の検査の結果についてご報告します。1,000個のうち、不良品は25個でした。不良率は2.5%です。",
+        "原因は何ですか。",
+        "部品の取り付けミスです。12月15日火曜日に再検査を行います。なお、お客様への連絡は、12月14日月曜日までに品質管理部が行います。",
+        "分かりました。出荷は、再検査の結果が出てからですね。",
+        "はい、そのとおりです。"
+      ],
+      "vi": [
+        "Tôi xin báo cáo kết quả kiểm tra ngày thứ Năm 10 tháng 12. Trong 1.000 sản phẩm, có 25 sản phẩm lỗi. Tỉ lệ lỗi là 2,5% ạ.",
+        "Nguyên nhân là gì?",
+        "Là lỗi lắp ráp linh kiện ạ. Chúng tôi sẽ kiểm tra lại vào thứ Ba ngày 15 tháng 12. Ngoài ra, việc liên hệ với khách hàng sẽ do bộ phận quản lý chất lượng thực hiện trước thứ Hai ngày 14 tháng 12 ạ.",
+        "Tôi hiểu rồi. Việc xuất hàng sẽ tiến hành sau khi có kết quả kiểm tra lại, đúng không ạ?",
+        "Vâng, đúng vậy ạ."
+      ],
+      "en": [
+        "I would like to report the results of the inspection on Thursday, December 10. Out of 1,000 items, 25 were defective. The defect rate is 2.5%.",
+        "What was the cause?",
+        "It was an error in fitting the parts. We will conduct a re-inspection on Tuesday, December 15. In addition, the quality control department will contact the customers by Monday, December 14.",
+        "Understood. Shipping will take place after the re-inspection results are out, correct?",
+        "Yes, that is correct."
+      ],
+      "ja": [
+        "12月10日木曜日の検査の結果についてご報告いたします。1,000個のうち、不良品は25個でした。不良率は2.5%です。",
+        "原因は何ですか。",
+        "部品の取り付けミスです。12月15日火曜日に再検査を行います。なお、お客様への連絡は12月14日月曜日までに品質管理部が行います。",
+        "分かりました。出荷は再検査の結果が出てからですね。",
+        "はい、そのとおりです。"
+      ]
+    }
   },
-  "2": {
-   "title": "第2問 — 資料聴読解（新製品キャンペーンの見積書）",
-   "mp3": "assets/ngay32-doan2.mp3",
-   "desc": "見積書を見ながら会話を聞いてください：会場費300,000円、チラシ印刷費150,000円、景品代80,000円、合計530,000円。500,000円以上のご注文は5%引きです。数字ごとに項目名（会場費・チラシ印刷費・景品代）を付けてから計算しましょう。見積書の状態に注意。",
-   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>見積書 — 新製品キャンペーン</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">項目</th><th style=\"border:1px solid #999;padding:4px 10px\">金額</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会場費</td><td style=\"border:1px solid #999;padding:4px 10px\">300,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チラシ印刷費</td><td style=\"border:1px solid #999;padding:4px 10px\">150,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">景品代</td><td style=\"border:1px solid #999;padding:4px 10px\">80,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\"><strong>合計</strong></td><td style=\"border:1px solid #999;padding:4px 10px\"><strong>530,000円</strong></td></tr></table><p style=\"margin-top:8px\">※500,000円以上のご注文は、合計金額から5%引きになります。</p></div>",
-   "lines": [
-    "新製品キャンペーンの見積書についてご連絡します。会場費は300,000円、チラシの印刷費は150,000円です。",
-    "はい。景品代はいくらですか。",
-    "景品代は80,000円です。合計で530,000円になります。500,000円以上のご注文ですので、5%引きで503,500円になります。なお、こちらの見積書は、まだ部長の承認を得ていませんので、金額はまだ確定していません。"
-   ],
-   "vi": [
-    "Tôi xin liên hệ về báo giá cho chiến dịch sản phẩm mới. Tiền thuê hội trường là 300.000 yên, tiền in tờ rơi là 150.000 yên ạ.",
-    "Vâng. Tiền quà tặng là bao nhiêu ạ?",
-    "Tiền quà tặng là 80.000 yên ạ. Tổng cộng là 530.000 yên. Vì đơn hàng từ 500.000 yên trở lên nên được giảm 5%, còn 503.500 yên ạ. Ngoài ra, báo giá này vẫn chưa được trưởng bộ phận phê duyệt nên số tiền vẫn chưa được chốt ạ."
-   ],
-   "en": [
-    "I am contacting you about the estimate for the new product campaign. The venue cost is 300,000 yen, and the flyer printing cost is 150,000 yen.",
-    "Yes. How much is the cost of the prizes?",
-    "The prizes cost 80,000 yen. The total is 530,000 yen. Since this is an order of 500,000 yen or more, a 5% discount applies, making it 503,500 yen. Please note that this estimate has not yet received the department manager's approval, so the amount is not yet final."
-   ],
-   "ja": [
-    "新製品キャンペーンの見積書についてご連絡いたします。会場費は300,000円、チラシの印刷費は150,000円です。",
-    "はい。景品代はいくらですか。",
-    "景品代は80,000円です。合計で530,000円になります。500,000円以上のご注文ですので、5%引きで503,500円になります。なお、こちらの見積書はまだ部長の承認を得ていませんので、金額はまだ確定していません。"
-   ]
+  "segNames": null,
+  "questions": [
+    {
+      "n": 1,
+      "seg": 1,
+      "q": "二人は何について話していますか。",
+      "opts": [
+        "新製品の発売日について",
+        "新製品の価格について",
+        "会議室の予約について",
+        "研修の申し込みについて"
+      ],
+      "ans": "1",
+      "trap": "会話全体の話題 — 発売日",
+      "explain": "Cả cuộc hội thoại đều xoay quanh ngày phát hành sản phẩm mới (chốt thứ Hai ngày 21 tháng 12); giá thì được nói rõ là vẫn chưa quyết — chỉ là chủ đề phụ; lựa chọn 3/4 không hề được nhắc tới.",
+      "explain_en": "The whole conversation is about the new product's launch date (decided as Monday, December 21); the price is explicitly stated as not yet decided (only a side topic); options 3/4 are never mentioned.",
+      "explain_ja": "会話全体は新製品の発売日（12月21日月曜日に決定）についてです。価格はまだ決まっていないとはっきり言われています（副次的な話題です）。3・4は出てきません。"
+    },
+    {
+      "n": 2,
+      "seg": 1,
+      "q": "新製品の発売日はいつに決まりましたか。",
+      "opts": [
+        "12月14日月曜日",
+        "12月21日月曜日",
+        "12月16日水曜日",
+        "まだ決まっていない"
+      ],
+      "ans": "2",
+      "trap": "発売日→12月21日（月）",
+      "explain": "Ngày phát hành chốt thứ Hai ngày 21 tháng 12; 1 là ngày họp hôm nay (thứ Hai 14 tháng 12 — bẫy lấy ngày họp làm ngày phát hành); 3 là hạn gửi mẫu; 4 là bẫy まだ〜ていない — ngày phát hành ĐÃ chốt, chỉ có giá mới chưa quyết.",
+      "explain_en": "The launch date was decided as Monday, December 21; 1 is the date of today's meeting (Monday, December 14 — the trap of taking the meeting date for the launch date); 3 is the deadline for sending the samples; 4 is the まだ〜ていない trap — the launch date HAS been decided, only the price is still undecided.",
+      "explain_ja": "発売日は12月21日月曜日に決まりました。1は今日の会議の日です（12月14日月曜日 — 会議の日を発売日と取り違えるひっかけです）。3はサンプルを送る期限です。4はまだ〜ていないのひっかけです — 発売日は決まっていて、まだ決まっていないのは価格だけです。"
+    },
+    {
+      "n": 3,
+      "seg": 1,
+      "q": "社員はこのあと何をしなければなりませんか。",
+      "opts": [
+        "サンプルを12月16日水曜日までに取引先に送る",
+        "発売日を12月14日に変更する",
+        "価格を決める",
+        "会議室を予約する"
+      ],
+      "ans": "1",
+      "trap": "サンプル→12月16日（水）までに送る",
+      "explain": "Nhân viên phải gửi mẫu tới đối tác trước thứ Tư ngày 16 tháng 12 (「〜までに送ります」= việc phải làm tiếp theo); 2 lấy ngược (ngày phát hành đã chốt 21 tháng 12); 3 là việc của cuộc họp ngày 22 tháng 12, không phải việc nhân viên làm ngay; 4 không được nhắc.",
+      "explain_en": "The employee must send the samples to the business partner by Wednesday, December 16 (\"〜までに送ります\" = the next thing to do); 2 reverses the meaning (the launch date is already set as December 21); 3 is for the December 22 meeting, not something the employee does now; 4 is never mentioned.",
+      "explain_ja": "社員はサンプルを12月16日水曜日までに取引先に送らなければなりません（「〜までに送ります」= 次にすることです）。2は意味が逆です（発売日は12月21日に決まっています）。3は12月22日の会議で決めることで、社員が今することではありません。4は出てきません。"
+    },
+    {
+      "n": 4,
+      "seg": 2,
+      "q": "チラシの印刷費はいくらですか。",
+      "opts": [
+        "300,000円",
+        "150,000円",
+        "80,000円",
+        "530,000円"
+      ],
+      "ans": "2",
+      "trap": "チラシ印刷費→150,000円",
+      "explain": "Tiền in tờ rơi là 150.000 yên; 1 là tiền thuê hội trường; 3 là tiền quà tặng; 4 là tổng cộng — bẫy gắn số tiền vào sai khoản mục (họ lỗi gắn giá trị vào sai nhãn, Ngày 1/3/23/28).",
+      "explain_en": "The flyer printing cost is 150,000 yen; 1 is the venue cost; 3 is the prize cost; 4 is the total — the trap of attaching a figure to the wrong item (the number-label error family, Days 1/3/23/28).",
+      "explain_ja": "チラシの印刷費は150,000円です。1は会場費、3は景品代、4は合計です — 数字を間違った項目に結び付けるひっかけです（数字のラベルのミス、1・3・23・28日目と同じタイプです）。"
+    },
+    {
+      "n": 5,
+      "seg": 2,
+      "q": "割引前の合計金額はいくらですか。",
+      "opts": [
+        "380,000円",
+        "450,000円",
+        "530,000円",
+        "503,500円"
+      ],
+      "ans": "3",
+      "trap": "合計530,000円（割引前）",
+      "explain": "300.000 yên (hội trường) + 150.000 yên (in tờ rơi) + 80.000 yên (quà tặng) = 530.000 yên; 1 là hội trường + quà tặng (thiếu tờ rơi); 2 là hội trường + tờ rơi (thiếu quà tặng); 4 là giá sau khi giảm 5%.",
+      "explain_en": "300,000 yen (venue) + 150,000 yen (flyer printing) + 80,000 yen (prizes) = 530,000 yen; 1 is venue + prizes (missing the flyers); 2 is venue + flyers (missing the prizes); 4 is the price after the 5% discount.",
+      "explain_ja": "300,000円（会場費）+ 150,000円（チラシ印刷費）+ 80,000円（景品代）= 530,000円です。1は会場費+景品代でチラシが抜けています。2は会場費+チラシで景品代が抜けています。4は5%引きのあとの金額です。"
+    },
+    {
+      "n": 6,
+      "seg": 2,
+      "q": "金額について正しいものはどれですか。",
+      "opts": [
+        "503,500円で確定している",
+        "見積書はすでに部長の承認を得ている",
+        "金額はまだ確定していない（見積書はまだ部長の承認を得ていないため）",
+        "割引は10%引きである"
+      ],
+      "ans": "3",
+      "trap": "まだ〜ていない（二重）",
+      "explain": "Báo giá vẫn chưa được trưởng bộ phận phê duyệt nên số tiền vẫn chưa được chốt — bẫy まだ〜ていない hai lớp (báo giá chưa duyệt → số tiền chưa chốt); 1 lấy con số 503.500 yên làm số đã chốt — sai vì trạng thái chưa xác nhận; 2 lấy ngược ý; 4 sai tỉ lệ (giảm giá là 5%, không phải 10% — giảm 10% thì còn 477.000 yên).",
+      "explain_en": "The estimate has not yet received the manager's approval, so the amount is not yet final — the two-layer まだ〜ていない trap (estimate not approved → amount not final); 1 treats 503,500 yen as a final figure, which is wrong because the status is unconfirmed; 2 reverses the meaning; 4 has the wrong rate (the discount is 5%, not 10% — at 10% it would be 477,000 yen).",
+      "explain_ja": "見積書はまだ部長の承認を得ていないので、金額はまだ確定していません — まだ〜ていないの二重のひっかけです（見積書が未承認 → 金額が未確定）。1は503,500円を確定した金額としていますが、状態が未確定なので間違いです。2は意味が逆です。4は割合が違います（割引は5%で、10%ではありません — 10%引きなら477,000円です）。"
+    },
+    {
+      "n": 7,
+      "seg": 3,
+      "q": "融資額はいくらですか。",
+      "opts": [
+        "50万円",
+        "500万円",
+        "5,000万円",
+        "250万円"
+      ],
+      "ans": "2",
+      "trap": "融資額→500万円",
+      "explain": "Số tiền vay là 5 triệu yên; 1/3 hoán đổi số 0 (500 nghìn yên / 50 triệu yên — bẫy nhầm số 0); 4 là số nhiễu (một nửa của 5 triệu yên).",
+      "explain_en": "The loan amount is 5,000,000 yen; 1/3 swap a zero (500,000 yen / 50,000,000 yen — the zero-count trap); 4 is a distractor (half of 5,000,000 yen).",
+      "explain_ja": "融資額は500万円です。1・3はゼロの数を入れ替えています（50万円・5,000万円 — ゼロの数を間違えるひっかけです）。4は関係のない数字です（500万円の半分です）。"
+    },
+    {
+      "n": 8,
+      "seg": 3,
+      "q": "申し込みの期限はいつまでですか。",
+      "opts": [
+        "12月14日月曜日",
+        "12月16日水曜日",
+        "12月18日金曜日",
+        "12月21日月曜日"
+      ],
+      "ans": "3",
+      "trap": "申し込み期限→12月18日（金）",
+      "explain": "Hạn nộp đơn là thứ Sáu ngày 18 tháng 12; 1/2/4 là các ngày khác trong bộ đề (ngày 14 tháng 12 là ngày họp · ngày 16 tháng 12 là hạn gửi mẫu · ngày 21 tháng 12 là ngày phát hành — bẫy lấy ngày của sự kiện khác, họ lỗi gắn chéo ngày↔sự kiện Ngày 14/20/22).",
+      "explain_en": "The application deadline is Friday, December 18; 1/2/4 are dates from other sets (December 14 is the meeting date, December 16 is the sample deadline, December 21 is the launch date — the trap of taking another event's date, the date ↔ event cross-binding family, Days 14/20/22).",
+      "explain_ja": "申し込みの期限は12月18日金曜日です。1・2・4は他のセットの日です（12月14日は会議の日、12月16日はサンプル送付の期限、12月21日は発売日です — 他の行事の日と取り違えるひっかけで、14・20・22日目と同じタイプのミスです）。"
+    },
+    {
+      "n": 9,
+      "seg": 3,
+      "q": "申し込みの際に必要な書類はどれですか。",
+      "opts": [
+        "決算書と事業計画書",
+        "通帳と印鑑",
+        "身分証明書と通帳",
+        "決算書と身分証明書"
+      ],
+      "ans": "1",
+      "trap": "決算書と事業計画書",
+      "explain": "Giấy tờ cần nộp là báo cáo tài chính và kế hoạch kinh doanh; 2/3/4 đều có ít nhất một thứ không được nêu (sổ ngân hàng · con dấu · giấy tờ tùy thân không xuất hiện trong email lẫn audio — bẫy \"thủ tục ngân hàng thường cần\" — chỉ lấy đúng thứ trong tài liệu).",
+      "explain_en": "The required documents are the financial statements and the business plan; 2/3/4 each contain at least one item never mentioned (bankbook, seal, ID — none appear in the email or the audio — the \"what a bank usually needs\" trap; take only what is in the document).",
+      "explain_ja": "必要な書類は決算書と事業計画書です。2・3・4には出てこないものが少なくとも1つ入っています（通帳・印鑑・身分証明書はメールにも音声にも出てきません — 「銀行の手続きでよく必要なもの」という思い込みのひっかけです。資料にあるものだけを取ります）。"
+    },
+    {
+      "n": 10,
+      "seg": 4,
+      "q": "不良品は何個でしたか。",
+      "opts": [
+        "1,000個",
+        "25個",
+        "250個",
+        "15個"
+      ],
+      "ans": "2",
+      "trap": "不良品→25個",
+      "explain": "Số sản phẩm lỗi là 25; 1 là tổng số kiểm tra (1.000 — bẫy lấy tổng thay cho số lỗi); 3 hoán đổi số 0 (250); 4 là ngày kiểm tra lại (15 tháng 12 — bẫy lấy ngày làm số lượng).",
+      "explain_en": "There were 25 defective items; 1 is the total inspected (1,000 — the trap of taking the total for the defect count); 3 swaps a zero (250); 4 is the re-inspection date (December 15 — the trap of taking a date for a quantity).",
+      "explain_ja": "不良品は25個でした。1は検査の総数です（1,000個 — 総数を不良品の数と取り違えるひっかけです）。3はゼロの数を入れ替えています（250個）。4は再検査の日です（12月15日 — 日を数と取り違えるひっかけです）。"
+    },
+    {
+      "n": 11,
+      "seg": 4,
+      "q": "不良率は何%ですか。",
+      "opts": [
+        "25%",
+        "2.5%",
+        "0.25%",
+        "15%"
+      ],
+      "ans": "2",
+      "trap": "不良率→2.5%",
+      "explain": "Tỉ lệ lỗi = 25 ÷ 1.000 = 2,5%; 1 quên chia cho 10 (25% — bẫy tính nhẩm sai); 3 chia thừa một số 0 (0,25%); 4 là ngày kiểm tra lại (15 tháng 12).",
+      "explain_en": "The defect rate = 25 ÷ 1,000 = 2.5%; 1 forgets to divide by 10 (25% — the mental-arithmetic trap); 3 divides by an extra zero (0.25%); 4 is the re-inspection date (December 15).",
+      "explain_ja": "不良率は25個 ÷ 1,000個 = 2.5%です。1は10で割るのを忘れています（25% — 暗算のひっかけです）。3はゼロを1つ多く割っています（0.25%）。4は再検査の日です（12月15日）。"
+    },
+    {
+      "n": 12,
+      "seg": 4,
+      "q": "出荷について正しいものはどれですか。",
+      "opts": [
+        "12月14日月曜日から出荷する",
+        "再検査の結果が出てから出荷する",
+        "不良品をそのまま出荷する",
+        "出荷はすでに始まっている"
+      ],
+      "ans": "2",
+      "trap": "出荷→再検査の結果が出てから",
+      "explain": "Phải tổng hợp CẢ hai nguồn: việc xuất hàng tiến hành sau khi có kết quả kiểm tra lại (email B); 1 lấy ngày 14 tháng 12 (hạn liên hệ khách hàng) làm ngày xuất hàng — bẫy gắn chéo ngày↔vai trò; 3/4 ngược với nội dung (không xuất hàng lỗi · hàng chưa bắt đầu xuất).",
+      "explain_en": "You must combine BOTH sources: shipping starts only after the re-inspection results are out (email B); 1 takes December 14 (the deadline for contacting customers) as the shipping date — the date ↔ role cross-binding trap; 3/4 contradict the content (defective items are not shipped; shipping has not started yet).",
+      "explain_ja": "両方の資料を合わせなければなりません。出荷は再検査の結果が出てからです（メールB）。1は12月14日（お客様への連絡の期限）を出荷の日としています — 日と役割を取り違えるひっかけです。3・4は内容と逆です（不良品は出荷しません。出荷はまだ始まっていません）。"
+    }
+  ],
+  "instructions": "<li>聴読解12問で <strong>30分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットに会話の音声があり、セット2とセット3とセット4には読む資料（見積書／融資のご案内メール／検査結果レポート＋営業部へのメール）もあります。<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">状況把握</span>（新製品の発売日）</strong>：資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。発売日は12月21日月曜日に決まり、サンプルは12月16日水曜日までに送ります。セット2は <strong><span class=\"jp\">資料聴読解</span>（見積書）</strong>：会場費300,000円、チラシ印刷費150,000円、景品代80,000円 — 合計530,000円、5%引きで503,500円です。数字ごとに項目名を付けてから計算しましょう。セット3は <strong><span class=\"jp\">資料聴読解</span>（融資のご案内メール）</strong>：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日までです。セット4は <strong><span class=\"jp\">総合聴読解</span>（検査結果レポート＋営業部へのメール）</strong>：2つの資料を合わせて読む問題です。不良品は25個、不良率は2.5%、再検査は12月15日火曜日、お客様への連絡は12月14日月曜日までです。</li>\n          <li>セット1とセット2には <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+  "candidateInfo": {
+    "subject": "BJT 聴読解 — 第32回 練習",
+    "questionInfo": "12問 · 4セット",
+    "time": "30分",
+    "format": "状況把握 · 資料聴読解（見積書・メール） · 総合聴読解（検査）"
   },
-  "3": {
-   "title": "第3問 — 資料聴読解（銀行からの融資のご案内メール）",
-   "mp3": "assets/ngay32-doan3.mp3",
-   "desc": "融資のご案内のメールを見ながら会話を聞いてください：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日まで。必要書類は決算書と事業計画書です。日にちを他のセットの日と取り違えないこと。",
-   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：融資のご案内</strong><br>送信者：東京銀行 融資課 山田<br>宛先：営業部 田中様<p style=\"margin-top:8px\">田中様<br>お世話になっております。東京銀行融資課の山田です。<br>融資の件について、ご案内いたします。融資額は500万円、金利は年2.5%、返済期間は5年です。申し込みの期限は、12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。ご不明な点がございましたら、融資課までお問い合わせください。<br>東京銀行 融資課 山田</p></div>",
-   "lines": [
-    "融資の件でご連絡します。融資額は500万円、金利は年2.5%、返済期間は5年です。",
-    "はい。申し込みの期限はいつまででしょうか。",
-    "12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。",
-    "分かりました。12月18日金曜日までに、決算書と事業計画書を提出いたします。"
-   ],
-   "vi": [
-    "Tôi xin liên hệ về khoản vay. Số tiền vay là 5 triệu yên, lãi suất 2,5%/năm, thời hạn trả là 5 năm ạ.",
-    "Vâng. Hạn nộp đơn là đến khi nào ạ?",
-    "Đến thứ Sáu ngày 18 tháng 12 ạ. Khi nộp đơn, xin vui lòng nộp báo cáo tài chính và kế hoạch kinh doanh ạ.",
-    "Tôi hiểu rồi ạ. Tôi sẽ nộp báo cáo tài chính và kế hoạch kinh doanh trước thứ Sáu ngày 18 tháng 12 ạ."
-   ],
-   "en": [
-    "I am contacting you about the loan. The loan amount is 5,000,000 yen, the interest rate is 2.5% per year, and the repayment period is 5 years.",
-    "Yes. When is the application deadline?",
-    "It is Friday, December 18. When applying, please submit your financial statements and business plan.",
-    "Understood. I will submit the financial statements and business plan by Friday, December 18."
-   ],
-   "ja": [
-    "融資の件でご連絡いたします。融資額は500万円、金利は年2.5%、返済期間は5年です。",
-    "はい。申し込みの期限はいつまででしょうか。",
-    "12月18日金曜日までです。申し込みの際には、決算書と事業計画書をご提出ください。",
-    "分かりました。12月18日金曜日までに、決算書と事業計画書を提出いたします。"
-   ]
-  },
-  "4": {
-   "title": "第4問 — 総合聴読解（検査結果レポート＋営業部へのメール）",
-   "mp3": "assets/ngay32-doan4.mp3",
-   "desc": "検査結果レポートと営業部へのメールの両方を見ながら会話を聞いてください。検査数は1,000個、不良品は25個、不良率は2.5%。再検査は12月15日火曜日、お客様への連絡は12月14日月曜日まで、出荷は再検査の結果が出てからです。数字はレポートから、行動と時期はメールから取りましょう。",
-   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>検査結果レポート（12月10日木曜日）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">検査数</td><td style=\"border:1px solid #999;padding:4px 10px\">1,000個</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">不良品</td><td style=\"border:1px solid #999;padding:4px 10px\">25個（不良率 2.5%）</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">原因</td><td style=\"border:1px solid #999;padding:4px 10px\">部品の取り付けミス</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">対応</td><td style=\"border:1px solid #999;padding:4px 10px\">12月15日火曜日に再検査を行う</td></tr></table><p style=\"margin-top:10px\"><strong>営業部へのメール</strong><br>お客様への連絡は、12月14日月曜日までに品質管理部が行う。出荷は、再検査の結果が出てから行う。</p></div>",
-   "lines": [
-    "12月10日木曜日の検査の結果についてご報告します。1,000個のうち、不良品は25個でした。不良率は2.5%です。",
-    "原因は何ですか。",
-    "部品の取り付けミスです。12月15日火曜日に再検査を行います。なお、お客様への連絡は、12月14日月曜日までに品質管理部が行います。",
-    "分かりました。出荷は、再検査の結果が出てからですね。",
-    "はい、そのとおりです。"
-   ],
-   "vi": [
-    "Tôi xin báo cáo kết quả kiểm tra ngày thứ Năm 10 tháng 12. Trong 1.000 sản phẩm, có 25 sản phẩm lỗi. Tỉ lệ lỗi là 2,5% ạ.",
-    "Nguyên nhân là gì?",
-    "Là lỗi lắp ráp linh kiện ạ. Chúng tôi sẽ kiểm tra lại vào thứ Ba ngày 15 tháng 12. Ngoài ra, việc liên hệ với khách hàng sẽ do bộ phận quản lý chất lượng thực hiện trước thứ Hai ngày 14 tháng 12 ạ.",
-    "Tôi hiểu rồi. Việc xuất hàng sẽ tiến hành sau khi có kết quả kiểm tra lại, đúng không ạ?",
-    "Vâng, đúng vậy ạ."
-   ],
-   "en": [
-    "I would like to report the results of the inspection on Thursday, December 10. Out of 1,000 items, 25 were defective. The defect rate is 2.5%.",
-    "What was the cause?",
-    "It was an error in fitting the parts. We will conduct a re-inspection on Tuesday, December 15. In addition, the quality control department will contact the customers by Monday, December 14.",
-    "Understood. Shipping will take place after the re-inspection results are out, correct?",
-    "Yes, that is correct."
-   ],
-   "ja": [
-    "12月10日木曜日の検査の結果についてご報告いたします。1,000個のうち、不良品は25個でした。不良率は2.5%です。",
-    "原因は何ですか。",
-    "部品の取り付けミスです。12月15日火曜日に再検査を行います。なお、お客様への連絡は12月14日月曜日までに品質管理部が行います。",
-    "分かりました。出荷は再検査の結果が出てからですね。",
-    "はい、そのとおりです。"
-   ]
-  }
- },
- "segNames": null,
- "questions": [
-  {
-   "n": 1,
-   "seg": 1,
-   "q": "二人は何について話していますか。",
-   "opts": [
-    "新製品の発売日について",
-    "新製品の価格について",
-    "会議室の予約について",
-    "研修の申し込みについて"
-   ],
-   "ans": "1",
-   "trap": "会話全体の話題 — 発売日",
-   "explain": "Cả cuộc hội thoại đều xoay quanh ngày phát hành sản phẩm mới (chốt thứ Hai ngày 21 tháng 12); giá thì được nói rõ là vẫn chưa quyết — chỉ là chủ đề phụ; lựa chọn 3/4 không hề được nhắc tới.",
-   "explain_en": "The whole conversation is about the new product's launch date (decided as Monday, December 21); the price is explicitly stated as not yet decided (only a side topic); options 3/4 are never mentioned.",
-   "explain_ja": "会話全体は新製品の発売日（12月21日月曜日に決定）についてです。価格はまだ決まっていないとはっきり言われています（副次的な話題です）。3・4は出てきません。"
-  },
-  {
-   "n": 2,
-   "seg": 1,
-   "q": "新製品の発売日はいつに決まりましたか。",
-   "opts": [
-    "12月14日月曜日",
-    "12月21日月曜日",
-    "12月16日水曜日",
-    "まだ決まっていない"
-   ],
-   "ans": "2",
-   "trap": "発売日→12月21日（月）",
-   "explain": "Ngày phát hành chốt thứ Hai ngày 21 tháng 12; 1 là ngày họp hôm nay (thứ Hai 14 tháng 12 — bẫy lấy ngày họp làm ngày phát hành); 3 là hạn gửi mẫu; 4 là bẫy まだ〜ていない — ngày phát hành ĐÃ chốt, chỉ có giá mới chưa quyết.",
-   "explain_en": "The launch date was decided as Monday, December 21; 1 is the date of today's meeting (Monday, December 14 — the trap of taking the meeting date for the launch date); 3 is the deadline for sending the samples; 4 is the まだ〜ていない trap — the launch date HAS been decided, only the price is still undecided.",
-   "explain_ja": "発売日は12月21日月曜日に決まりました。1は今日の会議の日です（12月14日月曜日 — 会議の日を発売日と取り違えるひっかけです）。3はサンプルを送る期限です。4はまだ〜ていないのひっかけです — 発売日は決まっていて、まだ決まっていないのは価格だけです。"
-  },
-  {
-   "n": 3,
-   "seg": 1,
-   "q": "社員はこのあと何をしなければなりませんか。",
-   "opts": [
-    "サンプルを12月16日水曜日までに取引先に送る",
-    "発売日を12月14日に変更する",
-    "価格を決める",
-    "会議室を予約する"
-   ],
-   "ans": "1",
-   "trap": "サンプル→12月16日（水）までに送る",
-   "explain": "Nhân viên phải gửi mẫu tới đối tác trước thứ Tư ngày 16 tháng 12 (「〜までに送ります」= việc phải làm tiếp theo); 2 lấy ngược (ngày phát hành đã chốt 21 tháng 12); 3 là việc của cuộc họp ngày 22 tháng 12, không phải việc nhân viên làm ngay; 4 không được nhắc.",
-   "explain_en": "The employee must send the samples to the business partner by Wednesday, December 16 (\"〜までに送ります\" = the next thing to do); 2 reverses the meaning (the launch date is already set as December 21); 3 is for the December 22 meeting, not something the employee does now; 4 is never mentioned.",
-   "explain_ja": "社員はサンプルを12月16日水曜日までに取引先に送らなければなりません（「〜までに送ります」= 次にすることです）。2は意味が逆です（発売日は12月21日に決まっています）。3は12月22日の会議で決めることで、社員が今することではありません。4は出てきません。"
-  },
-  {
-   "n": 4,
-   "seg": 2,
-   "q": "チラシの印刷費はいくらですか。",
-   "opts": [
-    "300,000円",
-    "150,000円",
-    "80,000円",
-    "530,000円"
-   ],
-   "ans": "2",
-   "trap": "チラシ印刷費→150,000円",
-   "explain": "Tiền in tờ rơi là 150.000 yên; 1 là tiền thuê hội trường; 3 là tiền quà tặng; 4 là tổng cộng — bẫy gắn số tiền vào sai khoản mục (họ lỗi gắn giá trị vào sai nhãn, Ngày 1/3/23/28).",
-   "explain_en": "The flyer printing cost is 150,000 yen; 1 is the venue cost; 3 is the prize cost; 4 is the total — the trap of attaching a figure to the wrong item (the number-label error family, Days 1/3/23/28).",
-   "explain_ja": "チラシの印刷費は150,000円です。1は会場費、3は景品代、4は合計です — 数字を間違った項目に結び付けるひっかけです（数字のラベルのミス、1・3・23・28日目と同じタイプです）。"
-  },
-  {
-   "n": 5,
-   "seg": 2,
-   "q": "割引前の合計金額はいくらですか。",
-   "opts": [
-    "380,000円",
-    "450,000円",
-    "530,000円",
-    "503,500円"
-   ],
-   "ans": "3",
-   "trap": "合計530,000円（割引前）",
-   "explain": "300.000 yên (hội trường) + 150.000 yên (in tờ rơi) + 80.000 yên (quà tặng) = 530.000 yên; 1 là hội trường + quà tặng (thiếu tờ rơi); 2 là hội trường + tờ rơi (thiếu quà tặng); 4 là giá sau khi giảm 5%.",
-   "explain_en": "300,000 yen (venue) + 150,000 yen (flyer printing) + 80,000 yen (prizes) = 530,000 yen; 1 is venue + prizes (missing the flyers); 2 is venue + flyers (missing the prizes); 4 is the price after the 5% discount.",
-   "explain_ja": "300,000円（会場費）+ 150,000円（チラシ印刷費）+ 80,000円（景品代）= 530,000円です。1は会場費+景品代でチラシが抜けています。2は会場費+チラシで景品代が抜けています。4は5%引きのあとの金額です。"
-  },
-  {
-   "n": 6,
-   "seg": 2,
-   "q": "金額について正しいものはどれですか。",
-   "opts": [
-    "503,500円で確定している",
-    "見積書はすでに部長の承認を得ている",
-    "金額はまだ確定していない（見積書はまだ部長の承認を得ていないため）",
-    "割引は10%引きである"
-   ],
-   "ans": "3",
-   "trap": "まだ〜ていない（二重）",
-   "explain": "Báo giá vẫn chưa được trưởng bộ phận phê duyệt nên số tiền vẫn chưa được chốt — bẫy まだ〜ていない hai lớp (báo giá chưa duyệt → số tiền chưa chốt); 1 lấy con số 503.500 yên làm số đã chốt — sai vì trạng thái chưa xác nhận; 2 lấy ngược ý; 4 sai tỉ lệ (giảm giá là 5%, không phải 10% — giảm 10% thì còn 477.000 yên).",
-   "explain_en": "The estimate has not yet received the manager's approval, so the amount is not yet final — the two-layer まだ〜ていない trap (estimate not approved → amount not final); 1 treats 503,500 yen as a final figure, which is wrong because the status is unconfirmed; 2 reverses the meaning; 4 has the wrong rate (the discount is 5%, not 10% — at 10% it would be 477,000 yen).",
-   "explain_ja": "見積書はまだ部長の承認を得ていないので、金額はまだ確定していません — まだ〜ていないの二重のひっかけです（見積書が未承認 → 金額が未確定）。1は503,500円を確定した金額としていますが、状態が未確定なので間違いです。2は意味が逆です。4は割合が違います（割引は5%で、10%ではありません — 10%引きなら477,000円です）。"
-  },
-  {
-   "n": 7,
-   "seg": 3,
-   "q": "融資額はいくらですか。",
-   "opts": [
-    "50万円",
-    "500万円",
-    "5,000万円",
-    "250万円"
-   ],
-   "ans": "2",
-   "trap": "融資額→500万円",
-   "explain": "Số tiền vay là 5 triệu yên; 1/3 hoán đổi số 0 (500 nghìn yên / 50 triệu yên — bẫy nhầm số 0); 4 là số nhiễu (một nửa của 5 triệu yên).",
-   "explain_en": "The loan amount is 5,000,000 yen; 1/3 swap a zero (500,000 yen / 50,000,000 yen — the zero-count trap); 4 is a distractor (half of 5,000,000 yen).",
-   "explain_ja": "融資額は500万円です。1・3はゼロの数を入れ替えています（50万円・5,000万円 — ゼロの数を間違えるひっかけです）。4は関係のない数字です（500万円の半分です）。"
-  },
-  {
-   "n": 8,
-   "seg": 3,
-   "q": "申し込みの期限はいつまでですか。",
-   "opts": [
-    "12月14日月曜日",
-    "12月16日水曜日",
-    "12月18日金曜日",
-    "12月21日月曜日"
-   ],
-   "ans": "3",
-   "trap": "申し込み期限→12月18日（金）",
-   "explain": "Hạn nộp đơn là thứ Sáu ngày 18 tháng 12; 1/2/4 là các ngày khác trong bộ đề (ngày 14 tháng 12 là ngày họp · ngày 16 tháng 12 là hạn gửi mẫu · ngày 21 tháng 12 là ngày phát hành — bẫy lấy ngày của sự kiện khác, họ lỗi gắn chéo ngày↔sự kiện Ngày 14/20/22).",
-   "explain_en": "The application deadline is Friday, December 18; 1/2/4 are dates from other sets (December 14 is the meeting date, December 16 is the sample deadline, December 21 is the launch date — the trap of taking another event's date, the date ↔ event cross-binding family, Days 14/20/22).",
-   "explain_ja": "申し込みの期限は12月18日金曜日です。1・2・4は他のセットの日です（12月14日は会議の日、12月16日はサンプル送付の期限、12月21日は発売日です — 他の行事の日と取り違えるひっかけで、14・20・22日目と同じタイプのミスです）。"
-  },
-  {
-   "n": 9,
-   "seg": 3,
-   "q": "申し込みの際に必要な書類はどれですか。",
-   "opts": [
-    "決算書と事業計画書",
-    "通帳と印鑑",
-    "身分証明書と通帳",
-    "決算書と身分証明書"
-   ],
-   "ans": "1",
-   "trap": "決算書と事業計画書",
-   "explain": "Giấy tờ cần nộp là báo cáo tài chính và kế hoạch kinh doanh; 2/3/4 đều có ít nhất một thứ không được nêu (sổ ngân hàng · con dấu · giấy tờ tùy thân không xuất hiện trong email lẫn audio — bẫy \"thủ tục ngân hàng thường cần\" — chỉ lấy đúng thứ trong tài liệu).",
-   "explain_en": "The required documents are the financial statements and the business plan; 2/3/4 each contain at least one item never mentioned (bankbook, seal, ID — none appear in the email or the audio — the \"what a bank usually needs\" trap; take only what is in the document).",
-   "explain_ja": "必要な書類は決算書と事業計画書です。2・3・4には出てこないものが少なくとも1つ入っています（通帳・印鑑・身分証明書はメールにも音声にも出てきません — 「銀行の手続きでよく必要なもの」という思い込みのひっかけです。資料にあるものだけを取ります）。"
-  },
-  {
-   "n": 10,
-   "seg": 4,
-   "q": "不良品は何個でしたか。",
-   "opts": [
-    "1,000個",
-    "25個",
-    "250個",
-    "15個"
-   ],
-   "ans": "2",
-   "trap": "不良品→25個",
-   "explain": "Số sản phẩm lỗi là 25; 1 là tổng số kiểm tra (1.000 — bẫy lấy tổng thay cho số lỗi); 3 hoán đổi số 0 (250); 4 là ngày kiểm tra lại (15 tháng 12 — bẫy lấy ngày làm số lượng).",
-   "explain_en": "There were 25 defective items; 1 is the total inspected (1,000 — the trap of taking the total for the defect count); 3 swaps a zero (250); 4 is the re-inspection date (December 15 — the trap of taking a date for a quantity).",
-   "explain_ja": "不良品は25個でした。1は検査の総数です（1,000個 — 総数を不良品の数と取り違えるひっかけです）。3はゼロの数を入れ替えています（250個）。4は再検査の日です（12月15日 — 日を数と取り違えるひっかけです）。"
-  },
-  {
-   "n": 11,
-   "seg": 4,
-   "q": "不良率は何%ですか。",
-   "opts": [
-    "25%",
-    "2.5%",
-    "0.25%",
-    "15%"
-   ],
-   "ans": "2",
-   "trap": "不良率→2.5%",
-   "explain": "Tỉ lệ lỗi = 25 ÷ 1.000 = 2,5%; 1 quên chia cho 10 (25% — bẫy tính nhẩm sai); 3 chia thừa một số 0 (0,25%); 4 là ngày kiểm tra lại (15 tháng 12).",
-   "explain_en": "The defect rate = 25 ÷ 1,000 = 2.5%; 1 forgets to divide by 10 (25% — the mental-arithmetic trap); 3 divides by an extra zero (0.25%); 4 is the re-inspection date (December 15).",
-   "explain_ja": "不良率は25個 ÷ 1,000個 = 2.5%です。1は10で割るのを忘れています（25% — 暗算のひっかけです）。3はゼロを1つ多く割っています（0.25%）。4は再検査の日です（12月15日）。"
-  },
-  {
-   "n": 12,
-   "seg": 4,
-   "q": "出荷について正しいものはどれですか。",
-   "opts": [
-    "12月14日月曜日から出荷する",
-    "再検査の結果が出てから出荷する",
-    "不良品をそのまま出荷する",
-    "出荷はすでに始まっている"
-   ],
-   "ans": "2",
-   "trap": "出荷→再検査の結果が出てから",
-   "explain": "Phải tổng hợp CẢ hai nguồn: việc xuất hàng tiến hành sau khi có kết quả kiểm tra lại (email B); 1 lấy ngày 14 tháng 12 (hạn liên hệ khách hàng) làm ngày xuất hàng — bẫy gắn chéo ngày↔vai trò; 3/4 ngược với nội dung (không xuất hàng lỗi · hàng chưa bắt đầu xuất).",
-   "explain_en": "You must combine BOTH sources: shipping starts only after the re-inspection results are out (email B); 1 takes December 14 (the deadline for contacting customers) as the shipping date — the date ↔ role cross-binding trap; 3/4 contradict the content (defective items are not shipped; shipping has not started yet).",
-   "explain_ja": "両方の資料を合わせなければなりません。出荷は再検査の結果が出てからです（メールB）。1は12月14日（お客様への連絡の期限）を出荷の日としています — 日と役割を取り違えるひっかけです。3・4は内容と逆です（不良品は出荷しません。出荷はまだ始まっていません）。"
-  }
- ],
- "instructions": "<li>聴読解12問で <strong>30分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットに会話の音声があり、セット2とセット3とセット4には読む資料（見積書／融資のご案内メール／検査結果レポート＋営業部へのメール）もあります。<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">状況把握</span>（新製品の発売日）</strong>：資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。発売日は12月21日月曜日に決まり、サンプルは12月16日水曜日までに送ります。セット2は <strong><span class=\"jp\">資料聴読解</span>（見積書）</strong>：会場費300,000円、チラシ印刷費150,000円、景品代80,000円 — 合計530,000円、5%引きで503,500円です。数字ごとに項目名を付けてから計算しましょう。セット3は <strong><span class=\"jp\">資料聴読解</span>（融資のご案内メール）</strong>：融資額500万円、金利は年2.5%、返済期間は5年、申し込みの期限は12月18日金曜日までです。セット4は <strong><span class=\"jp\">総合聴読解</span>（検査結果レポート＋営業部へのメール）</strong>：2つの資料を合わせて読む問題です。不良品は25個、不良率は2.5%、再検査は12月15日火曜日、お客様への連絡は12月14日月曜日までです。</li>\n          <li>セット1とセット2には <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
- "candidateInfo": {
-  "subject": "BJT 聴読解 — 第32回 練習",
-  "questionInfo": "12問 · 4セット",
-  "time": "30分",
-  "format": "状況把握 · 資料聴読解（見積書・メール） · 総合聴読解（検査）"
- },
- "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット2 — 聞いた瞬間に数字ごとに項目名を書き（会場費300,000・チラシ150,000・景品代80,000・合計530,000・5%引き→503,500）、選択肢を見る前にペアごとに計算しましょう。問題4はチラシ（150,000）だけ、問題5は割引前（530,000）だけ — 会場費（300,000）や合計（530,000）や割引後の金額（503,500）を取り違えないこと。セット4 — 「検査数1,000・不良品25・不良率2.5%」とすぐ書きましょう。不良品を聞かれたら総数を取らないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット1 — 「発売日→12/21（月）決定」「サンプル→12/16（水）までに送る」「価格→12/22（火）の会議で決める（まだ決まっていない）」とすぐ書きましょう。セット3 — 「融資申し込み期限→12/18（金）」と書きましょう。セット4 — 「検査→12/10（木）」「お客様への連絡→12/14（月）まで」「再検査→12/15（火）」「出荷→再検査の結果が出てから」と書きましょう。聞かれているイベントの日だけを読みます。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>セット1の問題2 — 発売日は決まりました（12月21日）、まだ決まっていないのは価格だけです。セット2の問題6 — 見積書はまだ部長の承認を得ていないので、金額はまだ確定していません。「まだ〜ていない」が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。「確定している」というタイプの選択肢は、最初に除外すべき定番の引っかけです。セット4の問題12は2つの資料の総合です — 数字はレポートから、行動と時期はメールから取りましょう。</p>",
- "footerNote": "第32回 — 練習 聴読解：状況把握 新製品の発売日（発売日12月21日月曜日・サンプル12月16日水曜日まで・価格は12月22日火曜日の会議で決める）、資料聴読解 新製品キャンペーンの見積書（会場費・チラシ印刷費・景品代、合計530,000円、5%引きで503,500円、まだ部長の承認を得ていない）、資料聴読解 融資のご案内メール（融資額500万円・金利年2.5%・返済期間5年、申し込み期限12月18日金曜日、決算書と事業計画書）、総合聴読解 検査結果レポート＋営業部へのメール（検査数1,000個・不良品25個・不良率2.5%、再検査12月15日火曜日、お客様への連絡12月14日月曜日まで、出荷は再検査の結果が出てから）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
- "scoreMessages": [
-  {
-   "min": 12,
-   "text": "優秀 — 第32回の聴読解12問すべて正解！"
-  },
-  {
-   "min": 10,
-   "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
-  },
-  {
-   "min": 8,
-   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
-  },
-  {
-   "min": 5,
-   "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
-  },
-  {
-   "min": 1,
-   "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
-  },
-  {
-   "min": 0,
-   "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
-  }
- ]
+  "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット2 — 聞いた瞬間に数字ごとに項目名を書き（会場費300,000・チラシ150,000・景品代80,000・合計530,000・5%引き→503,500）、選択肢を見る前にペアごとに計算しましょう。問題4はチラシ（150,000）だけ、問題5は割引前（530,000）だけ — 会場費（300,000）や合計（530,000）や割引後の金額（503,500）を取り違えないこと。セット4 — 「検査数1,000・不良品25・不良率2.5%」とすぐ書きましょう。不良品を聞かれたら総数を取らないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット1 — 「発売日→12/21（月）決定」「サンプル→12/16（水）までに送る」「価格→12/22（火）の会議で決める（まだ決まっていない）」とすぐ書きましょう。セット3 — 「融資申し込み期限→12/18（金）」と書きましょう。セット4 — 「検査→12/10（木）」「お客様への連絡→12/14（月）まで」「再検査→12/15（火）」「出荷→再検査の結果が出てから」と書きましょう。聞かれているイベントの日だけを読みます。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>セット1の問題2 — 発売日は決まりました（12月21日）、まだ決まっていないのは価格だけです。セット2の問題6 — 見積書はまだ部長の承認を得ていないので、金額はまだ確定していません。「まだ〜ていない」が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。「確定している」というタイプの選択肢は、最初に除外すべき定番の引っかけです。セット4の問題12は2つの資料の総合です — 数字はレポートから、行動と時期はメールから取りましょう。</p>",
+  "footerNote": "第32回 — 練習 聴読解：状況把握 新製品の発売日（発売日12月21日月曜日・サンプル12月16日水曜日まで・価格は12月22日火曜日の会議で決める）、資料聴読解 新製品キャンペーンの見積書（会場費・チラシ印刷費・景品代、合計530,000円、5%引きで503,500円、まだ部長の承認を得ていない）、資料聴読解 融資のご案内メール（融資額500万円・金利年2.5%・返済期間5年、申し込み期限12月18日金曜日、決算書と事業計画書）、総合聴読解 検査結果レポート＋営業部へのメール（検査数1,000個・不良品25個・不良率2.5%、再検査12月15日火曜日、お客様への連絡12月14日月曜日まで、出荷は再検査の結果が出てから）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
+  "scoreMessages": [
+    {
+      "min": 12,
+      "text": "優秀 — 第32回の聴読解12問すべて正解！"
+    },
+    {
+      "min": 10,
+      "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
+    },
+    {
+      "min": 8,
+      "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+    },
+    {
+      "min": 5,
+      "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
+    },
+    {
+      "min": 1,
+      "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
+    },
+    {
+      "min": 0,
+      "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+    }
+  ]
 }
