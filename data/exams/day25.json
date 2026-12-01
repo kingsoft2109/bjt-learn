@@ -10,195 +10,15 @@
   "segments": {
     "1": {
       "title": "第1問 — 場面把握（デパートの1階・レジ前）",
-      "desc": "下の絵を見て、4つの発言を聞き、絵に合う発言を選びましょう。1番は店員の行動、2番はポスターの文字、3番は時計の時刻についてです。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その問題番号のあと、4つの発言（1・2・3・4）を読みます。",
-      "lines": [
-        "1番。",
-        "1。",
-        "店員がお客様に紙袋を渡しています。",
-        "2。",
-        "店員が買い物かごを持って並んでいます。",
-        "3。",
-        "店員がポスターを貼っています。",
-        "4。",
-        "店員がレジでお金を数えています。",
-        "2番。",
-        "1。",
-        "壁に貼ってあるポスターには、営業時間と書いてあります。",
-        "2。",
-        "壁に貼ってあるポスターには、セールと書いてあります。",
-        "3。",
-        "壁に貼ってあるポスターには、新製品と書いてあります。",
-        "4。",
-        "壁に貼ってあるポスターには、閉店のお知らせと書いてあります。",
-        "3番。",
-        "1。",
-        "時計は午後2時を指しています。",
-        "2。",
-        "時計は午後3時を指しています。",
-        "3。",
-        "時計は午後4時を指しています。",
-        "4。",
-        "時計は午前10時を指しています。"
-      ],
-      "vi": [
-        "Câu 1.",
-        "1.",
-        "Nhân viên đang đưa túi giấy cho khách hàng.",
-        "2.",
-        "Nhân viên đang xếp hàng với giỏ mua hàng.",
-        "3.",
-        "Nhân viên đang dán áp phích.",
-        "4.",
-        "Nhân viên đang đếm tiền ở quầy thu ngân.",
-        "Câu 2.",
-        "1.",
-        "Trên áp phích dán trên tường có ghi giờ làm việc.",
-        "2.",
-        "Trên áp phích dán trên tường có ghi SALE.",
-        "3.",
-        "Trên áp phích dán trên tường có ghi sản phẩm mới.",
-        "4.",
-        "Trên áp phích dán trên tường có ghi thông báo đóng cửa.",
-        "Câu 3.",
-        "1.",
-        "Đồng hồ chỉ 2 giờ chiều.",
-        "2.",
-        "Đồng hồ chỉ 3 giờ chiều.",
-        "3.",
-        "Đồng hồ chỉ 4 giờ chiều.",
-        "4.",
-        "Đồng hồ chỉ 10 giờ sáng."
-      ],
-      "en": [
-        "Question 1.",
-        "1.",
-        "The employee is handing a paper bag to a customer.",
-        "2.",
-        "The employee is lining up with a shopping basket.",
-        "3.",
-        "The employee is putting up a poster.",
-        "4.",
-        "The employee is counting money at the cash register.",
-        "Question 2.",
-        "1.",
-        "The poster stuck on the wall says the working hours.",
-        "2.",
-        "The poster stuck on the wall says SALE.",
-        "3.",
-        "The poster stuck on the wall says new products.",
-        "4.",
-        "The poster stuck on the wall says a notice of closure.",
-        "Question 3.",
-        "1.",
-        "The clock shows 2 p.m.",
-        "2.",
-        "The clock shows 3 p.m.",
-        "3.",
-        "The clock shows 4 p.m.",
-        "4.",
-        "The clock shows 10 a.m."
-      ],
-      "ja": [
-        "第1問。",
-        "1.",
-        "従業員がお客様に紙袋を渡しています。",
-        "2.",
-        "従業員が買い物かごを持って並んでいます。",
-        "3.",
-        "従業員がポスターを貼っています。",
-        "4.",
-        "従業員がレジでお金を数えています。",
-        "第2問。",
-        "1.",
-        "壁に貼ってあるポスターには勤務時間が書いてあります。",
-        "2.",
-        "壁に貼ってあるポスターにはSALEと書いてあります。",
-        "3.",
-        "壁に貼ってあるポスターには新製品と書いてあります。",
-        "4.",
-        "壁に貼ってあるポスターには閉店のお知らせと書いてあります。",
-        "第3問。",
-        "1.",
-        "時計は午後2時を指しています。",
-        "2.",
-        "時計は午後3時を指しています。",
-        "3.",
-        "時計は午後4時を指しています。",
-        "4.",
-        "時計は午前10時を指しています。"
-      ]
+      "desc": "下の絵を見て、4つの発言を聞き、絵に合う発言を選びましょう。1番は店員の行動、2番はポスターの文字、3番は時計の時刻についてです。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その問題番号のあと、4つの発言（1・2・3・4）を読みます。"
     },
     "2": {
       "title": "第2問 — 発言聴解（電話応対・取次ぎ）",
-      "desc": "電話応対 — 2人の会話を聞き、次に言うのに最もふさわしい発言を選びましょう。田中課長の外出、打ち合わせの時間変更、メールアドレスの3つの場面です。 音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。",
-      "lines": [
-        "お世話になっております。ABC商事の鈴木と申します。田中課長はいらっしゃいますか。",
-        "申し訳ございません。田中はただいま外出しております。午後4時ごろ戻る予定です。",
-        "明日の打ち合わせの時間を、午後2時から午後3時に変更したいのですが。",
-        "承知いたしました。明日の打ち合わせは、午後3時からですね。",
-        "資料をメールで送らせていただきたいのですが、メールアドレスを教えていただけますか。",
-        "はい、メールアドレスは、abc@xyz.co.jp でございます。"
-      ],
-      "vi": [
-        "Kính chào quý công ty. Tôi là Suzuki của công ty thương mại ABC. Xin hỏi trưởng phòng Tanaka có ở đó không ạ.",
-        "Xin lỗi anh/chị. Tanaka hiện đang ra ngoài. Dự kiến khoảng 4 giờ chiều sẽ quay lại ạ.",
-        "Tôi muốn đổi giờ họp ngày mai từ 2 giờ chiều sang 3 giờ chiều.",
-        "Tôi hiểu rồi ạ. Cuộc họp ngày mai là từ 3 giờ chiều, đúng không ạ.",
-        "Tôi muốn gửi tài liệu qua email, anh/chị có thể cho tôi biết địa chỉ email được không ạ.",
-        "Vâng, địa chỉ email là abc@xyz.co.jp ạ."
-      ],
-      "en": [
-        "Hello. I am Suzuki from ABC Trading Company. Is Manager Tanaka there, please?",
-        "I'm sorry. Tanaka is currently out. He is expected to return around 4 p.m.",
-        "I would like to change tomorrow's meeting time from 2 p.m. to 3 p.m.",
-        "I understand. Tomorrow's meeting is from 3 p.m., is that correct?",
-        "I would like to send the materials by email. Could you tell me your email address?",
-        "Yes, the email address is abc@xyz.co.jp."
-      ],
-      "ja": [
-        "お世話になっております。ABC商事の鈴木です。田中課長はいらっしゃいますか。",
-        "申し訳ありません。田中は現在外出しております。午後4時ごろ戻る予定です。",
-        "明日の会議の時間を午後2時から午後3時に変更したいのですが。",
-        "承知いたしました。明日の会議は午後3時からですね。",
-        "資料をメールで送りたいのですが、メールアドレスを教えていただけますか。",
-        "はい、メールアドレスはabc@xyz.co.jpです。"
-      ]
+      "desc": "電話応対 — 2人の会話を聞き、次に言うのに最もふさわしい発言を選びましょう。田中課長の外出、打ち合わせの時間変更、メールアドレスの3つの場面です。 音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。"
     },
     "3": {
       "title": "第3問 — 発言聴解（契約・請求・支払い条件）",
-      "desc": "契約・請求・支払い条件 — 2人の会話を聞き、次に言うのに最もふさわしい発言を選びましょう。支払い期限、支払い条件、請求書の再発行の3つの場面です。 音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。",
-      "lines": [
-        "今月の請求書ですが、支払い期限はいつまででしょうか。",
-        "今月末までにお支払いいただけますと幸いです。",
-        "契約書の件ですが、支払い条件は、月末締め翌月末払いでよろしいでしょうか。",
-        "はい、結構です。",
-        "請求書を再発行していただけますか。",
-        "承知いたしました。すぐに再発行いたします。"
-      ],
-      "vi": [
-        "Về hóa đơn tháng này, hạn thanh toán là đến khi nào ạ?",
-        "Chúng tôi rất mong anh/chị thanh toán trong tháng này ạ.",
-        "Về hợp đồng, điều kiện thanh toán là chốt cuối tháng, trả vào cuối tháng sau, có được không ạ?",
-        "Vâng, được ạ.",
-        "Anh/chị có thể phát hành lại hóa đơn được không ạ?",
-        "Tôi hiểu rồi ạ. Tôi sẽ phát hành lại ngay ạ."
-      ],
-      "en": [
-        "Regarding this month's invoice, what is the payment deadline?",
-        "We would very much appreciate it if you could pay within this month.",
-        "Regarding the contract, would payment terms of closing at the end of the month and payment at the end of the following month be acceptable?",
-        "Yes, that's fine.",
-        "Could you reissue the invoice?",
-        "I understand. I will reissue it right away."
-      ],
-      "ja": [
-        "今月の請求書について、お支払期限はいつまでですか。",
-        "ぜひ今月中にお支払いをお願いいたします。",
-        "契約について、支払条件は月末締め、翌月末払いでよろしいでしょうか。",
-        "はい、結構です。",
-        "請求書を再発行していただけますか。",
-        "承知いたしました。すぐに再発行いたします。"
-      ]
+      "desc": "契約・請求・支払い条件 — 2人の会話を聞き、次に言うのに最もふさわしい発言を選びましょう。支払い期限、支払い条件、請求書の再発行の3つの場面です。 音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。"
     },
     "4": {
       "title": "第4問 — 総合聴解（新しい販売管理システムのトラブル）",
@@ -256,7 +76,51 @@
       "explain_en": "In the picture, the staff member (in blue, behind the レジ counter) is handing a paper bag to a customer; 2 is the action of ANOTHER customer queuing with a shopping basket (the trap misattaching person ↔ action); nobody is doing 3 or 4 in the picture.",
       "explain_ja": "写真では、店員（青い服、レジの後ろ）が客に紙袋を渡しています。2は買い物かごを持って並んでいる別の客の行動です（人と行動を結び付け間違えるわな）。3と4は写真の中で誰もしていません。",
       "img": "assets/day25-L1a-scene.jpg",
-      "audio": "assets/day25-L1-q1.mp3"
+      "audio": "assets/day25-L1-q1.mp3",
+      "lines": [
+        "1番。",
+        "1。",
+        "店員がお客様に紙袋を渡しています。",
+        "2。",
+        "店員が買い物かごを持って並んでいます。",
+        "3。",
+        "店員がポスターを貼っています。",
+        "4。",
+        "店員がレジでお金を数えています。"
+      ],
+      "vi": [
+        "Câu 1.",
+        "1.",
+        "Nhân viên đang đưa túi giấy cho khách hàng.",
+        "2.",
+        "Nhân viên đang xếp hàng với giỏ mua hàng.",
+        "3.",
+        "Nhân viên đang dán áp phích.",
+        "4.",
+        "Nhân viên đang đếm tiền ở quầy thu ngân."
+      ],
+      "en": [
+        "Question 1.",
+        "1.",
+        "The employee is handing a paper bag to a customer.",
+        "2.",
+        "The employee is lining up with a shopping basket.",
+        "3.",
+        "The employee is putting up a poster.",
+        "4.",
+        "The employee is counting money at the cash register."
+      ],
+      "ja": [
+        "第1問。",
+        "1.",
+        "従業員がお客様に紙袋を渡しています。",
+        "2.",
+        "従業員が買い物かごを持って並んでいます。",
+        "3.",
+        "従業員がポスターを貼っています。",
+        "4.",
+        "従業員がレジでお金を数えています。"
+      ]
     },
     {
       "n": 2,
@@ -274,7 +138,51 @@
       "explain_en": "The red poster on the wall says 「セール」 in large letters (with 全品20%オフ); the other options are all wording commonly seen on posters but not in this picture.",
       "explain_ja": "壁の赤いポスターには大きく「セール」と書かれています（全品20%オフと併記）。ほかの選択肢はどれもポスターによくある言葉ですが、この写真にはありません。",
       "img": "assets/day25-L1b-scene.jpg",
-      "audio": "assets/day25-L1-q2.mp3"
+      "audio": "assets/day25-L1-q2.mp3",
+      "lines": [
+        "2番。",
+        "1。",
+        "壁に貼ってあるポスターには、営業時間と書いてあります。",
+        "2。",
+        "壁に貼ってあるポスターには、セールと書いてあります。",
+        "3。",
+        "壁に貼ってあるポスターには、新製品と書いてあります。",
+        "4。",
+        "壁に貼ってあるポスターには、閉店のお知らせと書いてあります。"
+      ],
+      "vi": [
+        "Câu 2.",
+        "1.",
+        "Trên áp phích dán trên tường có ghi giờ làm việc.",
+        "2.",
+        "Trên áp phích dán trên tường có ghi SALE.",
+        "3.",
+        "Trên áp phích dán trên tường có ghi sản phẩm mới.",
+        "4.",
+        "Trên áp phích dán trên tường có ghi thông báo đóng cửa."
+      ],
+      "en": [
+        "Question 2.",
+        "1.",
+        "The poster stuck on the wall says the working hours.",
+        "2.",
+        "The poster stuck on the wall says SALE.",
+        "3.",
+        "The poster stuck on the wall says new products.",
+        "4.",
+        "The poster stuck on the wall says a notice of closure."
+      ],
+      "ja": [
+        "第2問。",
+        "1.",
+        "壁に貼ってあるポスターには勤務時間が書いてあります。",
+        "2.",
+        "壁に貼ってあるポスターにはSALEと書いてあります。",
+        "3.",
+        "壁に貼ってあるポスターには新製品と書いてあります。",
+        "4.",
+        "壁に貼ってあるポスターには閉店のお知らせと書いてあります。"
+      ]
     },
     {
       "n": 3,
@@ -292,7 +200,51 @@
       "explain_en": "The hour hand points to 3 and the minute hand to 12 → 午後3時; 1/3/4 are times often seen in listening tests and do not match the clock in the picture.",
       "explain_ja": "短針が3、長針が12を指しています → 午後3時です。1/3/4は聴解問題によく出る時間で、写真の時計とは一致しません。",
       "img": "assets/day25-L1c-scene.jpg",
-      "audio": "assets/day25-L1-q3.mp3"
+      "audio": "assets/day25-L1-q3.mp3",
+      "lines": [
+        "3番。",
+        "1。",
+        "時計は午後2時を指しています。",
+        "2。",
+        "時計は午後3時を指しています。",
+        "3。",
+        "時計は午後4時を指しています。",
+        "4。",
+        "時計は午前10時を指しています。"
+      ],
+      "vi": [
+        "Câu 3.",
+        "1.",
+        "Đồng hồ chỉ 2 giờ chiều.",
+        "2.",
+        "Đồng hồ chỉ 3 giờ chiều.",
+        "3.",
+        "Đồng hồ chỉ 4 giờ chiều.",
+        "4.",
+        "Đồng hồ chỉ 10 giờ sáng."
+      ],
+      "en": [
+        "Question 3.",
+        "1.",
+        "The clock shows 2 p.m.",
+        "2.",
+        "The clock shows 3 p.m.",
+        "3.",
+        "The clock shows 4 p.m.",
+        "4.",
+        "The clock shows 10 a.m."
+      ],
+      "ja": [
+        "第3問。",
+        "1.",
+        "時計は午後2時を指しています。",
+        "2.",
+        "時計は午後3時を指しています。",
+        "3.",
+        "時計は午後4時を指しています。",
+        "4.",
+        "時計は午前10時を指しています。"
+      ]
     },
     {
       "n": 4,
@@ -310,7 +262,23 @@
       "explain": "Nhân viên đã nói 田中 sẽ về khoảng 4 giờ → người gọi hẹn gọi lại lúc đó là phù hợp nhất; 2 sai hướng (bảo NHÂN VIÊN chờ — người chờ phải là người gọi); 3 hỏi lại điều vừa được trả lời; 4 bịa thêm 出張 (không được nhắc tới).",
       "explain_en": "The staff member said 田中 will be back around 4 o'clock → the caller saying they will call again at that time is the most appropriate; 2 is the wrong direction (telling the STAFF MEMBER to wait — the one who must wait is the caller); 3 asks again about something just answered; 4 invents a 出張 (not mentioned).",
       "explain_ja": "店員は田中が4時ごろに戻ると言いました → 電話をかけた人がその時間にかけ直すと言うのが最も適切です。2は方向が違います（店員に待つよう言っている — 待たなければならないのはかけた人です）。3は答えられたばかりのことを聞き直しています。4は出張を作り上げています（触れられていません）。",
-      "img": "assets/day25-seg2-q4.jpg"
+      "img": "assets/day25-seg2-q4.jpg",
+      "lines": [
+        "お世話になっております。ABC商事の鈴木と申します。田中課長はいらっしゃいますか。",
+        "申し訳ございません。田中はただいま外出しております。午後4時ごろ戻る予定です。"
+      ],
+      "vi": [
+        "Kính chào quý công ty. Tôi là Suzuki của công ty thương mại ABC. Xin hỏi trưởng phòng Tanaka có ở đó không ạ.",
+        "Xin lỗi anh/chị. Tanaka hiện đang ra ngoài. Dự kiến khoảng 4 giờ chiều sẽ quay lại ạ."
+      ],
+      "en": [
+        "Hello. I am Suzuki from ABC Trading Company. Is Manager Tanaka there, please?",
+        "I'm sorry. Tanaka is currently out. He is expected to return around 4 p.m."
+      ],
+      "ja": [
+        "お世話になっております。ABC商事の鈴木です。田中課長はいらっしゃいますか。",
+        "申し訳ありません。田中は現在外出しております。午後4時ごろ戻る予定です。"
+      ]
     },
     {
       "n": 5,
@@ -328,7 +296,23 @@
       "explain": "Giờ mới là 午後3時 (đổi từ 午後2時 sang 午後3時) → xác nhận lại giờ mới + cảm ơn; 2 và 4 giữ giờ cũ 午後2時; 3 bịa thành hủy họp.",
       "explain_en": "The new time is 午後3時 (changed from 午後2時 to 午後3時) → confirming the new time again + thanking; 2 and 4 keep the old time 午後2時; 3 invents a cancellation of the meeting.",
       "explain_ja": "新しい時間は午後3時です（午後2時から午後3時に変更）→ 新しい時間を再確認してお礼を言います。2と4は古い時間の午後2時のままです。3は会議の中止を作り上げています。",
-      "img": "assets/day25-seg2-q5.jpg"
+      "img": "assets/day25-seg2-q5.jpg",
+      "lines": [
+        "明日の打ち合わせの時間を、午後2時から午後3時に変更したいのですが。",
+        "承知いたしました。明日の打ち合わせは、午後3時からですね。"
+      ],
+      "vi": [
+        "Tôi muốn đổi giờ họp ngày mai từ 2 giờ chiều sang 3 giờ chiều.",
+        "Tôi hiểu rồi ạ. Cuộc họp ngày mai là từ 3 giờ chiều, đúng không ạ."
+      ],
+      "en": [
+        "I would like to change tomorrow's meeting time from 2 p.m. to 3 p.m.",
+        "I understand. Tomorrow's meeting is from 3 p.m., is that correct?"
+      ],
+      "ja": [
+        "明日の会議の時間を午後2時から午後3時に変更したいのですが。",
+        "承知いたしました。明日の会議は午後3時からですね。"
+      ]
     },
     {
       "n": 6,
@@ -346,7 +330,23 @@
       "explain": "Đã nhận được địa chỉ email → cảm ơn + hẹn gửi trong hôm nay; 2 quá mơ hồ (không nói sẽ làm gì); 3 là câu của phía nhân viên, người gọi nói thì vô nghĩa; 4 mâu thuẫn với việc gửi qua email vừa thống nhất.",
       "explain_en": "The email address has been received → thanking + saying it will be sent within today; 2 is too vague (does not say what will be done); 3 is a line for the staff side, meaningless if the caller says it; 4 contradicts sending by the email just agreed on.",
       "explain_ja": "メールアドレスを受け取りました → お礼を言い、今日中に送ると言います。2は漠然としすぎています（何をするか言っていません）。3は店員側の言葉で、かけた人が言っても意味がありません。4は今決めたばかりのメールでの送信と矛盾します。",
-      "img": "assets/day25-seg2-q6.jpg"
+      "img": "assets/day25-seg2-q6.jpg",
+      "lines": [
+        "資料をメールで送らせていただきたいのですが、メールアドレスを教えていただけますか。",
+        "はい、メールアドレスは、abc@xyz.co.jp でございます。"
+      ],
+      "vi": [
+        "Tôi muốn gửi tài liệu qua email, anh/chị có thể cho tôi biết địa chỉ email được không ạ.",
+        "Vâng, địa chỉ email là abc@xyz.co.jp ạ."
+      ],
+      "en": [
+        "I would like to send the materials by email. Could you tell me your email address?",
+        "Yes, the email address is abc@xyz.co.jp."
+      ],
+      "ja": [
+        "資料をメールで送りたいのですが、メールアドレスを教えていただけますか。",
+        "はい、メールアドレスはabc@xyz.co.jpです。"
+      ]
     },
     {
       "n": 7,
@@ -364,7 +364,23 @@
       "explain": "Hạn thanh toán là 今月末 → xác nhận trả trong tháng này; 2 và 4 dời sang 来月 (sai hạn); 3 nói về việc gửi hóa đơn, không liên quan tới hạn trả.",
       "explain_en": "The payment deadline is 今月末 → confirming payment within this month; 2 and 4 move it to 来月 (wrong deadline); 3 is about sending the invoice, unrelated to the payment deadline.",
       "explain_ja": "支払期限は今月末です → 今月中に払うと確認します。2と4は来月に延ばしています（期限が間違い）。3は請求書の送付についての話で、支払期限とは関係ありません。",
-      "img": "assets/day25-seg3-q7.jpg"
+      "img": "assets/day25-seg3-q7.jpg",
+      "lines": [
+        "今月の請求書ですが、支払い期限はいつまででしょうか。",
+        "今月末までにお支払いいただけますと幸いです。"
+      ],
+      "vi": [
+        "Về hóa đơn tháng này, hạn thanh toán là đến khi nào ạ?",
+        "Chúng tôi rất mong anh/chị thanh toán trong tháng này ạ."
+      ],
+      "en": [
+        "Regarding this month's invoice, what is the payment deadline?",
+        "We would very much appreciate it if you could pay within this month."
+      ],
+      "ja": [
+        "今月の請求書について、お支払期限はいつまでですか。",
+        "ぜひ今月中にお支払いをお願いいたします。"
+      ]
     },
     {
       "n": 8,
@@ -382,7 +398,23 @@
       "explain": "Đối phương đã đồng ý điều kiện 月末締め翌月末払い → tiến hành soạn hợp đồng theo đúng điều kiện đó; 2 đổi thành 当月末払い (sai điều kiện); 3/4 mâu thuẫn với việc vừa thống nhất.",
       "explain_en": "The other party has agreed to the condition 月末締め翌月末払い → proceed to draw up the contract on exactly that condition; 2 changes it to 当月末払い (wrong condition); 3/4 contradict what was just agreed.",
       "explain_ja": "相手は月末締め翌月末払いの条件に同意しました → その条件のとおりに契約書の作成を進めます。2は当月末払いに変えています（条件が間違い）。3/4は今決めたばかりのことと矛盾します。",
-      "img": "assets/day25-seg3-q8.jpg"
+      "img": "assets/day25-seg3-q8.jpg",
+      "lines": [
+        "契約書の件ですが、支払い条件は、月末締め翌月末払いでよろしいでしょうか。",
+        "はい、結構です。"
+      ],
+      "vi": [
+        "Về hợp đồng, điều kiện thanh toán là chốt cuối tháng, trả vào cuối tháng sau, có được không ạ?",
+        "Vâng, được ạ."
+      ],
+      "en": [
+        "Regarding the contract, would payment terms of closing at the end of the month and payment at the end of the following month be acceptable?",
+        "Yes, that's fine."
+      ],
+      "ja": [
+        "契約について、支払条件は月末締め、翌月末払いでよろしいでしょうか。",
+        "はい、結構です。"
+      ]
     },
     {
       "n": 9,
@@ -400,7 +432,23 @@
       "explain": "Nhân viên đã nhận lời phát hành lại ngay → cảm ơn + nhờ vả; 2 mâu thuẫn với câu vừa nghe (すぐに再発行いたします); 3 không liên quan; 4 dời việc sang 来週 trong khi nhân viên nói làm ngay.",
       "explain_en": "The staff member has agreed to reissue it right away → thanking + making the request; 2 contradicts the line just heard (すぐに再発行いたします); 3 is unrelated; 4 postpones the matter to 来週 even though the staff member said it would be done right away.",
       "explain_ja": "店員はすぐに再発行すると引き受けました → お礼を言ってお願いします。2は今聞いた言葉（すぐに再発行いたします）と矛盾します。3は関係ありません。4は店員がすぐに行うと言ったのに、来週に延ばしています。",
-      "img": "assets/day25-seg3-q9.jpg"
+      "img": "assets/day25-seg3-q9.jpg",
+      "lines": [
+        "請求書を再発行していただけますか。",
+        "承知いたしました。すぐに再発行いたします。"
+      ],
+      "vi": [
+        "Anh/chị có thể phát hành lại hóa đơn được không ạ?",
+        "Tôi hiểu rồi ạ. Tôi sẽ phát hành lại ngay ạ."
+      ],
+      "en": [
+        "Could you reissue the invoice?",
+        "I understand. I will reissue it right away."
+      ],
+      "ja": [
+        "請求書を再発行していただけますか。",
+        "承知いたしました。すぐに再発行いたします。"
+      ]
     },
     {
       "n": 10,
