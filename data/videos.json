@@ -68,6 +68,135 @@
   }
  ],
  "videos": [
+ {
+  "slug": "mitsumori-no-kakaku-kosho",
+  "date": "2026-12-01",
+  "duration_sec": 66,
+  "category": "keiri-keiyaku",
+  "situation": {
+   "jp": "見積りの価格交渉 ― 見積書の金額を確認し、設置費の値下げを交渉する",
+   "vi": "Thương lượng giá báo giá: xác nhận số tiền trên báo giá và đàm phán giảm phí lắp đặt",
+   "en": "Negotiating a quotation price: confirming the amounts on a quotation and negotiating a lower installation fee"
+  },
+  "dialogue": [
+   {
+    "speaker": "tanaka",
+    "jp": "ABC商事の田中です。先日お送りした見積書の件でご連絡しました。",
+    "vi": "Tôi là Tanaka của công ty thương mại ABC. Tôi xin liên hệ về báo giá đã gửi hôm trước ạ.",
+    "en": "Hello, I am Tanaka from ABC Trading Company. I am calling about the quotation I sent you the other day."
+   },
+   {
+    "speaker": "yamamoto",
+    "jp": "はい。見積書を確認しました。合計金額は、120万円ですね。",
+    "vi": "Vâng. Tôi đã kiểm tra báo giá. Tổng số tiền là 1.200.000 yên, đúng không ạ?",
+    "en": "Yes. I have checked the quotation. The total is 1,200,000 yen, is that correct?"
+   },
+   {
+    "speaker": "tanaka",
+    "jp": "はい。内訳は、製品が100万円、設置費が20万円です。",
+    "vi": "Vâng. Chi tiết là sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên ạ.",
+    "en": "Yes. The breakdown is 1,000,000 yen for the products and 200,000 yen for installation."
+   },
+   {
+    "speaker": "yamamoto",
+    "jp": "製品が100万円、設置費が20万円ですね。",
+    "vi": "Sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên, đúng không ạ.",
+    "en": "Products are 1,000,000 yen and installation is 200,000 yen, correct?"
+   },
+   {
+    "speaker": "yamamoto",
+    "jp": "設置費をもう少し安くできませんか。設置費を10万円にしていただければ、すぐに発注します。",
+    "vi": "Anh/chị có thể giảm phí lắp đặt thêm một chút được không ạ? Nếu giảm phí lắp đặt xuống 100.000 yên thì chúng tôi sẽ đặt hàng ngay ạ.",
+    "en": "Could you lower the installation fee a little more? If you make it 100,000 yen, we will place the order right away."
+   },
+   {
+    "speaker": "tanaka",
+    "jp": "10万円ですね。",
+    "vi": "100.000 yên, đúng không ạ.",
+    "en": "100,000 yen, correct?"
+   },
+   {
+    "speaker": "tanaka",
+    "jp": "分かりました。設置費を10万円にいたします。合計は110万円になります。",
+    "vi": "Tôi hiểu rồi ạ. Tôi sẽ giảm phí lắp đặt xuống 100.000 yên. Tổng cộng sẽ là 1.100.000 yên ạ.",
+    "en": "Understood. I will make the installation fee 100,000 yen. The total will be 1,100,000 yen."
+   },
+   {
+    "speaker": "tanaka",
+    "jp": "なお、見積書の最終版は、まだ部長の承認を得ていません。",
+    "vi": "Ngoài ra, bản cuối cùng của báo giá vẫn chưa được trưởng phòng phê duyệt.",
+    "en": "Please note that the final version of the quotation has not yet been approved by the manager."
+   },
+   {
+    "speaker": "tanaka",
+    "jp": "正式な金額は、承認が下りてからご連絡いたします。",
+    "vi": "Tôi sẽ liên hệ về số tiền chính thức sau khi được phê duyệt ạ.",
+    "en": "So I will contact you about the official amount after approval is granted."
+   },
+   {
+    "speaker": "yamamoto",
+    "jp": "分かりました。よろしくお願いします。",
+    "vi": "Tôi hiểu rồi. Nhờ anh/chị giúp ạ.",
+    "en": "Understood. Thank you."
+   }
+  ],
+  "vocabulary": [
+   {
+    "jp": "見積書",
+    "reading": "みつもりしょ",
+    "vi": "báo giá",
+    "en": "quotation"
+   },
+   {
+    "jp": "合計",
+    "reading": "ごうけい",
+    "vi": "tổng cộng",
+    "en": "total"
+   },
+   {
+    "jp": "内訳",
+    "reading": "うちわけ",
+    "vi": "chi tiết",
+    "en": "breakdown"
+   },
+   {
+    "jp": "製品",
+    "reading": "せいひん",
+    "vi": "sản phẩm",
+    "en": "product"
+   },
+   {
+    "jp": "設置費",
+    "reading": "せっちひ",
+    "vi": "phí lắp đặt",
+    "en": "installation fee"
+   },
+   {
+    "jp": "確認",
+    "reading": "かくにん",
+    "vi": "xác nhận, kiểm tra",
+    "en": "confirmation, to check"
+   },
+   {
+    "jp": "発注",
+    "reading": "はっちゅう",
+    "vi": "đặt hàng",
+    "en": "to place an order"
+   },
+   {
+    "jp": "承認",
+    "reading": "しょうにん",
+    "vi": "phê duyệt",
+    "en": "approval"
+   },
+   {
+    "jp": "正式",
+    "reading": "せいしき",
+    "vi": "chính thức",
+    "en": "official"
+   }
+  ]
+ },
   {
    "slug": "yotei-no-kakunin",
    "date": "2026-11-28",
