@@ -240,7 +240,7 @@
   "segments": {
     "1": {
       "body": "来月1日から、備品の発注手続きが変わります。発注する際は、発注書に必要事項を記入し、総務部に（　　1　　）いたします。発注書の金額が10万円を超える場合は、部長の承認を得てから発注してください。納品日は、発注した商品の数量に（　　2　　）変わりますので、発注の際にご確認ください。納品の際には検品を行い、検品が（　　3　　）次第、結果を総務部に報告してください。",
-      "desc": "備品の発注手続きの変更についての社内連絡 — （　　1　　）〜（　　3　　）に入る最も正しい語句を選びましょう：ご提出いたします、〜に応じて、終わり次第。",
+      "desc": "備品の発注手続きの変更についての社内連絡 — 各文の（　　）に入る最も正しい語句を選びましょう：ご提出いたします、〜に応じて、終わり次第。",
       "en": [
         "From the 1st of next month, the procedure for ordering office supplies will change. When placing an order, please fill in the required items on the order form and submit it to the General Affairs Department. If the amount on the order form exceeds 100,000 yen, please obtain the manager's approval before ordering. The delivery date will vary depending on the quantity of the goods ordered, so please confirm it when placing the order. When the goods are delivered, please inspect them, and as soon as the inspection is finished, please report the results to the General Affairs Department."
       ],
