@@ -1866,6 +1866,13 @@ window.mk4Parts = []; window.mk4Groups = []; window.mk4Questions = []; window.mk
 window.mk5Parts = []; window.mk5Groups = []; window.mk5Questions = []; window.mk5Practice = [];
 window.VIDEO_LIBRARY = null;
 window.VOCAB_DAYS = [];
+/* Deep-link capture (2026-12-02 fix): resolve the URL tag NOW, at parse
+   time, before wireTabs/bootstrap rewrite the address with the default
+   exam's tag. The built-in routing raced the async data load and lost
+   the tag (a #ngay-1 link ended up showing Day 32). The loader applies
+   this captured value once the exam engines exist. */
+window.BJT_DEEP_LINK = null;
+try{ window.BJT_DEEP_LINK = examFromHash(); }catch(e){}
 (function(){
   var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29","day30"];
   var MOCK_FILES = ["mock1","mock2","mock3","mock4","mock5"];
@@ -1921,6 +1928,17 @@ window.VOCAB_DAYS = [];
         svc.textContent = total;
       }
       if(typeof currentExam !== 'undefined') switchExam(currentExam);
+      /* Deep-link enforcement: engines exist only now, so apply the tag
+         captured at parse time (unless the reader already picked or
+         started an exam themselves). switchExam is the per-page wrapper:
+         an id from another section routes to that section's page. */
+      try{
+        var deep = window.BJT_DEEP_LINK;
+        var picked = (typeof userPickedExam !== 'undefined' && userPickedExam);
+        var started = false;
+        try{ started = anyExamStarted(); }catch(e2){}
+        if(deep && deep !== currentExam && !picked && !started) switchExam(deep);
+      }catch(e){}
     }).catch(function(err){
       try{ console.error('[bjt] data load failed:', err); }catch(e){}
       /* If inline exams exist, render what we have */
@@ -5833,5 +5851,17 @@ if(vocabTab) vocabTab.addEventListener('click', function(){ try{ userPickedExam 
 })();
 </script>
 
+<script>
+/* Deep-link guard (2026-12-02 fix): same-document hash changes (editing
+   the address, back/forward, an in-page link) must switch the exam too.
+   Reads ONLY this page's own hash token to avoid referrer false hits. */
+window.addEventListener('hashchange', function(){
+  try{
+    if(typeof tagInText !== 'function') return;
+    var w = tagInText(window.location.hash || '');
+    if(w && typeof currentExam !== 'undefined' && w !== currentExam) window.switchExam(w);
+  }catch(e){}
+});
+</script>
 </body>
 </html>
