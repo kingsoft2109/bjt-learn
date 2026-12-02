@@ -6,7 +6,7 @@
   "questions": [
    {
     "pattern": "お～になる",
-    "connection": "お + Vます(bỏ ます) + になる",
+    "connection": "お + Vます形 + になる",
     "meaning_vi": "Tôn kính: ngài/khách làm...",
     "example_vi": "Trưởng phòng đã đọc tài liệu chưa ạ?",
     "sentence": "部長はもう資料を＿＿＿＿か。",
@@ -17,14 +17,14 @@
      "おっしゃった"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「お読みになりました」 — mẫu お～になる: Tôn kính: ngài/khách làm.... Cấu trúc: お + Vます(bỏ ます) + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お読みになりました」 — mẫu お～になる: Tôn kính: ngài/khách làm.... Cấu trúc: お + Vます形 + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "部長はもう資料をお読みになりましたか。",
-    "explain_en": "The correct answer is \"お読みになりました\" — the pattern お～になる: Honorific: the respected person does.... Structure: お + Vます(bỏ ます) + になる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お読みになりました」です。文法「お～になる」：尊敬表現：目上の人が〜する。接続：お + Vます(bỏ ます) + になる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お読みになりました\" — the pattern お～になる: Honorific: the respected person does.... Structure: お + Vます形 + になる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お読みになりました」です。文法「お～になる」：尊敬表現：目上の人が〜する。接続：お + Vます形 + になる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "ご～になる",
-    "connection": "ご + N(Hán ngữ) + になる",
+    "connection": "ご + N（漢語） + になる",
     "meaning_vi": "Tôn kính với danh từ Hán ngữ",
     "example_vi": "Khi ngài đã xác nhận, xin vui lòng liên hệ.",
     "sentence": "＿＿＿＿、ご連絡ください。",
@@ -35,14 +35,14 @@
      "お持ちします"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「ご確認になりましたら」 — mẫu ご～になる: Tôn kính với danh từ Hán ngữ. Cấu trúc: ご + N(Hán ngữ) + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「ご確認になりましたら」 — mẫu ご～になる: Tôn kính với danh từ Hán ngữ. Cấu trúc: ご + N（漢語） + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "ご確認になりましたら、ご連絡ください。",
-    "explain_en": "The correct answer is \"ご確認になりましたら\" — the pattern ご～になる: Honorific used with Sino-Japanese nouns. Structure: ご + N(Hán ngữ) + になる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「ご確認になりましたら」です。文法「ご～になる」：漢語名詞につく尊敬表現。接続：ご + N(Hán ngữ) + になる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"ご確認になりましたら\" — the pattern ご～になる: Honorific used with Sino-Japanese nouns. Structure: ご + N（漢語） + になる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「ご確認になりましたら」です。文法「ご～になる」：漢語名詞につく尊敬表現。接続：ご + N（漢語） + になる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "(ら)れる (tôn kính)",
-    "connection": "Vない(bỏ ない) + れる / Vる + られる",
+    "connection": "Vない形（ない→れる） / Vる + られる",
     "meaning_vi": "Tôn kính nhẹ, rất phổ biến trong họp",
     "example_vi": "Giám đốc tuần sau sẽ đi công tác.",
     "sentence": "社長は来週、出張＿＿＿＿。",
@@ -53,10 +53,10 @@
      "伺います"
     ],
     "answer": 3,
-    "explain_vi": "Đáp án đúng là 「されます」 — mẫu (ら)れる (tôn kính): Tôn kính nhẹ, rất phổ biến trong họp. Cấu trúc: Vない(bỏ ない) + れる / Vる + られる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「されます」 — mẫu (ら)れる (tôn kính): Tôn kính nhẹ, rất phổ biến trong họp. Cấu trúc: Vない形（ない→れる） / Vる + られる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "社長は来週、出張されます。",
-    "explain_en": "The correct answer is \"されます\" — the pattern (ら)れる (tôn kính): Light honorific, very common in meetings. Structure: Vない(bỏ ない) + れる / Vる + られる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「されます」です。文法「(ら)れる (tôn kính)」：軽い尊敬表現。会議で頻出。接続：Vない(bỏ ない) + れる / Vる + られる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"されます\" — the pattern (ら)れる (tôn kính): Light honorific, very common in meetings. Structure: Vない形（ない→れる） / Vる + られる. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「されます」です。文法「(ら)れる (tôn kính)」：軽い尊敬表現。会議で頻出。接続：Vない形（ない→れる） / Vる + られる。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "Động từ tôn kính đặc biệt",
@@ -78,7 +78,7 @@
    },
    {
     "pattern": "お～する / ご～する",
-    "connection": "お + Vます + する / ご + N(Hán ngữ) + する",
+    "connection": "お + Vます形 + する / ご + N（漢語） + する",
     "meaning_vi": "Khiêm nhượng I: tôi làm... cho ngài",
     "example_vi": "Tôi sẽ mang tài liệu đến ạ.",
     "sentence": "私が資料を＿＿＿＿。",
@@ -89,10 +89,10 @@
      "ご確認いただけませんか"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「お持ちします」 — mẫu お～する / ご～する: Khiêm nhượng I: tôi làm... cho ngài. Cấu trúc: お + Vます + する / ご + N(Hán ngữ) + する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お持ちします」 — mẫu お～する / ご～する: Khiêm nhượng I: tôi làm... cho ngài. Cấu trúc: お + Vます形 + する / ご + N（漢語） + する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "私が資料をお持ちします。",
-    "explain_en": "The correct answer is \"お持ちします\" — the pattern お～する / ご～する: Humble I: I do... for the respected person. Structure: お + Vます + する / ご + N(Hán ngữ) + する. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お持ちします」です。文法「お～する / ご～する」：謙譲語I：私が目上の人のために〜する。接続：お + Vます + する / ご + N(Hán ngữ) + する。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お持ちします\" — the pattern お～する / ご～する: Humble I: I do... for the respected person. Structure: お + Vます形 + する / ご + N（漢語） + する. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お持ちします」です。文法「お～する / ご～する」：謙譲語I：私が目上の人のために〜する。接続：お + Vます形 + する / ご + N（漢語） + する。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "Động từ khiêm nhượng đặc biệt",
@@ -168,7 +168,7 @@
    },
    {
     "pattern": "ご存じだ / 存じる / お目にかかる",
-    "connection": "知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する",
+    "connection": "知っている→ご存じだ（尊敬） / 存じる（謙譲） / 会う→お目にかかる / 聞く→拝聴する",
     "meaning_vi": "Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình",
     "example_vi": "Việc đó ngài có biết không ạ? Tôi có biết ạ.",
     "sentence": "その件は＿＿＿＿。私は存じております。",
@@ -179,10 +179,10 @@
      "されます"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「ご存じでしょうか」 — mẫu ご存じだ / 存じる / お目にかかる: Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình. Cấu trúc: 知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「ご存じでしょうか」 — mẫu ご存じだ / 存じる / お目にかかる: Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình. Cấu trúc: 知っている→ご存じだ（尊敬） / 存じる（謙譲） / 会う→お目にかかる / 聞く→拝聴する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "その件はご存じでしょうか。私は存じております。",
-    "explain_en": "The correct answer is \"ご存じでしょうか\" — the pattern ご存じだ / 存じる / お目にかかる: Know / meet / hear — form depends on who the subject is. Structure: 知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「ご存じでしょうか」です。文法「ご存じだ / 存じる / お目にかかる」：「知る・会う・聞く」は主語が誰かで形が変わる。接続：知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"ご存じでしょうか\" — the pattern ご存じだ / 存じる / お目にかかる: Know / meet / hear — form depends on who the subject is. Structure: 知っている→ご存じだ（尊敬） / 存じる（謙譲） / 会う→お目にかかる / 聞く→拝聴する. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「ご存じでしょうか」です。文法「ご存じだ / 存じる / お目にかかる」：「知る・会う・聞く」は主語が誰かで形が変わる。接続：知っている→ご存じだ（尊敬） / 存じる（謙譲） / 会う→お目にかかる / 聞く→拝聴する。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    }
   ],
   "group_ja": "敬語（尊敬語・謙譲語・丁寧語）",
@@ -627,7 +627,7 @@
    },
    {
     "pattern": "～ていただく / ～てくださる",
-    "connection": "Vて + いただく (khiêm) / くださる (tôn kính)",
+    "connection": "Vて + いただく（謙譲） / くださる（尊敬）",
     "meaning_vi": "Được ngài làm cho... (ân huệ từ cấp trên/khách)",
     "example_vi": "Cảm ơn ngài đã chỉ dẫn cho tôi.",
     "sentence": "＿＿＿＿、ありがとうございます。",
@@ -638,10 +638,10 @@
      "ご指導いただき"
     ],
     "answer": 4,
-    "explain_vi": "Đáp án đúng là 「ご指導いただき」 — mẫu ～ていただく / ～てくださる: Được ngài làm cho... (ân huệ từ cấp trên/khách). Cấu trúc: Vて + いただく (khiêm) / くださる (tôn kính). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「ご指導いただき」 — mẫu ～ていただく / ～てくださる: Được ngài làm cho... (ân huệ từ cấp trên/khách). Cấu trúc: Vて + いただく（謙譲） / くださる（尊敬）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "ご指導いただき、ありがとうございます。",
-    "explain_en": "The correct answer is \"ご指導いただき\" — the pattern ～ていただく / ～てくださる: Be given the favour of... by a superior/client. Structure: Vて + いただく (khiêm) / くださる (tôn kính). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「ご指導いただき」です。文法「～ていただく / ～てくださる」：目上の人に〜してもらう（授恩）。接続：Vて + いただく (khiêm) / くださる (tôn kính)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"ご指導いただき\" — the pattern ～ていただく / ～てくださる: Be given the favour of... by a superior/client. Structure: Vて + いただく（謙譲） / くださる（尊敬）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「ご指導いただき」です。文法「～ていただく / ～てくださる」：目上の人に〜してもらう（授恩）。接続：Vて + いただく（謙譲） / くださる（尊敬）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～てもらう",
@@ -735,7 +735,7 @@
    },
    {
     "pattern": "お手数をおかけしますが / 恐れ入りますが",
-    "connection": "Cushion word + câu yêu cầu",
+    "connection": "クッション言葉 + 依頼文",
     "meaning_vi": "Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả)",
     "example_vi": "Xin lỗi làm phiền, ngài vui lòng điền vào đây ạ.",
     "sentence": "＿＿＿＿、ご記入ください。",
@@ -746,10 +746,10 @@
      "残業させられる"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「お手数をおかけしますが」 — mẫu お手数をおかけしますが / 恐れ入りますが: Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả). Cấu trúc: Cushion word + câu yêu cầu. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お手数をおかけしますが」 — mẫu お手数をおかけしますが / 恐れ入りますが: Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả). Cấu trúc: クッション言葉 + 依頼文. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "お手数をおかけしますが、ご記入ください。",
-    "explain_en": "The correct answer is \"お手数をおかけしますが\" — the pattern お手数をおかけしますが / 恐れ入りますが: Sorry to trouble you, but... (cushion words). Structure: Cushion word + câu yêu cầu. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お手数をおかけしますが」です。文法「お手数をおかけしますが / 恐れ入りますが」：クッション言葉：お手数をおかけしますが。接続：Cushion word + câu yêu cầu。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お手数をおかけしますが\" — the pattern お手数をおかけしますが / 恐れ入りますが: Sorry to trouble you, but... (cushion words). Structure: クッション言葉 + 依頼文. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お手数をおかけしますが」です。文法「お手数をおかけしますが / 恐れ入りますが」：クッション言葉：お手数をおかけしますが。接続：クッション言葉 + 依頼文。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    }
   ],
   "group_ja": "受身・使役・丁重な依頼",
@@ -762,7 +762,7 @@
   "questions": [
    {
     "pattern": "拝啓 ～ 敬具",
-    "connection": "Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định)",
+    "connection": "手紙の頭語「拝啓」 ↔ 結語「敬具」（固定ペア）",
     "meaning_vi": "Kính gửi... / Kính thư (mở — kết thư trang trọng)",
     "example_vi": "Kính gửi, xin chúc quý công ty ngày càng thịnh vượng.",
     "sentence": "＿＿＿＿ 時下ますますご清栄のこととお喜び申し上げます。",
@@ -773,10 +773,10 @@
      "をもって"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「拝啓」 — mẫu 拝啓 ～ 敬具: Kính gửi... / Kính thư (mở — kết thư trang trọng). Cấu trúc: Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「拝啓」 — mẫu 拝啓 ～ 敬具: Kính gửi... / Kính thư (mở — kết thư trang trọng). Cấu trúc: 手紙の頭語「拝啓」 ↔ 結語「敬具」（固定ペア）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "拝啓 時下ますますご清栄のこととお喜び申し上げます。",
-    "explain_en": "The correct answer is \"拝啓\" — the pattern 拝啓 ～ 敬具: Dear... / Yours faithfully (fixed opening–closing pair). Structure: Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「拝啓」です。文法「拝啓 ～ 敬具」：拝啓〜敬具（手紙の固定ペア）。接続：Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"拝啓\" — the pattern 拝啓 ～ 敬具: Dear... / Yours faithfully (fixed opening–closing pair). Structure: 手紙の頭語「拝啓」 ↔ 結語「敬具」（固定ペア）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「拝啓」です。文法「拝啓 ～ 敬具」：拝啓〜敬具（手紙の固定ペア）。接続：手紙の頭語「拝啓」 ↔ 結語「敬具」（固定ペア）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～につき",
@@ -834,7 +834,7 @@
    },
    {
     "pattern": "ご査収ください",
-    "connection": "ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản)",
+    "connection": "ご査収（受領＋確認）+ ください",
     "meaning_vi": "Xin ngài kiểm tra và nhận (tài liệu đính kèm)",
     "example_vi": "Xin ngài kiểm tra tài liệu đính kèm.",
     "sentence": "添付資料を＿＿＿＿。",
@@ -845,10 +845,10 @@
      "平素は"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「ご査収ください」 — mẫu ご査収ください: Xin ngài kiểm tra và nhận (tài liệu đính kèm). Cấu trúc: ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「ご査収ください」 — mẫu ご査収ください: Xin ngài kiểm tra và nhận (tài liệu đính kèm). Cấu trúc: ご査収（受領＋確認）+ ください. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "添付資料をご査収ください。",
-    "explain_en": "The correct answer is \"ご査収ください\" — the pattern ご査収ください: Please check and receive (attachments). Structure: ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「ご査収ください」です。文法「ご査収ください」：添付資料の確認・受領をお願いする表現。接続：ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"ご査収ください\" — the pattern ご査収ください: Please check and receive (attachments). Structure: ご査収（受領＋確認）+ ください. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「ご査収ください」です。文法「ご査収ください」：添付資料の確認・受領をお願いする表現。接続：ご査収（受領＋確認）+ ください。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～のほど よろしくお願いいたします",
@@ -888,7 +888,7 @@
    },
    {
     "pattern": "平素は / 時下 / 益々",
-    "connection": "Cụm mở đầu thư cố định",
+    "connection": "手紙の書き出しの固定表現",
     "meaning_vi": "Bấy lâu nay / dạo này / ngày càng (lời chào mở thư)",
     "example_vi": "Xin chân thành cảm ơn sự quan tâm đặc biệt của quý vị bấy lâu nay.",
     "sentence": "＿＿＿＿格別のご高配を賜り、厚く御礼申し上げます。",
@@ -899,14 +899,14 @@
      "平素は"
     ],
     "answer": 4,
-    "explain_vi": "Đáp án đúng là 「平素は」 — mẫu 平素は / 時下 / 益々: Bấy lâu nay / dạo này / ngày càng (lời chào mở thư). Cấu trúc: Cụm mở đầu thư cố định. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「平素は」 — mẫu 平素は / 時下 / 益々: Bấy lâu nay / dạo này / ngày càng (lời chào mở thư). Cấu trúc: 手紙の書き出しの固定表現. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "平素は格別のご高配を賜り、厚く御礼申し上げます。",
-    "explain_en": "The correct answer is \"平素は\" — the pattern 平素は / 時下 / 益々: Fixed letter openers: as always / this season / more and more. Structure: Cụm mở đầu thư cố định. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「平素は」です。文法「平素は / 時下 / 益々」：手紙の時候・安否の固定挨拶。接続：Cụm mở đầu thư cố định。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"平素は\" — the pattern 平素は / 時下 / 益々: Fixed letter openers: as always / this season / more and more. Structure: 手紙の書き出しの固定表現. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「平素は」です。文法「平素は / 時下 / 益々」：手紙の時候・安否の固定挨拶。接続：手紙の書き出しの固定表現。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "お詫び申し上げます / 厚く御礼申し上げます",
-    "connection": "Cụm kết thư xin lỗi / cảm ơn cố định (văn viết)",
+    "connection": "手紙の結びの固定表現（謝罪・感謝）",
     "meaning_vi": "Tôi xin tạ lỗi / xin chân thành cảm ơn",
     "example_vi": "Tôi thành thật xin lỗi vì đã gây phiền phức.",
     "sentence": "ご迷惑をおかけし、深く＿＿＿＿。",
@@ -917,14 +917,14 @@
      "につき"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「お詫び申し上げます」 — mẫu お詫び申し上げます / 厚く御礼申し上げます: Tôi xin tạ lỗi / xin chân thành cảm ơn. Cấu trúc: Cụm kết thư xin lỗi / cảm ơn cố định (văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お詫び申し上げます」 — mẫu お詫び申し上げます / 厚く御礼申し上げます: Tôi xin tạ lỗi / xin chân thành cảm ơn. Cấu trúc: 手紙の結びの固定表現（謝罪・感謝）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "ご迷惑をおかけし、深くお詫び申し上げます。",
-    "explain_en": "The correct answer is \"お詫び申し上げます\" — the pattern お詫び申し上げます / 厚く御礼申し上げます: Fixed closing formulas for apologies and thanks. Structure: Cụm kết thư xin lỗi / cảm ơn cố định (văn viết). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お詫び申し上げます」です。文法「お詫び申し上げます / 厚く御礼申し上げます」：謝罪・感謝の結びの固定表現。接続：Cụm kết thư xin lỗi / cảm ơn cố định (văn viết)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お詫び申し上げます\" — the pattern お詫び申し上げます / 厚く御礼申し上げます: Fixed closing formulas for apologies and thanks. Structure: 手紙の結びの固定表現（謝罪・感謝）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お詫び申し上げます」です。文法「お詫び申し上げます / 厚く御礼申し上げます」：謝罪・感謝の結びの固定表現。接続：手紙の結びの固定表現（謝罪・感謝）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "貴社 / 弊社 / 当社 ・ 御中 / 様",
-    "connection": "貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様",
+    "connection": "貴社（書き言葉） / 御社（話し言葉） ・ 弊社・当社 / 会社名+御中、氏名+様",
     "meaning_vi": "Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT",
     "example_vi": "Gửi người phụ trách của quý công ty, công ty chúng tôi xin đề xuất.",
     "sentence": "＿＿＿＿のご担当者様へ、弊社からご提案いたします。",
@@ -935,10 +935,10 @@
      "に際し"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「貴社」 — mẫu 貴社 / 弊社 / 当社 ・ 御中 / 様: Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT. Cấu trúc: 貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「貴社」 — mẫu 貴社 / 弊社 / 当社 ・ 御中 / 様: Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT. Cấu trúc: 貴社（書き言葉） / 御社（話し言葉） ・ 弊社・当社 / 会社名+御中、氏名+様. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "貴社のご担当者様へ、弊社からご提案いたします。",
-    "explain_en": "The correct answer is \"貴社\" — the pattern 貴社 / 弊社 / 当社 ・ 御中 / 様: Your company / our company; -onchu for companies, -sama for people. Structure: 貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「貴社」です。文法「貴社 / 弊社 / 当社 ・ 御中 / 様」：貴社・弊社・当社、御中・様の使い分け。接続：貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"貴社\" — the pattern 貴社 / 弊社 / 当社 ・ 御中 / 様: Your company / our company; -onchu for companies, -sama for people. Structure: 貴社（書き言葉） / 御社（話し言葉） ・ 弊社・当社 / 会社名+御中、氏名+様. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「貴社」です。文法「貴社 / 弊社 / 当社 ・ 御中 / 様」：貴社・弊社・当社、御中・様の使い分け。接続：貴社（書き言葉） / 御社（話し言葉） ・ 弊社・当社 / 会社名+御中、氏名+様。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    }
   ],
   "group_ja": "メール・ビジネス文書",
@@ -1041,7 +1041,7 @@
    },
    {
     "pattern": "～おかげで / ～せいで / ～により",
-    "connection": "Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết)",
+    "connection": "Nの/Vた + おかげで（良い結果） / せいで（悪い結果） / により（中立・文語）",
     "meaning_vi": "Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức",
     "example_vi": "Nhờ mọi người mà chúng tôi đã kịp hạn giao hàng.",
     "sentence": "皆様の＿＿＿＿納期に間に合いました。",
@@ -1052,14 +1052,14 @@
      "どころか"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「おかげで」 — mẫu ～おかげで / ～せいで / ～により: Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức. Cấu trúc: Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「おかげで」 — mẫu ～おかげで / ～せいで / ～により: Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức. Cấu trúc: Nの/Vた + おかげで（良い結果） / せいで（悪い結果） / により（中立・文語）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "皆様のおかげで納期に間に合いました。",
-    "explain_en": "The correct answer is \"おかげで\" — the pattern ～おかげで / ～せいで / ～により: Thanks to (good) / because of (bad) / due to (neutral, written). Structure: Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「おかげで」です。文法「～おかげで / ～せいで / ～により」：おかげで（良い）・せいで（悪い）・により（中立）。接続：Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"おかげで\" — the pattern ～おかげで / ～せいで / ～により: Thanks to (good) / because of (bad) / due to (neutral, written). Structure: Nの/Vた + おかげで（良い結果） / せいで（悪い結果） / により（中立・文語）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「おかげで」です。文法「～おかげで / ～せいで / ～により」：おかげで（良い）・せいで（悪い）・により（中立）。接続：Nの/Vた + おかげで（良い結果） / せいで（悪い結果） / により（中立・文語）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～ために / ～上で",
-    "connection": "Vる + ために (mục đích) / Vる + 上で (khi làm...)",
+    "connection": "Vる + ために（目的） / Vる + 上で（〜する時）",
     "meaning_vi": "Để... / khi... (lưu ý quan trọng khi làm)",
     "example_vi": "Khi ký hợp đồng, cần phải lưu ý.",
     "sentence": "契約する＿＿＿＿、注意が必要だ。",
@@ -1070,10 +1070,10 @@
      "からといって"
     ],
     "answer": 3,
-    "explain_vi": "Đáp án đúng là 「上で」 — mẫu ～ために / ～上で: Để... / khi... (lưu ý quan trọng khi làm). Cấu trúc: Vる + ために (mục đích) / Vる + 上で (khi làm...). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「上で」 — mẫu ～ために / ～上で: Để... / khi... (lưu ý quan trọng khi làm). Cấu trúc: Vる + ために（目的） / Vる + 上で（〜する時）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "契約する上で、注意が必要だ。",
-    "explain_en": "The correct answer is \"上で\" — the pattern ～ために / ～上で: In order to... / when doing... (important points). Structure: Vる + ために (mục đích) / Vる + 上で (khi làm...). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「上で」です。文法「～ために / ～上で」：目的の「ために」／「〜する上で」。接続：Vる + ために (mục đích) / Vる + 上で (khi làm...)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"上で\" — the pattern ～ために / ～上で: In order to... / when doing... (important points). Structure: Vる + ために（目的） / Vる + 上で（〜する時）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「上で」です。文法「～ために / ～上で」：目的の「ために」／「〜する上で」。接続：Vる + ために（目的） / Vる + 上で（〜する時）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～につれて / ～に伴って",
@@ -1140,7 +1140,7 @@
   "questions": [
    {
     "pattern": "～ざるを得ない",
-    "connection": "Vない(bỏ ない) + ざるを得ない / する→せざるを得ない",
+    "connection": "Vない形（ない→ざる） + を得ない / する→せざるを得ない",
     "meaning_vi": "Không còn cách nào khác, buộc phải...",
     "example_vi": "Vì phải cắt giảm chi phí, buộc phải tăng giá.",
     "sentence": "コスト削減のため、値上げ＿＿＿＿。",
@@ -1151,10 +1151,10 @@
      "わけにはいかない"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「せざるを得ない」 — mẫu ～ざるを得ない: Không còn cách nào khác, buộc phải.... Cấu trúc: Vない(bỏ ない) + ざるを得ない / する→せざるを得ない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「せざるを得ない」 — mẫu ～ざるを得ない: Không còn cách nào khác, buộc phải.... Cấu trúc: Vない形（ない→ざる） + を得ない / する→せざるを得ない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "コスト削減のため、値上げせざるを得ない。",
-    "explain_en": "The correct answer is \"せざるを得ない\" — the pattern ～ざるを得ない: Have no choice but to.... Structure: Vない(bỏ ない) + ざるを得ない / する→せざるを得ない. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「せざるを得ない」です。文法「～ざるを得ない」：〜ざるを得ない。接続：Vない(bỏ ない) + ざるを得ない / する→せざるを得ない。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"せざるを得ない\" — the pattern ～ざるを得ない: Have no choice but to.... Structure: Vない形（ない→ざる） + を得ない / する→せざるを得ない. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「せざるを得ない」です。文法「～ざるを得ない」：〜ざるを得ない。接続：Vない形（ない→ざる） + を得ない / する→せざるを得ない。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～にほかならない",
@@ -1194,7 +1194,7 @@
    },
    {
     "pattern": "～わけにはいかない / ～わけがない / ～わけではない",
-    "connection": "Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn)",
+    "connection": "Vる + わけにはいかない（社会的理由で不可） / わけがない（可能性なし） / わけではない（部分否定）",
     "meaning_vi": "Bộ ba わけ — phân biệt liên tục ra đề BJT",
     "example_vi": "Vì là cuộc họp quan trọng nên không thể nghỉ được.",
     "sentence": "重要な会議なので休む＿＿＿＿。",
@@ -1205,14 +1205,14 @@
      "わけにはいかない"
     ],
     "answer": 4,
-    "explain_vi": "Đáp án đúng là 「わけにはいかない」 — mẫu ～わけにはいかない / ～わけがない / ～わけではない: Bộ ba わけ — phân biệt liên tục ra đề BJT. Cấu trúc: Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「わけにはいかない」 — mẫu ～わけにはいかない / ～わけがない / ～わけではない: Bộ ba わけ — phân biệt liên tục ra đề BJT. Cấu trúc: Vる + わけにはいかない（社会的理由で不可） / わけがない（可能性なし） / わけではない（部分否定）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "重要な会議なので休むわけにはいかない。",
-    "explain_en": "The correct answer is \"わけにはいかない\" — the pattern ～わけにはいかない / ～わけがない / ～わけではない: The wake trio: cannot (socially) / cannot possibly / it is not that.... Structure: Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「わけにはいかない」です。文法「～わけにはいかない / ～わけがない / ～わけではない」：わけにはいかない・わけがない・わけではない。接続：Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"わけにはいかない\" — the pattern ～わけにはいかない / ～わけがない / ～わけではない: The wake trio: cannot (socially) / cannot possibly / it is not that.... Structure: Vる + わけにはいかない（社会的理由で不可） / わけがない（可能性なし） / わけではない（部分否定）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「わけにはいかない」です。文法「～わけにはいかない / ～わけがない / ～わけではない」：わけにはいかない・わけがない・わけではない。接続：Vる + わけにはいかない（社会的理由で不可） / わけがない（可能性なし） / わけではない（部分否定）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～に違いない / ～に相違ない",
-    "connection": "Vる / N + に違いない / に相違ない (văn viết)",
+    "connection": "Vる / N + に違いない / に相違ない（文語）",
     "meaning_vi": "Chắc chắn là...",
     "example_vi": "Đây chắc chắn là lỗi của công ty chúng tôi.",
     "sentence": "これは当社のミス＿＿＿＿。",
@@ -1223,10 +1223,10 @@
      "取りようがない"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「に相違ない」 — mẫu ～に違いない / ～に相違ない: Chắc chắn là.... Cấu trúc: Vる / N + に違いない / に相違ない (văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「に相違ない」 — mẫu ～に違いない / ～に相違ない: Chắc chắn là.... Cấu trúc: Vる / N + に違いない / に相違ない（文語）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "これは当社のミスに相違ない。",
-    "explain_en": "The correct answer is \"に相違ない\" — the pattern ～に違いない / ～に相違ない: Must certainly be... (written style: ni soui nai). Structure: Vる / N + に違いない / に相違ない (văn viết). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「に相違ない」です。文法「～に違いない / ～に相違ない」：〜に違いない／文語の「に相違ない」。接続：Vる / N + に違いない / に相違ない (văn viết)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"に相違ない\" — the pattern ～に違いない / ～に相違ない: Must certainly be... (written style: ni soui nai). Structure: Vる / N + に違いない / に相違ない（文語）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「に相違ない」です。文法「～に違いない / ～に相違ない」：〜に違いない／文語の「に相違ない」。接続：Vる / N + に違いない / に相違ない（文語）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～とは限らない",
@@ -1302,7 +1302,7 @@
    },
    {
     "pattern": "やむを得ない / ～しかない",
-    "connection": "やむを得ない (cụm cố định) / Vる + しかない",
+    "connection": "やむを得ない（固定表現） / Vる + しかない",
     "meaning_vi": "Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない)",
     "example_vi": "Do hoàn cảnh bất khả kháng, chúng tôi xin hoãn lại.",
     "sentence": "＿＿＿＿事情により延期します。",
@@ -1313,10 +1313,10 @@
      "にすぎない"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「やむを得ない」 — mẫu やむを得ない / ～しかない: Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない). Cấu trúc: やむを得ない (cụm cố định) / Vる + しかない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「やむを得ない」 — mẫu やむを得ない / ～しかない: Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない). Cấu trúc: やむを得ない（固定表現） / Vる + しかない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "やむを得ない事情により延期します。",
-    "explain_en": "The correct answer is \"やむを得ない\" — the pattern やむを得ない / ～しかない: Unavoidable / there is no choice but (formal notices). Structure: やむを得ない (cụm cố định) / Vる + しかない. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「やむを得ない」です。文法「やむを得ない / ～しかない」：やむを得ない／〜しかない。接続：やむを得ない (cụm cố định) / Vる + しかない。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"やむを得ない\" — the pattern やむを得ない / ～しかない: Unavoidable / there is no choice but (formal notices). Structure: やむを得ない（固定表現） / Vる + しかない. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「やむを得ない」です。文法「やむを得ない / ～しかない」：やむを得ない／〜しかない。接続：やむを得ない（固定表現） / Vる + しかない。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    }
   ],
   "group_ja": "結論・強調・評価",
@@ -1329,7 +1329,7 @@
   "questions": [
    {
     "pattern": "お世話になっております",
-    "connection": "Cụm chào cố định (điện thoại / email)",
+    "connection": "挨拶の固定表現（電話・メール）",
     "meaning_vi": "Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác)",
     "example_vi": "Cảm ơn quý vị đã luôn chiếu cố. Tôi là Tanaka ở công ty XX.",
     "sentence": "いつも＿＿＿＿。〇〇社の田中です。",
@@ -1340,14 +1340,14 @@
      "賜りますよう"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「お世話になっております」 — mẫu お世話になっております: Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác). Cấu trúc: Cụm chào cố định (điện thoại / email). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お世話になっております」 — mẫu お世話になっております: Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác). Cấu trúc: 挨拶の固定表現（電話・メール）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "いつもお世話になっております。〇〇社の田中です。",
-    "explain_en": "The correct answer is \"お世話になっております\" — the pattern お世話になっております: Fixed greeting: thank you for your continued support. Structure: Cụm chào cố định (điện thoại / email). The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お世話になっております」です。文法「お世話になっております」：挨拶の固定表現：お世話になっております。接続：Cụm chào cố định (điện thoại / email)。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お世話になっております\" — the pattern お世話になっております: Fixed greeting: thank you for your continued support. Structure: 挨拶の固定表現（電話・メール）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お世話になっております」です。文法「お世話になっております」：挨拶の固定表現：お世話になっております。接続：挨拶の固定表現（電話・メール）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "承知いたしました / かしこまりました",
-    "connection": "Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách",
+    "connection": "依頼への返答（目上に「了解しました」は不可）",
     "meaning_vi": "Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất)",
     "example_vi": "Vâng, tôi đã rõ ạ. Tôi sẽ xử lý ngay.",
     "sentence": "＿＿＿＿。すぐに対応いたします。",
@@ -1358,14 +1358,14 @@
      "てまで"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「かしこまりました」 — mẫu 承知いたしました / かしこまりました: Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất). Cấu trúc: Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「かしこまりました」 — mẫu 承知いたしました / かしこまりました: Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất). Cấu trúc: 依頼への返答（目上に「了解しました」は不可）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "かしこまりました。すぐに対応いたします。",
-    "explain_en": "The correct answer is \"かしこまりました\" — the pattern 承知いたしました / かしこまりました: Understood (polite) — never use ryoukai shimashita to superiors/clients. Structure: Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「かしこまりました」です。文法「承知いたしました / かしこまりました」：承知いたしました／かしこまりました（了解は目上に不可）。接続：Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"かしこまりました\" — the pattern 承知いたしました / かしこまりました: Understood (polite) — never use ryoukai shimashita to superiors/clients. Structure: 依頼への返答（目上に「了解しました」は不可）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「かしこまりました」です。文法「承知いたしました / かしこまりました」：承知いたしました／かしこまりました（了解は目上に不可）。接続：依頼への返答（目上に「了解しました」は不可）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "恐れ入りますが / 申し訳ございません / お詫び申し上げます",
-    "connection": "3 cấp xin lỗi / làm phiền tăng dần",
+    "connection": "恐れ入りますが・申し訳ございません・お詫び申し上げます（丁寧さの段階）",
     "meaning_vi": "Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết)",
     "example_vi": "Xin lỗi làm phiền, ngài có thể nói lại một lần nữa không ạ?",
     "sentence": "＿＿＿＿、もう一度お願いできますか。",
@@ -1376,14 +1376,14 @@
      "使いよう"
     ],
     "answer": 3,
-    "explain_vi": "Đáp án đúng là 「恐れ入りますが」 — mẫu 恐れ入りますが / 申し訳ございません / お詫び申し上げます: Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết). Cấu trúc: 3 cấp xin lỗi / làm phiền tăng dần. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「恐れ入りますが」 — mẫu 恐れ入りますが / 申し訳ございません / お詫び申し上げます: Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết). Cấu trúc: 恐れ入りますが・申し訳ございません・お詫び申し上げます（丁寧さの段階）. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "恐れ入りますが、もう一度お願いできますか。",
-    "explain_en": "The correct answer is \"恐れ入りますが\" — the pattern 恐れ入りますが / 申し訳ございません / お詫び申し上げます: Three levels of apology / imposing on someone. Structure: 3 cấp xin lỗi / làm phiền tăng dần. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「恐れ入りますが」です。文法「恐れ入りますが / 申し訳ございません / お詫び申し上げます」：恐れ入りますが・申し訳ございません・お詫び申し上げます。接続：3 cấp xin lỗi / làm phiền tăng dần。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"恐れ入りますが\" — the pattern 恐れ入りますが / 申し訳ございません / お詫び申し上げます: Three levels of apology / imposing on someone. Structure: 恐れ入りますが・申し訳ございません・お詫び申し上げます（丁寧さの段階）. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「恐れ入りますが」です。文法「恐れ入りますが / 申し訳ございません / お詫び申し上げます」：恐れ入りますが・申し訳ございません・お詫び申し上げます。接続：恐れ入りますが・申し訳ございません・お詫び申し上げます（丁寧さの段階）。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～賜りますよう",
-    "connection": "賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます",
+    "connection": "賜る（もらうの謙譲語・文語） / ご～賜りますようお願い申し上げます",
     "meaning_vi": "Rất mong nhận được sự... của quý vị",
     "example_vi": "Rất mong nhận được sự thông cảm của quý vị.",
     "sentence": "ご理解＿＿＿＿お願い申し上げます。",
@@ -1394,10 +1394,10 @@
      "賜りますよう"
     ],
     "answer": 4,
-    "explain_vi": "Đáp án đúng là 「賜りますよう」 — mẫu ～賜りますよう: Rất mong nhận được sự... của quý vị. Cấu trúc: 賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「賜りますよう」 — mẫu ～賜りますよう: Rất mong nhận được sự... của quý vị. Cấu trúc: 賜る（もらうの謙譲語・文語） / ご～賜りますようお願い申し上げます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "ご理解賜りますようお願い申し上げます。",
-    "explain_en": "The correct answer is \"賜りますよう\" — the pattern ～賜りますよう: We humbly ask to receive your... (written style). Structure: 賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「賜りますよう」です。文法「～賜りますよう」：ご理解などを「賜る」改まった表現。接続：賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"賜りますよう\" — the pattern ～賜りますよう: We humbly ask to receive your... (written style). Structure: 賜る（もらうの謙譲語・文語） / ご～賜りますようお願い申し上げます. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「賜りますよう」です。文法「～賜りますよう」：ご理解などを「賜る」改まった表現。接続：賜る（もらうの謙譲語・文語） / ご～賜りますようお願い申し上げます。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "～てまで",
@@ -1437,7 +1437,7 @@
    },
    {
     "pattern": "おかげさまで / ご清栄 / ご健勝",
-    "connection": "Cụm xã giao trong thư từ",
+    "connection": "手紙の社交的な固定表現",
     "meaning_vi": "Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư)",
     "example_vi": "Nhờ ơn quý vị, việc đã hoàn thành suôn sẻ.",
     "sentence": "＿＿＿＿、無事に完了いたしました。",
@@ -1448,14 +1448,14 @@
      "お先に失礼いたします"
     ],
     "answer": 3,
-    "explain_vi": "Đáp án đúng là 「おかげさまで」 — mẫu おかげさまで / ご清栄 / ご健勝: Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư). Cấu trúc: Cụm xã giao trong thư từ. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「おかげさまで」 — mẫu おかげさまで / ご清栄 / ご健勝: Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư). Cấu trúc: 手紙の社交的な固定表現. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "おかげさまで、無事に完了いたしました。",
-    "explain_en": "The correct answer is \"おかげさまで\" — the pattern おかげさまで / ご清栄 / ご健勝: Thanks to you / seasonal health greetings in letters. Structure: Cụm xã giao trong thư từ. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「おかげさまで」です。文法「おかげさまで / ご清栄 / ご健勝」：おかげさまで・ご清栄・ご健勝（手紙の挨拶）。接続：Cụm xã giao trong thư từ。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"おかげさまで\" — the pattern おかげさまで / ご清栄 / ご健勝: Thanks to you / seasonal health greetings in letters. Structure: 手紙の社交的な固定表現. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「おかげさまで」です。文法「おかげさまで / ご清栄 / ご健勝」：おかげさまで・ご清栄・ご健勝（手紙の挨拶）。接続：手紙の社交的な固定表現。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "取り急ぎ / まずは",
-    "connection": "取り急ぎ + báo cáo / まずは + お詫び・ご報告",
+    "connection": "取り急ぎ + 報告 / まずは + お詫び・ご報告",
     "meaning_vi": "Xin báo nhanh trước / trước hết xin... (kết email gấp)",
     "example_vi": "Xin báo nhanh tới đây trước ạ.",
     "sentence": "＿＿＿＿ご報告まで。",
@@ -1466,14 +1466,14 @@
      "取り急ぎ"
     ],
     "answer": 4,
-    "explain_vi": "Đáp án đúng là 「取り急ぎ」 — mẫu 取り急ぎ / まずは: Xin báo nhanh trước / trước hết xin... (kết email gấp). Cấu trúc: 取り急ぎ + báo cáo / まずは + お詫び・ご報告. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「取り急ぎ」 — mẫu 取り急ぎ / まずは: Xin báo nhanh trước / trước hết xin... (kết email gấp). Cấu trúc: 取り急ぎ + 報告 / まずは + お詫び・ご報告. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "取り急ぎご報告まで。",
-    "explain_en": "The correct answer is \"取り急ぎ\" — the pattern 取り急ぎ / まずは: Just a quick note first / first of all (hasty emails). Structure: 取り急ぎ + báo cáo / まずは + お詫び・ご報告. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「取り急ぎ」です。文法「取り急ぎ / まずは」：取り急ぎ／まずは（急ぎのメールの結び）。接続：取り急ぎ + báo cáo / まずは + お詫び・ご報告。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"取り急ぎ\" — the pattern 取り急ぎ / まずは: Just a quick note first / first of all (hasty emails). Structure: 取り急ぎ + 報告 / まずは + お詫び・ご報告. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「取り急ぎ」です。文法「取り急ぎ / まずは」：取り急ぎ／まずは（急ぎのメールの結び）。接続：取り急ぎ + 報告 / まずは + お詫び・ご報告。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "ご都合はいかがですか / よろしければ",
-    "connection": "Hỏi lịch trình / cushion 'nếu được thì'",
+    "connection": "予定を尋ねる表現 / クッション言葉",
     "meaning_vi": "Lịch của ngài thế nào ạ? / nếu ngài không phiền...",
     "example_vi": "Ngày mai lịch của ngài thế nào ạ?",
     "sentence": "明日のご都合は＿＿＿＿。",
@@ -1484,14 +1484,14 @@
      "かしこまりました"
     ],
     "answer": 1,
-    "explain_vi": "Đáp án đúng là 「いかがですか」 — mẫu ご都合はいかがですか / よろしければ: Lịch của ngài thế nào ạ? / nếu ngài không phiền.... Cấu trúc: Hỏi lịch trình / cushion 'nếu được thì'. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「いかがですか」 — mẫu ご都合はいかがですか / よろしければ: Lịch của ngài thế nào ạ? / nếu ngài không phiền.... Cấu trúc: 予定を尋ねる表現 / クッション言葉. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "明日のご都合はいかがですか。",
-    "explain_en": "The correct answer is \"いかがですか\" — the pattern ご都合はいかがですか / よろしければ: How is your schedule? / if it suits you (cushion). Structure: Hỏi lịch trình / cushion 'nếu được thì'. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「いかがですか」です。文法「ご都合はいかがですか / よろしければ」：ご都合はいかがですか／よろしければ。接続：Hỏi lịch trình / cushion 'nếu được thì'。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"いかがですか\" — the pattern ご都合はいかがですか / よろしければ: How is your schedule? / if it suits you (cushion). Structure: 予定を尋ねる表現 / クッション言葉. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「いかがですか」です。文法「ご都合はいかがですか / よろしければ」：ご都合はいかがですか／よろしければ。接続：予定を尋ねる表現 / クッション言葉。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    },
    {
     "pattern": "お先に失礼します / お疲れ様です",
-    "connection": "Cụm chào nơi làm việc cố định",
+    "connection": "職場の挨拶の固定表現",
     "meaning_vi": "Tôi xin phép về trước / anh chị vất vả rồi",
     "example_vi": "Tôi xin phép về trước. Anh chị vất vả rồi ạ.",
     "sentence": "＿＿＿＿。お疲れ様でした。",
@@ -1502,10 +1502,10 @@
      "恐れ入りますが"
     ],
     "answer": 2,
-    "explain_vi": "Đáp án đúng là 「お先に失礼いたします」 — mẫu お先に失礼します / お疲れ様です: Tôi xin phép về trước / anh chị vất vả rồi. Cấu trúc: Cụm chào nơi làm việc cố định. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
+    "explain_vi": "Đáp án đúng là 「お先に失礼いたします」 — mẫu お先に失礼します / お疲れ様です: Tôi xin phép về trước / anh chị vất vả rồi. Cấu trúc: 職場の挨拶の固定表現. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này.",
     "example_jp_full": "お先に失礼いたします。お疲れ様でした。",
-    "explain_en": "The correct answer is \"お先に失礼いたします\" — the pattern お先に失礼します / お疲れ様です: Fixed workplace greetings: leaving first / good work. Structure: Cụm chào nơi làm việc cố định. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
-    "explain_ja": "正解は「お先に失礼いたします」です。文法「お先に失礼します / お疲れ様です」：お先に失礼します／お疲れ様です。接続：Cụm chào nơi làm việc cố định。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
+    "explain_en": "The correct answer is \"お先に失礼いたします\" — the pattern お先に失礼します / お疲れ様です: Fixed workplace greetings: leaving first / good work. Structure: 職場の挨拶の固定表現. The other options are forms of different patterns in the same group and do not fit the subject or context of this sentence.",
+    "explain_ja": "正解は「お先に失礼いたします」です。文法「お先に失礼します / お疲れ様です」：お先に失礼します／お疲れ様です。接続：職場の挨拶の固定表現。他の選択肢は同じグループの別の文法の形で、この文の主語・文脈には合いません。"
    }
   ],
   "group_ja": "ビジネス慣用表現",
