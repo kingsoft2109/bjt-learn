@@ -68,135 +68,264 @@
   }
  ],
  "videos": [
- {
-  "slug": "mitsumori-no-kakaku-kosho",
-  "date": "2026-12-01",
-  "duration_sec": 66,
-  "category": "keiri-keiyaku",
-  "situation": {
-   "jp": "見積りの価格交渉 ― 見積書の金額を確認し、設置費の値下げを交渉する",
-   "vi": "Thương lượng giá báo giá: xác nhận số tiền trên báo giá và đàm phán giảm phí lắp đặt",
-   "en": "Negotiating a quotation price: confirming the amounts on a quotation and negotiating a lower installation fee"
+  {
+   "category": "aisatsu-reigi",
+   "date": "2026-12-02",
+   "dialogue": [
+    {
+     "en": "Thank you for your time today. I have come to say goodbye, as I am being transferred.",
+     "jp": "本日はお時間をいただき、ありがとうございます。異動のご挨拶に伺いました。",
+     "speaker": "sato",
+     "vi": "Cảm ơn anh đã dành thời gian hôm nay ạ. Tôi đến chào tạm biệt vì tôi sắp chuyển công tác ạ."
+    },
+    {
+     "en": "Ah, Sato-san. I had heard about the transfer. Thank you for all your hard work.",
+     "jp": "ああ、佐藤さん。異動の話は伺っていました。お疲れさまでした。",
+     "speaker": "yamamoto",
+     "vi": "À, cô Sato. Tôi đã nghe về việc chuyển công tác của cô. Cảm ơn cô đã vất vả ạ."
+    },
+    {
+     "en": "Yes. From next week, Suzuki will take over my duties as my successor.",
+     "jp": "はい。来週から、私の後任は鈴木が担当させていただきます。",
+     "speaker": "sato",
+     "vi": "Vâng. Từ tuần sau, anh Suzuki sẽ đảm nhận công việc thay tôi ạ."
+    },
+    {
+     "en": "Suzuki-san, I see. Please send him my regards.",
+     "jp": "鈴木さんですね。よろしくお伝えください。",
+     "speaker": "yamamoto",
+     "vi": "Anh Suzuki, tôi hiểu rồi. Nhờ cô gửi lời chào của tôi tới anh ấy nhé."
+    },
+    {
+     "en": "Here is Suzuki's business card and the handover memo. Could you please take a look?",
+     "jp": "こちら、鈴木の名刺と引継書でございます。ご確認いただけますか。",
+     "speaker": "sato",
+     "vi": "Đây là danh thiếp của anh Suzuki và bản ghi bàn giao ạ. Anh xem qua giúp tôi được không ạ?"
+    },
+    {
+     "en": "Yes, thank you. From next Monday, I should contact Suzuki-san, is that right?",
+     "jp": "ええ、ありがとう。来週月曜から、鈴木さんに連絡すればいいですね。",
+     "speaker": "yamamoto",
+     "vi": "Vâng, cảm ơn cô. Từ thứ Hai tuần sau, tôi liên hệ với anh Suzuki là được, đúng không ạ?"
+    },
+    {
+     "en": "Yes, exactly. Suzuki's contact details are right here.",
+     "jp": "はい。その通りです。鈴木の連絡先はこちらにございます。",
+     "speaker": "sato",
+     "vi": "Vâng, đúng vậy ạ. Thông tin liên lạc của anh Suzuki ở đây ạ."
+    },
+    {
+     "en": "Understood. Is the handover going smoothly?",
+     "jp": "分かりました。引き継ぎは、順調に進んでいますか。",
+     "speaker": "yamamoto",
+     "vi": "Tôi hiểu rồi. Việc bàn giao đang tiến triển thuận lợi chứ ạ?"
+    },
+    {
+     "en": "Yes. I will complete the handover within this week. Thank you for all your support until now.",
+     "jp": "はい。今週中に引き継ぎます。これまでお世話になりました。",
+     "speaker": "sato",
+     "vi": "Vâng. Tôi sẽ bàn giao xong trong tuần này ạ. Cảm ơn anh đã giúp đỡ tôi suốt thời gian qua ạ."
+    },
+    {
+     "en": "Thank you very much. Sato-san, please do your best in your new department too.",
+     "jp": "ありがとうございました。佐藤さんも、新しい部署で頑張ってください。",
+     "speaker": "yamamoto",
+     "vi": "Cảm ơn cô rất nhiều. Cô Sato cũng cố gắng ở bộ phận mới nhé."
+    }
+   ],
+   "duration_sec": 66,
+   "situation": {
+    "en": "A handover greeting: visiting a client to introduce a successor before a transfer",
+    "jp": "引き継ぎの挨拶 ― 異動のため取引先を訪ね、後任を紹介する",
+    "vi": "Chào bàn giao khi chuyển công tác: đến thăm khách hàng, giới thiệu người kế nhiệm"
+   },
+   "slug": "hikitsugi-no-aisatsu",
+   "vocabulary": [
+    {
+     "en": "handover",
+     "jp": "引き継ぎ",
+     "reading": "ひきつぎ",
+     "vi": "bàn giao"
+    },
+    {
+     "en": "successor",
+     "jp": "後任",
+     "reading": "こうにん",
+     "vi": "người kế nhiệm"
+    },
+    {
+     "en": "transfer",
+     "jp": "異動",
+     "reading": "いどう",
+     "vi": "chuyển công tác"
+    },
+    {
+     "en": "greeting",
+     "jp": "挨拶",
+     "reading": "あいさつ",
+     "vi": "chào hỏi, lời chào"
+    },
+    {
+     "en": "business card",
+     "jp": "名刺",
+     "reading": "めいし",
+     "vi": "danh thiếp"
+    },
+    {
+     "en": "handover memo",
+     "jp": "引継書",
+     "reading": "ひきつぎしょ",
+     "vi": "bản ghi bàn giao"
+    },
+    {
+     "en": "to be in charge",
+     "jp": "担当",
+     "reading": "たんとう",
+     "vi": "phụ trách"
+    },
+    {
+     "en": "contact details",
+     "jp": "連絡先",
+     "reading": "れんらくさき",
+     "vi": "thông tin liên lạc"
+    },
+    {
+     "en": "to be in someone's care",
+     "jp": "お世話になる",
+     "reading": "おせわになる",
+     "vi": "được giúp đỡ, mang ơn"
+    }
+   ]
   },
-  "dialogue": [
-   {
-    "speaker": "tanaka",
-    "jp": "ABC商事の田中です。先日お送りした見積書の件でご連絡しました。",
-    "vi": "Tôi là Tanaka của công ty thương mại ABC. Tôi xin liên hệ về báo giá đã gửi hôm trước ạ.",
-    "en": "Hello, I am Tanaka from ABC Trading Company. I am calling about the quotation I sent you the other day."
+  {
+   "slug": "mitsumori-no-kakaku-kosho",
+   "date": "2026-12-01",
+   "duration_sec": 66,
+   "category": "keiri-keiyaku",
+   "situation": {
+    "jp": "見積りの価格交渉 ― 見積書の金額を確認し、設置費の値下げを交渉する",
+    "vi": "Thương lượng giá báo giá: xác nhận số tiền trên báo giá và đàm phán giảm phí lắp đặt",
+    "en": "Negotiating a quotation price: confirming the amounts on a quotation and negotiating a lower installation fee"
    },
-   {
-    "speaker": "yamamoto",
-    "jp": "はい。見積書を確認しました。合計金額は、120万円ですね。",
-    "vi": "Vâng. Tôi đã kiểm tra báo giá. Tổng số tiền là 1.200.000 yên, đúng không ạ?",
-    "en": "Yes. I have checked the quotation. The total is 1,200,000 yen, is that correct?"
-   },
-   {
-    "speaker": "tanaka",
-    "jp": "はい。内訳は、製品が100万円、設置費が20万円です。",
-    "vi": "Vâng. Chi tiết là sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên ạ.",
-    "en": "Yes. The breakdown is 1,000,000 yen for the products and 200,000 yen for installation."
-   },
-   {
-    "speaker": "yamamoto",
-    "jp": "製品が100万円、設置費が20万円ですね。",
-    "vi": "Sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên, đúng không ạ.",
-    "en": "Products are 1,000,000 yen and installation is 200,000 yen, correct?"
-   },
-   {
-    "speaker": "yamamoto",
-    "jp": "設置費をもう少し安くできませんか。設置費を10万円にしていただければ、すぐに発注します。",
-    "vi": "Anh/chị có thể giảm phí lắp đặt thêm một chút được không ạ? Nếu giảm phí lắp đặt xuống 100.000 yên thì chúng tôi sẽ đặt hàng ngay ạ.",
-    "en": "Could you lower the installation fee a little more? If you make it 100,000 yen, we will place the order right away."
-   },
-   {
-    "speaker": "tanaka",
-    "jp": "10万円ですね。",
-    "vi": "100.000 yên, đúng không ạ.",
-    "en": "100,000 yen, correct?"
-   },
-   {
-    "speaker": "tanaka",
-    "jp": "分かりました。設置費を10万円にいたします。合計は110万円になります。",
-    "vi": "Tôi hiểu rồi ạ. Tôi sẽ giảm phí lắp đặt xuống 100.000 yên. Tổng cộng sẽ là 1.100.000 yên ạ.",
-    "en": "Understood. I will make the installation fee 100,000 yen. The total will be 1,100,000 yen."
-   },
-   {
-    "speaker": "tanaka",
-    "jp": "なお、見積書の最終版は、まだ部長の承認を得ていません。",
-    "vi": "Ngoài ra, bản cuối cùng của báo giá vẫn chưa được trưởng phòng phê duyệt.",
-    "en": "Please note that the final version of the quotation has not yet been approved by the manager."
-   },
-   {
-    "speaker": "tanaka",
-    "jp": "正式な金額は、承認が下りてからご連絡いたします。",
-    "vi": "Tôi sẽ liên hệ về số tiền chính thức sau khi được phê duyệt ạ.",
-    "en": "So I will contact you about the official amount after approval is granted."
-   },
-   {
-    "speaker": "yamamoto",
-    "jp": "分かりました。よろしくお願いします。",
-    "vi": "Tôi hiểu rồi. Nhờ anh/chị giúp ạ.",
-    "en": "Understood. Thank you."
-   }
-  ],
-  "vocabulary": [
-   {
-    "jp": "見積書",
-    "reading": "みつもりしょ",
-    "vi": "báo giá",
-    "en": "quotation"
-   },
-   {
-    "jp": "合計",
-    "reading": "ごうけい",
-    "vi": "tổng cộng",
-    "en": "total"
-   },
-   {
-    "jp": "内訳",
-    "reading": "うちわけ",
-    "vi": "chi tiết",
-    "en": "breakdown"
-   },
-   {
-    "jp": "製品",
-    "reading": "せいひん",
-    "vi": "sản phẩm",
-    "en": "product"
-   },
-   {
-    "jp": "設置費",
-    "reading": "せっちひ",
-    "vi": "phí lắp đặt",
-    "en": "installation fee"
-   },
-   {
-    "jp": "確認",
-    "reading": "かくにん",
-    "vi": "xác nhận, kiểm tra",
-    "en": "confirmation, to check"
-   },
-   {
-    "jp": "発注",
-    "reading": "はっちゅう",
-    "vi": "đặt hàng",
-    "en": "to place an order"
-   },
-   {
-    "jp": "承認",
-    "reading": "しょうにん",
-    "vi": "phê duyệt",
-    "en": "approval"
-   },
-   {
-    "jp": "正式",
-    "reading": "せいしき",
-    "vi": "chính thức",
-    "en": "official"
-   }
-  ]
- },
+   "dialogue": [
+    {
+     "speaker": "tanaka",
+     "jp": "ABC商事の田中です。先日お送りした見積書の件でご連絡しました。",
+     "vi": "Tôi là Tanaka của công ty thương mại ABC. Tôi xin liên hệ về báo giá đã gửi hôm trước ạ.",
+     "en": "Hello, I am Tanaka from ABC Trading Company. I am calling about the quotation I sent you the other day."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "はい。見積書を確認しました。合計金額は、120万円ですね。",
+     "vi": "Vâng. Tôi đã kiểm tra báo giá. Tổng số tiền là 1.200.000 yên, đúng không ạ?",
+     "en": "Yes. I have checked the quotation. The total is 1,200,000 yen, is that correct?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "はい。内訳は、製品が100万円、設置費が20万円です。",
+     "vi": "Vâng. Chi tiết là sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên ạ.",
+     "en": "Yes. The breakdown is 1,000,000 yen for the products and 200,000 yen for installation."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "製品が100万円、設置費が20万円ですね。",
+     "vi": "Sản phẩm 1.000.000 yên, phí lắp đặt 200.000 yên, đúng không ạ.",
+     "en": "Products are 1,000,000 yen and installation is 200,000 yen, correct?"
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "設置費をもう少し安くできませんか。設置費を10万円にしていただければ、すぐに発注します。",
+     "vi": "Anh/chị có thể giảm phí lắp đặt thêm một chút được không ạ? Nếu giảm phí lắp đặt xuống 100.000 yên thì chúng tôi sẽ đặt hàng ngay ạ.",
+     "en": "Could you lower the installation fee a little more? If you make it 100,000 yen, we will place the order right away."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "10万円ですね。",
+     "vi": "100.000 yên, đúng không ạ.",
+     "en": "100,000 yen, correct?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "分かりました。設置費を10万円にいたします。合計は110万円になります。",
+     "vi": "Tôi hiểu rồi ạ. Tôi sẽ giảm phí lắp đặt xuống 100.000 yên. Tổng cộng sẽ là 1.100.000 yên ạ.",
+     "en": "Understood. I will make the installation fee 100,000 yen. The total will be 1,100,000 yen."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "なお、見積書の最終版は、まだ部長の承認を得ていません。",
+     "vi": "Ngoài ra, bản cuối cùng của báo giá vẫn chưa được trưởng phòng phê duyệt.",
+     "en": "Please note that the final version of the quotation has not yet been approved by the manager."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "正式な金額は、承認が下りてからご連絡いたします。",
+     "vi": "Tôi sẽ liên hệ về số tiền chính thức sau khi được phê duyệt ạ.",
+     "en": "So I will contact you about the official amount after approval is granted."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "分かりました。よろしくお願いします。",
+     "vi": "Tôi hiểu rồi. Nhờ anh/chị giúp ạ.",
+     "en": "Understood. Thank you."
+    }
+   ],
+   "vocabulary": [
+    {
+     "jp": "見積書",
+     "reading": "みつもりしょ",
+     "vi": "báo giá",
+     "en": "quotation"
+    },
+    {
+     "jp": "合計",
+     "reading": "ごうけい",
+     "vi": "tổng cộng",
+     "en": "total"
+    },
+    {
+     "jp": "内訳",
+     "reading": "うちわけ",
+     "vi": "chi tiết",
+     "en": "breakdown"
+    },
+    {
+     "jp": "製品",
+     "reading": "せいひん",
+     "vi": "sản phẩm",
+     "en": "product"
+    },
+    {
+     "jp": "設置費",
+     "reading": "せっちひ",
+     "vi": "phí lắp đặt",
+     "en": "installation fee"
+    },
+    {
+     "jp": "確認",
+     "reading": "かくにん",
+     "vi": "xác nhận, kiểm tra",
+     "en": "confirmation, to check"
+    },
+    {
+     "jp": "発注",
+     "reading": "はっちゅう",
+     "vi": "đặt hàng",
+     "en": "to place an order"
+    },
+    {
+     "jp": "承認",
+     "reading": "しょうにん",
+     "vi": "phê duyệt",
+     "en": "approval"
+    },
+    {
+     "jp": "正式",
+     "reading": "せいしき",
+     "vi": "chính thức",
+     "en": "official"
+    }
+   ]
+  },
   {
    "slug": "yotei-no-kakunin",
    "date": "2026-11-28",
