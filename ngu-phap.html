@@ -127,7 +127,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
   </footer>
 </div>
 
-<script src="data/grammar.js"></script>
+<script src="data/grammar.js?v=20261202-3"></script>
 <script>
 (function(){
   "use strict";
@@ -137,6 +137,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
   var known = {};
   try{ known = JSON.parse(localStorage.getItem(LS_KEY)||"{}"); }catch(e){ known={}; }
   var currentGroup = 0, onlyUnknown = false, shuffled = false;
+  var quizState = {}; /* "gi-qi" -> chosen option index (0-based), survives re-renders/language switches */
 
   /* ===== i18n: same convention as the site's js/i18n.js — localStorage 'bjtLang', default 'ja' ===== */
   var I18N = {
@@ -297,7 +298,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
       q.options.forEach(function(op,oi){
         var b=document.createElement('button'); b.type="button"; b.className="jp"; b.textContent=(oi+1)+". "+op;
         b.addEventListener('click',function(){
-          if(div.dataset.done) return; div.dataset.done="1"; answered++;
+          if(div.dataset.done) return; div.dataset.done="1"; quizState[gi+"-"+qi]=oi; answered++;
           var isRight = (oi+1)===q.answer;
           if(isRight){ correct++; b.classList.add('correct'); }
           else{ b.classList.add('wrong'); opts.children[q.answer-1].classList.add('correct'); }
@@ -312,8 +313,21 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
       });
       div.appendChild(opts);
       var exEl=document.createElement('div'); exEl.className="explain"; div.appendChild(exEl);
+      var saved = quizState[gi+"-"+qi];
+      if(saved !== undefined){
+        div.dataset.done="1"; answered++;
+        var wasRight = (saved+1)===q.answer;
+        if(wasRight){ correct++; opts.children[saved].classList.add('correct'); }
+        else{ opts.children[saved].classList.add('wrong'); opts.children[q.answer-1].classList.add('correct'); }
+        Array.prototype.forEach.call(opts.children,function(x){ x.disabled=true; });
+        var full2 = q.example_jp_full ? '<br><span class="jp">'+q.example_jp_full+'</span>' : '';
+        var viLine2 = (lang==='vi' && q.example_vi) ? '<br>'+q.example_vi : '';
+        exEl.innerHTML = (wasRight? t('correct') : t('wrong'))+explainOf(q)+full2+viLine2;
+        exEl.classList.add('show');
+      }
       quizEl.appendChild(div);
     });
+    upd();
   }
   function renderAll(){ applyStatic(); renderGroups(); renderCards(); renderQuiz(); renderProgress(); }
   searchEl.addEventListener('input', function(){ renderGroups(); renderCards(); });
