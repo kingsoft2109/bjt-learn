@@ -1,0 +1,1258 @@
+[
+ {
+  "group": 1,
+  "range": "Ngữ pháp 1–10",
+  "group_vi": "Kính ngữ nâng cao",
+  "questions": [
+   {
+    "pattern": "お～になる",
+    "connection": "お + Vます(bỏ ます) + になる",
+    "meaning_vi": "Tôn kính: ngài/khách làm...",
+    "example_vi": "Trưởng phòng đã đọc tài liệu chưa ạ?",
+    "sentence": "部長はもう資料を＿＿＿＿か。",
+    "options": [
+     "お読みになりました",
+     "ご確認になりましたら",
+     "されます",
+     "おっしゃった"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お読みになりました」 — mẫu お～になる: Tôn kính: ngài/khách làm.... Cấu trúc: お + Vます(bỏ ます) + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "ご～になる",
+    "connection": "ご + N(Hán ngữ) + になる",
+    "meaning_vi": "Tôn kính với danh từ Hán ngữ",
+    "example_vi": "Khi ngài đã xác nhận, xin vui lòng liên hệ.",
+    "sentence": "＿＿＿＿、ご連絡ください。",
+    "options": [
+     "されます",
+     "ご確認になりましたら",
+     "おっしゃった",
+     "お持ちします"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「ご確認になりましたら」 — mẫu ご～になる: Tôn kính với danh từ Hán ngữ. Cấu trúc: ご + N(Hán ngữ) + になる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "(ら)れる (tôn kính)",
+    "connection": "Vない(bỏ ない) + れる / Vる + られる",
+    "meaning_vi": "Tôn kính nhẹ, rất phổ biến trong họp",
+    "example_vi": "Giám đốc tuần sau sẽ đi công tác.",
+    "sentence": "社長は来週、出張＿＿＿＿。",
+    "options": [
+     "おっしゃった",
+     "お持ちします",
+     "されます",
+     "伺います"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「されます」 — mẫu (ら)れる (tôn kính): Tôn kính nhẹ, rất phổ biến trong họp. Cấu trúc: Vない(bỏ ない) + れる / Vる + られる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "Động từ tôn kính đặc biệt",
+    "connection": "言う→おっしゃる / する→なさる / 行く・来る・いる→いらっしゃる / 見る→ご覧になる / 食べる・飲む→召し上がる",
+    "meaning_vi": "Nhóm động từ kính ngữ bất quy tắc, phải học thuộc nguyên con",
+    "example_vi": "Đúng như giám đốc đã nói, chúng ta sẽ thay đổi kế hoạch.",
+    "sentence": "社長が＿＿＿＿通り、計画を変更します。",
+    "options": [
+     "お持ちします",
+     "伺います",
+     "説明させていただきます",
+     "おっしゃった"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「おっしゃった」 — mẫu Động từ tôn kính đặc biệt: Nhóm động từ kính ngữ bất quy tắc, phải học thuộc nguyên con. Cấu trúc: 言う→おっしゃる / する→なさる / 行く・来る・いる→いらっしゃる / 見る→ご覧になる / 食べる・飲む→召し上がる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "お～する / ご～する",
+    "connection": "お + Vます + する / ご + N(Hán ngữ) + する",
+    "meaning_vi": "Khiêm nhượng I: tôi làm... cho ngài",
+    "example_vi": "Tôi sẽ mang tài liệu đến ạ.",
+    "sentence": "私が資料を＿＿＿＿。",
+    "options": [
+     "お持ちします",
+     "伺います",
+     "説明させていただきます",
+     "ご確認いただけませんか"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お持ちします」 — mẫu お～する / ご～する: Khiêm nhượng I: tôi làm... cho ngài. Cấu trúc: お + Vます + する / ご + N(Hán ngữ) + する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "Động từ khiêm nhượng đặc biệt",
+    "connection": "行く・聞く→伺う / 行く・来る→参る / 言う→申す・申し上げる / 見る→拝見する / もらう→いただく",
+    "meaning_vi": "Bộ khiêm nhượng cốt lõi — sai chủ ngữ là sai cả câu",
+    "example_vi": "Ngày mai 10 giờ tôi sẽ đến quý công ty.",
+    "sentence": "明日10時に御社へ＿＿＿＿。",
+    "options": [
+     "説明させていただきます",
+     "伺います",
+     "ご確認いただけませんか",
+     "でございます"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「伺います」 — mẫu Động từ khiêm nhượng đặc biệt: Bộ khiêm nhượng cốt lõi — sai chủ ngữ là sai cả câu. Cấu trúc: 行く・聞く→伺う / 行く・来る→参る / 言う→申す・申し上げる / 見る→拝見する / もらう→いただく. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "させていただく",
+    "connection": "Vさせる + ていただく",
+    "meaning_vi": "Xin phép được làm... / tôi sẽ làm (rất lịch sự)",
+    "example_vi": "Xin phép để tôi được giải thích.",
+    "sentence": "私から＿＿＿＿。",
+    "options": [
+     "ご確認いただけませんか",
+     "でございます",
+     "説明させていただきます",
+     "ご存じでしょうか"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「説明させていただきます」 — mẫu させていただく: Xin phép được làm... / tôi sẽ làm (rất lịch sự). Cấu trúc: Vさせる + ていただく. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ていただけませんか",
+    "connection": "Vて + いただけませんか / くださいませんか",
+    "meaning_vi": "Nhờ vả tôn kính: ngài có thể... giúp tôi không ạ?",
+    "example_vi": "Ngài xác nhận giúp tôi trước ngày mai được không ạ?",
+    "sentence": "明日までに＿＿＿＿。",
+    "options": [
+     "でございます",
+     "ご存じでしょうか",
+     "お読みになりました",
+     "ご確認いただけませんか"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「ご確認いただけませんか」 — mẫu ～ていただけませんか: Nhờ vả tôn kính: ngài có thể... giúp tôi không ạ?. Cấu trúc: Vて + いただけませんか / くださいませんか. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "でございます / ございます",
+    "connection": "N + でございます / ある → ございます",
+    "meaning_vi": "Dạng trang trọng nhất của です / ある",
+    "example_vi": "Tôi là Tanaka, người phụ trách. Hàng vẫn còn ạ.",
+    "sentence": "担当の田中＿＿＿＿。在庫はございます。",
+    "options": [
+     "でございます",
+     "ご存じでしょうか",
+     "お読みになりました",
+     "ご確認になりましたら"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「でございます」 — mẫu でございます / ございます: Dạng trang trọng nhất của です / ある. Cấu trúc: N + でございます / ある → ございます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "ご存じだ / 存じる / お目にかかる",
+    "connection": "知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する",
+    "meaning_vi": "Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình",
+    "example_vi": "Việc đó ngài có biết không ạ? Tôi có biết ạ.",
+    "sentence": "その件は＿＿＿＿。私は存じております。",
+    "options": [
+     "お読みになりました",
+     "ご存じでしょうか",
+     "ご確認になりましたら",
+     "されます"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「ご存じでしょうか」 — mẫu ご存じだ / 存じる / お目にかかる: Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình. Cấu trúc: 知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 2,
+  "range": "Ngữ pháp 11–20",
+  "group_vi": "Báo cáo / Đề xuất / Họp hành",
+  "questions": [
+   {
+    "pattern": "～次第です",
+    "connection": "Vる / Nの + 次第です",
+    "meaning_vi": "Là vì tình huống như vậy (giải thích lý do trong báo cáo, email xin lỗi)",
+    "example_vi": "Lần này việc sắp xếp bị chậm trễ, tôi xin được gửi lời xin lỗi như vậy.",
+    "sentence": "この度は手配が遅れましたこと、＿＿＿＿。",
+    "options": [
+     "お詫び申し上げる次第です",
+     "届き次第",
+     "について",
+     "において"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お詫び申し上げる次第です」 — mẫu ～次第です: Là vì tình huống như vậy (giải thích lý do trong báo cáo, email xin lỗi). Cấu trúc: Vる / Nの + 次第です. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～次第、",
+    "connection": "Vます + 次第",
+    "meaning_vi": "Ngay khi... thì sẽ... (chỉ hành động sắp tới)",
+    "example_vi": "Ngay khi hàng đến, tôi sẽ liên hệ ngay.",
+    "sentence": "商品が＿＿＿＿、ご連絡いたします。",
+    "options": [
+     "について",
+     "届き次第",
+     "において",
+     "を踏まえて"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「届き次第」 — mẫu ～次第、: Ngay khi... thì sẽ... (chỉ hành động sắp tới). Cấu trúc: Vます + 次第. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～について / ～に関して",
+    "connection": "N + について / に関して",
+    "meaning_vi": "Về vấn đề... (mở đầu báo cáo, họp)",
+    "example_vi": "Tôi xin giải thích về sản phẩm mới.",
+    "sentence": "新製品＿＿＿＿ご説明します。",
+    "options": [
+     "において",
+     "を踏まえて",
+     "について",
+     "に基づいて"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「について」 — mẫu ～について / ～に関して: Về vấn đề... (mở đầu báo cáo, họp). Cấu trúc: N + について / に関して. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～において / ～における",
+    "connection": "N + において / における + N",
+    "meaning_vi": "Tại / trong (lĩnh vực, địa điểm, thời điểm) — văn viết trang trọng",
+    "example_vi": "Việc này đã được quyết định trong cuộc họp.",
+    "sentence": "この件は会議＿＿＿＿決定されました。",
+    "options": [
+     "を踏まえて",
+     "に基づいて",
+     "をめぐって",
+     "において"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「において」 — mẫu ～において / ～における: Tại / trong (lĩnh vực, địa điểm, thời điểm) — văn viết trang trọng. Cấu trúc: N + において / における + N. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～を踏まえて",
+    "connection": "N + を踏まえて",
+    "meaning_vi": "Dựa trên / có cân nhắc tới (kết quả, ý kiến, tình hình)",
+    "example_vi": "Dựa trên kết quả khảo sát, chúng tôi sẽ cải tiến dịch vụ.",
+    "sentence": "アンケート結果＿＿＿＿、サービスを改善します。",
+    "options": [
+     "を踏まえて",
+     "に基づいて",
+     "をめぐって",
+     "をはじめ"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「を踏まえて」 — mẫu ～を踏まえて: Dựa trên / có cân nhắc tới (kết quả, ý kiến, tình hình). Cấu trúc: N + を踏まえて. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～に基づいて / ～に基づく",
+    "connection": "N + に基づいて / に基づく + N",
+    "meaning_vi": "Dựa theo (quy định, dữ liệu, tiêu chuẩn)",
+    "example_vi": "Hãy phán đoán dựa trên dữ liệu.",
+    "sentence": "データ＿＿＿＿判断してください。",
+    "options": [
+     "をめぐって",
+     "に基づいて",
+     "をはじめ",
+     "にあたって"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「に基づいて」 — mẫu ～に基づいて / ～に基づく: Dựa theo (quy định, dữ liệu, tiêu chuẩn). Cấu trúc: N + に基づいて / に基づく + N. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～をめぐって",
+    "connection": "N + をめぐって",
+    "meaning_vi": "Xoay quanh / tranh luận về...",
+    "example_vi": "Ý kiến bị chia rẽ xoay quanh vấn đề giá cả.",
+    "sentence": "価格＿＿＿＿意見が分かれた。",
+    "options": [
+     "をはじめ",
+     "にあたって",
+     "をめぐって",
+     "とします"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「をめぐって」 — mẫu ～をめぐって: Xoay quanh / tranh luận về.... Cấu trúc: N + をめぐって. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～をはじめ",
+    "connection": "N + をはじめ (として)",
+    "meaning_vi": "Bắt đầu từ / tiêu biểu là...",
+    "example_vi": "Từ giám đốc cho đến mọi người đều tham dự.",
+    "sentence": "社長＿＿＿＿、全員が出席した。",
+    "options": [
+     "にあたって",
+     "とします",
+     "お詫び申し上げる次第です",
+     "をはじめ"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「をはじめ」 — mẫu ～をはじめ: Bắt đầu từ / tiêu biểu là.... Cấu trúc: N + をはじめ (として). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～にあたって",
+    "connection": "Vる / N + にあたって",
+    "meaning_vi": "Nhân dịp / khi bắt đầu một việc quan trọng",
+    "example_vi": "Nhân dịp vào công ty, tôi xin gửi lời chào.",
+    "sentence": "入社＿＿＿＿、一言ご挨拶申し上げます。",
+    "options": [
+     "にあたって",
+     "とします",
+     "お詫び申し上げる次第です",
+     "届き次第"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「にあたって」 — mẫu ～にあたって: Nhân dịp / khi bắt đầu một việc quan trọng. Cấu trúc: Vる / N + にあたって. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～とします / ～ものとします",
+    "connection": "Vる / N + とします",
+    "meaning_vi": "Quy định là... (văn bản quy chế, thông báo)",
+    "example_vi": "Quy định hạn chót là đến thứ Sáu.",
+    "sentence": "締切は金曜日まで＿＿＿＿。",
+    "options": [
+     "お詫び申し上げる次第です",
+     "とします",
+     "届き次第",
+     "について"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「とします」 — mẫu ～とします / ～ものとします: Quy định là... (văn bản quy chế, thông báo). Cấu trúc: Vる / N + とします. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 3,
+  "range": "Ngữ pháp 21–30",
+  "group_vi": "Điều kiện / Giả định trong business",
+  "questions": [
+   {
+    "pattern": "～ば～ほど",
+    "connection": "Vば + Vる + ほど",
+    "meaning_vi": "Càng... càng...",
+    "example_vi": "Càng vội thì càng nhiều lỗi.",
+    "sentence": "＿＿＿＿ミスが増える。",
+    "options": [
+     "急げば急ぐほど",
+     "ある限り",
+     "引き受けた以上は",
+     "約束したからには"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「急げば急ぐほど」 — mẫu ～ば～ほど: Càng... càng.... Cấu trúc: Vば + Vる + ほど. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～限り",
+    "connection": "Vる / Nの + 限り",
+    "meaning_vi": "Chừng nào còn... / trong phạm vi...",
+    "example_vi": "Chừng nào còn hàng, chúng tôi có thể đáp ứng.",
+    "sentence": "在庫が＿＿＿＿、対応可能です。",
+    "options": [
+     "引き受けた以上は",
+     "ある限り",
+     "約束したからには",
+     "見ないことには"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「ある限り」 — mẫu ～限り: Chừng nào còn... / trong phạm vi.... Cấu trúc: Vる / Nの + 限り. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～以上は",
+    "connection": "Vる / Vた + 以上は",
+    "meaning_vi": "Một khi đã... thì phải...",
+    "example_vi": "Đã nhận việc rồi thì phải chịu trách nhiệm đến cùng.",
+    "sentence": "＿＿＿＿、最後まで責任を持つ。",
+    "options": [
+     "約束したからには",
+     "見ないことには",
+     "引き受けた以上は",
+     "さえ確保できれば"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「引き受けた以上は」 — mẫu ～以上は: Một khi đã... thì phải.... Cấu trúc: Vる / Vた + 以上は. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～からには",
+    "connection": "Vる / Vた + からには",
+    "meaning_vi": "Vì đã... nên nhất định phải...",
+    "example_vi": "Đã hứa rồi thì phải giữ lời.",
+    "sentence": "＿＿＿＿、守らなければならない。",
+    "options": [
+     "見ないことには",
+     "さえ確保できれば",
+     "万が一遅れる場合は",
+     "約束したからには"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「約束したからには」 — mẫu ～からには: Vì đã... nên nhất định phải.... Cấu trúc: Vる / Vた + からには. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ないことには～ない",
+    "connection": "Vない + ことには + Vない",
+    "meaning_vi": "Nếu không... thì không thể...",
+    "example_vi": "Không xem thực tế thì không thể phán đoán được.",
+    "sentence": "実際に＿＿＿＿判断できない。",
+    "options": [
+     "見ないことには",
+     "さえ確保できれば",
+     "万が一遅れる場合は",
+     "にしても"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「見ないことには」 — mẫu ～ないことには～ない: Nếu không... thì không thể.... Cấu trúc: Vない + ことには + Vない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～さえ～ば",
+    "connection": "N + さえ + Vば",
+    "meaning_vi": "Chỉ cần... là đủ",
+    "example_vi": "Chỉ cần đảm bảo được ngân sách là có thể bắt đầu.",
+    "sentence": "予算＿＿＿＿、開始できる。",
+    "options": [
+     "万が一遅れる場合は",
+     "さえ確保できれば",
+     "にしても",
+     "しようものなら"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「さえ確保できれば」 — mẫu ～さえ～ば: Chỉ cần... là đủ. Cấu trúc: N + さえ + Vば. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "万が一～場合は",
+    "connection": "万が一 + Vたら / 場合",
+    "meaning_vi": "Trong trường hợp vạn nhất / khẩn cấp",
+    "example_vi": "Nếu vạn nhất bị trễ, xin vui lòng liên hệ.",
+    "sentence": "＿＿＿＿、ご連絡ください。",
+    "options": [
+     "にしても",
+     "しようものなら",
+     "万が一遅れる場合は",
+     "によっては"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「万が一遅れる場合は」 — mẫu 万が一～場合は: Trong trường hợp vạn nhất / khẩn cấp. Cấu trúc: 万が一 + Vたら / 場合. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～にしても / ～としても",
+    "connection": "Vる + にしても / としても",
+    "meaning_vi": "Dù cho... đi nữa, kể cả...",
+    "example_vi": "Dù bận đi nữa cũng nên liên hệ.",
+    "sentence": "忙しい＿＿＿＿、連絡はすべきだ。",
+    "options": [
+     "しようものなら",
+     "によっては",
+     "急げば急ぐほど",
+     "にしても"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「にしても」 — mẫu ～にしても / ～としても: Dù cho... đi nữa, kể cả.... Cấu trúc: Vる + にしても / としても. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ようものなら",
+    "connection": "Vる + ようものなら",
+    "meaning_vi": "Nếu mà... (thì hậu quả xấu / khó khăn)",
+    "example_vi": "Nếu mắc lỗi thì sẽ mất uy tín.",
+    "sentence": "ミスを＿＿＿＿、信用を失う。",
+    "options": [
+     "しようものなら",
+     "によっては",
+     "急げば急ぐほど",
+     "ある限り"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「しようものなら」 — mẫu ～ようものなら: Nếu mà... (thì hậu quả xấu / khó khăn). Cấu trúc: Vる + ようものなら. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～によっては",
+    "connection": "N + によっては",
+    "meaning_vi": "Tùy trường hợp thì...",
+    "example_vi": "Tùy trường hợp, cũng có thể phải hủy bỏ.",
+    "sentence": "場合＿＿＿＿中止もあり得る。",
+    "options": [
+     "急げば急ぐほど",
+     "によっては",
+     "ある限り",
+     "引き受けた以上は"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「によっては」 — mẫu ～によっては: Tùy trường hợp thì.... Cấu trúc: N + によっては. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 4,
+  "range": "Ngữ pháp 31–40",
+  "group_vi": "Bị động / Sai khiến / Nhờ vả lịch sự",
+  "questions": [
+   {
+    "pattern": "受身形 ～(ら)れる",
+    "connection": "V → Vれる / Vられる",
+    "meaning_vi": "Bị / được... (bị động trực tiếp và bị động phiền toái)",
+    "example_vi": "Tôi bị trưởng phòng yêu cầu sửa tài liệu.",
+    "sentence": "部長に資料の修正を＿＿＿＿。",
+    "options": [
+     "求められた",
+     "作成させた",
+     "残業させられる",
+     "ご指導いただき"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「求められた」 — mẫu 受身形 ～(ら)れる: Bị / được... (bị động trực tiếp và bị động phiền toái). Cấu trúc: V → Vれる / Vられる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "使役形 ～(さ)せる",
+    "connection": "V → Vせる / Vさせる",
+    "meaning_vi": "Bắt / cho phép / giao cho ai làm",
+    "example_vi": "Tôi giao cho cấp dưới làm báo cáo.",
+    "sentence": "部下に報告書を＿＿＿＿。",
+    "options": [
+     "残業させられる",
+     "作成させた",
+     "ご指導いただき",
+     "確認してもらった"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「作成させた」 — mẫu 使役形 ～(さ)せる: Bắt / cho phép / giao cho ai làm. Cấu trúc: V → Vせる / Vさせる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "使役受身 ～(さ)せられる",
+    "connection": "V → V(さ)せられる",
+    "meaning_vi": "Bị bắt phải làm...",
+    "example_vi": "Gần đây tôi thường bị bắt tăng ca.",
+    "sentence": "最近、＿＿＿＿ことが多い。",
+    "options": [
+     "ご指導いただき",
+     "確認してもらった",
+     "残業させられる",
+     "印刷しておきます"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「残業させられる」 — mẫu 使役受身 ～(さ)せられる: Bị bắt phải làm.... Cấu trúc: V → V(さ)せられる. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ていただく / ～てくださる",
+    "connection": "Vて + いただく (khiêm) / くださる (tôn kính)",
+    "meaning_vi": "Được ngài làm cho... (ân huệ từ cấp trên/khách)",
+    "example_vi": "Cảm ơn ngài đã chỉ dẫn cho tôi.",
+    "sentence": "＿＿＿＿、ありがとうございます。",
+    "options": [
+     "確認してもらった",
+     "印刷しておきます",
+     "お答えしかねます",
+     "ご指導いただき"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「ご指導いただき」 — mẫu ～ていただく / ～てくださる: Được ngài làm cho... (ân huệ từ cấp trên/khách). Cấu trúc: Vて + いただく (khiêm) / くださる (tôn kính). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～てもらう",
+    "connection": "Vて + もらう",
+    "meaning_vi": "Nhờ ai làm cho (nội bộ, trung tính)",
+    "example_vi": "Tôi nhờ đồng nghiệp xác nhận giúp.",
+    "sentence": "同僚に＿＿＿＿。",
+    "options": [
+     "確認してもらった",
+     "印刷しておきます",
+     "お答えしかねます",
+     "間に合いかねない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「確認してもらった」 — mẫu ～てもらう: Nhờ ai làm cho (nội bộ, trung tính). Cấu trúc: Vて + もらう. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ておく",
+    "connection": "Vて + おく",
+    "meaning_vi": "Làm sẵn / làm trước để chuẩn bị",
+    "example_vi": "Tôi sẽ in sẵn tài liệu trước cuộc họp.",
+    "sentence": "会議前に資料を＿＿＿＿。",
+    "options": [
+     "お答えしかねます",
+     "印刷しておきます",
+     "間に合いかねない",
+     "お願い申し上げます"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「印刷しておきます」 — mẫu ～ておく: Làm sẵn / làm trước để chuẩn bị. Cấu trúc: Vて + おく. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～かねます",
+    "connection": "Vます + かねます",
+    "meaning_vi": "Không thể làm được (từ chối lịch sự trong business)",
+    "example_vi": "Câu hỏi đó tôi xin phép khó có thể trả lời.",
+    "sentence": "その質問には＿＿＿＿。",
+    "options": [
+     "間に合いかねない",
+     "お願い申し上げます",
+     "お答えしかねます",
+     "お手数をおかけしますが"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「お答えしかねます」 — mẫu ～かねます: Không thể làm được (từ chối lịch sự trong business). Cấu trúc: Vます + かねます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～かねない",
+    "connection": "Vます + かねない",
+    "meaning_vi": "Có nguy cơ sẽ... (điều xấu xảy ra)",
+    "example_vi": "Cứ thế này thì có nguy cơ không kịp hạn giao hàng.",
+    "sentence": "このままでは納期に＿＿＿＿。",
+    "options": [
+     "お願い申し上げます",
+     "お手数をおかけしますが",
+     "求められた",
+     "間に合いかねない"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「間に合いかねない」 — mẫu ～かねない: Có nguy cơ sẽ... (điều xấu xảy ra). Cấu trúc: Vます + かねない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "ご～ください / ～ようお願い申し上げます",
+    "connection": "ご + N + ください / ～ようお願い申し上げます",
+    "meaning_vi": "Yêu cầu lịch sự chuẩn trong email / họp",
+    "example_vi": "Rất mong nhận được sự hợp tác của quý vị.",
+    "sentence": "ご協力のほど、よろしく＿＿＿＿。",
+    "options": [
+     "お願い申し上げます",
+     "お手数をおかけしますが",
+     "求められた",
+     "作成させた"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お願い申し上げます」 — mẫu ご～ください / ～ようお願い申し上げます: Yêu cầu lịch sự chuẩn trong email / họp. Cấu trúc: ご + N + ください / ～ようお願い申し上げます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "お手数をおかけしますが / 恐れ入りますが",
+    "connection": "Cushion word + câu yêu cầu",
+    "meaning_vi": "Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả)",
+    "example_vi": "Xin lỗi làm phiền, ngài vui lòng điền vào đây ạ.",
+    "sentence": "＿＿＿＿、ご記入ください。",
+    "options": [
+     "求められた",
+     "お手数をおかけしますが",
+     "作成させた",
+     "残業させられる"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「お手数をおかけしますが」 — mẫu お手数をおかけしますが / 恐れ入りますが: Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả). Cấu trúc: Cushion word + câu yêu cầu. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 5,
+  "range": "Ngữ pháp 41–50",
+  "group_vi": "Email / Văn bản thương mại",
+  "questions": [
+   {
+    "pattern": "拝啓 ～ 敬具",
+    "connection": "Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định)",
+    "meaning_vi": "Kính gửi... / Kính thư (mở — kết thư trang trọng)",
+    "example_vi": "Kính gửi, xin chúc quý công ty ngày càng thịnh vượng.",
+    "sentence": "＿＿＿＿ 時下ますますご清栄のこととお喜び申し上げます。",
+    "options": [
+     "拝啓",
+     "につき",
+     "に際し",
+     "をもって"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「拝啓」 — mẫu 拝啓 ～ 敬具: Kính gửi... / Kính thư (mở — kết thư trang trọng). Cấu trúc: Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～につき",
+    "connection": "N / Vる + につき",
+    "meaning_vi": "Do / vì / nhân dịp... (thông báo) — cũng có nghĩa 'mỗi...'",
+    "example_vi": "Do thi công, đường sẽ bị cấm lưu thông.",
+    "sentence": "工事＿＿＿＿、通行止めとなります。",
+    "options": [
+     "に際し",
+     "につき",
+     "をもって",
+     "ご査収ください"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「につき」 — mẫu ～につき: Do / vì / nhân dịp... (thông báo) — cũng có nghĩa 'mỗi...'. Cấu trúc: N / Vる + につき. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～に際し / ～に際して",
+    "connection": "Vる / N + に際し(て)",
+    "meaning_vi": "Nhân dịp / khi... (trang trọng hơn 時に)",
+    "example_vi": "Nhân dịp khai mạc, tôi xin phát biểu đôi lời.",
+    "sentence": "開会＿＿＿＿、一言ご挨拶申し上げます。",
+    "options": [
+     "をもって",
+     "ご査収ください",
+     "に際し",
+     "のほど"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「に際し」 — mẫu ～に際し / ～に際して: Nhân dịp / khi... (trang trọng hơn 時に). Cấu trúc: Vる / N + に際し(て). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～をもって",
+    "connection": "N + をもって",
+    "meaning_vi": "Bằng / kể từ... (chốt thông báo, kết thúc)",
+    "example_vi": "Chúng tôi sẽ kết thúc việc tiếp nhận kể từ hôm nay.",
+    "sentence": "本日＿＿＿＿受付を終了いたします。",
+    "options": [
+     "ご査収ください",
+     "のほど",
+     "何卒",
+     "をもって"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「をもって」 — mẫu ～をもって: Bằng / kể từ... (chốt thông báo, kết thúc). Cấu trúc: N + をもって. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "ご査収ください",
+    "connection": "ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản)",
+    "meaning_vi": "Xin ngài kiểm tra và nhận (tài liệu đính kèm)",
+    "example_vi": "Xin ngài kiểm tra tài liệu đính kèm.",
+    "sentence": "添付資料を＿＿＿＿。",
+    "options": [
+     "ご査収ください",
+     "のほど",
+     "何卒",
+     "平素は"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「ご査収ください」 — mẫu ご査収ください: Xin ngài kiểm tra và nhận (tài liệu đính kèm). Cấu trúc: ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～のほど よろしくお願いいたします",
+    "connection": "N + のほど + よろしくお願いいたします",
+    "meaning_vi": "Xin vui lòng... (のほど làm mềm yêu cầu)",
+    "example_vi": "Rất mong ngài xác nhận giúp cho.",
+    "sentence": "ご確認＿＿＿＿、よろしくお願いいたします。",
+    "options": [
+     "何卒",
+     "のほど",
+     "平素は",
+     "お詫び申し上げます"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「のほど」 — mẫu ～のほど よろしくお願いいたします: Xin vui lòng... (のほど làm mềm yêu cầu). Cấu trúc: N + のほど + よろしくお願いいたします. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "何卒 (なにとぞ)",
+    "connection": "何卒 + お願い申し上げます",
+    "meaning_vi": "Rất mong / bằng mọi cách (nhấn mạnh lịch sự tối đa)",
+    "example_vi": "Vô cùng mong quý vị giúp đỡ.",
+    "sentence": "＿＿＿＿よろしくお願い申し上げます。",
+    "options": [
+     "平素は",
+     "お詫び申し上げます",
+     "何卒",
+     "貴社"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「何卒」 — mẫu 何卒 (なにとぞ): Rất mong / bằng mọi cách (nhấn mạnh lịch sự tối đa). Cấu trúc: 何卒 + お願い申し上げます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "平素は / 時下 / 益々",
+    "connection": "Cụm mở đầu thư cố định",
+    "meaning_vi": "Bấy lâu nay / dạo này / ngày càng (lời chào mở thư)",
+    "example_vi": "Xin chân thành cảm ơn sự quan tâm đặc biệt của quý vị bấy lâu nay.",
+    "sentence": "＿＿＿＿格別のご高配を賜り、厚く御礼申し上げます。",
+    "options": [
+     "お詫び申し上げます",
+     "貴社",
+     "拝啓",
+     "平素は"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「平素は」 — mẫu 平素は / 時下 / 益々: Bấy lâu nay / dạo này / ngày càng (lời chào mở thư). Cấu trúc: Cụm mở đầu thư cố định. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "お詫び申し上げます / 厚く御礼申し上げます",
+    "connection": "Cụm kết thư xin lỗi / cảm ơn cố định (văn viết)",
+    "meaning_vi": "Tôi xin tạ lỗi / xin chân thành cảm ơn",
+    "example_vi": "Tôi thành thật xin lỗi vì đã gây phiền phức.",
+    "sentence": "ご迷惑をおかけし、深く＿＿＿＿。",
+    "options": [
+     "お詫び申し上げます",
+     "貴社",
+     "拝啓",
+     "につき"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お詫び申し上げます」 — mẫu お詫び申し上げます / 厚く御礼申し上げます: Tôi xin tạ lỗi / xin chân thành cảm ơn. Cấu trúc: Cụm kết thư xin lỗi / cảm ơn cố định (văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "貴社 / 弊社 / 当社 ・ 御中 / 様",
+    "connection": "貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様",
+    "meaning_vi": "Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT",
+    "example_vi": "Gửi người phụ trách của quý công ty, công ty chúng tôi xin đề xuất.",
+    "sentence": "＿＿＿＿のご担当者様へ、弊社からご提案いたします。",
+    "options": [
+     "拝啓",
+     "貴社",
+     "につき",
+     "に際し"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「貴社」 — mẫu 貴社 / 弊社 / 当社 ・ 御中 / 様: Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT. Cấu trúc: 貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 6,
+  "range": "Ngữ pháp 51–60",
+  "group_vi": "Nhượng bộ / Tương phản / Mục đích / Lý do",
+  "questions": [
+   {
+    "pattern": "～にもかかわらず",
+    "connection": "Vる / N + にもかかわらず",
+    "meaning_vi": "Mặc dù... nhưng... (trang trọng)",
+    "example_vi": "Mặc dù đã nỗ lực nhưng không ra kết quả.",
+    "sentence": "努力した＿＿＿＿、結果が出なかった。",
+    "options": [
+     "にもかかわらず",
+     "を問わず",
+     "とはいえ",
+     "知りつつも"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「にもかかわらず」 — mẫu ～にもかかわらず: Mặc dù... nhưng... (trang trọng). Cấu trúc: Vる / N + にもかかわらず. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～にかかわらず / ～を問わず",
+    "connection": "N + にかかわらず / を問わず",
+    "meaning_vi": "Bất kể / không phân biệt...",
+    "example_vi": "Có thể ứng tuyển bất kể kinh nghiệm.",
+    "sentence": "経験＿＿＿＿応募できます。",
+    "options": [
+     "とはいえ",
+     "を問わず",
+     "知りつつも",
+     "反面"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「を問わず」 — mẫu ～にかかわらず / ～を問わず: Bất kể / không phân biệt.... Cấu trúc: N + にかかわらず / を問わず. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ものの / ～とはいえ",
+    "connection": "Vる + ものの / とはいえ",
+    "meaning_vi": "Tuy rằng... nhưng thực tế lại khác",
+    "example_vi": "Tuy nói là cần thiết nhưng ngân sách lại không đủ.",
+    "sentence": "必要だ＿＿＿＿、予算が足りない。",
+    "options": [
+     "知りつつも",
+     "反面",
+     "とはいえ",
+     "おかげで"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「とはいえ」 — mẫu ～ものの / ～とはいえ: Tuy rằng... nhưng thực tế lại khác. Cấu trúc: Vる + ものの / とはいえ. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～つつ(も)",
+    "connection": "Vます + つつ(も)",
+    "meaning_vi": "Vừa... vừa / tuy... nhưng vẫn",
+    "example_vi": "Tuy biết là hại sức khỏe nhưng vẫn tăng ca liên tục.",
+    "sentence": "体に悪いと＿＿＿＿、残業が続く。",
+    "options": [
+     "反面",
+     "おかげで",
+     "上で",
+     "知りつつも"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「知りつつも」 — mẫu ～つつ(も): Vừa... vừa / tuy... nhưng vẫn. Cấu trúc: Vます + つつ(も). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～反面 / ～一方で",
+    "connection": "Vる / Nの + 反面 / ～一方で",
+    "meaning_vi": "Mặt khác / trong khi đó (tương phản hai mặt)",
+    "example_vi": "Tiện lợi nhưng mặt khác chi phí lại cao.",
+    "sentence": "便利な＿＿＿＿、コストが高い。",
+    "options": [
+     "反面",
+     "おかげで",
+     "上で",
+     "につれて"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「反面」 — mẫu ～反面 / ～一方で: Mặt khác / trong khi đó (tương phản hai mặt). Cấu trúc: Vる / Nの + 反面 / ～一方で. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～おかげで / ～せいで / ～により",
+    "connection": "Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết)",
+    "meaning_vi": "Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức",
+    "example_vi": "Nhờ mọi người mà chúng tôi đã kịp hạn giao hàng.",
+    "sentence": "皆様の＿＿＿＿納期に間に合いました。",
+    "options": [
+     "上で",
+     "おかげで",
+     "につれて",
+     "どころか"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「おかげで」 — mẫu ～おかげで / ～せいで / ～により: Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức. Cấu trúc: Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ために / ～上で",
+    "connection": "Vる + ために (mục đích) / Vる + 上で (khi làm...)",
+    "meaning_vi": "Để... / khi... (lưu ý quan trọng khi làm)",
+    "example_vi": "Khi ký hợp đồng, cần phải lưu ý.",
+    "sentence": "契約する＿＿＿＿、注意が必要だ。",
+    "options": [
+     "につれて",
+     "どころか",
+     "上で",
+     "からといって"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「上で」 — mẫu ～ために / ～上で: Để... / khi... (lưu ý quan trọng khi làm). Cấu trúc: Vる + ために (mục đích) / Vる + 上で (khi làm...). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～につれて / ～に伴って",
+    "connection": "Vる / N + につれて / に伴って",
+    "meaning_vi": "Cùng với sự thay đổi của... thì... cũng thay đổi theo",
+    "example_vi": "Doanh số tăng thì công việc cũng tăng theo.",
+    "sentence": "売上が増える＿＿＿＿、業務も増えた。",
+    "options": [
+     "どころか",
+     "からといって",
+     "にもかかわらず",
+     "につれて"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「につれて」 — mẫu ～につれて / ～に伴って: Cùng với sự thay đổi của... thì... cũng thay đổi theo. Cấu trúc: Vる / N + につれて / に伴って. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～どころか / ～どころではない",
+    "connection": "N/Vる + どころか / どころではない",
+    "meaning_vi": "Đâu chỉ... mà còn ngược lại / không phải lúc để...",
+    "example_vi": "Đâu có tăng lãi, còn bị lỗ nữa.",
+    "sentence": "増益＿＿＿＿、赤字になった。",
+    "options": [
+     "どころか",
+     "からといって",
+     "にもかかわらず",
+     "を問わず"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「どころか」 — mẫu ～どころか / ～どころではない: Đâu chỉ... mà còn ngược lại / không phải lúc để.... Cấu trúc: N/Vる + どころか / どころではない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～からといって",
+    "connection": "Vる + からといって",
+    "meaning_vi": "Chỉ vì... mà không nên / không hẳn...",
+    "example_vi": "Chỉ vì rẻ mà chưa chắc chất lượng đã kém.",
+    "sentence": "安い＿＿＿＿品質が悪いとは限らない。",
+    "options": [
+     "にもかかわらず",
+     "からといって",
+     "を問わず",
+     "とはいえ"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「からといって」 — mẫu ～からといって: Chỉ vì... mà không nên / không hẳn.... Cấu trúc: Vる + からといって. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 7,
+  "range": "Ngữ pháp 61–70",
+  "group_vi": "Kết luận / Nhấn mạnh / Đánh giá",
+  "questions": [
+   {
+    "pattern": "～ざるを得ない",
+    "connection": "Vない(bỏ ない) + ざるを得ない / する→せざるを得ない",
+    "meaning_vi": "Không còn cách nào khác, buộc phải...",
+    "example_vi": "Vì phải cắt giảm chi phí, buộc phải tăng giá.",
+    "sentence": "コスト削減のため、値上げ＿＿＿＿。",
+    "options": [
+     "せざるを得ない",
+     "にほかならない",
+     "にすぎない",
+     "わけにはいかない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「せざるを得ない」 — mẫu ～ざるを得ない: Không còn cách nào khác, buộc phải.... Cấu trúc: Vない(bỏ ない) + ざるを得ない / する→せざるを得ない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～にほかならない",
+    "connection": "N / Vる + にほかならない",
+    "meaning_vi": "Chính là / không gì khác ngoài... (kết luận nhấn mạnh)",
+    "example_vi": "Thành công chính là kết quả của nỗ lực.",
+    "sentence": "成功は努力の結果＿＿＿＿。",
+    "options": [
+     "にすぎない",
+     "にほかならない",
+     "わけにはいかない",
+     "に相違ない"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「にほかならない」 — mẫu ～にほかならない: Chính là / không gì khác ngoài... (kết luận nhấn mạnh). Cấu trúc: N / Vる + にほかならない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～にすぎない",
+    "connection": "Vる / N + にすぎない",
+    "meaning_vi": "Chỉ là / không hơn...",
+    "example_vi": "Đó chỉ là một ví dụ mà thôi.",
+    "sentence": "それは一例＿＿＿＿。",
+    "options": [
+     "わけにはいかない",
+     "に相違ない",
+     "にすぎない",
+     "とは限らない"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「にすぎない」 — mẫu ～にすぎない: Chỉ là / không hơn.... Cấu trúc: Vる / N + にすぎない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～わけにはいかない / ～わけがない / ～わけではない",
+    "connection": "Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn)",
+    "meaning_vi": "Bộ ba わけ — phân biệt liên tục ra đề BJT",
+    "example_vi": "Vì là cuộc họp quan trọng nên không thể nghỉ được.",
+    "sentence": "重要な会議なので休む＿＿＿＿。",
+    "options": [
+     "に相違ない",
+     "とは限らない",
+     "あり得る",
+     "わけにはいかない"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「わけにはいかない」 — mẫu ～わけにはいかない / ～わけがない / ～わけではない: Bộ ba わけ — phân biệt liên tục ra đề BJT. Cấu trúc: Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～に違いない / ～に相違ない",
+    "connection": "Vる / N + に違いない / に相違ない (văn viết)",
+    "meaning_vi": "Chắc chắn là...",
+    "example_vi": "Đây chắc chắn là lỗi của công ty chúng tôi.",
+    "sentence": "これは当社のミス＿＿＿＿。",
+    "options": [
+     "に相違ない",
+     "とは限らない",
+     "あり得る",
+     "取りようがない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「に相違ない」 — mẫu ～に違いない / ～に相違ない: Chắc chắn là.... Cấu trúc: Vる / N + に違いない / に相違ない (văn viết). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～とは限らない",
+    "connection": "Vる / N + とは限らない",
+    "meaning_vi": "Không hẳn lúc nào cũng...",
+    "example_vi": "Không hẳn đồ đắt là đồ tốt.",
+    "sentence": "高いものが良い＿＿＿＿。",
+    "options": [
+     "あり得る",
+     "とは限らない",
+     "取りようがない",
+     "すべきだ"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「とは限らない」 — mẫu ～とは限らない: Không hẳn lúc nào cũng.... Cấu trúc: Vる / N + とは限らない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～得る / ～得ない",
+    "connection": "Vます + 得る(うる) / 得ない(えない)",
+    "meaning_vi": "Có thể / không thể xảy ra (khả năng lý thuyết)",
+    "example_vi": "Đó là lỗi có thể xảy ra. Chuyện đó không thể nào xảy ra.",
+    "sentence": "＿＿＿＿ミスです。そんなことはあり得ない。",
+    "options": [
+     "取りようがない",
+     "すべきだ",
+     "あり得る",
+     "やむを得ない"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「あり得る」 — mẫu ～得る / ～得ない: Có thể / không thể xảy ra (khả năng lý thuyết). Cấu trúc: Vます + 得る(うる) / 得ない(えない). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～ようがない",
+    "connection": "Vます + ようがない",
+    "meaning_vi": "Không có cách nào để...",
+    "example_vi": "Không có cách nào để liên lạc được.",
+    "sentence": "連絡の＿＿＿＿。",
+    "options": [
+     "すべきだ",
+     "やむを得ない",
+     "せざるを得ない",
+     "取りようがない"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「取りようがない」 — mẫu ～ようがない: Không có cách nào để.... Cấu trúc: Vます + ようがない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～べきだ / ～べきではない",
+    "connection": "Vる + べきだ",
+    "meaning_vi": "Nên / không nên (đánh giá, đề xuất mạnh)",
+    "example_vi": "Nên xác nhận trước.",
+    "sentence": "事前に確認＿＿＿＿。",
+    "options": [
+     "すべきだ",
+     "やむを得ない",
+     "せざるを得ない",
+     "にほかならない"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「すべきだ」 — mẫu ～べきだ / ～べきではない: Nên / không nên (đánh giá, đề xuất mạnh). Cấu trúc: Vる + べきだ. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "やむを得ない / ～しかない",
+    "connection": "やむを得ない (cụm cố định) / Vる + しかない",
+    "meaning_vi": "Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない)",
+    "example_vi": "Do hoàn cảnh bất khả kháng, chúng tôi xin hoãn lại.",
+    "sentence": "＿＿＿＿事情により延期します。",
+    "options": [
+     "せざるを得ない",
+     "やむを得ない",
+     "にほかならない",
+     "にすぎない"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「やむを得ない」 — mẫu やむを得ない / ～しかない: Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない). Cấu trúc: やむを得ない (cụm cố định) / Vる + しかない. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ },
+ {
+  "group": 8,
+  "range": "Ngữ pháp 71–80",
+  "group_vi": "Quán dụng ngữ / Cụm business cố định",
+  "questions": [
+   {
+    "pattern": "お世話になっております",
+    "connection": "Cụm chào cố định (điện thoại / email)",
+    "meaning_vi": "Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác)",
+    "example_vi": "Cảm ơn quý vị đã luôn chiếu cố. Tôi là Tanaka ở công ty XX.",
+    "sentence": "いつも＿＿＿＿。〇〇社の田中です。",
+    "options": [
+     "お世話になっております",
+     "かしこまりました",
+     "恐れ入りますが",
+     "賜りますよう"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「お世話になっております」 — mẫu お世話になっております: Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác). Cấu trúc: Cụm chào cố định (điện thoại / email). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "承知いたしました / かしこまりました",
+    "connection": "Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách",
+    "meaning_vi": "Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất)",
+    "example_vi": "Vâng, tôi đã rõ ạ. Tôi sẽ xử lý ngay.",
+    "sentence": "＿＿＿＿。すぐに対応いたします。",
+    "options": [
+     "恐れ入りますが",
+     "かしこまりました",
+     "賜りますよう",
+     "てまで"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「かしこまりました」 — mẫu 承知いたしました / かしこまりました: Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất). Cấu trúc: Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "恐れ入りますが / 申し訳ございません / お詫び申し上げます",
+    "connection": "3 cấp xin lỗi / làm phiền tăng dần",
+    "meaning_vi": "Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết)",
+    "example_vi": "Xin lỗi làm phiền, ngài có thể nói lại một lần nữa không ạ?",
+    "sentence": "＿＿＿＿、もう一度お願いできますか。",
+    "options": [
+     "賜りますよう",
+     "てまで",
+     "恐れ入りますが",
+     "使いよう"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「恐れ入りますが」 — mẫu 恐れ入りますが / 申し訳ございません / お詫び申し上げます: Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết). Cấu trúc: 3 cấp xin lỗi / làm phiền tăng dần. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～賜りますよう",
+    "connection": "賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます",
+    "meaning_vi": "Rất mong nhận được sự... của quý vị",
+    "example_vi": "Rất mong nhận được sự thông cảm của quý vị.",
+    "sentence": "ご理解＿＿＿＿お願い申し上げます。",
+    "options": [
+     "てまで",
+     "使いよう",
+     "おかげさまで",
+     "賜りますよう"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「賜りますよう」 — mẫu ～賜りますよう: Rất mong nhận được sự... của quý vị. Cấu trúc: 賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "～てまで",
+    "connection": "Vて + まで",
+    "meaning_vi": "Đến mức phải làm... (thường mang ý phê phán) — câu mẫu chính thức BJT",
+    "example_vi": "Không nên xây nhà máy đến mức bất chấp sự phản đối của người dân.",
+    "sentence": "住民の反対を押し切っ＿＿＿＿工場を建てるべきではない。",
+    "options": [
+     "てまで",
+     "使いよう",
+     "おかげさまで",
+     "取り急ぎ"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「てまで」 — mẫu ～てまで: Đến mức phải làm... (thường mang ý phê phán) — câu mẫu chính thức BJT. Cấu trúc: Vて + まで. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "Vます + よう",
+    "connection": "Vます + よう (使いよう, 言いよう...)",
+    "meaning_vi": "Cách làm... / tùy cách... mà kết quả khác nhau",
+    "example_vi": "Dữ liệu này tùy cách dùng cũng có thể có ích.",
+    "sentence": "このデータも＿＿＿＿によっては役立つ。",
+    "options": [
+     "おかげさまで",
+     "使いよう",
+     "取り急ぎ",
+     "いかがですか"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「使いよう」 — mẫu Vます + よう: Cách làm... / tùy cách... mà kết quả khác nhau. Cấu trúc: Vます + よう (使いよう, 言いよう...). Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "おかげさまで / ご清栄 / ご健勝",
+    "connection": "Cụm xã giao trong thư từ",
+    "meaning_vi": "Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư)",
+    "example_vi": "Nhờ ơn quý vị, việc đã hoàn thành suôn sẻ.",
+    "sentence": "＿＿＿＿、無事に完了いたしました。",
+    "options": [
+     "取り急ぎ",
+     "いかがですか",
+     "おかげさまで",
+     "お先に失礼いたします"
+    ],
+    "answer": 3,
+    "explain_vi": "Đáp án đúng là 「おかげさまで」 — mẫu おかげさまで / ご清栄 / ご健勝: Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư). Cấu trúc: Cụm xã giao trong thư từ. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "取り急ぎ / まずは",
+    "connection": "取り急ぎ + báo cáo / まずは + お詫び・ご報告",
+    "meaning_vi": "Xin báo nhanh trước / trước hết xin... (kết email gấp)",
+    "example_vi": "Xin báo nhanh tới đây trước ạ.",
+    "sentence": "＿＿＿＿ご報告まで。",
+    "options": [
+     "いかがですか",
+     "お先に失礼いたします",
+     "お世話になっております",
+     "取り急ぎ"
+    ],
+    "answer": 4,
+    "explain_vi": "Đáp án đúng là 「取り急ぎ」 — mẫu 取り急ぎ / まずは: Xin báo nhanh trước / trước hết xin... (kết email gấp). Cấu trúc: 取り急ぎ + báo cáo / まずは + お詫び・ご報告. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "ご都合はいかがですか / よろしければ",
+    "connection": "Hỏi lịch trình / cushion 'nếu được thì'",
+    "meaning_vi": "Lịch của ngài thế nào ạ? / nếu ngài không phiền...",
+    "example_vi": "Ngày mai lịch của ngài thế nào ạ?",
+    "sentence": "明日のご都合は＿＿＿＿。",
+    "options": [
+     "いかがですか",
+     "お先に失礼いたします",
+     "お世話になっております",
+     "かしこまりました"
+    ],
+    "answer": 1,
+    "explain_vi": "Đáp án đúng là 「いかがですか」 — mẫu ご都合はいかがですか / よろしければ: Lịch của ngài thế nào ạ? / nếu ngài không phiền.... Cấu trúc: Hỏi lịch trình / cushion 'nếu được thì'. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   },
+   {
+    "pattern": "お先に失礼します / お疲れ様です",
+    "connection": "Cụm chào nơi làm việc cố định",
+    "meaning_vi": "Tôi xin phép về trước / anh chị vất vả rồi",
+    "example_vi": "Tôi xin phép về trước. Anh chị vất vả rồi ạ.",
+    "sentence": "＿＿＿＿。お疲れ様でした。",
+    "options": [
+     "お世話になっております",
+     "お先に失礼いたします",
+     "かしこまりました",
+     "恐れ入りますが"
+    ],
+    "answer": 2,
+    "explain_vi": "Đáp án đúng là 「お先に失礼いたします」 — mẫu お先に失礼します / お疲れ様です: Tôi xin phép về trước / anh chị vất vả rồi. Cấu trúc: Cụm chào nơi làm việc cố định. Các lựa chọn còn lại là dạng của mẫu ngữ pháp khác trong cùng nhóm, không hợp với chủ ngữ / ngữ cảnh của câu này."
+   }
+  ]
+ }
+]
