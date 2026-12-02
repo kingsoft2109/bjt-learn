@@ -1,0 +1,1726 @@
+{
+ "schemaVersion": 1,
+ "kind": "bjt.dailyPracticeIndex",
+ "generatedAt": "2026-12-02",
+ "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
+ "totalDays": 32,
+ "totalQuestions": 372,
+ "days": [
+  {
+   "day": 1,
+   "id": "day1",
+   "tag": "ngay-1",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第1回 — 診断テスト 聴解",
+   "titleHtml": "第1回 — 診断テスト <span class=\"jp\">聴解</span>",
+   "subtitle": "会話3セット · 9問 · 重点ポイント：「まだ〜ていない」— 未確認・未承認",
+   "timeSeconds": 2100,
+   "timeMinutes": 35,
+   "questionCount": 9,
+   "segmentCount": 3,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — お客様とのアポイント",
+     "mp3": "assets/day1-seg1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 注文と在庫",
+     "mp3": "assets/day1-seg2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 出張と経費の承認",
+     "mp3": "assets/day1-seg3.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/day1-seg1.mp3",
+     "assets/day1-seg2.mp3",
+     "assets/day1-seg3.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day1.json",
+   "hasJs": true,
+   "sizeBytes": 24292
+  },
+  {
+   "day": 2,
+   "id": "day2",
+   "tag": "ngay-2",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第2回 — 診断テスト 読解",
+   "titleHtml": "第2回 — 診断テスト <span class=\"jp\">読解</span>",
+   "subtitle": "3テキスト · 9問 · メールと価格表を読んで、詳細と数値を照らし合わせる",
+   "timeSeconds": 1800,
+   "timeMinutes": 30,
+   "questionCount": 9,
+   "segmentCount": 3,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 社内メール",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 社内印刷室の料金表",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 業務メール",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day2.json",
+   "hasJs": true,
+   "sizeBytes": 11997
+  },
+  {
+   "day": 3,
+   "id": "day3",
+   "tag": "ngay-3",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第3回 — 診断テスト 聴読解",
+   "titleHtml": "第3回 — 診断テスト <span class=\"jp\">聴読解</span>",
+   "subtitle": "3セット · 9問 · 音声を聞きながら表を読み、聞いた数値と表の数値を照らし合わせる",
+   "timeSeconds": 2100,
+   "timeMinutes": 35,
+   "questionCount": 9,
+   "segmentCount": 3,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 月次売上表",
+     "mp3": "assets/day3-seg1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 週間会議スケジュール",
+     "mp3": "assets/day3-seg2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 研修室の料金表",
+     "mp3": "assets/day3-seg3.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/day3-seg1.mp3",
+     "assets/day3-seg2.mp3",
+     "assets/day3-seg3.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day3.json",
+   "hasJs": true,
+   "sizeBytes": 17939
+  },
+  {
+   "day": 4,
+   "id": "day4",
+   "tag": "ngay-4",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第4回 — ドリル 聴読解（数値の加減）",
+   "titleHtml": "第4回 — ドリル <span class=\"jp\">聴読解</span>（数値の加減）",
+   "subtitle": "3セット · 9問 · 間違えやすい聞き取りスキルをドリル：聞きながら表から加減すると数字を取り違える",
+   "timeSeconds": 2100,
+   "timeMinutes": 35,
+   "questionCount": 9,
+   "segmentCount": 3,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 上半期の売上報告",
+     "mp3": "assets/day4-seg1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 今週の納品スケジュール",
+     "mp3": "assets/day4-seg2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 研修用の機器レンタル",
+     "mp3": "assets/day4-seg3.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/day4-seg1.mp3",
+     "assets/day4-seg2.mp3",
+     "assets/day4-seg3.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day4.json",
+   "hasJs": true,
+   "sizeBytes": 20517
+  },
+  {
+   "day": 5,
+   "id": "day5",
+   "tag": "ngay-5",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第5回 — 練習 聴解",
+   "titleHtml": "第5回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 会話3セット + <span class=\"jp\">説明・案内</span>のお知らせ1セット（新形式） · 2026年10月29日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 明日の会議の資料印刷",
+     "mp3": "assets/ngay5-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 名古屋出張の日程変更",
+     "mp3": "assets/ngay5-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — A社の注文と在庫",
+     "mp3": "assets/ngay5-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 食堂の営業時間のお知らせ（説明・案内）",
+     "mp3": "assets/ngay5-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay5-doan1.mp3",
+     "assets/ngay5-doan2.mp3",
+     "assets/ngay5-doan3.mp3",
+     "assets/ngay5-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day5.json",
+   "hasJs": true,
+   "sizeBytes": 24018
+  },
+  {
+   "day": 6,
+   "id": "day6",
+   "tag": "ngay-6",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第6回 — 練習 読解",
+   "titleHtml": "第6回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年10月30日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — メール：研修日程の変更",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — お知らせ：新しい経費精算ルール",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 議事録：発売新商品",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 長文報告書：第3四半期営業報告",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day6.json",
+   "hasJs": true,
+   "sizeBytes": 16774
+  },
+  {
+   "day": 7,
+   "id": "day7",
+   "tag": "ngay-7",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第7回 — 時間測定テスト 聴読解",
+   "titleHtml": "第7回 — 時間測定テスト <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · 各セットにグラフ／表／メール／メモと会話の音声 · 2026年10月31日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 棒グラフ：新商品の月別売上",
+     "mp3": "assets/ngay7-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 出張日程表",
+     "mp3": "assets/ngay7-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 注文書メール",
+     "mp3": "assets/ngay7-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 新商品の発売について（議事録メモ）",
+     "mp3": "assets/ngay7-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay7-doan1.mp3",
+     "assets/ngay7-doan2.mp3",
+     "assets/ngay7-doan3.mp3",
+     "assets/ngay7-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day7.json",
+   "hasJs": true,
+   "sizeBytes": 24976
+  },
+  {
+   "day": 8,
+   "id": "day8",
+   "tag": "ngay-8",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第8回 — 練習 聴解",
+   "titleHtml": "第8回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 第2週 — 敬語：会議資料の準備 · お客様からの電話 · 進捗報告 · 会議室変更の伝言メッセージ · 2026年11月2日（月）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 会議資料の準備",
+     "mp3": "assets/ngay8-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — お客様（A社）からの電話",
+     "mp3": "assets/ngay8-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 進捗報告",
+     "mp3": "assets/ngay8-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 伝言メッセージ：会議室の変更（留守番電話）",
+     "mp3": "assets/ngay8-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay8-doan1.mp3",
+     "assets/ngay8-doan2.mp3",
+     "assets/ngay8-doan3.mp3",
+     "assets/ngay8-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day8.json",
+   "hasJs": true,
+   "sizeBytes": 24104
+  },
+  {
+   "day": 9,
+   "id": "day9",
+   "tag": "ngay-9",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第9回 — 練習 読解",
+   "titleHtml": "第9回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年11月3日（火）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — お客様のメール：注文数量の変更",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 営業報告書：10月の売上",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — お知らせ：在宅勤務の申請",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 語彙・文法：メールに敬語を入れる",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day9.json",
+   "hasJs": true,
+   "sizeBytes": 18731
+  },
+  {
+   "day": 10,
+   "id": "day10",
+   "tag": "ngay-10",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第10回 — 練習 聴読解",
+   "titleHtml": "第10回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · 各セットにグラフ／メール／表／フォームと会話の音声 · 2026年11月4日（水）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 棒グラフ：新商品の月別売上",
+     "mp3": "assets/ngay10-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 注文書メール",
+     "mp3": "assets/ngay10-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 日程表",
+     "mp3": "assets/ngay10-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 会議室予約申込書",
+     "mp3": "assets/ngay10-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay10-doan1.mp3",
+     "assets/ngay10-doan2.mp3",
+     "assets/ngay10-doan3.mp3",
+     "assets/ngay10-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day10.json",
+   "hasJs": true,
+   "sizeBytes": 24882
+  },
+  {
+   "day": 11,
+   "id": "day11",
+   "tag": "ngay-11",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第11回 — 練習 聴解",
+   "titleHtml": "第11回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 会議資料の準備 · 会議の日程変更と同じ日の2つのイベント · 出荷の進捗 · <span class=\"jp\">発表会</span>の準備をする3人の会議 · 2026年11月5日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 会議資料の準備",
+     "mp3": "assets/ngay11-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — B社との会議の日程変更",
+     "mp3": "assets/ngay11-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 出荷の進捗",
+     "mp3": "assets/ngay11-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 3人の会議：発表会の準備",
+     "mp3": "assets/ngay11-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay11-doan1.mp3",
+     "assets/ngay11-doan2.mp3",
+     "assets/ngay11-doan3.mp3",
+     "assets/ngay11-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day11.json",
+   "hasJs": true,
+   "sizeBytes": 25846
+  },
+  {
+   "day": 12,
+   "id": "day12",
+   "tag": "ngay-12",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第12回 — 練習 読解",
+   "titleHtml": "第12回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年11月6日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 営業報告書：11月の売上",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 議事録：新製品発売の準備会議",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 社内規定：出張費の精算",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 取引先への手紙：部品Xの仕様変更と値上げ",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day12.json",
+   "hasJs": true,
+   "sizeBytes": 26074
+  },
+  {
+   "day": 13,
+   "id": "day13",
+   "tag": "ngay-13",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第13回 — 時間測定テスト 読解",
+   "titleHtml": "第13回 — 時間測定テスト <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月7日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — §1 文法語彙問題：穴埋め",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — §2 表現力問題：正しい敬語表現を選ぶ",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — §3 短文読解：社内メール — 11月の研修費",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 長文：半期報告書",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day13.json",
+   "hasJs": true,
+   "sizeBytes": 24648
+  },
+  {
+   "day": 14,
+   "id": "day14",
+   "tag": "ngay-14",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第14回 — 練習 聴解",
+   "titleHtml": "第14回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · お客様からの電話 · 日程変更：<span class=\"jp\">社内説明会</span> + <span class=\"jp\">商品研修</span> · 出荷の進捗 + <span class=\"jp\">契約書</span> · <span class=\"jp\">社内研修の案内</span>のお知らせ · 2026年11月9日（月）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — お客様からの電話",
+     "mp3": "assets/ngay14-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 日程変更：社内説明会 + 商品研修",
+     "mp3": "assets/ngay14-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 出荷の進捗 + 未締結の契約書",
+     "mp3": "assets/ngay14-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 説明・案内：社内研修の案内（1人によるアナウンス）",
+     "mp3": "assets/ngay14-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay14-doan1.mp3",
+     "assets/ngay14-doan2.mp3",
+     "assets/ngay14-doan3.mp3",
+     "assets/ngay14-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day14.json",
+   "hasJs": true,
+   "sizeBytes": 26303
+  },
+  {
+   "day": 15,
+   "id": "day15",
+   "tag": "ngay-15",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第15回 — 練習 読解",
+   "titleHtml": "第15回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月10日（火）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 新オフィスへの移転について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 短文読解：社内メール — 10月度 売上報告",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 短文読解：報告書 — 新規事業報告書（オンライン相談窓口）",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 社内規定：テレワークの利用について",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day15.json",
+   "hasJs": true,
+   "sizeBytes": 28360
+  },
+  {
+   "day": 16,
+   "id": "day16",
+   "tag": "ngay-16",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第16回 — 練習 聴読解",
+   "titleHtml": "第16回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · 各セットに表／グラフ／メール／フォームと会話の音声 · 2026年11月11日（水）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 売上表：10月の支店別売上",
+     "mp3": "assets/ngay16-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 棒グラフ：製品Xの月別生産台数",
+     "mp3": "assets/ngay16-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — メール：納品と請求書について",
+     "mp3": "assets/ngay16-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 出張申請書：大阪出張",
+     "mp3": "assets/ngay16-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay16-doan1.mp3",
+     "assets/ngay16-doan2.mp3",
+     "assets/ngay16-doan3.mp3",
+     "assets/ngay16-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day16.json",
+   "hasJs": true,
+   "sizeBytes": 22467
+  },
+  {
+   "day": 17,
+   "id": "day17",
+   "tag": "ngay-17",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第17回 — 練習 聴解",
+   "titleHtml": "第17回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 電話：入荷 + <span class=\"jp\">契約書</span> · 日程変更：<span class=\"jp\">商談</span> + 同じ日の予定 · 会議資料の準備 · <span class=\"jp\">新製品発表会</span>の準備会議（セット4はローテーション） · 2026年11月12日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 電話：入荷 + 契約書",
+     "mp3": "assets/ngay17-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 日程変更：A社との商談 + 社内研修",
+     "mp3": "assets/ngay17-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 会議資料の準備",
+     "mp3": "assets/ngay17-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 会議：新製品発表会の準備（3人の会議、ローテーション形式）",
+     "mp3": "assets/ngay17-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay17-doan1.mp3",
+     "assets/ngay17-doan2.mp3",
+     "assets/ngay17-doan3.mp3",
+     "assets/ngay17-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day17.json",
+   "hasJs": true,
+   "sizeBytes": 28925
+  },
+  {
+   "day": 18,
+   "id": "day18",
+   "tag": "ngay-18",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第18回 — 練習 読解",
+   "titleHtml": "第18回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月13日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 出張申請の手続きについて",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 短文読解：社内メール — 11月度 研修費報告",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 短文読解：手紙 — パッケージデザインの検討依頼",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 短文読解：議事録 — 11月10日 新製品販売会議",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day18.json",
+   "hasJs": true,
+   "sizeBytes": 31644
+  },
+  {
+   "day": 19,
+   "id": "day19",
+   "tag": "ngay-19",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第19回 — 時間測定テスト 聴解",
+   "titleHtml": "第19回 — 時間測定テスト <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 電話：納品日程と数量の変更 · 会議室の変更と同じ日の2つのイベント · 注文 + 支払い · <span class=\"jp\">留守番電話</span> — 伝言メッセージ（セット4はローテーション） · 2026年11月14日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 電話：納品日程と数量の変更",
+     "mp3": "assets/ngay19-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 会議室の変更と同じ日の2つのイベント",
+     "mp3": "assets/ngay19-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 注文 + 支払い",
+     "mp3": "assets/ngay19-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 留守番電話：打ち合わせについての伝言（ローテーション形式）",
+     "mp3": "assets/ngay19-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay19-doan1.mp3",
+     "assets/ngay19-doan2.mp3",
+     "assets/ngay19-doan3.mp3",
+     "assets/ngay19-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day19.json",
+   "hasJs": true,
+   "sizeBytes": 25729
+  },
+  {
+   "day": 20,
+   "id": "day20",
+   "tag": "ngay-20",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第20回 — 練習 聴解",
+   "titleHtml": "第20回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · 電話：<span class=\"jp\">打ち合わせ</span>の時刻変更 + 参加人数 · 同じ日の2つのイベント：<span class=\"jp\">研修 + 懇親会</span> · <span class=\"jp\">会議室の利用料 + 備品レンタル</span> · <span class=\"jp\">説明・案内</span> — <span class=\"jp\">社内研修</span>のお知らせ（セット4はローテーション） · 2026年11月16日（月）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 電話：打ち合わせの時刻変更 + 参加人数",
+     "mp3": "assets/ngay20-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 同じ日の2つのイベント：研修 + 懇親会",
+     "mp3": "assets/ngay20-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 会議室の利用料 + 備品レンタル",
+     "mp3": "assets/ngay20-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 説明・案内：社内研修についてのお知らせ（ローテーション形式）",
+     "mp3": "assets/ngay20-doan4.mp3"
+    }
+   ],
+   "ansFormat": "letter",
+   "media": {
+    "audio": [
+     "assets/ngay20-doan1.mp3",
+     "assets/ngay20-doan2.mp3",
+     "assets/ngay20-doan3.mp3",
+     "assets/ngay20-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day20.json",
+   "hasJs": true,
+   "sizeBytes": 28197
+  },
+  {
+   "day": 21,
+   "id": "day21",
+   "tag": "ngay-21",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第21回 — 練習 読解",
+   "titleHtml": "第21回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月17日（火）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 新システムの導入について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現力：会話の穴埋め — 丁寧で柔らかい言い方",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 短文読解：社内メール — 10月度 広告費報告",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 長文読解：報告書 — 11月度 販売促進活動の報告",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day21.json",
+   "hasJs": true,
+   "sizeBytes": 30694
+  },
+  {
+   "day": 22,
+   "id": "day22",
+   "tag": "ngay-22",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第22回 — 練習 聴読解",
+   "titleHtml": "第22回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">製品A / 製品B</span>の売上棒グラフ · 同じ日の2つのイベント：<span class=\"jp\">研修 + 商談</span> · <span class=\"jp\">大会議室</span>のレンタル料金表（1割引） · <span class=\"jp\">納品依頼書</span>フォーム + 項目を修正する音声（セット4はローテーション） · 2026年11月18日（水）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 棒グラフ：製品A・製品Bの売上（10–12月）",
+     "mp3": "assets/ngay22-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 同じ日の2つのイベント：社内研修 + 商談",
+     "mp3": "assets/ngay22-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 料金表：大会議室レンタル + プロジェクター",
+     "mp3": "assets/ngay22-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 納品依頼書：納品フォーム + 項目を修正する音声（ローテーション形式）",
+     "mp3": "assets/ngay22-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay22-doan1.mp3",
+     "assets/ngay22-doan2.mp3",
+     "assets/ngay22-doan3.mp3",
+     "assets/ngay22-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day22.json",
+   "hasJs": true,
+   "sizeBytes": 36136
+  },
+  {
+   "day": 23,
+   "id": "day23",
+   "tag": "ngay-23",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第23回 — 練習 聴解",
+   "titleHtml": "第23回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">社内研修</span>の参加者と資料 · 2つのイベント：<span class=\"jp\">社内説明会 + 商品研修</span> · <span class=\"jp\">出荷</span>の進捗 · 3人の会議：<span class=\"jp\">新製品の発売</span>（セット4はローテーション） · 2026年11月19日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 社内研修の参加者と資料",
+     "mp3": "assets/ngay23-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 2つのイベント：社内説明会 + 商品研修",
+     "mp3": "assets/ngay23-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 出荷の進捗",
+     "mp3": "assets/ngay23-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 3人の会議：新製品の発売",
+     "mp3": "assets/ngay23-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay23-doan1.mp3",
+     "assets/ngay23-doan2.mp3",
+     "assets/ngay23-doan3.mp3",
+     "assets/ngay23-doan4.mp3"
+    ],
+    "images": [
+     "assets/day23-seg1-q1.jpg",
+     "assets/day23-seg1-q2.jpg",
+     "assets/day23-seg1-q3.jpg",
+     "assets/day23-seg2-q4.jpg",
+     "assets/day23-seg2-q5.jpg",
+     "assets/day23-seg2-q6.jpg",
+     "assets/day23-seg3-q7.jpg",
+     "assets/day23-seg3-q8.jpg",
+     "assets/day23-seg3-q9.jpg",
+     "assets/day23-seg4-q10.jpg",
+     "assets/day23-seg4-q11.jpg",
+     "assets/day23-seg4-q12.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day23.json",
+   "hasJs": true,
+   "sizeBytes": 30437
+  },
+  {
+   "day": 24,
+   "id": "day24",
+   "tag": "ngay-24",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第24回 — 練習 読解",
+   "titleHtml": "第24回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · §1 <span class=\"jp\">語彙・文法</span>（クレーム対応） · §2 <span class=\"jp\">表現読解</span>（見積り・価格交渉） · §3 <span class=\"jp\">お知らせ</span>（採用説明会） + <span class=\"jp\">社内規則</span>（出張旅費規程） · 2026年11月20日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 商品の不具合に関する対応について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：会話の穴埋め — 見積り・価格交渉",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：掲示・お知らせ — 新卒採用説明会の開催について",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：長文 — 社内規則（抜粋）：出張旅費規程",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day24.json",
+   "hasJs": true,
+   "sizeBytes": 33532
+  },
+  {
+   "day": 25,
+   "id": "day25",
+   "tag": "ngay-25",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第25回 — 練習 聴解",
+   "titleHtml": "第25回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（デパートのレジ前） · <span class=\"jp\">発言聴解</span>（電話応対・取次ぎ + 契約・請求） · <span class=\"jp\">総合聴解</span>（販売管理システムのトラブル） · 2026年11月21日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（デパートの1階・レジ前）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（電話応対・取次ぎ）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 発言聴解（契約・請求・支払い条件）",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（新しい販売管理システムのトラブル）",
+     "mp3": "assets/ngay25-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day25-L1-q1.mp3",
+     "assets/day25-L1-q2.mp3",
+     "assets/day25-L1-q3.mp3",
+     "assets/day25-L2-q4.mp3",
+     "assets/day25-L2-q5.mp3",
+     "assets/day25-L2-q6.mp3",
+     "assets/day25-L3-q7.mp3",
+     "assets/day25-L3-q8.mp3",
+     "assets/day25-L3-q9.mp3",
+     "assets/ngay25-doan4.mp3"
+    ],
+    "images": [
+     "assets/day25-L1a-scene.jpg",
+     "assets/day25-L1b-scene.jpg",
+     "assets/day25-L1c-scene.jpg",
+     "assets/day25-seg2-q4.jpg",
+     "assets/day25-seg2-q5.jpg",
+     "assets/day25-seg2-q6.jpg",
+     "assets/day25-seg3-q7.jpg",
+     "assets/day25-seg3-q8.jpg",
+     "assets/day25-seg3-q9.jpg",
+     "assets/day25-seg4-q10.jpg",
+     "assets/day25-seg4-q11.jpg",
+     "assets/day25-seg4-q12.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day25.json",
+   "hasJs": false,
+   "sizeBytes": 37106
+  },
+  {
+   "day": 26,
+   "id": "day26",
+   "tag": "ngay-26",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第26回 — 練習 総合復習",
+   "titleHtml": "第26回 — 練習 <span class=\"jp\">総合復習</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（工場の検査） · <span class=\"jp\">発言聴解</span>（銀行・融資） · <span class=\"jp\">資料聴読解</span>（新製品キャンペーンのチラシ） · <span class=\"jp\">総合読解</span>（大阪出張の報告） · 2026年11月22日（日）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（工場の検査場）",
+     "mp3": "assets/ngay26-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（銀行・融資）",
+     "mp3": "assets/ngay26-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 資料聴読解（新製品キャンペーンのチラシ）",
+     "mp3": "assets/ngay26-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解（大阪出張の報告）",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay26-doan1.mp3",
+     "assets/ngay26-doan2.mp3",
+     "assets/ngay26-doan3.mp3"
+    ],
+    "images": [
+     "assets/day26-L1a-scene.jpg",
+     "assets/day26-L1b-scene.jpg",
+     "assets/day26-L1c-scene.jpg",
+     "assets/day26-seg2-q4.jpg",
+     "assets/day26-seg2-q5.jpg",
+     "assets/day26-seg2-q6.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day26.json",
+   "hasJs": false,
+   "sizeBytes": 40012
+  },
+  {
+   "day": 27,
+   "id": "day27",
+   "tag": "ngay-27",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第27回 — 練習 聴解",
+   "titleHtml": "第27回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（展示会のブース） · <span class=\"jp\">発言聴解</span>（顧客訪問・アポイント） · <span class=\"jp\">総合聴解</span>（在庫・発注・検品 + 銀行融資） · 2026年11月23日（月）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（展示会のブース）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（顧客訪問・アポイント）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴解（新商品の検品）",
+     "mp3": "assets/ngay27-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（銀行融資の申し込み）",
+     "mp3": "assets/ngay27-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day27-L1-q1.mp3",
+     "assets/day27-L1-q2.mp3",
+     "assets/day27-L1-q3.mp3",
+     "assets/day27-L2-q4.mp3",
+     "assets/day27-L2-q5.mp3",
+     "assets/day27-L2-q6.mp3",
+     "assets/ngay27-doan3.mp3",
+     "assets/ngay27-doan4.mp3"
+    ],
+    "images": [
+     "assets/day27-L1a-scene.jpg",
+     "assets/day27-L1b-scene.jpg",
+     "assets/day27-L1c-scene.jpg",
+     "assets/day27-seg2-q4.jpg",
+     "assets/day27-seg2-q5.jpg",
+     "assets/day27-seg2-q6.jpg",
+     "assets/day27-seg3-q7.jpg",
+     "assets/day27-seg3-q8.jpg",
+     "assets/day27-seg3-q9.jpg",
+     "assets/day27-seg4-q10.jpg",
+     "assets/day27-seg4-q11.jpg",
+     "assets/day27-seg4-q12.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day27.json",
+   "hasJs": false,
+   "sizeBytes": 39125
+  },
+  {
+   "day": 28,
+   "id": "day28",
+   "tag": "ngay-28",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第28回 — 練習 読解",
+   "titleHtml": "第28回 — 練習 <span class=\"jp\">読解</span>",
+   "subtitle": "4セット · 12問 · §1 <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料） · §2 <span class=\"jp\">表現読解</span>（新製品キャンペーン） · §3 <span class=\"jp\">新聞記事</span>（人気商品の自主回収） + <span class=\"jp\">社内メール</span>（A社向け配送遅れ） · 2026年11月26日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 新製品発表会のプレゼン資料について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：会話の穴埋め — 新製品キャンペーン",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：新聞記事 — 人気商品の自主回収について",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：社内メール — A社向け商品の配送遅れについて",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day28.json",
+   "hasJs": false,
+   "sizeBytes": 37804
+  },
+  {
+   "day": 29,
+   "id": "day29",
+   "tag": "ngay-29",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第29回 — 練習 聴読解",
+   "titleHtml": "第29回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（出張の予定変更 + プリンターの不具合） · <span class=\"jp\">資料聴読解</span>（備品カタログ） · <span class=\"jp\">総合聴読解</span>（採用面接スケジュール） · 2026年11月27日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 状況把握（出張の予定変更 + 経費精算）",
+     "mp3": "assets/ngay29-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 資料聴読解（新オフィス用備品カタログ）",
+     "mp3": "assets/ngay29-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴読解（採用面接スケジュール + 人事部メモ）",
+     "mp3": "assets/ngay29-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 状況把握（プリンターの不具合 — クレームの電話）",
+     "mp3": "assets/ngay29-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay29-doan1.mp3",
+     "assets/ngay29-doan2.mp3",
+     "assets/ngay29-doan3.mp3",
+     "assets/ngay29-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day29.json",
+   "hasJs": false,
+   "sizeBytes": 38496
+  },
+  {
+   "day": 30,
+   "id": "day30",
+   "tag": "ngay-30",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第30回 — 練習 聴解",
+   "titleHtml": "第30回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（スーパーのレジ前） · <span class=\"jp\">発言聴解</span>（電話応対・取次ぎ・伝言） · <span class=\"jp\">総合聴解</span>（見積り・価格交渉 + 契約・請求・支払い条件） · 2026年11月28日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（スーパーのレジ前）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（電話応対・取次ぎ・伝言）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴解（見積り・価格交渉）",
+     "mp3": "assets/ngay30-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（契約・請求・支払い条件）",
+     "mp3": "assets/ngay30-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day30-L1-q1.mp3",
+     "assets/day30-L1-q2.mp3",
+     "assets/day30-L1-q3.mp3",
+     "assets/day30-L2-q4.mp3",
+     "assets/day30-L2-q5.mp3",
+     "assets/day30-L2-q6.mp3",
+     "assets/ngay30-doan3.mp3",
+     "assets/ngay30-doan4.mp3"
+    ],
+    "images": [
+     "assets/day30-L1a-scene.jpg",
+     "assets/day30-L1b-scene.jpg",
+     "assets/day30-L1c-scene.jpg",
+     "assets/day30-seg2-q4.jpg",
+     "assets/day30-seg2-q5.jpg",
+     "assets/day30-seg2-q6.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day30.json",
+   "hasJs": false,
+   "sizeBytes": 43952
+  },
+  {
+   "day": 31,
+   "id": "day31",
+   "tag": "ngay-31",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第31回 — 練習 読解",
+   "titleHtml": "第31回 — 練習 読解",
+   "subtitle": "4セット · 12問 · §1 語彙・文法（備品の発注手続きの変更） · §2 表現読解（顧客訪問・アポイント） · §3 掲示（新製品展示会） + 報告書（社内システムの障害） · 2026年11月30日（月）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 備品の発注手続きの変更について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：会話の穴埋め — 顧客訪問・アポイント",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：掲示 — 新製品展示会のご案内",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：報告書 — 社内システムの障害に関する調査報告",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day31.json",
+   "hasJs": false,
+   "sizeBytes": 36270
+  },
+  {
+   "day": 32,
+   "id": "day32",
+   "tag": "ngay-32",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第32回 — 練習 聴読解",
+   "titleHtml": "第32回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（新製品の発売日） · <span class=\"jp\">資料聴読解</span>（見積書・融資のご案内メール） · <span class=\"jp\">総合聴読解</span>（検査結果レポート＋営業部へのメール） · 2026年12月1日（火）",
+   "timeSeconds": 1800,
+   "timeMinutes": 30,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 状況把握（新製品の発売日を決める会議）",
+     "mp3": "assets/ngay32-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 資料聴読解（新製品キャンペーンの見積書）",
+     "mp3": "assets/ngay32-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 資料聴読解（銀行からの融資のご案内メール）",
+     "mp3": "assets/ngay32-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴読解（検査結果レポート＋営業部へのメール）",
+     "mp3": "assets/ngay32-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay32-doan1.mp3",
+     "assets/ngay32-doan2.mp3",
+     "assets/ngay32-doan3.mp3",
+     "assets/ngay32-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day32.json",
+   "hasJs": false,
+   "sizeBytes": 36618
+  }
+ ]
+}

@@ -1934,8 +1934,9 @@ window.VOCAB_DAYS = [];
       }
     });
   }
-  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', start); }
-  else{ start(); }
+  function boot(){ loadJSON('data/exams/days.json?v=1').then(function(m){ var ids = ((m && m.days) || []).map(function(d){ return d && d.id; }).filter(Boolean); if(ids.length){ DAY_FILES = ids; window.BJT_DAYS_INDEX = m; } }).catch(function(){}).then(start); }
+  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', boot); }
+  else{ boot(); }
 })();
 </script>
 <script>
