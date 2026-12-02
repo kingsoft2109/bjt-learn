@@ -87,7 +87,8 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
 <body>
 <header class="topbar">
   <a class="brand" href="index.html">BJT <span>CBT</span> / BJT模擬テスト・試験室</a>
-  <a class="home-btn" href="index.html">🏠 ホーム</a>
+  <select id="langSel" aria-label="Language" style="margin-left:auto;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:8px 10px;font:inherit;font-weight:700"><option value="ja">日本語</option><option value="vi">Tiếng Việt</option><option value="en">English</option></select>
+  <a class="home-btn" href="index.html" style="margin-left:0">🏠 ホーム</a>
 </header>
 <div class="wrap">
   <nav class="pillnav" aria-label="セクション案内">
@@ -99,8 +100,8 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
     <a href="video.html">動画ライブラリ</a>
   </nav>
 
-  <h1>文法カード — 80 mẫu ngữ pháp BJT hay ra thi nhất</h1>
-  <p class="intro">80 điểm ngữ pháp được chọn lọc từ đề mẫu BJT chính thức và văn phong thương mại thực tế: kính ngữ nâng cao, báo cáo/họp hành, email thương mại, điều kiện, nhượng bộ và kết luận. Chia thành 8 nhóm × 10 mẫu — mỗi ngày học 1 nhóm bằng thẻ lật, sau đó làm ngay bài trắc nghiệm điền khuyết của nhóm đó. Bấm vào thẻ để lật, bấm 🔊 để nghe câu ví dụ.</p>
+  <h1 id="h1">文法カード — 80 mẫu ngữ pháp BJT hay ra thi nhất</h1>
+  <p class="intro" id="intro">80 điểm ngữ pháp được chọn lọc từ đề mẫu BJT chính thức và văn phong thương mại thực tế: kính ngữ nâng cao, báo cáo/họp hành, email thương mại, điều kiện, nhượng bộ và kết luận. Chia thành 8 nhóm × 10 mẫu — mỗi ngày học 1 nhóm bằng thẻ lật, sau đó làm ngay bài trắc nghiệm điền khuyết của nhóm đó. Bấm vào thẻ để lật, bấm 🔊 để nghe câu ví dụ.</p>
 
   <div class="toolbar">
     <input type="search" id="search" placeholder="🔍 Tìm mẫu ngữ pháp, nghĩa tiếng Việt, ví dụ... (vd: ざるを得ない, kính ngữ, xin lỗi)">
@@ -116,13 +117,13 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
   <p class="empty" id="empty" hidden>Không tìm thấy mẫu ngữ pháp nào khớp. Thử từ khóa khác nhé.</p>
 
   <section class="quiz" id="quizSection">
-    <h2 style="margin-top:0">✎ Luyện tập trắc nghiệm — <span id="quizTitle"></span></h2>
-    <p class="score">Điểm: <span id="score">0 / 0</span></p>
+    <h2 style="margin-top:0"><span id="quizHeadingPrefix">✎ Luyện tập trắc nghiệm — </span><span id="quizTitle"></span></h2>
+    <p class="score"><span id="scoreLabel">Điểm: </span><span id="score">0 / 0</span></p>
     <div id="quiz"></div>
   </section>
 
   <footer>
-    <p>Nguồn chọn lọc: Đề mẫu chính thức BJT (日本漢字能力検定協会), BJTビジネス日本語能力テスト 読解 実力養成問題集, 新完全マスター文法 N1/N2, 敬語の指針 (文化審議会). Lưu ý: BJT không công bố danh sách ngữ pháp chính thức — danh sách này tổng hợp các mẫu có tần suất xuất hiện cao nhất trong đề mẫu và văn bản thương mại.</p>
+    <p id="footerNote">Nguồn chọn lọc: Đề mẫu chính thức BJT (日本漢字能力検定協会), BJTビジネス日本語能力テスト 読解 実力養成問題集, 新完全マスター文法 N1/N2, 敬語の指針 (文化審議会). Lưu ý: BJT không công bố danh sách ngữ pháp chính thức — danh sách này tổng hợp các mẫu có tần suất xuất hiện cao nhất trong đề mẫu và văn bản thương mại.</p>
   </footer>
 </div>
 
@@ -137,10 +138,58 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
   try{ known = JSON.parse(localStorage.getItem(LS_KEY)||"{}"); }catch(e){ known={}; }
   var currentGroup = 0, onlyUnknown = false, shuffled = false;
 
+  /* ===== i18n: same convention as the site's js/i18n.js — localStorage 'bjtLang', default 'ja' ===== */
+  var I18N = {
+    h1:{ja:"文法カード — BJT頻出文法80項目",vi:"Thẻ ngữ pháp — 80 mẫu ngữ pháp BJT hay ra thi nhất",en:"Grammar cards — 80 most frequent BJT patterns"},
+    intro:{ja:"公式サンプル問題と実際のビジネス文書から選んだ80項目です。敬語、報告・会議、ビジネスメール、条件、譲歩、結論の表現を8グループ×10項目で学びます。カードをクリックすると裏返り、下の穴埋め練習で確認できます。🔊で例文を聞けます。",vi:"80 điểm ngữ pháp được chọn lọc từ đề mẫu BJT chính thức và văn phong thương mại thực tế: kính ngữ nâng cao, báo cáo/họp hành, email thương mại, điều kiện, nhượng bộ và kết luận. Chia thành 8 nhóm × 10 mẫu — bấm vào thẻ để lật, làm ngay bài trắc nghiệm điền khuyết của nhóm ở phía dưới. Bấm 🔊 để nghe câu ví dụ.",en:"80 patterns selected from official BJT sample questions and real business writing: advanced keigo, reports and meetings, business email, conditions, concession and conclusions. 8 groups of 10 — click a card to flip it, then try the fill-in quiz for the group below. Press 🔊 to hear the example."},
+    searchPh:{ja:"🔍 文法・意味・例文を検索（例：ざるを得ない、敬語）",vi:"🔍 Tìm mẫu ngữ pháp, nghĩa, ví dụ... (vd: ざるを得ない, kính ngữ, xin lỗi)",en:"🔍 Search patterns, meanings, examples... (e.g. ざるを得ない, keigo)"},
+    shuffle:{ja:"🔀 シャッフル",vi:"🔀 Xáo trộn thẻ",en:"🔀 Shuffle"},
+    onlyUnknown:{ja:"未習得だけ表示",vi:"Chỉ hiện chưa thuộc",en:"Only not learned"},
+    showAll:{ja:"すべて表示",vi:"Hiện tất cả",en:"Show all"},
+    knownCount:{ja:"習得済み",vi:"Đã thuộc",en:"Learned"},
+    allGroups:{ja:"全80項目",vi:"Tất cả 80 mẫu",en:"All 80 patterns"},
+    allGroupsSub:{ja:"検索と組み合わせて",vi:"Dùng kèm ô tìm kiếm",en:"Use with search"},
+    patterns10:{ja:"10項目",vi:"10 mẫu",en:"10 patterns"},
+    groupPrefix:{ja:"文法 ",vi:"Ngữ pháp ",en:"Grammar "},
+    clickFlip:{ja:"クリックでめくる",vi:"Bấm để lật thẻ",en:"Click to flip"},
+    badgeHigh:{ja:"BJT頻出",vi:"BJT tần suất CAO",en:"High frequency in BJT"},
+    listen:{ja:"🔊 例文を聞く",vi:"🔊 Nghe ví dụ",en:"🔊 Hear example"},
+    markKnown:{ja:"習得済みにする",vi:"Đánh dấu đã thuộc",en:"Mark as learned"},
+    isKnown:{ja:"✓ 習得済み",vi:"✓ Đã thuộc",en:"✓ Learned"},
+    quizPrefix:{ja:"✎ 穴埋め練習 — ",vi:"✎ Luyện tập trắc nghiệm — ",en:"✎ Fill-in quiz — "},
+    quizGroup:{ja:"グループ ",vi:"Nhóm ",en:"Group "},
+    score:{ja:"スコア",vi:"Điểm",en:"Score"},
+    answered:{ja:"回答済み",vi:"đã làm",en:"answered"},
+    question:{ja:"問題",vi:"Câu",en:"Question"},
+    correct:{ja:"⭕ 正解！ ",vi:"⭕ Chính xác! ",en:"⭕ Correct! "},
+    wrong:{ja:"❌ 不正解。",vi:"❌ Chưa đúng. ",en:"❌ Not quite. "},
+    empty:{ja:"一致する文法がありません。別のキーワードで試してください。",vi:"Không tìm thấy mẫu ngữ pháp nào khớp. Thử từ khóa khác nhé.",en:"No pattern matches. Try another keyword."},
+    noData:{ja:"データを読み込めませんでした。data/grammar.js が同じ場所にあるか確認してください。",vi:"Chưa tải được dữ liệu. Hãy chắc chắn file data/grammar.js nằm cạnh trang này.",en:"Could not load data. Make sure data/grammar.js sits next to this page."},
+    footer:{ja:"出典：BJT公式サンプル問題（日本漢字能力検定協会）、BJTビジネス日本語能力テスト 読解 実力養成問題集、新完全マスター文法 N1/N2、敬語の指針（文化審議会）。BJTは公式の文法リストを公開していないため、本ページは頻出項目を編集したものです。",vi:"Nguồn chọn lọc: Đề mẫu chính thức BJT (日本漢字能力検定協会), BJTビジネス日本語能力テスト 読解 実力養成問題集, 新完全マスター文法 N1/N2, 敬語の指針 (文化審議会). Lưu ý: BJT không công bố danh sách ngữ pháp chính thức — danh sách này tổng hợp các mẫu có tần suất xuất hiện cao nhất trong đề mẫu và văn bản thương mại.",en:"Sources: official BJT sample questions (The Kanji Kentei / Japan Kanji Aptitude Testing Foundation), BJT Reading practice books, Shin Kanzen Master Grammar N1/N2, and the Keigo Guidelines (Council for Cultural Affairs). Note: BJT publishes no official grammar list — this page compiles the patterns that appear most often in sample questions and business documents."}
+  };
+  var lang = "ja";
+  try{ var s = localStorage.getItem("bjtLang"); if(["ja","vi","en"].indexOf(s)>-1) lang = s; }catch(e){}
+  function t(k){ var e = I18N[k]; return (e && (e[lang] || e.en || e.vi)) || k; }
+  function groupName(g){
+    if(lang==="en") return g.group_en || g.group_vi;
+    if(lang==="ja") return g.group_ja || g.group_vi;
+    return g.group_vi;
+  }
+  function meaningOf(c){
+    if(lang==="en") return c.meaning_en || c.meaning_vi;
+    if(lang==="ja") return c.meaning_ja || c.meaning_vi;
+    return c.meaning_vi;
+  }
+  function explainOf(q){
+    if(lang==="ja") return q.explain_ja || q.explain_en || q.explain_vi;
+    if(lang==="en") return q.explain_en || q.explain_vi;
+    return q.explain_vi;
+  }
+
   var grid = document.getElementById('grid'), groupsEl = document.getElementById('groups'),
       quizEl = document.getElementById('quiz'), quizTitle = document.getElementById('quizTitle'),
       scoreEl = document.getElementById('score'), emptyEl = document.getElementById('empty'),
-      searchEl = document.getElementById('search');
+      searchEl = document.getElementById('search'), langSel = document.getElementById('langSel');
 
   function saveKnown(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(known)); }catch(e){} }
   function keyOf(g,i){ return g+"-"+i; }
@@ -151,29 +200,40 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
     }catch(e){}
   }
   function totalKnown(){ return Object.keys(known).filter(function(k){return known[k];}).length; }
+  function applyStatic(){
+    document.documentElement.lang = lang;
+    document.getElementById('h1').textContent = t('h1');
+    document.getElementById('intro').textContent = t('intro');
+    searchEl.placeholder = t('searchPh');
+    document.getElementById('shuffleBtn').textContent = t('shuffle');
+    document.getElementById('onlyUnknownBtn').textContent = onlyUnknown? t('showAll') : t('onlyUnknown');
+    emptyEl.textContent = t('empty');
+    document.getElementById('footerNote').textContent = t('footer');
+    document.getElementById('quizHeadingPrefix').textContent = t('quizPrefix');
+    if(langSel) langSel.value = lang;
+  }
   function renderProgress(){
     var total = DAYS.reduce(function(s,g){return s+g.cards.length;},0), k = totalKnown();
     document.getElementById('progressBar').style.width = total? (k/total*100)+"%" : "0%";
-    document.getElementById('progressText').textContent = "Đã thuộc: "+k+" / "+total;
+    document.getElementById('progressText').textContent = t('knownCount')+": "+k+" / "+total;
   }
   function renderGroups(){
     groupsEl.innerHTML="";
     DAYS.forEach(function(g,gi){
       var b=document.createElement('button'); b.type="button";
       if(gi===currentGroup && !searchEl.value) b.className="active";
-      b.innerHTML = "<span class='jp'>文法 "+g.day+"</span><small>"+g.group_vi+" — 10 mẫu</small>";
+      b.innerHTML = "<span class='jp'>"+t('groupPrefix')+g.day+"</span><small>"+groupName(g)+" — "+t('patterns10')+"</small>";
       b.addEventListener('click',function(){ currentGroup=gi; searchEl.value=""; shuffled=false; renderAll(); });
       groupsEl.appendChild(b);
     });
     var all=document.createElement('button'); all.type="button";
-    if(searchEl.value) all.className="active";
-    all.innerHTML="<span>Tất cả 80 mẫu</span><small>Dùng kèm ô tìm kiếm</small>";
+    all.innerHTML="<span>"+t('allGroups')+"</span><small>"+t('allGroupsSub')+"</small>";
     all.addEventListener('click',function(){ searchEl.value=""; currentGroup=-1; renderAll(); });
     groupsEl.appendChild(all);
   }
   function cardMatches(c,q){
     if(!q) return true; q=q.trim().toLowerCase(); if(!q) return true;
-    return [c.pattern,c.connection,c.meaning_vi,c.example_jp,c.example_vi].join(" ").toLowerCase().indexOf(q)>-1;
+    return [c.pattern,c.connection,c.meaning_vi,c.meaning_en||"",c.meaning_ja||"",c.example_jp,c.example_vi].join(" ").toLowerCase().indexOf(q)>-1;
   }
   function currentCards(){
     var q = searchEl.value;
@@ -185,7 +245,7 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
     });
     if(onlyUnknown) list=list.filter(function(x){ return !known[keyOf(x.gi,x.i)]; });
     if(shuffled){
-      for(var i=list.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=list[i]; list[i]=list[j]; list[j]=t; }
+      for(var i=list.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), tmp=list[i]; list[i]=list[j]; list[j]=tmp; }
     }
     return list;
   }
@@ -199,20 +259,20 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
         '<div class="flash-inner">'+
           '<div class="face front"><span class="num">カード '+(idx+1)+' / '+list.length+'</span>'+
             '<span class="pattern jp">'+c.pattern+'</span>'+
-            (c.level==='cao' ? '<span><span class="badge">BJT tần suất CAO</span></span>' : '')+
-            '<span class="hint">クリックでめくる — Bấm để lật thẻ</span></div>'+
+            (c.level==='cao' ? '<span><span class="badge">'+t('badgeHigh')+'</span></span>' : '')+
+            '<span class="hint">'+t('clickFlip')+'</span></div>'+
           '<div class="face back"><span class="num jp">'+c.pattern+'</span>'+
             '<span class="conn jp">'+c.connection+'</span>'+
-            '<span class="mean">'+c.meaning_vi+'</span>'+
+            '<span class="mean">'+meaningOf(c)+'</span>'+
             '<span class="ex jp">'+c.example_jp+'</span>'+
-            '<span class="exvi">'+c.example_vi+'</span></div>'+
+            (lang==='vi' ? '<span class="exvi">'+c.example_vi+'</span>' : '')+'</div>'+
         '</div>';
       btn.addEventListener('click',function(){ btn.classList.toggle('flipped'); });
       var actions=document.createElement('div'); actions.className="card-actions";
-      var sp=document.createElement('button'); sp.type="button"; sp.textContent="🔊 Nghe ví dụ";
+      var sp=document.createElement('button'); sp.type="button"; sp.textContent=t('listen');
       sp.addEventListener('click',function(){ speak(c.example_jp); });
       var kn=document.createElement('button'); kn.type="button";
-      kn.textContent = known[k] ? "✓ Đã thuộc" : "Đánh dấu đã thuộc";
+      kn.textContent = known[k] ? t('isKnown') : t('markKnown');
       if(known[k]) kn.className="known";
       kn.addEventListener('click',function(){ known[k]=!known[k]; saveKnown(); renderProgress(); renderCards(); });
       actions.appendChild(sp); actions.appendChild(kn);
@@ -223,15 +283,16 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
     var gi = currentGroup===-1 ? 0 : currentGroup;
     var ex = EXS[gi]; quizEl.innerHTML="";
     if(!ex){ quizTitle.textContent=""; scoreEl.textContent="0 / 0"; return; }
-    quizTitle.textContent = "Nhóm "+ex.range+" — "+ex.group_vi;
+    quizTitle.textContent = t('quizGroup')+ex.range.replace("Ngữ pháp ","")+" — "+groupName(ex);
     var answered=0, correct=0;
-    function upd(){ scoreEl.textContent = correct+" / "+ex.questions.length+" (đã làm "+answered+")"; }
+    function upd(){ scoreEl.textContent = correct+" / "+ex.questions.length+" ("+t('answered')+" "+answered+")"; }
+    document.getElementById('scoreLabel').textContent = t('score')+": ";
     upd();
     ex.questions.forEach(function(q,qi){
       var div=document.createElement('div'); div.className="q";
-      div.innerHTML = '<div class="meta">Câu '+(qi+1)+' / '+ex.questions.length+' — Mẫu: <span class="jp">'+q.pattern+'</span></div>'+
-                      '<div class="sentence jp">'+q.sentence+'</div>'+
-                      '<div class="meta">'+q.example_vi+'</div>';
+      /* NOTE: deliberately NO pattern name and NO translation here — showing them would give away the answer. They appear only in the feedback after answering. */
+      div.innerHTML = '<div class="meta">'+t('question')+' '+(qi+1)+' / '+ex.questions.length+'</div>'+
+                      '<div class="sentence jp">'+q.sentence+'</div>';
       var opts=document.createElement('div'); opts.className="opts";
       q.options.forEach(function(op,oi){
         var b=document.createElement('button'); b.type="button"; b.className="jp"; b.textContent=(oi+1)+". "+op;
@@ -242,7 +303,9 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
           else{ b.classList.add('wrong'); opts.children[q.answer-1].classList.add('correct'); }
           Array.prototype.forEach.call(opts.children,function(x){ x.disabled=true; });
           var exEl=div.querySelector('.explain');
-          exEl.innerHTML = (isRight? "⭕ Chính xác! " : "❌ Chưa đúng. ")+q.explain_vi;
+          var full = q.example_jp_full ? '<br><span class="jp">'+q.example_jp_full+'</span>' : '';
+          var viLine = (lang==='vi' && q.example_vi) ? '<br>'+q.example_vi : '';
+          exEl.innerHTML = (isRight? t('correct') : t('wrong'))+explainOf(q)+full+viLine;
           exEl.classList.add('show'); upd();
         });
         opts.appendChild(b);
@@ -252,14 +315,22 @@ footer{color:var(--muted);font-size:13px;margin-top:36px}
       quizEl.appendChild(div);
     });
   }
-  function renderAll(){ renderGroups(); renderCards(); renderQuiz(); renderProgress(); }
-  searchEl.addEventListener('input', renderAll);
+  function renderAll(){ applyStatic(); renderGroups(); renderCards(); renderQuiz(); renderProgress(); }
+  searchEl.addEventListener('input', function(){ renderGroups(); renderCards(); });
   document.getElementById('shuffleBtn').addEventListener('click',function(){ shuffled=true; renderCards(); });
   document.getElementById('onlyUnknownBtn').addEventListener('click',function(){
-    onlyUnknown=!onlyUnknown; this.textContent = onlyUnknown? "Hiện tất cả" : "Chỉ hiện chưa thuộc"; renderCards();
+    onlyUnknown=!onlyUnknown; this.textContent = onlyUnknown? t('showAll') : t('onlyUnknown'); renderCards();
   });
+  if(langSel){
+    langSel.value = lang;
+    langSel.addEventListener('change',function(){
+      lang = this.value;
+      try{ localStorage.setItem("bjtLang", lang); }catch(e){}
+      renderAll();
+    });
+  }
   if(!DAYS.length){
-    grid.innerHTML='<p class="empty">Chưa tải được dữ liệu. Hãy chắc chắn file data/grammar.js nằm cạnh trang này.</p>';
+    grid.innerHTML='<p class="empty">'+t('noData')+'</p>';
   } else { renderAll(); }
 })();
 </script>

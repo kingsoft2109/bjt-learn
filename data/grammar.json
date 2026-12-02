@@ -1,98 +1,882 @@
 [
- {"day":"1–10","group":"keigo","group_vi":"Kính ngữ nâng cao","note":"尊敬語・謙譲語・丁寧語 — phần ăn điểm nhất ở BJT 表現読解","cards":[
-  {"pattern":"お～になる","connection":"お + Vます(bỏ ます) + になる","meaning_vi":"Tôn kính: ngài/khách làm...","example_jp":"部長はもう資料をお読みになりましたか。","example_vi":"Trưởng phòng đã đọc tài liệu chưa ạ?","level":"cao"},
-  {"pattern":"ご～になる","connection":"ご + N(Hán ngữ) + になる","meaning_vi":"Tôn kính với danh từ Hán ngữ","example_jp":"ご確認になりましたら、ご連絡ください。","example_vi":"Khi ngài đã xác nhận, xin vui lòng liên hệ.","level":"cao"},
-  {"pattern":"(ら)れる (tôn kính)","connection":"Vない(bỏ ない) + れる / Vる + られる","meaning_vi":"Tôn kính nhẹ, rất phổ biến trong họp","example_jp":"社長は来週、出張されます。","example_vi":"Giám đốc tuần sau sẽ đi công tác.","level":"cao"},
-  {"pattern":"Động từ tôn kính đặc biệt","connection":"言う→おっしゃる / する→なさる / 行く・来る・いる→いらっしゃる / 見る→ご覧になる / 食べる・飲む→召し上がる","meaning_vi":"Nhóm động từ kính ngữ bất quy tắc, phải học thuộc nguyên con","example_jp":"社長がおっしゃった通り、計画を変更します。","example_vi":"Đúng như giám đốc đã nói, chúng ta sẽ thay đổi kế hoạch.","level":"cao"},
-  {"pattern":"お～する / ご～する","connection":"お + Vます + する / ご + N(Hán ngữ) + する","meaning_vi":"Khiêm nhượng I: tôi làm... cho ngài","example_jp":"私が資料をお持ちします。","example_vi":"Tôi sẽ mang tài liệu đến ạ.","level":"cao"},
-  {"pattern":"Động từ khiêm nhượng đặc biệt","connection":"行く・聞く→伺う / 行く・来る→参る / 言う→申す・申し上げる / 見る→拝見する / もらう→いただく","meaning_vi":"Bộ khiêm nhượng cốt lõi — sai chủ ngữ là sai cả câu","example_jp":"明日10時に御社へ伺います。","example_vi":"Ngày mai 10 giờ tôi sẽ đến quý công ty.","level":"cao"},
-  {"pattern":"させていただく","connection":"Vさせる + ていただく","meaning_vi":"Xin phép được làm... / tôi sẽ làm (rất lịch sự)","example_jp":"私から説明させていただきます。","example_vi":"Xin phép để tôi được giải thích.","level":"cao"},
-  {"pattern":"～ていただけませんか","connection":"Vて + いただけませんか / くださいませんか","meaning_vi":"Nhờ vả tôn kính: ngài có thể... giúp tôi không ạ?","example_jp":"明日までにご確認いただけませんか。","example_vi":"Ngài xác nhận giúp tôi trước ngày mai được không ạ?","level":"cao"},
-  {"pattern":"でございます / ございます","connection":"N + でございます / ある → ございます","meaning_vi":"Dạng trang trọng nhất của です / ある","example_jp":"担当の田中でございます。在庫はございます。","example_vi":"Tôi là Tanaka, người phụ trách. Hàng vẫn còn ạ.","level":"cao"},
-  {"pattern":"ご存じだ / 存じる / お目にかかる","connection":"知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する","meaning_vi":"Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình","example_jp":"その件はご存じでしょうか。私は存じております。","example_vi":"Việc đó ngài có biết không ạ? Tôi có biết ạ.","level":"tb"}
- ]},
- {"day":"11–20","group":"report","group_vi":"Báo cáo / Đề xuất / Họp hành","note":"Mẫu câu mở đầu báo cáo, họp, thuyết trình","cards":[
-  {"pattern":"～次第です","connection":"Vる / Nの + 次第です","meaning_vi":"Là vì tình huống như vậy (giải thích lý do trong báo cáo, email xin lỗi)","example_jp":"この度は手配が遅れましたこと、お詫び申し上げる次第です。","example_vi":"Lần này việc sắp xếp bị chậm trễ, tôi xin được gửi lời xin lỗi như vậy.","level":"cao"},
-  {"pattern":"～次第、","connection":"Vます + 次第","meaning_vi":"Ngay khi... thì sẽ... (chỉ hành động sắp tới)","example_jp":"商品が届き次第、ご連絡いたします。","example_vi":"Ngay khi hàng đến, tôi sẽ liên hệ ngay.","level":"cao"},
-  {"pattern":"～について / ～に関して","connection":"N + について / に関して","meaning_vi":"Về vấn đề... (mở đầu báo cáo, họp)","example_jp":"新製品についてご説明します。","example_vi":"Tôi xin giải thích về sản phẩm mới.","level":"cao"},
-  {"pattern":"～において / ～における","connection":"N + において / における + N","meaning_vi":"Tại / trong (lĩnh vực, địa điểm, thời điểm) — văn viết trang trọng","example_jp":"この件は会議において決定されました。","example_vi":"Việc này đã được quyết định trong cuộc họp.","level":"cao"},
-  {"pattern":"～を踏まえて","connection":"N + を踏まえて","meaning_vi":"Dựa trên / có cân nhắc tới (kết quả, ý kiến, tình hình)","example_jp":"アンケート結果を踏まえて、サービスを改善します。","example_vi":"Dựa trên kết quả khảo sát, chúng tôi sẽ cải tiến dịch vụ.","level":"cao"},
-  {"pattern":"～に基づいて / ～に基づく","connection":"N + に基づいて / に基づく + N","meaning_vi":"Dựa theo (quy định, dữ liệu, tiêu chuẩn)","example_jp":"データに基づいて判断してください。","example_vi":"Hãy phán đoán dựa trên dữ liệu.","level":"cao"},
-  {"pattern":"～をめぐって","connection":"N + をめぐって","meaning_vi":"Xoay quanh / tranh luận về...","example_jp":"価格をめぐって意見が分かれた。","example_vi":"Ý kiến bị chia rẽ xoay quanh vấn đề giá cả.","level":"tb"},
-  {"pattern":"～をはじめ","connection":"N + をはじめ (として)","meaning_vi":"Bắt đầu từ / tiêu biểu là...","example_jp":"社長をはじめ、全員が出席した。","example_vi":"Từ giám đốc cho đến mọi người đều tham dự.","level":"tb"},
-  {"pattern":"～にあたって","connection":"Vる / N + にあたって","meaning_vi":"Nhân dịp / khi bắt đầu một việc quan trọng","example_jp":"入社にあたって、一言ご挨拶申し上げます。","example_vi":"Nhân dịp vào công ty, tôi xin gửi lời chào.","level":"cao"},
-  {"pattern":"～とします / ～ものとします","connection":"Vる / N + とします","meaning_vi":"Quy định là... (văn bản quy chế, thông báo)","example_jp":"締切は金曜日までとします。","example_vi":"Quy định hạn chót là đến thứ Sáu.","level":"tb"}
- ]},
- {"day":"21–30","group":"condition","group_vi":"Điều kiện / Giả định trong business","note":"Điều kiện, giả định, trường hợp khẩn cấp","cards":[
-  {"pattern":"～ば～ほど","connection":"Vば + Vる + ほど","meaning_vi":"Càng... càng...","example_jp":"急げば急ぐほどミスが増える。","example_vi":"Càng vội thì càng nhiều lỗi.","level":"tb"},
-  {"pattern":"～限り","connection":"Vる / Nの + 限り","meaning_vi":"Chừng nào còn... / trong phạm vi...","example_jp":"在庫がある限り、対応可能です。","example_vi":"Chừng nào còn hàng, chúng tôi có thể đáp ứng.","level":"cao"},
-  {"pattern":"～以上は","connection":"Vる / Vた + 以上は","meaning_vi":"Một khi đã... thì phải...","example_jp":"引き受けた以上は、最後まで責任を持つ。","example_vi":"Đã nhận việc rồi thì phải chịu trách nhiệm đến cùng.","level":"cao"},
-  {"pattern":"～からには","connection":"Vる / Vた + からには","meaning_vi":"Vì đã... nên nhất định phải...","example_jp":"約束したからには、守らなければならない。","example_vi":"Đã hứa rồi thì phải giữ lời.","level":"tb"},
-  {"pattern":"～ないことには～ない","connection":"Vない + ことには + Vない","meaning_vi":"Nếu không... thì không thể...","example_jp":"実際に見ないことには判断できない。","example_vi":"Không xem thực tế thì không thể phán đoán được.","level":"tb"},
-  {"pattern":"～さえ～ば","connection":"N + さえ + Vば","meaning_vi":"Chỉ cần... là đủ","example_jp":"予算さえ確保できれば、開始できる。","example_vi":"Chỉ cần đảm bảo được ngân sách là có thể bắt đầu.","level":"tb"},
-  {"pattern":"万が一～場合は","connection":"万が一 + Vたら / 場合","meaning_vi":"Trong trường hợp vạn nhất / khẩn cấp","example_jp":"万が一遅れる場合は、ご連絡ください。","example_vi":"Nếu vạn nhất bị trễ, xin vui lòng liên hệ.","level":"cao"},
-  {"pattern":"～にしても / ～としても","connection":"Vる + にしても / としても","meaning_vi":"Dù cho... đi nữa, kể cả...","example_jp":"忙しいにしても、連絡はすべきだ。","example_vi":"Dù bận đi nữa cũng nên liên hệ.","level":"tb"},
-  {"pattern":"～ようものなら","connection":"Vる + ようものなら","meaning_vi":"Nếu mà... (thì hậu quả xấu / khó khăn)","example_jp":"ミスをしようものなら、信用を失う。","example_vi":"Nếu mắc lỗi thì sẽ mất uy tín.","level":"tb"},
-  {"pattern":"～によっては","connection":"N + によっては","meaning_vi":"Tùy trường hợp thì...","example_jp":"場合によっては中止もあり得る。","example_vi":"Tùy trường hợp, cũng có thể phải hủy bỏ.","level":"cao"}
- ]},
- {"day":"31–40","group":"passive","group_vi":"Bị động / Sai khiến / Nhờ vả lịch sự","note":"Bị động, sai khiến và cách từ chối lịch sự kiểu Nhật","cards":[
-  {"pattern":"受身形 ～(ら)れる","connection":"V → Vれる / Vられる","meaning_vi":"Bị / được... (bị động trực tiếp và bị động phiền toái)","example_jp":"部長に資料の修正を求められた。","example_vi":"Tôi bị trưởng phòng yêu cầu sửa tài liệu.","level":"cao"},
-  {"pattern":"使役形 ～(さ)せる","connection":"V → Vせる / Vさせる","meaning_vi":"Bắt / cho phép / giao cho ai làm","example_jp":"部下に報告書を作成させた。","example_vi":"Tôi giao cho cấp dưới làm báo cáo.","level":"cao"},
-  {"pattern":"使役受身 ～(さ)せられる","connection":"V → V(さ)せられる","meaning_vi":"Bị bắt phải làm...","example_jp":"最近、残業させられることが多い。","example_vi":"Gần đây tôi thường bị bắt tăng ca.","level":"tb"},
-  {"pattern":"～ていただく / ～てくださる","connection":"Vて + いただく (khiêm) / くださる (tôn kính)","meaning_vi":"Được ngài làm cho... (ân huệ từ cấp trên/khách)","example_jp":"ご指導いただき、ありがとうございます。","example_vi":"Cảm ơn ngài đã chỉ dẫn cho tôi.","level":"cao"},
-  {"pattern":"～てもらう","connection":"Vて + もらう","meaning_vi":"Nhờ ai làm cho (nội bộ, trung tính)","example_jp":"同僚に確認してもらった。","example_vi":"Tôi nhờ đồng nghiệp xác nhận giúp.","level":"cao"},
-  {"pattern":"～ておく","connection":"Vて + おく","meaning_vi":"Làm sẵn / làm trước để chuẩn bị","example_jp":"会議前に資料を印刷しておきます。","example_vi":"Tôi sẽ in sẵn tài liệu trước cuộc họp.","level":"cao"},
-  {"pattern":"～かねます","connection":"Vます + かねます","meaning_vi":"Không thể làm được (từ chối lịch sự trong business)","example_jp":"その質問にはお答えしかねます。","example_vi":"Câu hỏi đó tôi xin phép khó có thể trả lời.","level":"cao"},
-  {"pattern":"～かねない","connection":"Vます + かねない","meaning_vi":"Có nguy cơ sẽ... (điều xấu xảy ra)","example_jp":"このままでは納期に間に合いかねない。","example_vi":"Cứ thế này thì có nguy cơ không kịp hạn giao hàng.","level":"cao"},
-  {"pattern":"ご～ください / ～ようお願い申し上げます","connection":"ご + N + ください / ～ようお願い申し上げます","meaning_vi":"Yêu cầu lịch sự chuẩn trong email / họp","example_jp":"ご協力のほど、よろしくお願い申し上げます。","example_vi":"Rất mong nhận được sự hợp tác của quý vị.","level":"cao"},
-  {"pattern":"お手数をおかけしますが / 恐れ入りますが","connection":"Cushion word + câu yêu cầu","meaning_vi":"Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả)","example_jp":"お手数をおかけしますが、ご記入ください。","example_vi":"Xin lỗi làm phiền, ngài vui lòng điền vào đây ạ.","level":"cao"}
- ]},
- {"day":"41–50","group":"email","group_vi":"Email / Văn bản thương mại","note":"Đầu thư, kết thư, thông báo — sai một chữ là mất điểm BJT","cards":[
-  {"pattern":"拝啓 ～ 敬具","connection":"Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định)","meaning_vi":"Kính gửi... / Kính thư (mở — kết thư trang trọng)","example_jp":"拝啓 時下ますますご清栄のこととお喜び申し上げます。","example_vi":"Kính gửi, xin chúc quý công ty ngày càng thịnh vượng.","level":"cao"},
-  {"pattern":"～につき","connection":"N / Vる + につき","meaning_vi":"Do / vì / nhân dịp... (thông báo) — cũng có nghĩa 'mỗi...'","example_jp":"工事につき、通行止めとなります。","example_vi":"Do thi công, đường sẽ bị cấm lưu thông.","level":"cao"},
-  {"pattern":"～に際し / ～に際して","connection":"Vる / N + に際し(て)","meaning_vi":"Nhân dịp / khi... (trang trọng hơn 時に)","example_jp":"開会に際し、一言ご挨拶申し上げます。","example_vi":"Nhân dịp khai mạc, tôi xin phát biểu đôi lời.","level":"cao"},
-  {"pattern":"～をもって","connection":"N + をもって","meaning_vi":"Bằng / kể từ... (chốt thông báo, kết thúc)","example_jp":"本日をもって受付を終了いたします。","example_vi":"Chúng tôi sẽ kết thúc việc tiếp nhận kể từ hôm nay.","level":"cao"},
-  {"pattern":"ご査収ください","connection":"ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản)","meaning_vi":"Xin ngài kiểm tra và nhận (tài liệu đính kèm)","example_jp":"添付資料をご査収ください。","example_vi":"Xin ngài kiểm tra tài liệu đính kèm.","level":"cao"},
-  {"pattern":"～のほど よろしくお願いいたします","connection":"N + のほど + よろしくお願いいたします","meaning_vi":"Xin vui lòng... (のほど làm mềm yêu cầu)","example_jp":"ご確認のほど、よろしくお願いいたします。","example_vi":"Rất mong ngài xác nhận giúp cho.","level":"cao"},
-  {"pattern":"何卒 (なにとぞ)","connection":"何卒 + お願い申し上げます","meaning_vi":"Rất mong / bằng mọi cách (nhấn mạnh lịch sự tối đa)","example_jp":"何卒よろしくお願い申し上げます。","example_vi":"Vô cùng mong quý vị giúp đỡ.","level":"cao"},
-  {"pattern":"平素は / 時下 / 益々","connection":"Cụm mở đầu thư cố định","meaning_vi":"Bấy lâu nay / dạo này / ngày càng (lời chào mở thư)","example_jp":"平素は格別のご高配を賜り、厚く御礼申し上げます。","example_vi":"Xin chân thành cảm ơn sự quan tâm đặc biệt của quý vị bấy lâu nay.","level":"tb"},
-  {"pattern":"お詫び申し上げます / 厚く御礼申し上げます","connection":"Cụm kết thư xin lỗi / cảm ơn cố định (văn viết)","meaning_vi":"Tôi xin tạ lỗi / xin chân thành cảm ơn","example_jp":"ご迷惑をおかけし、深くお詫び申し上げます。","example_vi":"Tôi thành thật xin lỗi vì đã gây phiền phức.","level":"cao"},
-  {"pattern":"貴社 / 弊社 / 当社 ・ 御中 / 様","connection":"貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様","meaning_vi":"Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT","example_jp":"貴社のご担当者様へ、弊社からご提案いたします。","example_vi":"Gửi người phụ trách của quý công ty, công ty chúng tôi xin đề xuất.","level":"cao"}
- ]},
- {"day":"51–60","group":"contrast","group_vi":"Nhượng bộ / Tương phản / Mục đích / Lý do","note":"Văn phong văn bản trang trọng N2–N1","cards":[
-  {"pattern":"～にもかかわらず","connection":"Vる / N + にもかかわらず","meaning_vi":"Mặc dù... nhưng... (trang trọng)","example_jp":"努力したにもかかわらず、結果が出なかった。","example_vi":"Mặc dù đã nỗ lực nhưng không ra kết quả.","level":"cao"},
-  {"pattern":"～にかかわらず / ～を問わず","connection":"N + にかかわらず / を問わず","meaning_vi":"Bất kể / không phân biệt...","example_jp":"経験を問わず応募できます。","example_vi":"Có thể ứng tuyển bất kể kinh nghiệm.","level":"cao"},
-  {"pattern":"～ものの / ～とはいえ","connection":"Vる + ものの / とはいえ","meaning_vi":"Tuy rằng... nhưng thực tế lại khác","example_jp":"必要だとはいえ、予算が足りない。","example_vi":"Tuy nói là cần thiết nhưng ngân sách lại không đủ.","level":"tb"},
-  {"pattern":"～つつ(も)","connection":"Vます + つつ(も)","meaning_vi":"Vừa... vừa / tuy... nhưng vẫn","example_jp":"体に悪いと知りつつも、残業が続く。","example_vi":"Tuy biết là hại sức khỏe nhưng vẫn tăng ca liên tục.","level":"tb"},
-  {"pattern":"～反面 / ～一方で","connection":"Vる / Nの + 反面 / ～一方で","meaning_vi":"Mặt khác / trong khi đó (tương phản hai mặt)","example_jp":"便利な反面、コストが高い。","example_vi":"Tiện lợi nhưng mặt khác chi phí lại cao.","level":"cao"},
-  {"pattern":"～おかげで / ～せいで / ～により","connection":"Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết)","meaning_vi":"Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức","example_jp":"皆様のおかげで納期に間に合いました。","example_vi":"Nhờ mọi người mà chúng tôi đã kịp hạn giao hàng.","level":"cao"},
-  {"pattern":"～ために / ～上で","connection":"Vる + ために (mục đích) / Vる + 上で (khi làm...)","meaning_vi":"Để... / khi... (lưu ý quan trọng khi làm)","example_jp":"契約する上で、注意が必要だ。","example_vi":"Khi ký hợp đồng, cần phải lưu ý.","level":"cao"},
-  {"pattern":"～につれて / ～に伴って","connection":"Vる / N + につれて / に伴って","meaning_vi":"Cùng với sự thay đổi của... thì... cũng thay đổi theo","example_jp":"売上が増えるにつれて、業務も増えた。","example_vi":"Doanh số tăng thì công việc cũng tăng theo.","level":"cao"},
-  {"pattern":"～どころか / ～どころではない","connection":"N/Vる + どころか / どころではない","meaning_vi":"Đâu chỉ... mà còn ngược lại / không phải lúc để...","example_jp":"増益どころか、赤字になった。","example_vi":"Đâu có tăng lãi, còn bị lỗ nữa.","level":"tb"},
-  {"pattern":"～からといって","connection":"Vる + からといって","meaning_vi":"Chỉ vì... mà không nên / không hẳn...","example_jp":"安いからといって品質が悪いとは限らない。","example_vi":"Chỉ vì rẻ mà chưa chắc chất lượng đã kém.","level":"tb"}
- ]},
- {"day":"61–70","group":"conclusion","group_vi":"Kết luận / Nhấn mạnh / Đánh giá","note":"Mẫu kết luận trong báo cáo và đánh giá J1","cards":[
-  {"pattern":"～ざるを得ない","connection":"Vない(bỏ ない) + ざるを得ない / する→せざるを得ない","meaning_vi":"Không còn cách nào khác, buộc phải...","example_jp":"コスト削減のため、値上げせざるを得ない。","example_vi":"Vì phải cắt giảm chi phí, buộc phải tăng giá.","level":"cao"},
-  {"pattern":"～にほかならない","connection":"N / Vる + にほかならない","meaning_vi":"Chính là / không gì khác ngoài... (kết luận nhấn mạnh)","example_jp":"成功は努力の結果にほかならない。","example_vi":"Thành công chính là kết quả của nỗ lực.","level":"cao"},
-  {"pattern":"～にすぎない","connection":"Vる / N + にすぎない","meaning_vi":"Chỉ là / không hơn...","example_jp":"それは一例にすぎない。","example_vi":"Đó chỉ là một ví dụ mà thôi.","level":"tb"},
-  {"pattern":"～わけにはいかない / ～わけがない / ～わけではない","connection":"Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn)","meaning_vi":"Bộ ba わけ — phân biệt liên tục ra đề BJT","example_jp":"重要な会議なので休むわけにはいかない。","example_vi":"Vì là cuộc họp quan trọng nên không thể nghỉ được.","level":"cao"},
-  {"pattern":"～に違いない / ～に相違ない","connection":"Vる / N + に違いない / に相違ない (văn viết)","meaning_vi":"Chắc chắn là...","example_jp":"これは当社のミスに相違ない。","example_vi":"Đây chắc chắn là lỗi của công ty chúng tôi.","level":"cao"},
-  {"pattern":"～とは限らない","connection":"Vる / N + とは限らない","meaning_vi":"Không hẳn lúc nào cũng...","example_jp":"高いものが良いとは限らない。","example_vi":"Không hẳn đồ đắt là đồ tốt.","level":"cao"},
-  {"pattern":"～得る / ～得ない","connection":"Vます + 得る(うる) / 得ない(えない)","meaning_vi":"Có thể / không thể xảy ra (khả năng lý thuyết)","example_jp":"あり得るミスです。そんなことはあり得ない。","example_vi":"Đó là lỗi có thể xảy ra. Chuyện đó không thể nào xảy ra.","level":"cao"},
-  {"pattern":"～ようがない","connection":"Vます + ようがない","meaning_vi":"Không có cách nào để...","example_jp":"連絡の取りようがない。","example_vi":"Không có cách nào để liên lạc được.","level":"tb"},
-  {"pattern":"～べきだ / ～べきではない","connection":"Vる + べきだ","meaning_vi":"Nên / không nên (đánh giá, đề xuất mạnh)","example_jp":"事前に確認すべきだ。","example_vi":"Nên xác nhận trước.","level":"cao"},
-  {"pattern":"やむを得ない / ～しかない","connection":"やむを得ない (cụm cố định) / Vる + しかない","meaning_vi":"Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない)","example_jp":"やむを得ない事情により延期します。","example_vi":"Do hoàn cảnh bất khả kháng, chúng tôi xin hoãn lại.","level":"cao"}
- ]},
- {"day":"71–80","group":"idiom","group_vi":"Quán dụng ngữ / Cụm business cố định","note":"Không phải ngữ pháp thuần túy — BJT ra rất nhiều ở 表現読解 và 聴解","cards":[
-  {"pattern":"お世話になっております","connection":"Cụm chào cố định (điện thoại / email)","meaning_vi":"Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác)","example_jp":"いつもお世話になっております。〇〇社の田中です。","example_vi":"Cảm ơn quý vị đã luôn chiếu cố. Tôi là Tanaka ở công ty XX.","level":"cao"},
-  {"pattern":"承知いたしました / かしこまりました","connection":"Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách","meaning_vi":"Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất)","example_jp":"かしこまりました。すぐに対応いたします。","example_vi":"Vâng, tôi đã rõ ạ. Tôi sẽ xử lý ngay.","level":"cao"},
-  {"pattern":"恐れ入りますが / 申し訳ございません / お詫び申し上げます","connection":"3 cấp xin lỗi / làm phiền tăng dần","meaning_vi":"Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết)","example_jp":"恐れ入りますが、もう一度お願いできますか。","example_vi":"Xin lỗi làm phiền, ngài có thể nói lại một lần nữa không ạ?","level":"cao"},
-  {"pattern":"～賜りますよう","connection":"賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます","meaning_vi":"Rất mong nhận được sự... của quý vị","example_jp":"ご理解賜りますようお願い申し上げます。","example_vi":"Rất mong nhận được sự thông cảm của quý vị.","level":"tb"},
-  {"pattern":"～てまで","connection":"Vて + まで","meaning_vi":"Đến mức phải làm... (thường mang ý phê phán) — câu mẫu chính thức BJT","example_jp":"住民の反対を押し切ってまで工場を建てるべきではない。","example_vi":"Không nên xây nhà máy đến mức bất chấp sự phản đối của người dân.","level":"tb"},
-  {"pattern":"Vます + よう","connection":"Vます + よう (使いよう, 言いよう...)","meaning_vi":"Cách làm... / tùy cách... mà kết quả khác nhau","example_jp":"このデータも使いようによっては役立つ。","example_vi":"Dữ liệu này tùy cách dùng cũng có thể có ích.","level":"tb"},
-  {"pattern":"おかげさまで / ご清栄 / ご健勝","connection":"Cụm xã giao trong thư từ","meaning_vi":"Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư)","example_jp":"おかげさまで、無事に完了いたしました。","example_vi":"Nhờ ơn quý vị, việc đã hoàn thành suôn sẻ.","level":"tb"},
-  {"pattern":"取り急ぎ / まずは","connection":"取り急ぎ + báo cáo / まずは + お詫び・ご報告","meaning_vi":"Xin báo nhanh trước / trước hết xin... (kết email gấp)","example_jp":"取り急ぎご報告まで。","example_vi":"Xin báo nhanh tới đây trước ạ.","level":"cao"},
-  {"pattern":"ご都合はいかがですか / よろしければ","connection":"Hỏi lịch trình / cushion 'nếu được thì'","meaning_vi":"Lịch của ngài thế nào ạ? / nếu ngài không phiền...","example_jp":"明日のご都合はいかがですか。","example_vi":"Ngày mai lịch của ngài thế nào ạ?","level":"cao"},
-  {"pattern":"お先に失礼します / お疲れ様です","connection":"Cụm chào nơi làm việc cố định","meaning_vi":"Tôi xin phép về trước / anh chị vất vả rồi","example_jp":"お先に失礼いたします。お疲れ様でした。","example_vi":"Tôi xin phép về trước. Anh chị vất vả rồi ạ.","level":"cao"}
- ]}
+ {
+  "day": "1–10",
+  "group": "keigo",
+  "group_vi": "Kính ngữ nâng cao",
+  "note": "尊敬語・謙譲語・丁寧語 — phần ăn điểm nhất ở BJT 表現読解",
+  "cards": [
+   {
+    "pattern": "お～になる",
+    "connection": "お + Vます(bỏ ます) + になる",
+    "meaning_vi": "Tôn kính: ngài/khách làm...",
+    "example_jp": "部長はもう資料をお読みになりましたか。",
+    "example_vi": "Trưởng phòng đã đọc tài liệu chưa ạ?",
+    "level": "cao",
+    "meaning_en": "Honorific: the respected person does...",
+    "meaning_ja": "尊敬表現：目上の人が〜する"
+   },
+   {
+    "pattern": "ご～になる",
+    "connection": "ご + N(Hán ngữ) + になる",
+    "meaning_vi": "Tôn kính với danh từ Hán ngữ",
+    "example_jp": "ご確認になりましたら、ご連絡ください。",
+    "example_vi": "Khi ngài đã xác nhận, xin vui lòng liên hệ.",
+    "level": "cao",
+    "meaning_en": "Honorific used with Sino-Japanese nouns",
+    "meaning_ja": "漢語名詞につく尊敬表現"
+   },
+   {
+    "pattern": "(ら)れる (tôn kính)",
+    "connection": "Vない(bỏ ない) + れる / Vる + られる",
+    "meaning_vi": "Tôn kính nhẹ, rất phổ biến trong họp",
+    "example_jp": "社長は来週、出張されます。",
+    "example_vi": "Giám đốc tuần sau sẽ đi công tác.",
+    "level": "cao",
+    "meaning_en": "Light honorific, very common in meetings",
+    "meaning_ja": "軽い尊敬表現。会議で頻出"
+   },
+   {
+    "pattern": "Động từ tôn kính đặc biệt",
+    "connection": "言う→おっしゃる / する→なさる / 行く・来る・いる→いらっしゃる / 見る→ご覧になる / 食べる・飲む→召し上がる",
+    "meaning_vi": "Nhóm động từ kính ngữ bất quy tắc, phải học thuộc nguyên con",
+    "example_jp": "社長がおっしゃった通り、計画を変更します。",
+    "example_vi": "Đúng như giám đốc đã nói, chúng ta sẽ thay đổi kế hoạch.",
+    "level": "cao",
+    "meaning_en": "Special honorific verbs — must be memorized as-is",
+    "meaning_ja": "特別な尊敬動詞。丸暗記が必要"
+   },
+   {
+    "pattern": "お～する / ご～する",
+    "connection": "お + Vます + する / ご + N(Hán ngữ) + する",
+    "meaning_vi": "Khiêm nhượng I: tôi làm... cho ngài",
+    "example_jp": "私が資料をお持ちします。",
+    "example_vi": "Tôi sẽ mang tài liệu đến ạ.",
+    "level": "cao",
+    "meaning_en": "Humble I: I do... for the respected person",
+    "meaning_ja": "謙譲語I：私が目上の人のために〜する"
+   },
+   {
+    "pattern": "Động từ khiêm nhượng đặc biệt",
+    "connection": "行く・聞く→伺う / 行く・来る→参る / 言う→申す・申し上げる / 見る→拝見する / もらう→いただく",
+    "meaning_vi": "Bộ khiêm nhượng cốt lõi — sai chủ ngữ là sai cả câu",
+    "example_jp": "明日10時に御社へ伺います。",
+    "example_vi": "Ngày mai 10 giờ tôi sẽ đến quý công ty.",
+    "level": "cao",
+    "meaning_en": "Special humble verbs — wrong subject = wrong sentence",
+    "meaning_ja": "特別な謙譲動詞。主語を間違えると文全体が誤り"
+   },
+   {
+    "pattern": "させていただく",
+    "connection": "Vさせる + ていただく",
+    "meaning_vi": "Xin phép được làm... / tôi sẽ làm (rất lịch sự)",
+    "example_jp": "私から説明させていただきます。",
+    "example_vi": "Xin phép để tôi được giải thích.",
+    "level": "cao",
+    "meaning_en": "May I do... / I will do (very polite)",
+    "meaning_ja": "「〜させてください」の丁重な表現"
+   },
+   {
+    "pattern": "～ていただけませんか",
+    "connection": "Vて + いただけませんか / くださいませんか",
+    "meaning_vi": "Nhờ vả tôn kính: ngài có thể... giúp tôi không ạ?",
+    "example_jp": "明日までにご確認いただけませんか。",
+    "example_vi": "Ngài xác nhận giúp tôi trước ngày mai được không ạ?",
+    "level": "cao",
+    "meaning_en": "Polite request: could you please...?",
+    "meaning_ja": "丁重な依頼：〜していただけませんか"
+   },
+   {
+    "pattern": "でございます / ございます",
+    "connection": "N + でございます / ある → ございます",
+    "meaning_vi": "Dạng trang trọng nhất của です / ある",
+    "example_jp": "担当の田中でございます。在庫はございます。",
+    "example_vi": "Tôi là Tanaka, người phụ trách. Hàng vẫn còn ạ.",
+    "level": "cao",
+    "meaning_en": "Most formal form of desu / aru",
+    "meaning_ja": "です・あるの最も丁寧な形"
+   },
+   {
+    "pattern": "ご存じだ / 存じる / お目にかかる",
+    "connection": "知っている→ご存じだ (tôn kính) / 存じる (khiêm nhượng) / 会う→お目にかかる / 聞く→拝聴する",
+    "meaning_vi": "Phân biệt biết / nghe / gặp theo chủ ngữ là khách hay là mình",
+    "example_jp": "その件はご存じでしょうか。私は存じております。",
+    "example_vi": "Việc đó ngài có biết không ạ? Tôi có biết ạ.",
+    "level": "tb",
+    "meaning_en": "Know / meet / hear — form depends on who the subject is",
+    "meaning_ja": "「知る・会う・聞く」は主語が誰かで形が変わる"
+   }
+  ],
+  "group_ja": "敬語（尊敬語・謙譲語・丁寧語）",
+  "group_en": "Advanced keigo"
+ },
+ {
+  "day": "11–20",
+  "group": "report",
+  "group_vi": "Báo cáo / Đề xuất / Họp hành",
+  "note": "Mẫu câu mở đầu báo cáo, họp, thuyết trình",
+  "cards": [
+   {
+    "pattern": "～次第です",
+    "connection": "Vる / Nの + 次第です",
+    "meaning_vi": "Là vì tình huống như vậy (giải thích lý do trong báo cáo, email xin lỗi)",
+    "example_jp": "この度は手配が遅れましたこと、お詫び申し上げる次第です。",
+    "example_vi": "Lần này việc sắp xếp bị chậm trễ, tôi xin được gửi lời xin lỗi như vậy.",
+    "level": "cao",
+    "meaning_en": "That is the situation (explaining circumstances in reports/apologies)",
+    "meaning_ja": "事情を説明する表現（報告・謝罪文）"
+   },
+   {
+    "pattern": "～次第、",
+    "connection": "Vます + 次第",
+    "meaning_vi": "Ngay khi... thì sẽ... (chỉ hành động sắp tới)",
+    "example_jp": "商品が届き次第、ご連絡いたします。",
+    "example_vi": "Ngay khi hàng đến, tôi sẽ liên hệ ngay.",
+    "level": "cao",
+    "meaning_en": "As soon as..., (I) will... (immediate future action)",
+    "meaning_ja": "〜したらすぐに…する（直後の行動）"
+   },
+   {
+    "pattern": "～について / ～に関して",
+    "connection": "N + について / に関して",
+    "meaning_vi": "Về vấn đề... (mở đầu báo cáo, họp)",
+    "example_jp": "新製品についてご説明します。",
+    "example_vi": "Tôi xin giải thích về sản phẩm mới.",
+    "level": "cao",
+    "meaning_en": "About / regarding... (opens reports and meetings)",
+    "meaning_ja": "〜について（報告・会議の導入）"
+   },
+   {
+    "pattern": "～において / ～における",
+    "connection": "N + において / における + N",
+    "meaning_vi": "Tại / trong (lĩnh vực, địa điểm, thời điểm) — văn viết trang trọng",
+    "example_jp": "この件は会議において決定されました。",
+    "example_vi": "Việc này đã được quyết định trong cuộc họp.",
+    "level": "cao",
+    "meaning_en": "At / in (place, field, occasion) — formal written style",
+    "meaning_ja": "（場所・分野・場面）で — 文語的表現"
+   },
+   {
+    "pattern": "～を踏まえて",
+    "connection": "N + を踏まえて",
+    "meaning_vi": "Dựa trên / có cân nhắc tới (kết quả, ý kiến, tình hình)",
+    "example_jp": "アンケート結果を踏まえて、サービスを改善します。",
+    "example_vi": "Dựa trên kết quả khảo sát, chúng tôi sẽ cải tiến dịch vụ.",
+    "level": "cao",
+    "meaning_en": "Based on / taking into account (results, opinions)",
+    "meaning_ja": "（結果・意見）を考慮して"
+   },
+   {
+    "pattern": "～に基づいて / ～に基づく",
+    "connection": "N + に基づいて / に基づく + N",
+    "meaning_vi": "Dựa theo (quy định, dữ liệu, tiêu chuẩn)",
+    "example_jp": "データに基づいて判断してください。",
+    "example_vi": "Hãy phán đoán dựa trên dữ liệu.",
+    "level": "cao",
+    "meaning_en": "Based on (rules, data, standards)",
+    "meaning_ja": "（規定・データ）に基づいて"
+   },
+   {
+    "pattern": "～をめぐって",
+    "connection": "N + をめぐって",
+    "meaning_vi": "Xoay quanh / tranh luận về...",
+    "example_jp": "価格をめぐって意見が分かれた。",
+    "example_vi": "Ý kiến bị chia rẽ xoay quanh vấn đề giá cả.",
+    "level": "tb",
+    "meaning_en": "Centred on / over (a disputed issue)",
+    "meaning_ja": "〜を中心に議論・対立して"
+   },
+   {
+    "pattern": "～をはじめ",
+    "connection": "N + をはじめ (として)",
+    "meaning_vi": "Bắt đầu từ / tiêu biểu là...",
+    "example_jp": "社長をはじめ、全員が出席した。",
+    "example_vi": "Từ giám đốc cho đến mọi người đều tham dự.",
+    "level": "tb",
+    "meaning_en": "Starting with / including (a leading example)",
+    "meaning_ja": "〜を筆頭に・〜をはじめとして"
+   },
+   {
+    "pattern": "～にあたって",
+    "connection": "Vる / N + にあたって",
+    "meaning_vi": "Nhân dịp / khi bắt đầu một việc quan trọng",
+    "example_jp": "入社にあたって、一言ご挨拶申し上げます。",
+    "example_vi": "Nhân dịp vào công ty, tôi xin gửi lời chào.",
+    "level": "cao",
+    "meaning_en": "On the occasion of starting something important",
+    "meaning_ja": "重要なことを始めるにあたって"
+   },
+   {
+    "pattern": "～とします / ～ものとします",
+    "connection": "Vる / N + とします",
+    "meaning_vi": "Quy định là... (văn bản quy chế, thông báo)",
+    "example_jp": "締切は金曜日までとします。",
+    "example_vi": "Quy định hạn chót là đến thứ Sáu.",
+    "level": "tb",
+    "meaning_en": "It is set down that... (rules and notices)",
+    "meaning_ja": "規則・通知で「〜とする」"
+   }
+  ],
+  "group_ja": "報告・会議・提案",
+  "group_en": "Reports, meetings & proposals"
+ },
+ {
+  "day": "21–30",
+  "group": "condition",
+  "group_vi": "Điều kiện / Giả định trong business",
+  "note": "Điều kiện, giả định, trường hợp khẩn cấp",
+  "cards": [
+   {
+    "pattern": "～ば～ほど",
+    "connection": "Vば + Vる + ほど",
+    "meaning_vi": "Càng... càng...",
+    "example_jp": "急げば急ぐほどミスが増える。",
+    "example_vi": "Càng vội thì càng nhiều lỗi.",
+    "level": "tb",
+    "meaning_en": "The more..., the more...",
+    "meaning_ja": "〜すればするほど…"
+   },
+   {
+    "pattern": "～限り",
+    "connection": "Vる / Nの + 限り",
+    "meaning_vi": "Chừng nào còn... / trong phạm vi...",
+    "example_jp": "在庫がある限り、対応可能です。",
+    "example_vi": "Chừng nào còn hàng, chúng tôi có thể đáp ứng.",
+    "level": "cao",
+    "meaning_en": "As long as / within the limits of...",
+    "meaning_ja": "〜する間は／〜の範囲内では"
+   },
+   {
+    "pattern": "～以上は",
+    "connection": "Vる / Vた + 以上は",
+    "meaning_vi": "Một khi đã... thì phải...",
+    "example_jp": "引き受けた以上は、最後まで責任を持つ。",
+    "example_vi": "Đã nhận việc rồi thì phải chịu trách nhiệm đến cùng.",
+    "level": "cao",
+    "meaning_en": "Once you have..., you must...",
+    "meaning_ja": "一度〜した以上は、最後まで…"
+   },
+   {
+    "pattern": "～からには",
+    "connection": "Vる / Vた + からには",
+    "meaning_vi": "Vì đã... nên nhất định phải...",
+    "example_jp": "約束したからには、守らなければならない。",
+    "example_vi": "Đã hứa rồi thì phải giữ lời.",
+    "level": "tb",
+    "meaning_en": "Now that (I) have..., (I) must...",
+    "meaning_ja": "〜したからには、必ず…"
+   },
+   {
+    "pattern": "～ないことには～ない",
+    "connection": "Vない + ことには + Vない",
+    "meaning_vi": "Nếu không... thì không thể...",
+    "example_jp": "実際に見ないことには判断できない。",
+    "example_vi": "Không xem thực tế thì không thể phán đoán được.",
+    "level": "tb",
+    "meaning_en": "Unless... , cannot...",
+    "meaning_ja": "〜しなければ…できない"
+   },
+   {
+    "pattern": "～さえ～ば",
+    "connection": "N + さえ + Vば",
+    "meaning_vi": "Chỉ cần... là đủ",
+    "example_jp": "予算さえ確保できれば、開始できる。",
+    "example_vi": "Chỉ cần đảm bảo được ngân sách là có thể bắt đầu.",
+    "level": "tb",
+    "meaning_en": "As long as... , it is enough",
+    "meaning_ja": "〜さえ…ば十分だ"
+   },
+   {
+    "pattern": "万が一～場合は",
+    "connection": "万が一 + Vたら / 場合",
+    "meaning_vi": "Trong trường hợp vạn nhất / khẩn cấp",
+    "example_jp": "万が一遅れる場合は、ご連絡ください。",
+    "example_vi": "Nếu vạn nhất bị trễ, xin vui lòng liên hệ.",
+    "level": "cao",
+    "meaning_en": "In the unlikely event that...",
+    "meaning_ja": "万が一〜した場合は"
+   },
+   {
+    "pattern": "～にしても / ～としても",
+    "connection": "Vる + にしても / としても",
+    "meaning_vi": "Dù cho... đi nữa, kể cả...",
+    "example_jp": "忙しいにしても、連絡はすべきだ。",
+    "example_vi": "Dù bận đi nữa cũng nên liên hệ.",
+    "level": "tb",
+    "meaning_en": "Even if / even supposing...",
+    "meaning_ja": "たとえ〜しても／〜にしても"
+   },
+   {
+    "pattern": "～ようものなら",
+    "connection": "Vる + ようものなら",
+    "meaning_vi": "Nếu mà... (thì hậu quả xấu / khó khăn)",
+    "example_jp": "ミスをしようものなら、信用を失う。",
+    "example_vi": "Nếu mắc lỗi thì sẽ mất uy tín.",
+    "level": "tb",
+    "meaning_en": "If (someone) were to... (bad consequences)",
+    "meaning_ja": "もし〜しようものなら（悪い結果）"
+   },
+   {
+    "pattern": "～によっては",
+    "connection": "N + によっては",
+    "meaning_vi": "Tùy trường hợp thì...",
+    "example_jp": "場合によっては中止もあり得る。",
+    "example_vi": "Tùy trường hợp, cũng có thể phải hủy bỏ.",
+    "level": "cao",
+    "meaning_en": "Depending on (the case), ...",
+    "meaning_ja": "場合によっては…"
+   }
+  ],
+  "group_ja": "条件・仮定",
+  "group_en": "Conditions & assumptions"
+ },
+ {
+  "day": "31–40",
+  "group": "passive",
+  "group_vi": "Bị động / Sai khiến / Nhờ vả lịch sự",
+  "note": "Bị động, sai khiến và cách từ chối lịch sự kiểu Nhật",
+  "cards": [
+   {
+    "pattern": "受身形 ～(ら)れる",
+    "connection": "V → Vれる / Vられる",
+    "meaning_vi": "Bị / được... (bị động trực tiếp và bị động phiền toái)",
+    "example_jp": "部長に資料の修正を求められた。",
+    "example_vi": "Tôi bị trưởng phòng yêu cầu sửa tài liệu.",
+    "level": "cao",
+    "meaning_en": "Passive: be done to / suffer (direct & adversative passive)",
+    "meaning_ja": "受身：〜される（直接受身・迷惑の受身）"
+   },
+   {
+    "pattern": "使役形 ～(さ)せる",
+    "connection": "V → Vせる / Vさせる",
+    "meaning_vi": "Bắt / cho phép / giao cho ai làm",
+    "example_jp": "部下に報告書を作成させた。",
+    "example_vi": "Tôi giao cho cấp dưới làm báo cáo.",
+    "level": "cao",
+    "meaning_en": "Causative: make / let / assign someone to do",
+    "meaning_ja": "使役：〜させる"
+   },
+   {
+    "pattern": "使役受身 ～(さ)せられる",
+    "connection": "V → V(さ)せられる",
+    "meaning_vi": "Bị bắt phải làm...",
+    "example_jp": "最近、残業させられることが多い。",
+    "example_vi": "Gần đây tôi thường bị bắt tăng ca.",
+    "level": "tb",
+    "meaning_en": "Causative-passive: be made to do",
+    "meaning_ja": "使役受身：〜させられる"
+   },
+   {
+    "pattern": "～ていただく / ～てくださる",
+    "connection": "Vて + いただく (khiêm) / くださる (tôn kính)",
+    "meaning_vi": "Được ngài làm cho... (ân huệ từ cấp trên/khách)",
+    "example_jp": "ご指導いただき、ありがとうございます。",
+    "example_vi": "Cảm ơn ngài đã chỉ dẫn cho tôi.",
+    "level": "cao",
+    "meaning_en": "Be given the favour of... by a superior/client",
+    "meaning_ja": "目上の人に〜してもらう（授恩）"
+   },
+   {
+    "pattern": "～てもらう",
+    "connection": "Vて + もらう",
+    "meaning_vi": "Nhờ ai làm cho (nội bộ, trung tính)",
+    "example_jp": "同僚に確認してもらった。",
+    "example_vi": "Tôi nhờ đồng nghiệp xác nhận giúp.",
+    "level": "cao",
+    "meaning_en": "Have someone do... (neutral, inside the team)",
+    "meaning_ja": "〜してもらう（中立的な依頼）"
+   },
+   {
+    "pattern": "～ておく",
+    "connection": "Vて + おく",
+    "meaning_vi": "Làm sẵn / làm trước để chuẩn bị",
+    "example_jp": "会議前に資料を印刷しておきます。",
+    "example_vi": "Tôi sẽ in sẵn tài liệu trước cuộc họp.",
+    "level": "cao",
+    "meaning_en": "Do in advance / get ready beforehand",
+    "meaning_ja": "準備として前もって〜しておく"
+   },
+   {
+    "pattern": "～かねます",
+    "connection": "Vます + かねます",
+    "meaning_vi": "Không thể làm được (từ chối lịch sự trong business)",
+    "example_jp": "その質問にはお答えしかねます。",
+    "example_vi": "Câu hỏi đó tôi xin phép khó có thể trả lời.",
+    "level": "cao",
+    "meaning_en": "Cannot do (polite refusal in business)",
+    "meaning_ja": "「できません」の丁重な断り表現"
+   },
+   {
+    "pattern": "～かねない",
+    "connection": "Vます + かねない",
+    "meaning_vi": "Có nguy cơ sẽ... (điều xấu xảy ra)",
+    "example_jp": "このままでは納期に間に合いかねない。",
+    "example_vi": "Cứ thế này thì có nguy cơ không kịp hạn giao hàng.",
+    "level": "cao",
+    "meaning_en": "There is a risk that... (something bad)",
+    "meaning_ja": "悪いことが起こる可能性がある"
+   },
+   {
+    "pattern": "ご～ください / ～ようお願い申し上げます",
+    "connection": "ご + N + ください / ～ようお願い申し上げます",
+    "meaning_vi": "Yêu cầu lịch sự chuẩn trong email / họp",
+    "example_jp": "ご協力のほど、よろしくお願い申し上げます。",
+    "example_vi": "Rất mong nhận được sự hợp tác của quý vị.",
+    "level": "cao",
+    "meaning_en": "Polite request formulas for email and meetings",
+    "meaning_ja": "メール・会議の丁重な依頼表現"
+   },
+   {
+    "pattern": "お手数をおかけしますが / 恐れ入りますが",
+    "connection": "Cushion word + câu yêu cầu",
+    "meaning_vi": "Xin lỗi làm phiền ngài nhưng... (lời đệm khi nhờ vả)",
+    "example_jp": "お手数をおかけしますが、ご記入ください。",
+    "example_vi": "Xin lỗi làm phiền, ngài vui lòng điền vào đây ạ.",
+    "level": "cao",
+    "meaning_en": "Sorry to trouble you, but... (cushion words)",
+    "meaning_ja": "クッション言葉：お手数をおかけしますが"
+   }
+  ],
+  "group_ja": "受身・使役・丁重な依頼",
+  "group_en": "Passive, causative & polite requests"
+ },
+ {
+  "day": "41–50",
+  "group": "email",
+  "group_vi": "Email / Văn bản thương mại",
+  "note": "Đầu thư, kết thư, thông báo — sai một chữ là mất điểm BJT",
+  "cards": [
+   {
+    "pattern": "拝啓 ～ 敬具",
+    "connection": "Đầu thư 拝啓 ↔ cuối thư 敬具 (cặp cố định)",
+    "meaning_vi": "Kính gửi... / Kính thư (mở — kết thư trang trọng)",
+    "example_jp": "拝啓 時下ますますご清栄のこととお喜び申し上げます。",
+    "example_vi": "Kính gửi, xin chúc quý công ty ngày càng thịnh vượng.",
+    "level": "cao",
+    "meaning_en": "Dear... / Yours faithfully (fixed opening–closing pair)",
+    "meaning_ja": "拝啓〜敬具（手紙の固定ペア）"
+   },
+   {
+    "pattern": "～につき",
+    "connection": "N / Vる + につき",
+    "meaning_vi": "Do / vì / nhân dịp... (thông báo) — cũng có nghĩa 'mỗi...'",
+    "example_jp": "工事につき、通行止めとなります。",
+    "example_vi": "Do thi công, đường sẽ bị cấm lưu thông.",
+    "level": "cao",
+    "meaning_en": "Due to / because of (notices); also 'per...'",
+    "meaning_ja": "〜のため（通知文）。「〜ごとに」の意味も"
+   },
+   {
+    "pattern": "～に際し / ～に際して",
+    "connection": "Vる / N + に際し(て)",
+    "meaning_vi": "Nhân dịp / khi... (trang trọng hơn 時に)",
+    "example_jp": "開会に際し、一言ご挨拶申し上げます。",
+    "example_vi": "Nhân dịp khai mạc, tôi xin phát biểu đôi lời.",
+    "level": "cao",
+    "meaning_en": "On the occasion of... (more formal than toki)",
+    "meaning_ja": "〜の際に（「時」より改まった表現）"
+   },
+   {
+    "pattern": "～をもって",
+    "connection": "N + をもって",
+    "meaning_vi": "Bằng / kể từ... (chốt thông báo, kết thúc)",
+    "example_jp": "本日をもって受付を終了いたします。",
+    "example_vi": "Chúng tôi sẽ kết thúc việc tiếp nhận kể từ hôm nay.",
+    "level": "cao",
+    "meaning_en": "With / as of... (closing a notice)",
+    "meaning_ja": "〜をもって（通知の締め）"
+   },
+   {
+    "pattern": "ご査収ください",
+    "connection": "ご査収 = nhận + kiểm tra (khiêm/tôn kính trong văn bản)",
+    "meaning_vi": "Xin ngài kiểm tra và nhận (tài liệu đính kèm)",
+    "example_jp": "添付資料をご査収ください。",
+    "example_vi": "Xin ngài kiểm tra tài liệu đính kèm.",
+    "level": "cao",
+    "meaning_en": "Please check and receive (attachments)",
+    "meaning_ja": "添付資料の確認・受領をお願いする表現"
+   },
+   {
+    "pattern": "～のほど よろしくお願いいたします",
+    "connection": "N + のほど + よろしくお願いいたします",
+    "meaning_vi": "Xin vui lòng... (のほど làm mềm yêu cầu)",
+    "example_jp": "ご確認のほど、よろしくお願いいたします。",
+    "example_vi": "Rất mong ngài xác nhận giúp cho.",
+    "level": "cao",
+    "meaning_en": "Please kindly... (no hodo softens the request)",
+    "meaning_ja": "依頼を柔らかくする「〜のほど」"
+   },
+   {
+    "pattern": "何卒 (なにとぞ)",
+    "connection": "何卒 + お願い申し上げます",
+    "meaning_vi": "Rất mong / bằng mọi cách (nhấn mạnh lịch sự tối đa)",
+    "example_jp": "何卒よろしくお願い申し上げます。",
+    "example_vi": "Vô cùng mong quý vị giúp đỡ.",
+    "level": "cao",
+    "meaning_en": "By all means / humbly (strongest polite emphasis)",
+    "meaning_ja": "最上の丁寧さで「何卒」"
+   },
+   {
+    "pattern": "平素は / 時下 / 益々",
+    "connection": "Cụm mở đầu thư cố định",
+    "meaning_vi": "Bấy lâu nay / dạo này / ngày càng (lời chào mở thư)",
+    "example_jp": "平素は格別のご高配を賜り、厚く御礼申し上げます。",
+    "example_vi": "Xin chân thành cảm ơn sự quan tâm đặc biệt của quý vị bấy lâu nay.",
+    "level": "tb",
+    "meaning_en": "Fixed letter openers: as always / this season / more and more",
+    "meaning_ja": "手紙の時候・安否の固定挨拶"
+   },
+   {
+    "pattern": "お詫び申し上げます / 厚く御礼申し上げます",
+    "connection": "Cụm kết thư xin lỗi / cảm ơn cố định (văn viết)",
+    "meaning_vi": "Tôi xin tạ lỗi / xin chân thành cảm ơn",
+    "example_jp": "ご迷惑をおかけし、深くお詫び申し上げます。",
+    "example_vi": "Tôi thành thật xin lỗi vì đã gây phiền phức.",
+    "level": "cao",
+    "meaning_en": "Fixed closing formulas for apologies and thanks",
+    "meaning_ja": "謝罪・感謝の結びの固定表現"
+   },
+   {
+    "pattern": "貴社 / 弊社 / 当社 ・ 御中 / 様",
+    "connection": "貴社 (văn viết) / 御社 (văn nói) vs 弊社・当社 / 会社名+御中, 人名+様",
+    "meaning_vi": "Quý công ty / công ty chúng tôi — lỗi kinh điển của BJT",
+    "example_jp": "貴社のご担当者様へ、弊社からご提案いたします。",
+    "example_vi": "Gửi người phụ trách của quý công ty, công ty chúng tôi xin đề xuất.",
+    "level": "cao",
+    "meaning_en": "Your company / our company; -onchu for companies, -sama for people",
+    "meaning_ja": "貴社・弊社・当社、御中・様の使い分け"
+   }
+  ],
+  "group_ja": "メール・ビジネス文書",
+  "group_en": "Email & business writing"
+ },
+ {
+  "day": "51–60",
+  "group": "contrast",
+  "group_vi": "Nhượng bộ / Tương phản / Mục đích / Lý do",
+  "note": "Văn phong văn bản trang trọng N2–N1",
+  "cards": [
+   {
+    "pattern": "～にもかかわらず",
+    "connection": "Vる / N + にもかかわらず",
+    "meaning_vi": "Mặc dù... nhưng... (trang trọng)",
+    "example_jp": "努力したにもかかわらず、結果が出なかった。",
+    "example_vi": "Mặc dù đã nỗ lực nhưng không ra kết quả.",
+    "level": "cao",
+    "meaning_en": "Despite..., nevertheless (formal)",
+    "meaning_ja": "〜にもかかわらず（改まった表現）"
+   },
+   {
+    "pattern": "～にかかわらず / ～を問わず",
+    "connection": "N + にかかわらず / を問わず",
+    "meaning_vi": "Bất kể / không phân biệt...",
+    "example_jp": "経験を問わず応募できます。",
+    "example_vi": "Có thể ứng tuyển bất kể kinh nghiệm.",
+    "level": "cao",
+    "meaning_en": "Regardless of / irrespective of...",
+    "meaning_ja": "〜にかかわらず／〜を問わず"
+   },
+   {
+    "pattern": "～ものの / ～とはいえ",
+    "connection": "Vる + ものの / とはいえ",
+    "meaning_vi": "Tuy rằng... nhưng thực tế lại khác",
+    "example_jp": "必要だとはいえ、予算が足りない。",
+    "example_vi": "Tuy nói là cần thiết nhưng ngân sách lại không đủ.",
+    "level": "tb",
+    "meaning_en": "Although it is true that..., in reality...",
+    "meaning_ja": "〜とはいえ、実際は…"
+   },
+   {
+    "pattern": "～つつ(も)",
+    "connection": "Vます + つつ(も)",
+    "meaning_vi": "Vừa... vừa / tuy... nhưng vẫn",
+    "example_jp": "体に悪いと知りつつも、残業が続く。",
+    "example_vi": "Tuy biết là hại sức khỏe nhưng vẫn tăng ca liên tục.",
+    "level": "tb",
+    "meaning_en": "While... / even while knowing...",
+    "meaning_ja": "〜しつつ（も）"
+   },
+   {
+    "pattern": "～反面 / ～一方で",
+    "connection": "Vる / Nの + 反面 / ～一方で",
+    "meaning_vi": "Mặt khác / trong khi đó (tương phản hai mặt)",
+    "example_jp": "便利な反面、コストが高い。",
+    "example_vi": "Tiện lợi nhưng mặt khác chi phí lại cao.",
+    "level": "cao",
+    "meaning_en": "On the other hand / whereas",
+    "meaning_ja": "〜する反面／一方で"
+   },
+   {
+    "pattern": "～おかげで / ～せいで / ～により",
+    "connection": "Nの/Vた + おかげで (tốt) / せいで (xấu) / により (trung tính, văn viết)",
+    "meaning_vi": "Nhờ... / tại... / do... — phân biệt sắc thái là câu mẫu BJT chính thức",
+    "example_jp": "皆様のおかげで納期に間に合いました。",
+    "example_vi": "Nhờ mọi người mà chúng tôi đã kịp hạn giao hàng.",
+    "level": "cao",
+    "meaning_en": "Thanks to (good) / because of (bad) / due to (neutral, written)",
+    "meaning_ja": "おかげで（良い）・せいで（悪い）・により（中立）"
+   },
+   {
+    "pattern": "～ために / ～上で",
+    "connection": "Vる + ために (mục đích) / Vる + 上で (khi làm...)",
+    "meaning_vi": "Để... / khi... (lưu ý quan trọng khi làm)",
+    "example_jp": "契約する上で、注意が必要だ。",
+    "example_vi": "Khi ký hợp đồng, cần phải lưu ý.",
+    "level": "cao",
+    "meaning_en": "In order to... / when doing... (important points)",
+    "meaning_ja": "目的の「ために」／「〜する上で」"
+   },
+   {
+    "pattern": "～につれて / ～に伴って",
+    "connection": "Vる / N + につれて / に伴って",
+    "meaning_vi": "Cùng với sự thay đổi của... thì... cũng thay đổi theo",
+    "example_jp": "売上が増えるにつれて、業務も増えた。",
+    "example_vi": "Doanh số tăng thì công việc cũng tăng theo.",
+    "level": "cao",
+    "meaning_en": "As... changes, ... changes along with it",
+    "meaning_ja": "〜につれて／に伴って変化する"
+   },
+   {
+    "pattern": "～どころか / ～どころではない",
+    "connection": "N/Vる + どころか / どころではない",
+    "meaning_vi": "Đâu chỉ... mà còn ngược lại / không phải lúc để...",
+    "example_jp": "増益どころか、赤字になった。",
+    "example_vi": "Đâu có tăng lãi, còn bị lỗ nữa.",
+    "level": "tb",
+    "meaning_en": "Far from..., on the contrary / in no state to...",
+    "meaning_ja": "〜どころか逆に／〜どころではない"
+   },
+   {
+    "pattern": "～からといって",
+    "connection": "Vる + からといって",
+    "meaning_vi": "Chỉ vì... mà không nên / không hẳn...",
+    "example_jp": "安いからといって品質が悪いとは限らない。",
+    "example_vi": "Chỉ vì rẻ mà chưa chắc chất lượng đã kém.",
+    "level": "tb",
+    "meaning_en": "Just because..., it does not mean...",
+    "meaning_ja": "〜からといって、必ずしも…ない"
+   }
+  ],
+  "group_ja": "譲歩・対比・目的・理由",
+  "group_en": "Concession, contrast, purpose & reason"
+ },
+ {
+  "day": "61–70",
+  "group": "conclusion",
+  "group_vi": "Kết luận / Nhấn mạnh / Đánh giá",
+  "note": "Mẫu kết luận trong báo cáo và đánh giá J1",
+  "cards": [
+   {
+    "pattern": "～ざるを得ない",
+    "connection": "Vない(bỏ ない) + ざるを得ない / する→せざるを得ない",
+    "meaning_vi": "Không còn cách nào khác, buộc phải...",
+    "example_jp": "コスト削減のため、値上げせざるを得ない。",
+    "example_vi": "Vì phải cắt giảm chi phí, buộc phải tăng giá.",
+    "level": "cao",
+    "meaning_en": "Have no choice but to...",
+    "meaning_ja": "〜ざるを得ない"
+   },
+   {
+    "pattern": "～にほかならない",
+    "connection": "N / Vる + にほかならない",
+    "meaning_vi": "Chính là / không gì khác ngoài... (kết luận nhấn mạnh)",
+    "example_jp": "成功は努力の結果にほかならない。",
+    "example_vi": "Thành công chính là kết quả của nỗ lực.",
+    "level": "cao",
+    "meaning_en": "It is nothing other than... (emphatic conclusion)",
+    "meaning_ja": "まさに〜にほかならない"
+   },
+   {
+    "pattern": "～にすぎない",
+    "connection": "Vる / N + にすぎない",
+    "meaning_vi": "Chỉ là / không hơn...",
+    "example_jp": "それは一例にすぎない。",
+    "example_vi": "Đó chỉ là một ví dụ mà thôi.",
+    "level": "tb",
+    "meaning_en": "It is merely / no more than...",
+    "meaning_ja": "〜にすぎない"
+   },
+   {
+    "pattern": "～わけにはいかない / ～わけがない / ～わけではない",
+    "connection": "Vる + わけにはいかない (không thể vì lý do xã hội) / わけがない (không thể nào) / わけではない (không hẳn)",
+    "meaning_vi": "Bộ ba わけ — phân biệt liên tục ra đề BJT",
+    "example_jp": "重要な会議なので休むわけにはいかない。",
+    "example_vi": "Vì là cuộc họp quan trọng nên không thể nghỉ được.",
+    "level": "cao",
+    "meaning_en": "The wake trio: cannot (socially) / cannot possibly / it is not that...",
+    "meaning_ja": "わけにはいかない・わけがない・わけではない"
+   },
+   {
+    "pattern": "～に違いない / ～に相違ない",
+    "connection": "Vる / N + に違いない / に相違ない (văn viết)",
+    "meaning_vi": "Chắc chắn là...",
+    "example_jp": "これは当社のミスに相違ない。",
+    "example_vi": "Đây chắc chắn là lỗi của công ty chúng tôi.",
+    "level": "cao",
+    "meaning_en": "Must certainly be... (written style: ni soui nai)",
+    "meaning_ja": "〜に違いない／文語の「に相違ない」"
+   },
+   {
+    "pattern": "～とは限らない",
+    "connection": "Vる / N + とは限らない",
+    "meaning_vi": "Không hẳn lúc nào cũng...",
+    "example_jp": "高いものが良いとは限らない。",
+    "example_vi": "Không hẳn đồ đắt là đồ tốt.",
+    "level": "cao",
+    "meaning_en": "Not necessarily...",
+    "meaning_ja": "必ずしも〜とは限らない"
+   },
+   {
+    "pattern": "～得る / ～得ない",
+    "connection": "Vます + 得る(うる) / 得ない(えない)",
+    "meaning_vi": "Có thể / không thể xảy ra (khả năng lý thuyết)",
+    "example_jp": "あり得るミスです。そんなことはあり得ない。",
+    "example_vi": "Đó là lỗi có thể xảy ra. Chuyện đó không thể nào xảy ra.",
+    "level": "cao",
+    "meaning_en": "Can / cannot possibly happen (theoretical possibility)",
+    "meaning_ja": "起こり得る／得ない（可能性）"
+   },
+   {
+    "pattern": "～ようがない",
+    "connection": "Vます + ようがない",
+    "meaning_vi": "Không có cách nào để...",
+    "example_jp": "連絡の取りようがない。",
+    "example_vi": "Không có cách nào để liên lạc được.",
+    "level": "tb",
+    "meaning_en": "There is no way to...",
+    "meaning_ja": "〜しようがない"
+   },
+   {
+    "pattern": "～べきだ / ～べきではない",
+    "connection": "Vる + べきだ",
+    "meaning_vi": "Nên / không nên (đánh giá, đề xuất mạnh)",
+    "example_jp": "事前に確認すべきだ。",
+    "example_vi": "Nên xác nhận trước.",
+    "level": "cao",
+    "meaning_en": "Should / should not (strong evaluation, proposals)",
+    "meaning_ja": "〜べきだ／べきではない"
+   },
+   {
+    "pattern": "やむを得ない / ～しかない",
+    "connection": "やむを得ない (cụm cố định) / Vる + しかない",
+    "meaning_vi": "Đành phải / không còn cách nào khác (thông báo chính thức hay dùng やむを得ない)",
+    "example_jp": "やむを得ない事情により延期します。",
+    "example_vi": "Do hoàn cảnh bất khả kháng, chúng tôi xin hoãn lại.",
+    "level": "cao",
+    "meaning_en": "Unavoidable / there is no choice but (formal notices)",
+    "meaning_ja": "やむを得ない／〜しかない"
+   }
+  ],
+  "group_ja": "結論・強調・評価",
+  "group_en": "Conclusions, emphasis & evaluation"
+ },
+ {
+  "day": "71–80",
+  "group": "idiom",
+  "group_vi": "Quán dụng ngữ / Cụm business cố định",
+  "note": "Không phải ngữ pháp thuần túy — BJT ra rất nhiều ở 表現読解 và 聴解",
+  "cards": [
+   {
+    "pattern": "お世話になっております",
+    "connection": "Cụm chào cố định (điện thoại / email)",
+    "meaning_vi": "Cảm ơn quý vị đã luôn giúp đỡ (chào đối tác)",
+    "example_jp": "いつもお世話になっております。〇〇社の田中です。",
+    "example_vi": "Cảm ơn quý vị đã luôn chiếu cố. Tôi là Tanaka ở công ty XX.",
+    "level": "cao",
+    "meaning_en": "Fixed greeting: thank you for your continued support",
+    "meaning_ja": "挨拶の固定表現：お世話になっております"
+   },
+   {
+    "pattern": "承知いたしました / かしこまりました",
+    "connection": "Đáp lại yêu cầu — KHÔNG dùng 了解しました với cấp trên/khách",
+    "meaning_vi": "Tôi đã rõ / vâng tôi hiểu rồi ạ (kashikomarimashita lịch sự nhất)",
+    "example_jp": "かしこまりました。すぐに対応いたします。",
+    "example_vi": "Vâng, tôi đã rõ ạ. Tôi sẽ xử lý ngay.",
+    "level": "cao",
+    "meaning_en": "Understood (polite) — never use ryoukai shimashita to superiors/clients",
+    "meaning_ja": "承知いたしました／かしこまりました（了解は目上に不可）"
+   },
+   {
+    "pattern": "恐れ入りますが / 申し訳ございません / お詫び申し上げます",
+    "connection": "3 cấp xin lỗi / làm phiền tăng dần",
+    "meaning_vi": "Xin lỗi làm phiền / rất xin lỗi / xin tạ lỗi (văn viết)",
+    "example_jp": "恐れ入りますが、もう一度お願いできますか。",
+    "example_vi": "Xin lỗi làm phiền, ngài có thể nói lại một lần nữa không ạ?",
+    "level": "cao",
+    "meaning_en": "Three levels of apology / imposing on someone",
+    "meaning_ja": "恐れ入りますが・申し訳ございません・お詫び申し上げます"
+   },
+   {
+    "pattern": "～賜りますよう",
+    "connection": "賜る = khiêm nhượng của もらう (văn viết) / ご～賜りますようお願い申し上げます",
+    "meaning_vi": "Rất mong nhận được sự... của quý vị",
+    "example_jp": "ご理解賜りますようお願い申し上げます。",
+    "example_vi": "Rất mong nhận được sự thông cảm của quý vị.",
+    "level": "tb",
+    "meaning_en": "We humbly ask to receive your... (written style)",
+    "meaning_ja": "ご理解などを「賜る」改まった表現"
+   },
+   {
+    "pattern": "～てまで",
+    "connection": "Vて + まで",
+    "meaning_vi": "Đến mức phải làm... (thường mang ý phê phán) — câu mẫu chính thức BJT",
+    "example_jp": "住民の反対を押し切ってまで工場を建てるべきではない。",
+    "example_vi": "Không nên xây nhà máy đến mức bất chấp sự phản đối của người dân.",
+    "level": "tb",
+    "meaning_en": "To the extent of doing... (usually critical)",
+    "meaning_ja": "〜てまで（批判的な含み）"
+   },
+   {
+    "pattern": "Vます + よう",
+    "connection": "Vます + よう (使いよう, 言いよう...)",
+    "meaning_vi": "Cách làm... / tùy cách... mà kết quả khác nhau",
+    "example_jp": "このデータも使いようによっては役立つ。",
+    "example_vi": "Dữ liệu này tùy cách dùng cũng có thể có ích.",
+    "level": "tb",
+    "meaning_en": "The way of using... / depending on how you...",
+    "meaning_ja": "使いよう・言いよう（方法次第）"
+   },
+   {
+    "pattern": "おかげさまで / ご清栄 / ご健勝",
+    "connection": "Cụm xã giao trong thư từ",
+    "meaning_vi": "Nhờ trời / chúc sức khỏe và thịnh vượng (mở thư)",
+    "example_jp": "おかげさまで、無事に完了いたしました。",
+    "example_vi": "Nhờ ơn quý vị, việc đã hoàn thành suôn sẻ.",
+    "level": "tb",
+    "meaning_en": "Thanks to you / seasonal health greetings in letters",
+    "meaning_ja": "おかげさまで・ご清栄・ご健勝（手紙の挨拶）"
+   },
+   {
+    "pattern": "取り急ぎ / まずは",
+    "connection": "取り急ぎ + báo cáo / まずは + お詫び・ご報告",
+    "meaning_vi": "Xin báo nhanh trước / trước hết xin... (kết email gấp)",
+    "example_jp": "取り急ぎご報告まで。",
+    "example_vi": "Xin báo nhanh tới đây trước ạ.",
+    "level": "cao",
+    "meaning_en": "Just a quick note first / first of all (hasty emails)",
+    "meaning_ja": "取り急ぎ／まずは（急ぎのメールの結び）"
+   },
+   {
+    "pattern": "ご都合はいかがですか / よろしければ",
+    "connection": "Hỏi lịch trình / cushion 'nếu được thì'",
+    "meaning_vi": "Lịch của ngài thế nào ạ? / nếu ngài không phiền...",
+    "example_jp": "明日のご都合はいかがですか。",
+    "example_vi": "Ngày mai lịch của ngài thế nào ạ?",
+    "level": "cao",
+    "meaning_en": "How is your schedule? / if it suits you (cushion)",
+    "meaning_ja": "ご都合はいかがですか／よろしければ"
+   },
+   {
+    "pattern": "お先に失礼します / お疲れ様です",
+    "connection": "Cụm chào nơi làm việc cố định",
+    "meaning_vi": "Tôi xin phép về trước / anh chị vất vả rồi",
+    "example_jp": "お先に失礼いたします。お疲れ様でした。",
+    "example_vi": "Tôi xin phép về trước. Anh chị vất vả rồi ạ.",
+    "level": "cao",
+    "meaning_en": "Fixed workplace greetings: leaving first / good work",
+    "meaning_ja": "お先に失礼します／お疲れ様です"
+   }
+  ],
+  "group_ja": "ビジネス慣用表現",
+  "group_en": "Business set phrases"
+ }
 ]
