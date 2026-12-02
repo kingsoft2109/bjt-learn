@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "kaigi-nittei",
+   "date": "2026-12-03",
+   "dialogue": [
+    {
+     "en": "Let's decide the new product's release date in today's meeting.",
+     "jp": "新製品の発売日について、今日の会議で決めましょう。",
+     "speaker": "takahashi",
+     "vi": "Chúng ta hãy quyết định ngày phát hành sản phẩm mới trong cuộc họp hôm nay nhé."
+    },
+    {
+     "en": "How about Monday, December 21st?",
+     "jp": "12月21日月曜日はどうですか。",
+     "speaker": "takahashi",
+     "vi": "Thứ Hai ngày 21 tháng 12 thì sao?"
+    },
+    {
+     "en": "Yes, Monday, December 21st is fine.",
+     "jp": "はい、12月21日月曜日で問題ありません。",
+     "speaker": "suzuki",
+     "vi": "Vâng, thứ Hai ngày 21 tháng 12 không có vấn đề gì ạ."
+    },
+    {
+     "en": "I will send the samples to our business partner by Wednesday, December 16th.",
+     "jp": "サンプルは、12月16日水曜日までに取引先に送ります。",
+     "speaker": "suzuki",
+     "vi": "Tôi sẽ gửi mẫu tới đối tác trước thứ Tư ngày 16 tháng 12 ạ."
+    },
+    {
+     "en": "Wednesday, December 16th, right.",
+     "jp": "12月16日水曜日ですね。",
+     "speaker": "takahashi",
+     "vi": "Thứ Tư ngày 16 tháng 12 nhỉ."
+    },
+    {
+     "en": "Understood. Also, the price has not been decided yet.",
+     "jp": "分かりました。なお、価格については、まだ決まっていません。",
+     "speaker": "suzuki",
+     "vi": "Tôi hiểu rồi ạ. Ngoài ra, về giá thì vẫn chưa được quyết định."
+    },
+    {
+     "en": "Let's decide it at the meeting on Tuesday, December 22nd.",
+     "jp": "12月22日火曜日の会議で決めましょう。",
+     "speaker": "suzuki",
+     "vi": "Chúng ta hãy quyết định trong cuộc họp thứ Ba ngày 22 tháng 12 nhé."
+    },
+    {
+     "en": "Yes, Tuesday, December 22nd, right.",
+     "jp": "ええ、12月22日火曜日ですね。",
+     "speaker": "takahashi",
+     "vi": "Vâng, thứ Ba ngày 22 tháng 12 nhỉ."
+    },
+    {
+     "en": "Yes, understood.",
+     "jp": "はい、承知いたしました。",
+     "speaker": "suzuki",
+     "vi": "Vâng, tôi hiểu rồi ạ."
+    },
+    {
+     "en": "I'm counting on you.",
+     "jp": "よろしくお願いします。",
+     "speaker": "takahashi",
+     "vi": "Nhờ cậu nhé."
+    }
+   ],
+   "duration_sec": 66,
+   "situation": {
+    "jp": "新製品の発売日を決める会議",
+    "vi": "Quyết định ngày phát hành sản phẩm mới",
+    "en": "Deciding a new product's release date"
+   },
+   "slug": "shin-seihin-no-hatsubaibi",
+   "vocabulary": [
+    {
+     "jp": "新製品",
+     "reading": "しんせいひん",
+     "vi": "sản phẩm mới",
+     "en": "new product"
+    },
+    {
+     "jp": "発売日",
+     "reading": "はつばいび",
+     "vi": "ngày phát hành",
+     "en": "release date"
+    },
+    {
+     "jp": "会議",
+     "reading": "かいぎ",
+     "vi": "cuộc họp",
+     "en": "meeting"
+    },
+    {
+     "jp": "決める",
+     "reading": "きめる",
+     "vi": "quyết định",
+     "en": "to decide"
+    },
+    {
+     "jp": "サンプル",
+     "reading": "サンプル",
+     "vi": "mẫu",
+     "en": "sample"
+    },
+    {
+     "jp": "取引先",
+     "reading": "とりひきさき",
+     "vi": "đối tác",
+     "en": "business partner"
+    },
+    {
+     "jp": "価格",
+     "reading": "かかく",
+     "vi": "giá",
+     "en": "price"
+    },
+    {
+     "jp": "承知",
+     "reading": "しょうち",
+     "vi": "hiểu rõ, nhận lời",
+     "en": "to understand, accept"
+    },
+    {
+     "jp": "送る",
+     "reading": "おくる",
+     "vi": "gửi",
+     "en": "to send"
+    }
+   ]
+  },
+  {
    "category": "aisatsu-reigi",
    "date": "2026-12-02",
    "dialogue": [
