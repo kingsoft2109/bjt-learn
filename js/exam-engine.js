@@ -183,7 +183,7 @@ ExamEngine.prototype.buildGroups = function(){
       (function(n){ fb.addEventListener('click', function(){ self.toggleFlag(n); }); })(item.n);
       meta.appendChild(qn); meta.appendChild(fb);
 
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = self.p + 'qOptions' + item.n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','問題の答え ' + item.n);
@@ -258,7 +258,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     qarow.appendChild(qpb); qarow.appendChild(qps);
     card.appendChild(qarow);
   }
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
   card.appendChild(qt);
 
   var opts = document.createElement('div'); opts.className = 'options';
@@ -267,7 +267,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     var b = document.createElement('div');
     b.className = 'd1opt' + (letters[oi] === item.ans ? ' correct' : '');
     b.innerHTML = '<span class="letter">' + letters[oi] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = (item.spokenOptions && !self.submitted) ? '' : opt;
     if(letters[oi] === item.ans){
       var ck = document.createElement('span');
       ck.textContent = ' ✓ 正解';
@@ -400,7 +400,7 @@ ExamEngine.prototype.updateQuestion = function(n){
     b.className = 'd1opt'; b.type = 'button';
     if(self.sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = (item.spokenOptions && !self.submitted) ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ self.pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });

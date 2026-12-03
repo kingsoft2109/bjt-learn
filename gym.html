@@ -2146,7 +2146,7 @@ function mkBuildPracticeCard(p){
   p.options.forEach(function(opt, idx){
     var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
     (function(bb, ii){
       bb.addEventListener('click', function(){
         if(revealed) return;
@@ -2226,7 +2226,7 @@ function mkBuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mkToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -2303,7 +2303,7 @@ function mkUpdateQuestion(n){
     b.className = 'd1opt'; b.type = 'button';
     if(mkSel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ mkPick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
@@ -3063,7 +3063,7 @@ function mk2BuildPracticeCard(p){
   p.options.forEach(function(opt, idx){
     var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
     (function(bb, ii){
       bb.addEventListener('click', function(){
         if(revealed) return;
@@ -3143,7 +3143,7 @@ function mk2BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk2ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -3220,7 +3220,7 @@ function mk2UpdateQuestion(n){
     b.className = 'd1opt'; b.type = 'button';
     if(mk2Sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ mk2Pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
@@ -3660,7 +3660,7 @@ function mk3BuildPracticeCard(p){
   p.options.forEach(function(opt, idx){
     var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
     (function(bb, ii){
       bb.addEventListener('click', function(){
         if(revealed) return;
@@ -3740,7 +3740,7 @@ function mk3BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk3ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -3817,7 +3817,7 @@ function mk3UpdateQuestion(n){
     b.className = 'd1opt'; b.type = 'button';
     if(mk3Sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ mk3Pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
@@ -4257,7 +4257,7 @@ function mk4BuildPracticeCard(p){
   p.options.forEach(function(opt, idx){
     var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
     (function(bb, ii){
       bb.addEventListener('click', function(){
         if(revealed) return;
@@ -4337,7 +4337,7 @@ function mk4BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk4ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -4414,7 +4414,7 @@ function mk4UpdateQuestion(n){
     b.className = 'd1opt'; b.type = 'button';
     if(mk4Sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ mk4Pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
@@ -4854,7 +4854,7 @@ function mk5BuildPracticeCard(p){
   p.options.forEach(function(opt, idx){
     var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
     (function(bb, ii){
       bb.addEventListener('click', function(){
         if(revealed) return;
@@ -4934,7 +4934,7 @@ function mk5BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk5ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = item.q;
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -5011,7 +5011,7 @@ function mk5UpdateQuestion(n){
     b.className = 'd1opt'; b.type = 'button';
     if(mk5Sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = opt;
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ mk5Pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
