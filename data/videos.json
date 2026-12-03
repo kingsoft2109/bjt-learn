@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "sekkyaku-outai",
+   "date": "2026-12-04",
+   "dialogue": [
+    {
+     "speaker": "yamada",
+     "jp": "加藤さん、お疲れさまでした。よかったら、今夜、食事でもいかがですか。",
+     "vi": "Anh Kato, cảm ơn anh đã vất vả hôm nay. Nếu được, tối nay anh đi ăn tối cùng tôi nhé?",
+     "en": "Kato, thank you for your hard work today. If you'd like, how about dinner tonight?"
+    },
+    {
+     "speaker": "kato",
+     "jp": "お誘い、ありがとうございます。ぜひ行きたいのですが……",
+     "vi": "Cảm ơn anh đã mời. Tôi rất muốn đi, nhưng mà…",
+     "en": "Thank you for the invitation. I'd love to go, but…"
+    },
+    {
+     "speaker": "yamada",
+     "jp": "ええ、ぜひ。今日はお時間、大丈夫ですか。",
+     "vi": "Ừ, cứ đi đi. Hôm nay anh có rảnh không?",
+     "en": "Yes, please do. Are you free today?"
+    },
+    {
+     "speaker": "kato",
+     "jp": "今日はちょっと、都合が悪くて。実は先約があるんです。",
+     "vi": "Hôm nay tôi hơi bận việc. Thật ra tôi đã có hẹn trước rồi ạ.",
+     "en": "Today is a bit inconvenient for me. Actually, I already have a prior engagement."
+    },
+    {
+     "speaker": "yamada",
+     "jp": "ああ、そうなんですね。いえいえ、気にしないでください。",
+     "vi": "À, ra là vậy. Không sao đâu, anh đừng bận tâm.",
+     "en": "Ah, I see. No, no, please don't worry about it."
+    },
+    {
+     "speaker": "kato",
+     "jp": "申し訳ありません。お断りするのは、心苦しいのですが……",
+     "vi": "Tôi xin lỗi. Từ chối lời mời của anh thật khiến tôi áy náy…",
+     "en": "I'm sorry. Turning down your invitation really pains me…"
+    },
+    {
+     "speaker": "yamada",
+     "jp": "いいんですよ。あ、じゃあ、来週のランチはどうですか。",
+     "vi": "Không sao đâu mà. À, vậy trưa tuần sau thì sao?",
+     "en": "It's fine. Ah, then how about lunch next week?"
+    },
+    {
+     "speaker": "kato",
+     "jp": "はい、ぜひ。予定を確認して、折り返しご連絡します。",
+     "vi": "Vâng, nhất định ạ. Tôi sẽ kiểm tra lịch rồi liên hệ lại với anh ạ.",
+     "en": "Yes, certainly. I'll check my schedule and get back to you."
+    },
+    {
+     "speaker": "yamada",
+     "jp": "ええ、ぜひ。じゃあ、来週、改めてお誘いしますね。",
+     "vi": "Ừ, nhất định nhé. Vậy tuần sau tôi sẽ mời lại anh nhé.",
+     "en": "Yes, definitely. Then I'll invite you again next week."
+    },
+    {
+     "speaker": "kato",
+     "jp": "はい、ありがとうございます。では、失礼いたします。",
+     "vi": "Vâng, cảm ơn anh ạ. Vậy tôi xin phép ạ.",
+     "en": "Yes, thank you. Well then, excuse me."
+    }
+   ],
+   "duration_sec": 66,
+   "situation": {
+    "jp": "誘いを断る",
+    "vi": "Khéo léo từ chối lời mời của khách hàng",
+    "en": "Politely declining a client's invitation"
+   },
+   "slug": "sasoi-wo-kotowaru",
+   "vocabulary": [
+    {
+     "jp": "誘い",
+     "reading": "さそい",
+     "vi": "lời mời",
+     "en": "invitation"
+    },
+    {
+     "jp": "断る",
+     "reading": "ことわる",
+     "vi": "từ chối",
+     "en": "to decline, refuse"
+    },
+    {
+     "jp": "都合",
+     "reading": "つごう",
+     "vi": "sự tiện lợi, hoàn cảnh",
+     "en": "convenience"
+    },
+    {
+     "jp": "先約",
+     "reading": "せんやく",
+     "vi": "hẹn trước",
+     "en": "prior engagement"
+    },
+    {
+     "jp": "折り返し",
+     "reading": "おりかえし",
+     "vi": "gọi lại, liên hệ lại",
+     "en": "calling back"
+    },
+    {
+     "jp": "予定",
+     "reading": "よてい",
+     "vi": "lịch trình, kế hoạch",
+     "en": "schedule, plan"
+    },
+    {
+     "jp": "確認",
+     "reading": "かくにん",
+     "vi": "kiểm tra, xác nhận",
+     "en": "to check, confirm"
+    },
+    {
+     "jp": "ぜひ",
+     "reading": "ぜひ",
+     "vi": "nhất định, rất mong",
+     "en": "by all means"
+    },
+    {
+     "jp": "お誘い",
+     "reading": "おさそい",
+     "vi": "lời mời (kính ngữ)",
+     "en": "invitation (polite)"
+    }
+   ]
+  },
+  {
    "category": "kaigi-nittei",
    "date": "2026-12-03",
    "dialogue": [
