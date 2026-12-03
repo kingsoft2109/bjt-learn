@@ -11,7 +11,7 @@
     "1": {
       "title": "セット1 — 棒グラフ：製品A・製品Bの売上（10–12月）",
       "mp3": "assets/ngay22-doan1.mp3",
-      "desc": "10–12月の売上棒グラフ（単位：万円）を見ながら、報告の会話を聞いてください：製品A — 10月 320、11月 350、12月 380。製品B — 10月 210、11月 240、12月 260。加算する前に、数字ごとに項目名（どの製品か、どの月か）を結びつけましょう。製品Bの12月の数字がどの状態にあるかに注意。",
+      "desc": "棒グラフを見ながら、音声を聞いてください。音声とグラフが違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
       "lines": [
         "10月から12月までの売上についてご報告します。製品Aの売上は、10月が320万円、11月が350万円、12月が380万円でした。",
@@ -45,7 +45,7 @@
     "2": {
       "title": "セット2 — 同じ日の2つのイベント：社内研修 + 商談",
       "mp3": "assets/ngay22-doan2.mp3",
-      "desc": "日付の近い2つのイベント：社内研修は日付が変わりますが時刻と部屋は同じです。商談は元の日付の午後に行われます — イベントごとに「イベント → 日付／時刻／部屋」のペアをメモに書き、取り違えないこと。商談の資料の状態に注意しましょう。",
+      "desc": "会話を聞いて、質問に答えなさい。",
       "lines": [
         "11月26日木曜日の予定を確認します。",
         "はい。午前10時から社内研修が本社3階の会議室Aでありますね。",
@@ -78,7 +78,7 @@
     "3": {
       "title": "セット3 — 料金表：大会議室レンタル + プロジェクター",
       "mp3": "assets/ngay22-doan3.mp3",
-      "desc": "会議室のレンタル料金表を読んでから予約の会話を聞いてください：大会議室を3日借りると、表の条件で1割引になります — 「割引前 → 割引後」をメモに明記してから、プロジェクター2台のレンタル料を加算しましょう。請求書の状態に注意しましょう。",
+      "desc": "料金表を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
       "lines": [
         "大会議室の利用についてご連絡します。大会議室を3日間借りたいのですが、利用料はいくらになりますか。",
@@ -108,7 +108,7 @@
     "4": {
       "title": "セット4 — 納品依頼書：納品フォーム + 項目を修正する音声（ローテーション形式）",
       "mp3": "assets/ngay22-doan4.mp3",
-      "desc": "ローテーション形式 — 納品依頼書フォームを読んでから会話を聞いてください：フォームの1項目は音声で修正され、1項目はそのまま（〜のまま）で、1項目はフォームに数字がありますが未確定です。音声が最後に言った項目は音声に従い、音声が未確定と言った項目はフォームの数字を答えにしません。",
+      "desc": "納品依頼書を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
       "lines": [
         "納品依頼書の件でご連絡します。納品日ですが、11月25日水曜日から11月27日金曜日に変更になりました。",

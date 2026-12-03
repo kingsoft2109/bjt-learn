@@ -11,7 +11,7 @@
     "1": {
       "title": "セット1 — 状況把握（出張の予定変更 + 経費精算）",
       "mp3": "assets/ngay29-doan1.mp3",
-      "desc": "資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。飛行機の時間が午前9時から午後1時に変わり、打ち合わせは12月4日金曜日の午前10時、経費精算書は12月7日月曜日までに提出します。",
+      "desc": "会話を聞いて、質問に答えなさい。",
       "lines": [
         "課長、12月3日木曜日の出張の件でご相談があります。",
         "どうしたのかな。",
@@ -48,7 +48,7 @@
     "2": {
       "title": "セット2 — 資料聴読解（新オフィス用備品カタログ）",
       "mp3": "assets/ngay29-doan2.mp3",
-      "desc": "カタログを見ながら会話を聞いてください：デスク45,000円×6台、チェア18,000円×6脚、プリンター32,000円×1台。10点以上の購入で5%引きです。数字ごとに項目名（デスク・チェア・プリンター）を付けてから計算しましょう。見積書の状態に注意。",
+      "desc": "カタログを見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
       "lines": [
         "新オフィス用の備品についてご連絡します。デスクを6台、チェアを6脚お願いしたいのですが。",
@@ -78,7 +78,7 @@
     "3": {
       "title": "セット3 — 総合聴読解（採用面接スケジュール + 人事部メモ）",
       "mp3": "assets/ngay29-doan3.mp3",
-      "desc": "面接スケジュール表と人事部メモの両方を見ながら会話を聞いてください。12月8日火曜日は午前10時に佐藤健太さん（営業職・会議室A）、午後2時に鈴木美咲さん（事務職・会議室B）。営業職の面接は山田課長、事務職の面接は鈴木部長が担当します。結果は12月11日金曜日までにメールで連絡します。",
+      "desc": "資料を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
       "lines": [
         "来月の採用面接の件で確認します。12月8日火曜日の午前10時は、佐藤健太さんの営業職の面接で、会議室Aですね。",
@@ -108,7 +108,7 @@
     "4": {
       "title": "セット4 — 状況把握（プリンターの不具合 — クレームの電話）",
       "mp3": "assets/ngay29-doan4.mp3",
-      "desc": "資料はありません — クレームの電話だけを聞いて、問題の内容と、これからすることを推測しましょう。12月1日に届いたプリンターは、電源を入れても画面に何も表示されません。交換用のプリンターは12月2日水曜日の午前中に届き、故障したプリンターはそのときに回収します。",
+      "desc": "会話を聞いて、質問に答えなさい。",
       "lines": [
         "12月1日火曜日に届いたプリンターの件でご連絡します。電源を入れても、画面に何も表示されないんです。",
         "大変申し訳ございません。お手数ですが、電源コードがしっかり差し込まれているか、ご確認いただけますでしょうか。",

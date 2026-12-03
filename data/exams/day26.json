@@ -253,7 +253,7 @@
     "3": {
       "title": "セット3 — 資料聴読解（新製品キャンペーンのチラシ）",
       "mp3": "assets/ngay26-doan3.mp3",
-      "desc": "チラシ（新製品キャンペーン）を見ながら会話を聞き、答えましょう。価格3,980円・30台・10%引きの計算と、キャンペーンの条件（先着・対象外）に注意しましょう。",
+      "desc": "チラシを見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>新製品発売キャンペーン — チラシ</strong><br>新発売！携帯加湿器「ミストポケット」<table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">項目</th><th style=\"border:1px solid #999;padding:4px 10px\">内容</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">価格</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 3,980円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">キャンペーン期間</td><td style=\"border:1px solid #999;padding:4px 10px\">12月5日土曜日〜12月20日日曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">割引</td><td style=\"border:1px solid #999;padding:4px 10px\">期間中、2台以上お買い上げの場合、合計金額から10%引き</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プレゼント</td><td style=\"border:1px solid #999;padding:4px 10px\">先着100名様に専用ケース（お一人様1個まで）</td></tr></table>※専用フィルター（別売り・1個500円）は割引の対象外です。</div>",
       "lines": [
         "新製品の加湿器のキャンペーンについて確認させてください。",
