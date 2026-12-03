@@ -1,0 +1,617 @@
+{
+ "id": "day33",
+ "type": "choukai",
+ "title": "第33回 — 練習 <span class=\"jp\">聴解</span>",
+ "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（クレーム・苦情対応） · <span class=\"jp\">発言聴解</span>（採用・面接・人事） · <span class=\"jp\">総合聴解</span>（出張・経費精算 + オフィス移転・設備） · 2026年12月3日（木）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 場面把握（クレーム・苦情対応）",
+   "desc": "下の絵を見て、4つの発言を聞き、絵に合う発言を選びましょう。1番はお客様の行動、2番は伝票の文字、3番は時計の時刻についてです。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その問題番号のあと、4つの発言（1・2・3・4）を読みます。"
+  },
+  "2": {
+   "title": "セット2 — 発言聴解（採用・面接・人事）",
+   "desc": "採用・面接・人事 — 2人の会話を聞き、次に言うのに最もふさわしい発言を選びましょう。面接の結果連絡、入社日の確認、面接の日程変更の3つの場面です。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。"
+  },
+  "3": {
+   "title": "セット3 — 総合聴解（出張・経費精算）",
+   "mp3": "assets/ngay33-doan3.mp3",
+   "desc": "出張・経費精算 — 会話を聞き、3つの質問に答えましょう。大阪出張は12月8日火曜日から12月9日水曜日までで、飛行機は12月8日火曜日午前8時の便（すでに予約済み）です。ホテルは1泊15,000円で、2泊で30,000円です。ホテルの予約はまだ完了していません。",
+   "lines": [
+    "12月8日火曜日から12月9日水曜日までの大阪出張の件でご相談があります。",
+    "はい。飛行機はどうなっているかな。",
+    "飛行機は、12月8日火曜日午前8時の便で、すでに予約しました。ホテルは、1泊15,000円で、2泊で30,000円です。なお、ホテルの予約は、まだ完了していません。",
+    "分かった。ホテルの予約は、今日中に完了してくれ。経費精算書は、12月11日金曜日までに提出してくれ。",
+    "はい、承知いたしました。"
+   ],
+   "vi": [
+    "Tôi muốn trao đổi về chuyến công tác Osaka từ thứ Ba ngày 8 tháng 12 đến thứ Tư ngày 9 tháng 12.",
+    "Ừ. Vé máy bay thế nào rồi?",
+    "Vé máy bay chuyến 8 giờ sáng thứ Ba ngày 8 tháng 12 tôi đã đặt rồi. Khách sạn là 15.000 yên một đêm, 2 đêm là 30.000 yên. Ngoài ra, việc đặt khách sạn vẫn chưa hoàn tất.",
+    "Tôi hiểu rồi. Việc đặt khách sạn thì hoàn tất trong hôm nay nhé. Bản kê khai chi phí thì nộp trước thứ Sáu ngày 11 tháng 12 nhé.",
+    "Vâng, tôi hiểu rồi ạ."
+   ],
+   "en": [
+    "I would like to discuss the business trip to Osaka from Tuesday, December 8 to Wednesday, December 9.",
+    "Yes. How is the flight?",
+    "The flight is the 8 a.m. flight on Tuesday, December 8, and I have already booked it. The hotel is 15,000 yen per night, so 30,000 yen for two nights. Please note that the hotel reservation is not yet complete.",
+    "Understood. Please complete the hotel reservation today. Please submit the expense report by Friday, December 11.",
+    "Yes, understood."
+   ],
+   "ja": [
+    "12月8日火曜日から12月9日水曜日までの大阪出張の件でご相談があります。",
+    "はい。飛行機はどうなっているかな。",
+    "飛行機は、12月8日火曜日午前8時の便で、すでに予約しました。ホテルは、1泊15,000円で、2泊で30,000円です。なお、ホテルの予約は、まだ完了していません。",
+    "分かった。ホテルの予約は、今日中に完了してくれ。経費精算書は、12月11日金曜日までに提出してくれ。",
+    "はい、承知いたしました。"
+   ]
+  },
+  "4": {
+   "title": "セット4 — 総合聴解（オフィス移転・設備）",
+   "mp3": "assets/ngay33-doan4.mp3",
+   "desc": "オフィス移転・設備 — 会話を聞き、3つの質問に答えましょう。新オフィスは12月14日月曜日から使用できます。移転作業は12月12日土曜日から12月13日日曜日までで、パソコンとプリンターの設置は12月14日月曜日の午前中に完了する予定です。電話番号は変わりません。",
+   "lines": [
+    "オフィス移転の件でご連絡します。新オフィスは、12月14日月曜日から使用できます。",
+    "はい。移転作業はいつ行いますか。",
+    "移転作業は、12月12日土曜日から12月13日日曜日に行います。パソコンとプリンターの設置は、12月14日月曜日の午前中に完了する予定です。なお、電話番号は変わりません。新しい電話番号の案内は、まだ取引先に送っていませんので、今週中に送ります。",
+    "分かりました。よろしくお願いします。"
+   ],
+   "vi": [
+    "Tôi xin liên hệ về việc chuyển văn phòng. Văn phòng mới có thể sử dụng từ thứ Hai ngày 14 tháng 12.",
+    "Vâng. Việc chuyển dọn sẽ tiến hành khi nào?",
+    "Việc chuyển dọn sẽ tiến hành từ thứ Bảy ngày 12 tháng 12 đến Chủ nhật ngày 13 tháng 12. Việc lắp đặt máy tính và máy in dự kiến hoàn tất vào buổi sáng thứ Hai ngày 14 tháng 12. Ngoài ra, số điện thoại không thay đổi. Thông báo về số điện thoại mới vẫn chưa gửi cho đối tác, nên chúng tôi sẽ gửi trong tuần này.",
+    "Tôi hiểu rồi. Nhờ anh/chị giúp ạ."
+   ],
+   "en": [
+    "I am calling about the office move. The new office can be used from Monday, December 14.",
+    "Yes. When will the move take place?",
+    "The move will take place from Saturday, December 12 to Sunday, December 13. The installation of the computers and printers is scheduled to be completed on the morning of Monday, December 14. Please note that the phone number will not change. The notice about the new phone number has not yet been sent to our business partners, so we will send it within this week.",
+    "Understood. Thank you."
+   ],
+   "ja": [
+    "オフィス移転の件でご連絡します。新オフィスは、12月14日月曜日から使用できます。",
+    "はい。移転作業はいつ行いますか。",
+    "移転作業は、12月12日土曜日から12月13日日曜日に行います。パソコンとプリンターの設置は、12月14日月曜日の午前中に完了する予定です。なお、電話番号は変わりません。新しい電話番号の案内は、まだ取引先に送っていませんので、今週中に送ります。",
+    "分かりました。よろしくお願いします。"
+   ]
+  }
+ },
+ "segNames": [
+  "場面把握",
+  "発言聴解",
+  "総合聴解",
+  "総合聴解"
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "お客様が店員に商品の不具合について相談しています",
+    "お客様が店員に商品を渡しています",
+    "店員が商品を包装しています",
+    "お客様がお金を払っています"
+   ],
+   "ans": "1",
+   "trap": "お客様の行動 — 相談する・渡す・包装する・払うを見分けること",
+   "explain": "Trong ảnh, khách nữ đang mở hộp, chỉ vào sản phẩm hỏng và nói chuyện với nhân viên (đang ghi chú) — đang相談 về lỗi; 2 là bẫy (cô ấy đang chỉ/chưa đưa hẳn); 3 sai (nhân viên đang ghi chú, không gói hàng); 4 sai (không trả tiền).",
+   "explain_en": "In the photo, the female customer is opening the box, pointing at the broken product and talking to the clerk (who is taking notes) — she is consulting about the defect; 2 is a trap (she is pointing, not handing it over); 3 is wrong (the clerk is taking notes, not wrapping anything); 4 is wrong (no payment is happening).",
+   "explain_ja": "写真では、女性のお客様が箱を開け、壊れた商品を指さしながら店員に話しかけています（店員はメモを取っています）— 商品の不具合について相談しています。2はひっかけです（指さしているだけで、渡していません）。3は間違いです（店員はメモを取っていて、包装していません）。4も間違いです（お金を払っていません）.",
+   "img": "assets/day33-L1a-scene.jpg",
+   "audio": "assets/day33-L1-q1.mp3",
+   "lines": [
+    "１番。",
+    "１。",
+    "お客様が店員に商品の不具合について相談しています。",
+    "２。",
+    "お客様が店員に商品を渡しています。",
+    "３。",
+    "店員が商品を包装しています。",
+    "４。",
+    "お客様がお金を払っています。"
+   ],
+   "vi": [
+    "Câu 1.",
+    "1.",
+    "Khách hàng đang trao đổi với nhân viên về lỗi của sản phẩm.",
+    "2.",
+    "Khách hàng đang đưa sản phẩm cho nhân viên.",
+    "3.",
+    "Nhân viên đang gói sản phẩm.",
+    "4.",
+    "Khách hàng đang trả tiền."
+   ],
+   "en": [
+    "Question 1.",
+    "1.",
+    "The customer is consulting the clerk about a defect in the product.",
+    "2.",
+    "The customer is handing the product to the clerk.",
+    "3.",
+    "The clerk is wrapping the product.",
+    "4.",
+    "The customer is paying."
+   ],
+   "ja": [
+    "第1問。",
+    "1.",
+    "お客様が店員に商品の不具合について相談しています。",
+    "2.",
+    "お客様が店員に商品を渡しています。",
+    "3.",
+    "店員が商品を包装しています。",
+    "4.",
+    "お客様がお金を払っています。"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "伝票には、返金と書いてあります",
+    "伝票には、修理と書いてあります",
+    "伝票には、交換と書いてあります",
+    "伝票には、値引きと書いてあります"
+   ],
+   "ans": "3",
+   "trap": "伝票の文字 — 書いてある言葉をそのまま読むこと",
+   "explain": "Truyền phiếu ghi rõ 「交換」; các lựa chọn còn lại đều là chữ thường thấy trên truyền phiếu nhưng không có trong ảnh này.",
+   "explain_en": "The slip clearly says 「交換」; the other options are words often seen on slips but not in this photo.",
+   "explain_ja": "伝票には「交換」とはっきり書いてあります。ほかの選択肢は伝票によくある言葉ですが、この写真にはありません.",
+   "img": "assets/day33-L1b-scene.jpg",
+   "audio": "assets/day33-L1-q2.mp3",
+   "lines": [
+    "２番。",
+    "１。",
+    "伝票には、返金と書いてあります。",
+    "２。",
+    "伝票には、修理と書いてあります。",
+    "３。",
+    "伝票には、交換と書いてあります。",
+    "４。",
+    "伝票には、値引きと書いてあります。"
+   ],
+   "vi": [
+    "Câu 2.",
+    "1.",
+    "Trên phiếu ghi là hoàn tiền.",
+    "2.",
+    "Trên phiếu ghi là sửa chữa.",
+    "3.",
+    "Trên phiếu ghi là đổi hàng.",
+    "4.",
+    "Trên phiếu ghi là giảm giá."
+   ],
+   "en": [
+    "Question 2.",
+    "1.",
+    "The slip says refund.",
+    "2.",
+    "The slip says repair.",
+    "3.",
+    "The slip says exchange.",
+    "4.",
+    "The slip says discount."
+   ],
+   "ja": [
+    "第2問。",
+    "1.",
+    "伝票には、返金と書いてあります。",
+    "2.",
+    "伝票には、修理と書いてあります。",
+    "3.",
+    "伝票には、交換と書いてあります。",
+    "4.",
+    "伝票には、値引きと書いてあります。"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "時計は午前9時を指しています",
+    "時計は午前10時を指しています",
+    "時計は午後8時を指しています",
+    "時計は午後10時を指しています"
+   ],
+   "ans": "2",
+   "trap": "時計の時刻 — 案内の営業時間と時計の針を取り違えないこと",
+   "explain": "Kim giờ chỉ số 10, kim phút chỉ số 12 → 午前10時; 3 là giờ đóng cửa ghi trên bảng案内 (午後8時), không phải giờ đồng hồ chỉ — bẫy lấy thông tin trên bảng làm giờ đồng hồ.",
+   "explain_en": "The hour hand points at 10 and the minute hand at 12 → 10 a.m.; 3 is the closing time written on the sign (8 p.m.), not the time shown by the clock — the trap of taking the sign's information for the clock's time.",
+   "explain_ja": "短針は10、長針は12を指しています → 午前10時です。3は案内に書いてある閉店時間（午後8時）で、時計の時間ではありません — 案内の情報を時計の時間と取り違えるひっかけです.",
+   "img": "assets/day33-L1c-scene.jpg",
+   "audio": "assets/day33-L1-q3.mp3",
+   "lines": [
+    "３番。",
+    "１。",
+    "時計は午前9時を指しています。",
+    "２。",
+    "時計は午前10時を指しています。",
+    "３。",
+    "時計は午後8時を指しています。",
+    "４。",
+    "時計は午後10時を指しています。"
+   ],
+   "vi": [
+    "Câu 3.",
+    "1.",
+    "Đồng hồ chỉ 9 giờ sáng.",
+    "2.",
+    "Đồng hồ chỉ 10 giờ sáng.",
+    "3.",
+    "Đồng hồ chỉ 8 giờ tối.",
+    "4.",
+    "Đồng hồ chỉ 10 giờ tối."
+   ],
+   "en": [
+    "Question 3.",
+    "1.",
+    "The clock shows 9 a.m.",
+    "2.",
+    "The clock shows 10 a.m.",
+    "3.",
+    "The clock shows 8 p.m.",
+    "4.",
+    "The clock shows 10 p.m."
+   ],
+   "ja": [
+    "第3問。",
+    "1.",
+    "時計は午前9時を指しています。",
+    "2.",
+    "時計は午前10時を指しています。",
+    "3.",
+    "時計は午後8時を指しています。",
+    "4.",
+    "時計は午後10時を指しています。"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "会話のあと、応募者が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "はい、ぜひよろしくお願いいたします。",
+    "はい、分かりました。",
+    "申し訳ございません。",
+    "お世話になっております。"
+   ],
+   "ans": "1",
+   "trap": "内定の連絡への返事 — 熱意のある受け答えを選ぶこと",
+   "explain": "Nhận được lời mời làm việc → đáp lại bằng câu nhận lời nhiệt tình (ぜひよろしくお願いいたします) là phù hợp nhất; 2 quá nhạt cho một lời mời nhận việc; 3 là câu xin lỗi, không khớp ngữ cảnh; 4 là câu chào mở đầu, không phải câu đáp.",
+   "explain_en": "Having received a job offer, the most appropriate reply is an enthusiastic acceptance (ぜひよろしくお願いいたします); 2 is too flat for a job offer; 3 is an apology, which does not fit the context; 4 is an opening greeting, not a response.",
+   "explain_ja": "内定の連絡を受けたので、熱意のある受け答え（ぜひよろしくお願いいたします）が最も適切です。2は内定の連絡に対して淡白すぎます。3は謝罪で、場面に合いません。4は最初のあいさつで、返事ではありません.",
+   "img": "assets/day33-seg2-q4.jpg",
+   "audio": "assets/day33-L2-q4.mp3",
+   "lines": [
+    "先日の面接の結果についてご連絡します。田中様には、ぜひ当社で働いていただきたいと思います。",
+    "ありがとうございます。",
+    "次に、応募者が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "はい、ぜひよろしくお願いいたします。",
+    "２。",
+    "はい、分かりました。",
+    "３。",
+    "申し訳ございません。",
+    "４。",
+    "お世話になっております。"
+   ],
+   "vi": [
+    "Tôi xin liên hệ về kết quả phỏng vấn hôm trước. Chúng tôi rất mong anh Tanaka làm việc tại công ty chúng tôi.",
+    "Cảm ơn anh/chị.",
+    "Tiếp theo, câu nào là phù hợp nhất để ứng viên nói?",
+    "1.",
+    "Vâng, tôi rất mong được làm việc cùng quý công ty.",
+    "2.",
+    "Vâng, tôi hiểu rồi.",
+    "3.",
+    "Tôi thành thật xin lỗi.",
+    "4.",
+    "Cảm ơn anh/chị đã quan tâm."
+   ],
+   "en": [
+    "I am calling about the results of your interview the other day. Mr. Tanaka, we would very much like you to work with us.",
+    "Thank you.",
+    "Next, which is the most appropriate thing for the applicant to say?",
+    "1.",
+    "Yes, I would be delighted to work with you.",
+    "2.",
+    "Yes, I understand.",
+    "3.",
+    "I am very sorry.",
+    "4.",
+    "Thank you for your support."
+   ],
+   "ja": [
+    "先日の面接の結果についてご連絡します。田中様には、ぜひ当社で働いていただきたいと思います。",
+    "ありがとうございます。",
+    "次に、応募者が言うのに最もふさわしいものはどれですか。",
+    "1.",
+    "はい、ぜひよろしくお願いいたします。",
+    "2.",
+    "はい、分かりました。",
+    "3.",
+    "申し訳ございません。",
+    "4.",
+    "お世話になっております。"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "会話のあと、人事部の人が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "ありがとうございます。では、入社日は12月22日火曜日でお願いいたします。",
+    "ありがとうございます。では、入社を中止でお願いいたします。",
+    "ありがとうございます。では、入社日を変更します。",
+    "ありがとうございます。では、入社日は12月21日月曜日でお願いいたします。"
+   ],
+   "ans": "4",
+   "trap": "決まった入社日の確認 — 合意済みの日をそのまま繰り返すこと",
+   "explain": "Ngày vào làm đã chốt là 12月21日月曜日 (ứng viên đã đồng ý) → xác nhận lại đúng ngày đó + cảm ơn; 1 đổi sang ngày khác (12月22日）; 2 bịa thành hủy nhận việc; 3 nói \"sẽ đổi ngày\" trong khi hai bên đã thống nhất xong — sai vai.",
+   "explain_en": "The starting date is already agreed as Monday, December 21 (the applicant has accepted) → confirm that exact date and thank them; 1 switches to another date (December 22); 2 invents a cancellation; 3 says \"I will change the date\" even though both sides have already agreed — the wrong role.",
+   "explain_ja": "入社日は12月21日月曜日に決まっています（応募者は了承済みです）→ その日を確認して、お礼を言います。1は別の日（12月22日）にしています。2は入社中止をでっち上げています。3は両方とも合意済みなのに「変更します」と言っています — 立場が違います.",
+   "img": "assets/day33-seg2-q5.jpg",
+   "audio": "assets/day33-L2-q5.mp3",
+   "lines": [
+    "入社日は、12月21日月曜日でよろしいでしょうか。",
+    "はい、問題ありません。",
+    "次に、人事部の人が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "ありがとうございます。では、入社日は12月22日火曜日でお願いいたします。",
+    "２。",
+    "ありがとうございます。では、入社を中止でお願いいたします。",
+    "３。",
+    "ありがとうございます。では、入社日を変更します。",
+    "４。",
+    "ありがとうございます。では、入社日は12月21日月曜日でお願いいたします。"
+   ],
+   "vi": [
+    "Ngày vào làm là thứ Hai ngày 21 tháng 12 có được không ạ?",
+    "Vâng, không có vấn đề gì.",
+    "Tiếp theo, câu nào là phù hợp nhất để người của phòng nhân sự nói?",
+    "1.",
+    "Cảm ơn anh/chị. Vậy ngày vào làm sẽ là thứ Ba ngày 22 tháng 12.",
+    "2.",
+    "Cảm ơn anh/chị. Vậy xin hủy việc vào làm.",
+    "3.",
+    "Cảm ơn anh/chị. Vậy tôi sẽ đổi ngày vào làm.",
+    "4.",
+    "Cảm ơn anh/chị. Vậy ngày vào làm sẽ là thứ Hai ngày 21 tháng 12."
+   ],
+   "en": [
+    "Would Monday, December 21 be all right as your starting date?",
+    "Yes, that is fine.",
+    "Next, which is the most appropriate thing for the HR staff member to say?",
+    "1.",
+    "Thank you. Then, your starting date will be Tuesday, December 22.",
+    "2.",
+    "Thank you. Then, please cancel your employment.",
+    "3.",
+    "Thank you. Then, I will change the starting date.",
+    "4.",
+    "Thank you. Then, your starting date will be Monday, December 21."
+   ],
+   "ja": [
+    "入社日は、12月21日月曜日でよろしいでしょうか。",
+    "はい、問題ありません。",
+    "次に、人事部の人が言うのに最もふさわしいものはどれですか。",
+    "1.",
+    "ありがとうございます。では、入社日は12月22日火曜日でお願いいたします。",
+    "2.",
+    "ありがとうございます。では、入社を中止でお願いいたします。",
+    "3.",
+    "ありがとうございます。では、入社日を変更します。",
+    "4.",
+    "ありがとうございます。では、入社日は12月21日月曜日でお願いいたします。"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "会話のあと、応募者が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "ありがとうございます。では、12月4日金曜日にお伺いいたします。",
+    "ありがとうございます。では、12月7日月曜日にお伺いいたします。",
+    "ありがとうございます。では、面接は中止でお願いいたします。",
+    "ありがとうございます。では、12月7日月曜日に変更します。"
+   ],
+   "ans": "2",
+   "trap": "変更後の面接日の確認 — 新しい日をそのまま繰り返すこと",
+   "explain": "Ngày mới là 12月7日月曜日 (đổi từ 12月4日金曜日 sang 12月7日月曜日) → xác nhận lại ngày mới + cảm ơn; 1 giữ ngày cũ 12月4日; 3 bịa thành hủy phỏng vấn; 4 nói \"tôi sẽ đổi\" trong khi bên nhân sự đã đồng ý xong — sai vai.",
+   "explain_en": "The new date is Monday, December 7 (changed from Friday, December 4) → confirm the new date and thank them; 1 keeps the old date, December 4; 3 invents a cancellation; 4 says \"I will change it\" even though HR has already agreed — the wrong role.",
+   "explain_ja": "新しい日は12月7日月曜日です（12月4日金曜日から変更）→ 新しい日を確認して、お礼を言います。1は古い日（12月4日）のままです。3は面接中止をでっち上げています。4は人事部がすでに了承したのに「変更します」と言っています — 立場が違います.",
+   "img": "assets/day33-seg2-q6.jpg",
+   "audio": "assets/day33-L2-q6.mp3",
+   "lines": [
+    "12月4日金曜日の面接ですが、都合により、12月7日月曜日に変更させていただけますでしょうか。",
+    "はい、問題ありません。",
+    "次に、応募者が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "ありがとうございます。では、12月4日金曜日にお伺いいたします。",
+    "２。",
+    "ありがとうございます。では、12月7日月曜日にお伺いいたします。",
+    "３。",
+    "ありがとうございます。では、面接は中止でお願いいたします。",
+    "４。",
+    "ありがとうございます。では、12月7日月曜日に変更します。"
+   ],
+   "vi": [
+    "Về buổi phỏng vấn thứ Sáu ngày 4 tháng 12, vì lý do riêng, tôi có thể đổi sang thứ Hai ngày 7 tháng 12 được không ạ?",
+    "Vâng, không có vấn đề gì.",
+    "Tiếp theo, câu nào là phù hợp nhất để ứng viên nói?",
+    "1.",
+    "Cảm ơn anh/chị. Vậy tôi sẽ đến vào thứ Sáu ngày 4 tháng 12.",
+    "2.",
+    "Cảm ơn anh/chị. Vậy tôi sẽ đến vào thứ Hai ngày 7 tháng 12.",
+    "3.",
+    "Cảm ơn anh/chị. Vậy xin hủy buổi phỏng vấn.",
+    "4.",
+    "Cảm ơn anh/chị. Vậy tôi sẽ đổi sang thứ Hai ngày 7 tháng 12."
+   ],
+   "en": [
+    "Regarding the interview on Friday, December 4, due to circumstances, could I change it to Monday, December 7?",
+    "Yes, that is fine.",
+    "Next, which is the most appropriate thing for the applicant to say?",
+    "1.",
+    "Thank you. Then, I will come on Friday, December 4.",
+    "2.",
+    "Thank you. Then, I will come on Monday, December 7.",
+    "3.",
+    "Thank you. Then, please cancel the interview.",
+    "4.",
+    "Thank you. Then, I will change it to Monday, December 7."
+   ],
+   "ja": [
+    "12月4日金曜日の面接ですが、都合により、12月7日月曜日に変更させていただけますでしょうか。",
+    "はい、問題ありません。",
+    "次に、応募者が言うのに最もふさわしいものはどれですか。",
+    "1.",
+    "ありがとうございます。では、12月4日金曜日にお伺いいたします。",
+    "2.",
+    "ありがとうございます。では、12月7日月曜日にお伺いいたします。",
+    "3.",
+    "ありがとうございます。では、面接は中止でお願いいたします。",
+    "4.",
+    "ありがとうございます。では、12月7日月曜日に変更します。"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "出張は何日から何日までですか。",
+   "opts": [
+    "12月7日月曜日から12月8日火曜日まで",
+    "12月9日水曜日から12月11日金曜日まで",
+    "12月8日火曜日から12月9日水曜日まで",
+    "12月8日火曜日から12月11日金曜日まで"
+   ],
+   "ans": "3",
+   "trap": "出張の期間 — 12月8日〜12月9日",
+   "explain": "出張は12月8日火曜日から12月9日水曜日まで; 1 lấy ngày trước出張 (12月7日は面接の日程変更 trong bộ 2 — bẫy lấy ngày của sự kiện khác); 2/4 lấy hạn nộp経費精算書 (12月11日) làm ngày kết thúc出張 — bẫy gắn chéo ngày↔sự kiện.",
+   "explain_en": "The trip runs from Tuesday, December 8 to Wednesday, December 9; 1 takes the day before the trip (December 7 is the rescheduled interview date in set 2 — the trap of taking another event's date); 2/4 take the expense-report deadline (December 11) for the end of the trip — the date ↔ event cross-binding trap.",
+   "explain_ja": "出張は12月8日火曜日から12月9日水曜日までです。1は出張の前の日です（12月7日はセット2の面接変更の日 — 他の行事の日と取り違えるひっかけです）。2・4は経費精算書の提出期限（12月11日）を出張の終わりとしています — 日と行事を取り違えるひっかけです."
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "ホテル代は合計いくらですか。",
+   "opts": [
+    "15,000円",
+    "30,000円",
+    "45,000円",
+    "8,000円"
+   ],
+   "ans": "2",
+   "trap": "ホテル代の合計 — 15,000円×2泊",
+   "explain": "ホテルは1泊15,000円 × 2泊 = 30,000円; 1 là tiền 1 đêm (quên nhân 2); 3 là tiền 3 đêm (nhân thừa); 4 lấy giờ bay (8時) làm số tiền — bẫy lấy số của đại lượng khác.",
+   "explain_en": "The hotel is 15,000 yen per night × 2 nights = 30,000 yen; 1 is one night's price (forgot to multiply by 2); 3 is three nights' price (multiplied once too many); 4 takes the flight hour (8 o'clock) for an amount — the trap of taking another quantity's number.",
+   "explain_ja": "ホテルは1泊15,000円 × 2泊 = 30,000円です。1は1泊分です（2をかけ忘れています）。3は3泊分です（かけすぎです）。4は飛行機の時間（8時）を金額としています — ほかの数量の数字を使うひっかけです."
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "ホテルの予約について正しいものはどれですか。",
+   "opts": [
+    "すでに完了している",
+    "予約する必要はない",
+    "12月11日金曜日に完了する",
+    "まだ完了していないので、今日中に完了する"
+   ],
+   "ans": "4",
+   "trap": "ホテルの予約 — まだ〜ていない（未完了）",
+   "explain": "ホテルの予約はまだ完了していない — bẫy まだ〜ていない; hệ quả: 今日中に完了する (課長 đã dặn); 1 là bẫy \"đã xong rồi\"; 2 sai (vẫn cần đặt); 3 lấy hạn nộp経費精算書 (12月11日) làm ngày hoàn thành đặt phòng — bẫy gắn chéo ngày↔sự kiện.",
+   "explain_en": "The hotel reservation is not yet complete — the まだ〜ていない trap; the consequence is to complete it today (as the manager instructed); 1 is the \"already done\" trap; 2 is wrong (a reservation is still needed); 3 takes the expense-report deadline (December 11) for the reservation date — the date ↔ event cross-binding trap.",
+   "explain_ja": "ホテルの予約はまだ完了していません — まだ〜ていないのひっかけです。結果として、今日中に完了します（課長の指示です）。1は「もう終わった」というひっかけです。2は間違いです（予約は必要です）。3は経費精算書の提出期限（12月11日）を予約の日としています — 日と行事を取り違えるひっかけです."
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "新オフィスはいつから使えますか。",
+   "opts": [
+    "12月12日土曜日から",
+    "12月13日日曜日から",
+    "12月14日月曜日から",
+    "12月16日水曜日から"
+   ],
+   "ans": "3",
+   "trap": "新オフィスの使用開始 — 12月14日",
+   "explain": "新オフィスは12月14日月曜日から使用できる; 1/2 là ngày移転作業 (bẫy lấy ngày chuyển dọn làm ngày dùng được); 4 là ngày không được nhắc (ngày trong bộ 1 của Ngày 32 — bẫy lấy ngày của đề khác).",
+   "explain_en": "The new office can be used from Monday, December 14; 1/2 are the moving days (the trap of taking the moving dates for the usable date); 4 is a date never mentioned (a date from Day 32's set 1 — the trap of taking another day's date).",
+   "explain_ja": "新オフィスは12月14日月曜日から使用できます。1・2は移転作業の日です（移転の日を使用開始の日と取り違えるひっかけです）。4は出てこない日です（Day 32のセット1の日 — ほかの日の日付を使うひっかけです）."
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "移転作業はいつ行いますか。",
+   "opts": [
+    "12月12日土曜日から12月13日日曜日まで",
+    "12月14日月曜日から12月15日火曜日まで",
+    "12月12日土曜日だけ",
+    "12月13日日曜日だけ"
+   ],
+   "ans": "1",
+   "trap": "移転作業の期間 — 12月12日〜12月13日",
+   "explain": "移転作業は12月12日土曜日から12月13日日曜日まで; 2 là khung hoàn thành設置 (12月14日午前中 — bẫy lấy ngày設置 làm ngày移転）; 3/4 chỉ lấy một nửa khoảng thời gian.",
+   "explain_en": "The move takes place from Saturday, December 12 to Sunday, December 13; 2 is the equipment-setup window (completed on the morning of December 14 — the trap of taking the setup date for the moving dates); 3/4 take only half of the period.",
+   "explain_ja": "移転作業は12月12日土曜日から12月13日日曜日までです。2は設置の完了（12月14日午前中）です — 設置の日を移転の日と取り違えるひっかけです。3・4は期間の半分だけです."
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "電話番号の案内について正しいものはどれですか。",
+   "opts": [
+    "電話番号が変わる",
+    "新しい電話番号の案内は、まだ取引先に送っていない",
+    "すでに取引先に送っている",
+    "電話番号はまだ決まっていない"
+   ],
+   "ans": "2",
+   "trap": "電話番号の案内 — まだ〜ていないは案内にだけかかる（逆のわな）",
+   "explain": "電話番号は変わらないが、案内はまだ取引先に送っていない — BẪY NGƯỢC: まだ〜ていない trong đoạn này chỉ áp cho 案内 (chưa gửi), KHÔNG áp cho 電話番号 (số không đổi, đã có sẵn); 1 sai (số không đổi); 3 là bẫy \"đã xong rồi\"; 4 sai đối tượng của まだ〜ていない (số đã quyết, chỉ có việc gửi案内 mới chưa xong).",
+   "explain_en": "The phone number does not change, but the notice about it has not yet been sent to business partners — the REVERSE trap: まだ〜ていない here applies only to the notice (not yet sent), NOT to the phone number (unchanged and already fixed); 1 is wrong (the number does not change); 3 is the \"already done\" trap; 4 applies まだ〜ていない to the wrong object (the number is already decided; only sending the notice is unfinished).",
+   "explain_ja": "電話番号は変わりませんが、案内はまだ取引先に送っていません — 逆のひっかけです。まだ〜ていないは案内（まだ送っていない）にだけかかり、電話番号（変わらず、決まっています）にはかかりません。1は間違いです（番号は変わりません）。3は「もう終わった」というひっかけです。4はまだ〜ていないの対象を間違えています（番号は決まっていて、まだ終わっていないのは案内を送ることです）."
+  }
+ ],
+ "instructions": "<li>聴解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>聴解4セット</strong> で、各セットに問題が3問あり、<strong>セットの3問はすべて1画面に一緒に</strong>、そのセットの再生ボタンのすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">場面把握</span></strong>：クレーム・苦情対応 — 1番はお客様の行動、2番は伝票の文字、3番は時計の時刻について、4つの発言を聞いて絵に合うものを選びます。絵をよく見てから聞きましょう。セット2は <strong><span class=\"jp\">発言聴解</span></strong>（採用・面接・人事）：面接の結果連絡、入社日の確認、面接の日程変更 — 会話のあと、次に言うのに最もふさわしい発言を選びます。会話のあと、質問と4つの発言も音声で読みます。セット3は <strong><span class=\"jp\">総合聴解</span></strong>（出張・経費精算）：大阪出張は12月8日火曜日から12月9日水曜日まで、ホテルは1泊15,000円で2泊30,000円、ホテルの予約はまだ完了していません。セット4は <strong><span class=\"jp\">総合聴解</span></strong>（オフィス移転・設備）：新オフィスは12月14日月曜日から使用でき、移転作業は12月12日土曜日から12月13日日曜日まで、設置は12月14日月曜日の午前中に完了する予定です。</li>\n          <li>セット3とセット4に <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋対象」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。ただし、セット4の問題12は逆のわなです — まだ〜ていないは電話番号の案内にだけかかっていて、電話番号そのもの（変わりません）にはかかっていません。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴解 — 第33回 聴解練習（タイムテスト）",
+  "questionInfo": "12問 · 4セット",
+  "time": "40分",
+  "format": "場面把握 · 発言聴解（採用・面接・人事） · 総合聴解（出張・経費精算 + オフィス移転・設備）"
+ },
+ "tips": "<p><strong>場面把握の見方：</strong>音声を聞く前に、絵をよく見て、誰が・何をしているか、文字、時計をメモしましょう。1番はお客様の行動、2番は伝票の文字、3番は時計の時刻 — 4つの発言はどれも絵の一部について述べていますが、絵に合うのは1つだけです。他の人の行動をその人に帰属させる引っかけに注意しましょう。時計の問題では、壁の案内に書いてある営業時間（午後8時まで）と、時計の針が指す時刻（午前10時）を取り違えないようにしましょう。</p>\n<p><strong>数字の項目名と <span class=\"jp\">まだ〜ていない</span>：</strong>セット3 — 数字ごとに項目名を付けましょう（ホテル代の合計30,000円＝1泊15,000円×2泊）。問われている金額だけを正確に読みます。出張は「12/8火〜12/9水」、飛行機は「12/8火8時（予約済み）」、経費精算書は「12/11金までに提出」と、聞いたらすぐ行を書きましょう。セット4 — 「移転作業→12/12土〜12/13日」「設置完了→12/14月午前中」「新オフィス→12/14月から使用可」と、聞いたらすぐ行を書きましょう。ホテルの予約と電話番号の案内は「まだ〜ていない」— 「未＋対象」をメモしましょう。ただし問題12は逆のわなです — 電話番号は変わらず決まっています。まだ終わっていないのは案内を送ることです。</p>\n<p><strong>発言聴解の聞き方：</strong>会話が終わったらまず決まった事実（内定の連絡・入社日は12月21日月曜日・面接は12月7日月曜日に変更）をメモしてから、4つの発言を聞きましょう。古い日を守る発言、役割を間違えた発言、取り消しの発言はすぐに除外できます。</p>",
+ "footerNote": "第33回 — 練習 聴解（タイムテスト）：場面把握 クレーム・苦情対応（商品の不具合を相談するお客様・「交換」と書かれた伝票・午前10時の時計）、発言聴解 採用・面接・人事（面接の結果連絡・入社日の確認・面接の日程変更）、総合聴解 出張・経費精算（大阪出張12月8日〜12月9日、ホテル1泊15,000円で2泊30,000円、ホテルの予約はまだ完了していない）とオフィス移転・設備（新オフィスは12月14日月曜日から使用可、移転作業は12月12日土曜日から12月13日日曜日まで、電話番号は変わらないが案内はまだ取引先に送っていない）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第33回の聴解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
+  },
+  {
+   "min": 0,
+   "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+  }
+ ]
+}
