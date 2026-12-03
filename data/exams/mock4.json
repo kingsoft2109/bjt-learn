@@ -1012,7 +1012,9 @@
       "ans": "2",
       "explain": "Trong hình, người phụ nữ đang trao đổi với nhân viên ở quầy giao dịch ngân hàng, tay cầm sổ ngân hàng; không ai mua hàng ở quầy thu ngân, chuyển hàng hay thuyết trình.",
       "explain_en": "In the picture, the woman is talking with a staff member at a bank counter, holding a bankbook in her hand; no one is buying anything at a cash register, delivering goods, or giving a presentation.",
-      "explain_ja": "写真では、女性が銀行の窓口で職員と話をしていて、手に通帳を持っています。レジで買い物をしている人、荷物を運んでいる人、発表をしている人はいません。"
+      "explain_ja": "写真では、女性が銀行の窓口で職員と話をしていて、手に通帳を持っています。レジで買い物をしている人、荷物を運んでいる人、発表をしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -1027,7 +1029,9 @@
       "ans": "4",
       "explain": "Trong hình, người đàn ông đang giới thiệu sản phẩm tại gian hàng triển lãm; không ai viết email, nói điện thoại hay đóng gói sản phẩm.",
       "explain_en": "In the picture, the man is introducing a product at an exhibition booth; no one is writing an email, talking on the phone, or packing a product.",
-      "explain_ja": "写真では、男性が展示会のブースで製品を紹介しています。メールを書いている人、電話で話している人、製品を梱包している人はいません。"
+      "explain_ja": "写真では、男性が展示会のブースで製品を紹介しています。メールを書いている人、電話で話している人、製品を梱包している人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -1042,7 +1046,9 @@
       "ans": "1",
       "explain": "Trong hình, người đàn ông đang mở thùng các-tông trong văn phòng mới; không ai dùng máy photocopy, thuyết trình hay nghe điện thoại ở quầy lễ tân.",
       "explain_en": "In the picture, the man is opening a cardboard box in the new office; no one is using a photocopier, giving a presentation, or answering the phone at the reception desk.",
-      "explain_ja": "写真では、男性が新しいオフィスで段ボール箱を開けています。コピー機を使っている人、発表をしている人、受付で電話に出ている人はいません。"
+      "explain_ja": "写真では、男性が新しいオフィスで段ボール箱を開けています。コピー機を使っている人、発表をしている人、受付で電話に出ている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -1057,7 +1063,9 @@
       "ans": "3",
       "explain": "Trong hình, người phụ nữ vừa nói chuyện điện thoại vừa ghi chép vào sổ; không ai soạn tài liệu trên máy tính, dùng máy photocopy hay thuyết trình.",
       "explain_en": "In the picture, the woman is talking on the phone while taking notes in a notebook; no one is preparing documents on a computer, using a photocopier, or giving a presentation.",
-      "explain_ja": "写真では、女性が電話で話しながらノートにメモを取っています。パソコンで資料を作成している人、コピー機を使っている人、発表をしている人はいません。"
+      "explain_ja": "写真では、女性が電話で話しながらノートにメモを取っています。パソコンで資料を作成している人、コピー機を使っている人、発表をしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 5,
@@ -1072,7 +1080,9 @@
       "ans": "2",
       "explain": "Trong hình, người đàn ông đang trao đổi danh thiếp với khách hàng ở sảnh tiếp khách; không ai dùng máy tính một mình, nói điện thoại hay chuyển hàng.",
       "explain_en": "In the picture, the man is exchanging business cards with a client in the reception lobby; no one is using a computer alone, talking on the phone, or delivering goods.",
-      "explain_ja": "写真では、男性が応接ロビーでお客様と名刺交換をしています。一人でパソコンを使っている人、電話で話している人、荷物を運んでいる人はいません。"
+      "explain_ja": "写真では、男性が応接ロビーでお客様と名刺交換をしています。一人でパソコンを使っている人、電話で話している人、荷物を運んでいる人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 6,
@@ -1087,7 +1097,8 @@
       "ans": "1",
       "explain": "Đáp lại thông báo về kết quả phỏng vấn, ứng viên cảm ơn và nhờ cậy một cách lịch sự là phù hợp nhất; 2/3/4 đều phủ nhận hoặc từ chối.",
       "explain_en": "In response to the notification of the interview result, the candidate thanking them and politely asking for their support is most appropriate; 2/3/4 all deny or refuse.",
-      "explain_ja": "面接結果の通知への返答として、応募者が感謝し、丁寧にお願いするのが最も適切です。2/3/4はいずれも否定または拒否しています。"
+      "explain_ja": "面接結果の通知への返答として、応募者が感謝し、丁寧にお願いするのが最も適切です。2/3/4はいずれも否定または拒否しています。",
+      "spokenOptions": true
     },
     {
       "n": 7,
@@ -1102,7 +1113,8 @@
       "ans": "3",
       "explain": "Nhân viên nhận lời và xác nhận sẽ chuẩn bị là phù hợp nhất; 1/2/4 đều từ chối yêu cầu của cấp trên.",
       "explain_en": "The employee accepting the task and confirming they will prepare it is most appropriate; 1/2/4 all refuse the superior's request.",
-      "explain_ja": "社員が引き受け、準備すると確認するのが最も適切です。1/2/4はいずれも上司の依頼を断っています。"
+      "explain_ja": "社員が引き受け、準備すると確認するのが最も適切です。1/2/4はいずれも上司の依頼を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 8,
@@ -1117,7 +1129,8 @@
       "ans": "1",
       "explain": "Khách đáp lại lời hẹn thăm một cách lịch sự, hoan nghênh chuyến thăm là phù hợp nhất; 2/3/4 đều từ chối hoặc phủ nhận lịch hẹn.",
       "explain_en": "The client responding politely to the visit appointment and welcoming the visit is most appropriate; 2/3/4 all refuse or deny the appointment.",
-      "explain_ja": "お客様が訪問の約束に丁寧に答え、訪問を歓迎するのが最も適切です。2/3/4はいずれも約束を断るか否定しています。"
+      "explain_ja": "お客様が訪問の約束に丁寧に答え、訪問を歓迎するのが最も適切です。2/3/4はいずれも約束を断るか否定しています。",
+      "spokenOptions": true
     },
     {
       "n": 9,
@@ -1132,7 +1145,8 @@
       "ans": "2",
       "explain": "Nhân viên xác nhận và nhận việc đặt in tờ rơi là phù hợp; 1/3/4 đều phản đối hoặc phủ nhận kế hoạch.",
       "explain_en": "The employee confirming and accepting the job of printing the flyers is appropriate; 1/3/4 all oppose or deny the plan.",
-      "explain_ja": "社員が確認し、チラシ印刷の仕事を引き受けるのが適切です。1/3/4はいずれも計画に反対するか否定しています。"
+      "explain_ja": "社員が確認し、チラシ印刷の仕事を引き受けるのが適切です。1/3/4はいずれも計画に反対するか否定しています。",
+      "spokenOptions": true
     },
     {
       "n": 10,
@@ -1147,7 +1161,8 @@
       "ans": "1",
       "explain": "Nhân viên xác nhận sẽ nộp hồ sơ đúng hạn bằng kính ngữ là phù hợp nhất; 2/3/4 đều từ chối hoặc phủ nhận.",
       "explain_en": "The employee confirming in keigo that they will submit the documents on time is most appropriate; 2/3/4 all refuse or deny.",
-      "explain_ja": "社員が敬語で、期限までに書類を提出すると確認するのが最も適切です。2/3/4はいずれも断るか否定しています。"
+      "explain_ja": "社員が敬語で、期限までに書類を提出すると確認するのが最も適切です。2/3/4はいずれも断るか否定しています。",
+      "spokenOptions": true
     },
     {
       "n": 11,
@@ -1162,7 +1177,8 @@
       "ans": "4",
       "explain": "Máy in hỏng thì phải thu xếp sửa ngay; 1 coi nhẹ sự cố, 2/3 đều tránh né vấn đề.",
       "explain_en": "If the printer is broken, arrangements to repair it must be made immediately; 1 downplays the problem, and 2/3 both avoid the issue.",
-      "explain_ja": "プリンターが故障したら、すぐに修理の手配をしなければなりません。1は問題を軽く見ており、2/3はいずれも問題を避けています。"
+      "explain_ja": "プリンターが故障したら、すぐに修理の手配をしなければなりません。1は問題を軽く見ており、2/3はいずれも問題を避けています。",
+      "spokenOptions": true
     },
     {
       "n": 12,
@@ -1177,7 +1193,8 @@
       "ans": "2",
       "explain": "目を通す là thành ngữ chỉ đọc lướt qua để kiểm tra nội dung; 1/3/4 đều hiểu theo nghĩa đen hoặc sai hẳn.",
       "explain_en": "目を通す is an idiom meaning to skim through to check the content; 1/3/4 all interpret it literally or completely incorrectly.",
-      "explain_ja": "目を通すは、内容を確認するためにざっと読むという意味の慣用句です。1/3/4はいずれも文字通りに解釈するか、全く間違っています。"
+      "explain_ja": "目を通すは、内容を確認するためにざっと読むという意味の慣用句です。1/3/4はいずれも文字通りに解釈するか、全く間違っています。",
+      "spokenOptions": true
     },
     {
       "n": 13,
@@ -1192,7 +1209,8 @@
       "ans": "3",
       "explain": "気が利く là thành ngữ chỉ chu đáo, biết quan tâm đến xung quanh; 1 là tâm trạng xấu, 2 là nóng tính, 4 là lo lắng quá mức.",
       "explain_en": "気が利く is an idiom meaning thoughtful and attentive to those around one; 1 means being in a bad mood, 2 means being short-tempered, and 4 means worrying too much.",
-      "explain_ja": "気が利くは、気が配れて周囲によく気を配るという意味の慣用句です。1は機嫌が悪いこと、2は気が短いこと、4は心配しすぎることです。"
+      "explain_ja": "気が利くは、気が配れて周囲によく気を配るという意味の慣用句です。1は機嫌が悪いこと、2は気が短いこと、4は心配しすぎることです。",
+      "spokenOptions": true
     },
     {
       "n": 14,
@@ -1207,7 +1225,8 @@
       "ans": "4",
       "explain": "Ứng viên cảm ơn và xác nhận sẽ đi làm từ ngày 1 là phù hợp nhất; 1/2 từ chối nhận việc, 3 từ chối ngày đi làm.",
       "explain_en": "The candidate thanking them and confirming they will start work on the 1st is most appropriate; 1/2 refuse the job offer, and 3 refuses the start date.",
-      "explain_ja": "応募者が感謝し、1日から勤務すると確認するのが最も適切です。1/2は入社を断り、3は勤務開始日を断っています。"
+      "explain_ja": "応募者が感謝し、1日から勤務すると確認するのが最も適切です。1/2は入社を断り、3は勤務開始日を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 15,
@@ -1222,7 +1241,8 @@
       "ans": "2",
       "explain": "Xác nhận lại giờ mới 10 giờ sáng ngày kia là cách đáp phù hợp; 1/3/4 đều từ chối việc đổi lịch.",
       "explain_en": "Confirming the new time, 10 a.m. the day after tomorrow, is the appropriate response; 1/3/4 all refuse the schedule change.",
-      "explain_ja": "新しい時間である明後日の午前10時を確認するのが適切な返答です。1/3/4はいずれも日程変更を断っています。"
+      "explain_ja": "新しい時間である明後日の午前10時を確認するのが適切な返答です。1/3/4はいずれも日程変更を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 16,

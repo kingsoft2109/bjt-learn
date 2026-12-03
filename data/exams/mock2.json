@@ -1024,7 +1024,9 @@
       "ans": "2",
       "explain": "Trong hình, người đàn ông đứng trước bảng trắng, tay chỉ vào biểu đồ để thuyết trình; không ai nói điện thoại hay mở cửa, người phụ nữ ngồi nghe chứ không làm tài liệu trên máy tính.",
       "explain_en": "In the picture, the man is standing in front of a whiteboard, pointing at a chart as he gives a presentation; no one is talking on the phone or opening a door, and the woman is sitting and listening, not preparing documents on a computer.",
-      "explain_ja": "写真では、男性がホワイトボードの前に立ち、グラフを指しながらプレゼンテーションをしています。電話で話している人やドアを開けている人はおらず、女性は座って聞いているだけで、パソコンで資料を作っているわけではありません。"
+      "explain_ja": "写真では、男性がホワイトボードの前に立ち、グラフを指しながらプレゼンテーションをしています。電話で話している人やドアを開けている人はおらず、女性は座って聞いているだけで、パソコンで資料を作っているわけではありません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -1039,7 +1041,9 @@
       "ans": "4",
       "explain": "Trong hình, người đàn ông đang ở quầy làm thủ tục sân bay, đưa hộ chiếu cho nhân viên, bên cạnh có vali; không phải mua vé tàu hay vào phòng khách sạn, nhân viên cũng không mang hành lý.",
       "explain_en": "In the picture, the man is at an airport check-in counter, handing his passport to a staff member, with a suitcase beside him; he is not buying a train ticket or entering a hotel room, and the staff member is not carrying luggage.",
-      "explain_ja": "写真では、男性が空港のチェックインカウンターで職員にパスポートを渡しており、そばにはスーツケースがあります。電車の切符を買っているわけでも、ホテルの部屋に入るわけでもなく、職員が荷物を持っているわけでもありません。"
+      "explain_ja": "写真では、男性が空港のチェックインカウンターで職員にパスポートを渡しており、そばにはスーツケースがあります。電車の切符を買っているわけでも、ホテルの部屋に入るわけでもなく、職員が荷物を持っているわけでもありません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -1054,7 +1058,9 @@
       "ans": "1",
       "explain": "Trong hình, người phụ nữ vừa nghe điện thoại vừa viết vào sổ ghi chép; máy tính xách tay đang đóng, không có ai đưa tài liệu, cô ấy cũng không thuyết trình.",
       "explain_en": "In the picture, the woman is talking on the phone while writing in a notebook; her laptop is closed, no one is handing her documents, and she is not giving a presentation.",
-      "explain_ja": "写真では、女性が電話で話しながらノートに書いています。ノートパソコンは閉じられており、資料を渡す人もおらず、プレゼンテーションをしているわけでもありません。"
+      "explain_ja": "写真では、女性が電話で話しながらノートに書いています。ノートパソコンは閉じられており、資料を渡す人もおらず、プレゼンテーションをしているわけでもありません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -1069,7 +1075,9 @@
       "ans": "3",
       "explain": "Trong hình, người công nhân cầm bảng ghi chép, đang đếm các thùng hàng trên kệ kho; không chất hàng lên xe tải, không mở thùng, cũng không đặt hàng trên máy tính.",
       "explain_en": "In the picture, the worker is holding a clipboard and counting boxes of goods on the warehouse shelves; he is not loading goods onto a truck, opening boxes, or ordering on a computer.",
-      "explain_ja": "写真では、作業員がクリップボードを持ち、倉庫の棚にある段ボール箱の数を数えています。トラックに荷物を積んでいるわけでも、箱を開けているわけでも、パソコンで注文しているわけでもありません。"
+      "explain_ja": "写真では、作業員がクリップボードを持ち、倉庫の棚にある段ボール箱の数を数えています。トラックに荷物を積んでいるわけでも、箱を開けているわけでも、パソコンで注文しているわけでもありません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 5,
@@ -1084,7 +1092,9 @@
       "ans": "2",
       "explain": "Trong hình, người phụ nữ đang ký vào giấy tờ trên bàn, người đàn ông ngồi đối diện chỉ nhìn; không phải người đàn ông ký, cũng không ai photocopy hay gọi điện.",
       "explain_en": "In the picture, the woman is signing a document on the desk, while the man sitting opposite her only watches; it is not the man who is signing, and no one is photocopying or making a phone call.",
-      "explain_ja": "写真では、女性が机の上の書類に署名しており、向かいに座っている男性は見ているだけです。署名しているのは男性ではなく、コピーを取ったり電話をかけたりしている人もいません。"
+      "explain_ja": "写真では、女性が机の上の書類に署名しており、向かいに座っている男性は見ているだけです。署名しているのは男性ではなく、コピーを取ったり電話をかけたりしている人もいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 6,
@@ -1099,7 +1109,8 @@
       "ans": "3",
       "explain": "Trả lời phỏng vấn phải nêu lý do gắn với công ty và năng lực bản thân; 1/2/4 đều thiếu nghiêm túc hoặc không liên quan đến công việc.",
       "explain_en": "When answering in an interview, you should give reasons connected to the company and your own abilities; 1/2/4 all lack seriousness or are unrelated to the job.",
-      "explain_ja": "面接で答えるときは、会社と自分の能力に関連した理由を述べるべきです。1/2/4はいずれも真剣さに欠けるか、仕事とは関係がありません。"
+      "explain_ja": "面接で答えるときは、会社と自分の能力に関連した理由を述べるべきです。1/2/4はいずれも真剣さに欠けるか、仕事とは関係がありません。",
+      "spokenOptions": true
     },
     {
       "n": 7,
@@ -1114,7 +1125,8 @@
       "ans": "4",
       "explain": "Với khách phải dùng kính ngữ và chủ động hướng dẫn bằng sơ đồ hội trường; 1/2/3 đều thô lỗ hoặc từ chối.",
       "explain_en": "With a customer, you must use keigo and proactively guide them using a venue map; 1/2/3 are all rude or amount to a refusal.",
-      "explain_ja": "お客様には敬語を使い、会場の地図を使って積極的に案内しなければなりません。1/2/3はいずれも失礼であるか、断っていることになります。"
+      "explain_ja": "お客様には敬語を使い、会場の地図を使って積極的に案内しなければなりません。1/2/3はいずれも失礼であるか、断っていることになります。",
+      "spokenOptions": true
     },
     {
       "n": 8,
@@ -1129,7 +1141,8 @@
       "ans": "2",
       "explain": "Khách phải chấp nhận yêu cầu và hẹn thời gian chuẩn bị cụ thể; 1/3 từ chối, 4 mặc cả điều kiện審査.",
       "explain_en": "You must accept the request and set a specific time for preparation; 1/3 refuse, and 4 negotiates over the 審査 conditions.",
-      "explain_ja": "依頼を受け入れ、準備の具体的な時間を約束しなければなりません。1/3は断っており、4は審査の条件について交渉しています。"
+      "explain_ja": "依頼を受け入れ、準備の具体的な時間を約束しなければなりません。1/3は断っており、4は審査の条件について交渉しています。",
+      "spokenOptions": true
     },
     {
       "n": 9,
@@ -1144,7 +1157,8 @@
       "ans": "1",
       "explain": "Thiết bị hỏng phải xin lỗi và bố trí người sửa ngay; 2/3 đổ cho người báo, 4 trì hoãn vô lý.",
       "explain_en": "If equipment breaks down, you should apologize and arrange for someone to repair it right away; 2/3 blame the person who reported it, and 4 delays unreasonably.",
-      "explain_ja": "設備が故障した場合は謝罪し、すぐに修理担当者を手配すべきです。2/3は報告した人を責めており、4は不当に先延ばししています。"
+      "explain_ja": "設備が故障した場合は謝罪し、すぐに修理担当者を手配すべきです。2/3は報告した人を責めており、4は不当に先延ばししています。",
+      "spokenOptions": true
     },
     {
       "n": 10,
@@ -1159,7 +1173,8 @@
       "ans": "4",
       "explain": "Tồn kho sắp hết thì phải đặt hàng ngay và xác nhận bằng kính ngữ; 1/2 trì hoãn gây rủi ro hết hàng, 3 từ chối việc của mình.",
       "explain_en": "When stock is about to run out, you must order immediately and confirm using keigo; 1/2 delay and risk running out of stock, and 3 refuses to do one's own job.",
-      "explain_ja": "在庫がなくなりそうなときは、すぐに注文し、敬語で確認しなければなりません。1/2は先延ばしして在庫切れのリスクを招き、3は自分の仕事を断っています。"
+      "explain_ja": "在庫がなくなりそうなときは、すぐに注文し、敬語で確認しなければなりません。1/2は先延ばしして在庫切れのリスクを招き、3は自分の仕事を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 11,
@@ -1174,7 +1189,8 @@
       "ans": "2",
       "explain": "Cấp trên đồng ý và khuyến khích là phù hợp nhất; 1/3/4 đều từ chối đề xuất mà không có lý do.",
       "explain_en": "The superior agreeing and offering encouragement is the most appropriate; 1/3/4 all reject the proposal without a reason.",
-      "explain_ja": "上司が同意し、励ますのが最も適切です。1/3/4はいずれも理由なく提案を断っています。"
+      "explain_ja": "上司が同意し、励ますのが最も適切です。1/3/4はいずれも理由なく提案を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 12,
@@ -1189,7 +1205,8 @@
       "ans": "3",
       "explain": "手が回らない là thành ngữ chỉ bận đến mức không xử lý xuể mọi việc.",
       "explain_en": "手が回らない is an idiom meaning being so busy that you cannot handle everything.",
-      "explain_ja": "手が回らないは、忙しくてすべての仕事に対応しきれないことを表す慣用表現です。"
+      "explain_ja": "手が回らないは、忙しくてすべての仕事に対応しきれないことを表す慣用表現です。",
+      "spokenOptions": true
     },
     {
       "n": 13,
@@ -1204,7 +1221,8 @@
       "ans": "1",
       "explain": "話がまとまる nghĩa là cuộc bàn bạc đi đến thống nhất/thỏa thuận.",
       "explain_en": "話がまとまる means that a discussion reaches a consensus/agreement.",
-      "explain_ja": "話がまとまるとは、話し合いが合意・妥結に至るという意味です。"
+      "explain_ja": "話がまとまるとは、話し合いが合意・妥結に至るという意味です。",
+      "spokenOptions": true
     },
     {
       "n": 14,
@@ -1219,7 +1237,8 @@
       "ans": "4",
       "explain": "Đáp lại lời xin lỗi phải tỏ ý thông cảm và hướng tới lần sau; 1/2/3 đều cắt đứt quan hệ hoặc đổ lỗi gay gắt.",
       "explain_en": "In reply to an apology, you should show sympathy and look toward the next time; 1/2/3 all sever the relationship or blame harshly.",
-      "explain_ja": "謝罪に対しては、理解を示し、次回につなげる姿勢を示すべきです。1/2/3はいずれも関係を断つか、厳しく責めています。"
+      "explain_ja": "謝罪に対しては、理解を示し、次回につなげる姿勢を示すべきです。1/2/3はいずれも関係を断つか、厳しく責めています。",
+      "spokenOptions": true
     },
     {
       "n": 15,
@@ -1234,7 +1253,8 @@
       "ans": "2",
       "explain": "Đồng ý đổi lịch và xác nhận lại khung giờ mới là cách đáp phù hợp; 1/3/4 đều từ chối yêu cầu đổi lịch.",
       "explain_en": "Agreeing to change the schedule and confirming the new time slot again is the appropriate response; 1/3/4 all refuse the request to change the schedule.",
-      "explain_ja": "日程の変更に同意し、新しい時間帯を再確認するのが適切な応答です。1/3/4はいずれも日程変更の依頼を断っています。"
+      "explain_ja": "日程の変更に同意し、新しい時間帯を再確認するのが適切な応答です。1/3/4はいずれも日程変更の依頼を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 16,

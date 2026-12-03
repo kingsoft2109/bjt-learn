@@ -132,7 +132,7 @@
     "2": {
       "title": "セット2 — 発言聴解（銀行・融資）",
       "mp3": "assets/ngay26-doan2.mp3",
-      "desc": "写真の場面で、人物が言うのに最もふさわしい発言を選びましょう。各問題では、質問のあとに4つの発言（1・2・3・4）が読み上げられます。選択肢は画面にも表示されます。敬語の方向（誰が誰に言うか）に注意しましょう。",
+      "desc": "写真の場面で、人物が言うのに最もふさわしい発言を選びましょう。各問題では、質問のあとに4つの発言（1・2・3・4）が読み上げられます。選択肢は音声のみで、画面には番号（1・2・3・4）だけが表示されます。敬語の方向（誰が誰に言うか）に注意しましょう。",
       "lines": [
         "男性は、銀行の窓口で決算書を提出するとき、何と言いますか。",
         "1。",
@@ -335,7 +335,9 @@
       "trap": "写真の人物の行動 — 他の行動と取り違えないこと",
       "explain": "Trong ảnh, nữ công nhân đang kiểm tra sản phẩm trên băng chuyền (cầm bảng kiểm tra) — phát biểu 2 khớp; 1 (nói chuyện điện thoại), 3 (đóng thùng) và 4 (nam giới sửa máy) không có ai làm trong ảnh.",
       "explain_en": "In the picture, the female worker is inspecting products on the conveyor (holding a checklist board) — statement 2 matches; nobody is talking on the phone (1), packing boxes (3), or repairing a machine (4).",
-      "explain_ja": "写真では、女性がベルトコンベヤーの製品を検査しています（チェック表を持っています）。2が合っています。1（電話）、3（箱詰め）、4（機械の修理）は写真の中では誰もしていません。"
+      "explain_ja": "写真では、女性がベルトコンベヤーの製品を検査しています（チェック表を持っています）。2が合っています。1（電話）、3（箱詰め）、4（機械の修理）は写真の中では誰もしていません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -352,7 +354,9 @@
       "trap": "測る・数える・書く — 似た作業の取り違えに注意",
       "explain": "Người đàn ông đang dùng thước cặp (ノギス) đo kích thước linh kiện trên bàn làm việc — phát biểu 4 khớp; 1 (đếm linh kiện), 2 (chụp ảnh), 3 (viết báo cáo) không khớp ảnh.",
       "explain_en": "The man is measuring the size of a part with calipers at his workbench — statement 4 matches; he is not counting parts (1), taking a photo (2), or writing a report (3).",
-      "explain_ja": "男性は作業台でノギスを使って部品の大きさを測っています。4が合っています。1（数える）、2（写真を撮る）、3（報告書を書く）は写真と合いません。"
+      "explain_ja": "男性は作業台でノギスを使って部品の大きさを測っています。4が合っています。1（数える）、2（写真を撮る）、3（報告書を書く）は写真と合いません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -369,7 +373,9 @@
       "trap": "二人の作業 — 箱に入れる／運ぶ／捨てるの区別",
       "explain": "Hai người đang cho sản phẩm đã qua kiểm tra vào thùng carton để đóng gói — phát biểu 3 khớp; 1 (vận chuyển máy), 2 (họp), 4 (vứt sản phẩm) không có trong ảnh.",
       "explain_en": "The two workers are putting inspected products into cardboard boxes for packing — statement 3 matches; they are not carrying a machine (1), having a meeting (2), or throwing products away (4).",
-      "explain_ja": "二人は検査に合格した製品を段ボール箱に入れています。3が合っています。1（機械を運ぶ）、2（会議）、4（製品を捨てる）は写真と合いません。"
+      "explain_ja": "二人は検査に合格した製品を段ボール箱に入れています。3が合っています。1（機械を運ぶ）、2（会議）、4（製品を捨てる）は写真と合いません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -386,7 +392,8 @@
       "trap": "敬語の方向 — 提出する側の言い方",
       "explain": "Khi nộp hồ sơ của phía mình tại ngân hàng phải nói trang trọng: 「こちらが決算書でございます。ご確認ください。」; 1 và 4 là cách nói ra lệnh/thân mật — không thể dùng với đối tác ngân hàng; 3 「もらいます」 đảo hướng (mình nhận chứ không phải nộp).",
       "explain_en": "When handing in your own company's documents at a bank, the polite form is 「こちらが決算書でございます。ご確認ください。」; 1 and 4 are commanding/casual ways of speaking that cannot be used with a bank; 3 「もらいます」 reverses the direction (receiving, not submitting).",
-      "explain_ja": "銀行の窓口で自社の書類を提出するときは「こちらが決算書でございます。ご確認ください。」が適切です。1と4は命令口調・ぞんざいな言い方で銀行には使えません。3「もらいます」は受け取る側の言い方で、提出とは逆です。"
+      "explain_ja": "銀行の窓口で自社の書類を提出するときは「こちらが決算書でございます。ご確認ください。」が適切です。1と4は命令口調・ぞんざいな言い方で銀行には使えません。3「もらいます」は受け取る側の言い方で、提出とは逆です。",
+      "spokenOptions": true
     },
     {
       "n": 5,
@@ -403,7 +410,8 @@
       "trap": "お願いの形 — 〜させていただけないでしょうか",
       "explain": "Xin đổi lịch hẹn với ngân hàng phải dùng mẫu xin phép mềm: 「恐れ入りますが、〜を変更させていただけないでしょうか」; 1 quá trực tiếp (lệnh + lý do suồng sã), 2 là câu ra lệnh, 4 là tuyên bố một chiều không xin phép.",
       "explain_en": "Asking a bank to reschedule requires the soft permission pattern 「恐れ入りますが、〜を変更させていただけないでしょうか」; 1 is too direct (a command plus a casual reason), 2 is an order, and 4 is a one-sided announcement with no request.",
-      "explain_ja": "銀行に日程変更をお願いするときは「恐れ入りますが、〜を変更させていただけないでしょうか」が適切です。1は直接的すぎ、2は命令形、4は一方的な宣言で、お願いの形になっていません。"
+      "explain_ja": "銀行に日程変更をお願いするときは「恐れ入りますが、〜を変更させていただけないでしょうか」が適切です。1は直接的すぎ、2は命令形、4は一方的な宣言で、お願いの形になっていません。",
+      "spokenOptions": true
     },
     {
       "n": 6,
@@ -420,7 +428,8 @@
       "trap": "教えていただけますか／教えてあげます — 方向が逆",
       "explain": "Hỏi nhân viên ngân hàng thì dùng 「教えていただけますか」 (xin được chỉ cho — kính ngữ đúng hướng); 2 「教えてあげます」 là MÌNH dạy người ta — đảo hướng; 3 là văn thân mật; 4 là câu ra lệnh.",
       "explain_en": "To ask a bank clerk, use 「教えていただけますか」 (asking them to tell you — the direction is correct); 2 「教えてあげます」 means YOU will teach them — reversed; 3 is plain/casual style; 4 is a command.",
-      "explain_ja": "銀行の担当者に聞くときは「教えていただけますか」が適切です。2「教えてあげます」は自分が相手に教える言い方で方向が逆です。3はぞんざいな言い方、4は命令形です。"
+      "explain_ja": "銀行の担当者に聞くときは「教えていただけますか」が適切です。2「教えてあげます」は自分が相手に教える言い方で方向が逆です。3はぞんざいな言い方、4は命令形です。",
+      "spokenOptions": true
     },
     {
       "n": 7,

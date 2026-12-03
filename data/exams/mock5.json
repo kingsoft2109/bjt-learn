@@ -1022,7 +1022,9 @@
       "ans": "2",
       "explain": "Trong hình, người phụ nữ đang trao đổi về sản phẩm bị lỗi ở quầy dịch vụ của cửa hàng, tay cầm sản phẩm; không ai ăn ở nhà hàng, chuyển hàng hay thuyết trình.",
       "explain_en": "In the picture, the woman is discussing a defective product at the store's service counter, holding the product in her hand; no one is eating at a restaurant, delivering goods, or giving a presentation.",
-      "explain_ja": "写真では、女性が店のサービスカウンターで不良品について相談し、手に商品を持っています。レストランで食事をしている人、荷物を運んでいる人、プレゼンテーションをしている人はいません。"
+      "explain_ja": "写真では、女性が店のサービスカウンターで不良品について相談し、手に商品を持っています。レストランで食事をしている人、荷物を運んでいる人、プレゼンテーションをしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -1037,7 +1039,9 @@
       "ans": "4",
       "explain": "Trong hình, người đàn ông đang sắp xếp các biên lai trên bàn làm việc; không ai viết email, nói điện thoại hay đóng gói sản phẩm.",
       "explain_en": "In the picture, the man is organizing receipts on his desk; no one is writing an email, talking on the phone, or packing a product.",
-      "explain_ja": "写真では、男性が机の上で領収書を整理しています。メールを書いている人、電話で話している人、商品を梱包している人はいません。"
+      "explain_ja": "写真では、男性が机の上で領収書を整理しています。メールを書いている人、電話で話している人、商品を梱包している人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -1052,7 +1056,9 @@
       "ans": "1",
       "explain": "Trong hình, người phụ nữ vừa nhìn màn hình máy tính hiện thông báo lỗi vừa nói chuyện điện thoại; không ai dùng máy photocopy, thuyết trình hay chuyển hàng.",
       "explain_en": "In the picture, the woman is talking on the phone while looking at a computer screen showing an error message; no one is using a photocopier, giving a presentation, or delivering goods.",
-      "explain_ja": "写真では、女性がエラーメッセージが表示されたパソコンの画面を見ながら電話で話しています。コピー機を使っている人、プレゼンテーションをしている人、荷物を運んでいる人はいません。"
+      "explain_ja": "写真では、女性がエラーメッセージが表示されたパソコンの画面を見ながら電話で話しています。コピー機を使っている人、プレゼンテーションをしている人、荷物を運んでいる人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -1067,7 +1073,9 @@
       "ans": "3",
       "explain": "Trong hình, nữ nhân viên đang trao hộp quà đã gói cho khách hàng ở quầy; không ai đếm tiền, xếp kệ hay chuyển hàng trong kho.",
       "explain_en": "In the picture, the female staff member is handing a wrapped gift box to a customer at the counter; no one is counting money, stocking shelves, or delivering goods in a warehouse.",
-      "explain_ja": "写真では、女性スタッフがカウンターで包装されたギフトボックスをお客様に渡しています。お金を数えている人、棚に商品を並べている人、倉庫で荷物を運んでいる人はいません。"
+      "explain_ja": "写真では、女性スタッフがカウンターで包装されたギフトボックスをお客様に渡しています。お金を数えている人、棚に商品を並べている人、倉庫で荷物を運んでいる人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 5,
@@ -1082,7 +1090,9 @@
       "ans": "2",
       "explain": "Trong hình, người phụ nữ kéo vali đang xem bảng giờ tàu ở nhà ga; không ai đọc sách trong tàu, mở hành lý trong phòng khách sạn hay làm thủ tục ở sân bay.",
       "explain_en": "In the picture, the woman pulling a suitcase is looking at the train timetable board at the station; no one is reading a book on a train, opening luggage in a hotel room, or checking in at an airport.",
-      "explain_ja": "写真では、スーツケースを引いている女性が駅で電車の時刻表を見ています。電車の中で本を読んでいる人、ホテルの部屋で荷物を開けている人、空港で手続きをしている人はいません。"
+      "explain_ja": "写真では、スーツケースを引いている女性が駅で電車の時刻表を見ています。電車の中で本を読んでいる人、ホテルの部屋で荷物を開けている人、空港で手続きをしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 6,
@@ -1097,7 +1107,8 @@
       "ans": "1",
       "explain": "Khách yêu cầu đổi sang sản phẩm mới là cách đáp phù hợp sau lời xin lỗi về sản phẩm lỗi; 2 từ chối mua hàng, 3 từ chối lời xin lỗi một cách không tự nhiên, 4 phủ nhận sự cố.",
       "explain_en": "The customer asking to exchange it for a new product is the appropriate response after the apology for the defective product; 2 refuses to buy, 3 refuses the apology in an unnatural way, and 4 denies the problem.",
-      "explain_ja": "不良品へのお詫びに対する返答として適切なのは、新しい商品への交換をお客様が求めるものです。2は購入を断り、3は不自然な形で謝罪を拒否し、4はトラブルを否定しています。"
+      "explain_ja": "不良品へのお詫びに対する返答として適切なのは、新しい商品への交換をお客様が求めるものです。2は購入を断り、3は不自然な形で謝罪を拒否し、4はトラブルを否定しています。",
+      "spokenOptions": true
     },
     {
       "n": 7,
@@ -1112,7 +1123,8 @@
       "ans": "3",
       "explain": "Nhân viên cảm ơn vì đã đặt khách sạn giúp là phù hợp nhất; 1/2/4 đều từ chối sự giúp đỡ hoặc chuyến công tác.",
       "explain_en": "The staff member thanking them for booking the hotel is the most appropriate; 1/2/4 all refuse the help or the business trip.",
-      "explain_ja": "最も適切なのは、ホテルを予約してもらったことにお礼を言うスタッフの返答です。1/2/4はいずれも助けや出張を断っています。"
+      "explain_ja": "最も適切なのは、ホテルを予約してもらったことにお礼を言うスタッフの返答です。1/2/4はいずれも助けや出張を断っています。",
+      "spokenOptions": true
     },
     {
       "n": 8,
@@ -1127,7 +1139,8 @@
       "ans": "2",
       "explain": "Nhân viên xác nhận và nhận việc đặt hàng ngay bằng kính ngữ là phù hợp nhất; 1 phủ nhận tình trạng thiếu hàng, 3 từ chối, 4 lạc đề.",
       "explain_en": "The staff member confirming and accepting the ordering task right away in polite language is the most appropriate; 1 denies the out-of-stock situation, 3 refuses, and 4 is off-topic.",
-      "explain_ja": "最も適切なのは、確認して発注の仕事をすぐに引き受けるスタッフの敬語での返答です。1は在庫切れの状況を否定し、3は断り、4は話がずれています。"
+      "explain_ja": "最も適切なのは、確認して発注の仕事をすぐに引き受けるスタッフの敬語での返答です。1は在庫切れの状況を否定し、3は断り、4は話がずれています。",
+      "spokenOptions": true
     },
     {
       "n": 9,
@@ -1142,7 +1155,8 @@
       "ans": "4",
       "explain": "Hệ thống lỗi thì phải liên hệ bộ phận hệ thống thông tin để kiểm tra; 1/2/3 đều tránh né hoặc coi nhẹ sự cố.",
       "explain_en": "When the system fails, you must contact the information systems department to have it checked; 1/2/3 all evade or downplay the problem.",
-      "explain_ja": "システムに障害が起きたら、情報システム部門に連絡して確認してもらわなければなりません。1/2/3はいずれも問題を避けたり軽く考えたりしています。"
+      "explain_ja": "システムに障害が起きたら、情報システム部門に連絡して確認してもらわなければなりません。1/2/3はいずれも問題を避けたり軽く考えたりしています。",
+      "spokenOptions": true
     },
     {
       "n": 10,
@@ -1157,7 +1171,8 @@
       "ans": "1",
       "explain": "Nhân viên xác nhận và nhận việc chuẩn bị cho ngày phát hành là phù hợp; 2/3/4 đều phủ nhận hoặc phản đối quyết định.",
       "explain_en": "The staff member confirming and accepting the preparation work for the release date is appropriate; 2/3/4 all deny or oppose the decision.",
-      "explain_ja": "発売日に向けた準備を確認して引き受けるスタッフの返答が適切です。2/3/4はいずれも決定を否定したり反対したりしています。"
+      "explain_ja": "発売日に向けた準備を確認して引き受けるスタッフの返答が適切です。2/3/4はいずれも決定を否定したり反対したりしています。",
+      "spokenOptions": true
     },
     {
       "n": 11,
@@ -1172,7 +1187,8 @@
       "ans": "3",
       "explain": "足を運ぶ là thành ngữ chỉ cất công đến một nơi nào đó; 1/2/4 đều hiểu theo nghĩa đen của từ 足.",
       "explain_en": "足を運ぶ is an idiom meaning to go out of one's way to go to a place; 1/2/4 all interpret it in the literal sense of the word 足.",
-      "explain_ja": "足を運ぶは、わざわざある場所まで行くという意味の慣用句です。1/2/4はいずれも足という言葉を文字通りの意味で解釈しています。"
+      "explain_ja": "足を運ぶは、わざわざある場所まで行くという意味の慣用句です。1/2/4はいずれも足という言葉を文字通りの意味で解釈しています。",
+      "spokenOptions": true
     },
     {
       "n": 12,
@@ -1187,7 +1203,8 @@
       "ans": "2",
       "explain": "手を貸す là thành ngữ chỉ giúp đỡ ai đó làm việc gì; 1/3/4 đều hiểu theo nghĩa đen hoặc sai hẳn.",
       "explain_en": "手を貸す is an idiom meaning to help someone do something; 1/3/4 all interpret it literally or completely incorrectly.",
-      "explain_ja": "手を貸すは、誰かが何かをするのを手伝うという意味の慣用句です。1/3/4はいずれも文字通りに解釈しているか、まったく間違っています。"
+      "explain_ja": "手を貸すは、誰かが何かをするのを手伝うという意味の慣用句です。1/3/4はいずれも文字通りに解釈しているか、まったく間違っています。",
+      "spokenOptions": true
     },
     {
       "n": 13,
@@ -1202,7 +1219,8 @@
       "ans": "4",
       "explain": "Hết hàng thì phải xác nhận lịch nhập hàng và liên hệ lại với khách; 1/3 phủ nhận tình trạng hết hàng, 2 ngược với thực tế sản phẩm bán chạy.",
       "explain_en": "When an item is out of stock, you must confirm the restocking schedule and contact the customer again; 1/3 deny the out-of-stock situation, and 2 is contrary to the fact that the product is selling well.",
-      "explain_ja": "在庫切れの場合は、入荷予定を確認してお客様に再度連絡しなければなりません。1/3は在庫切れの状況を否定し、2は商品がよく売れているという事実と逆です。"
+      "explain_ja": "在庫切れの場合は、入荷予定を確認してお客様に再度連絡しなければなりません。1/3は在庫切れの状況を否定し、2は商品がよく売れているという事実と逆です。",
+      "spokenOptions": true
     },
     {
       "n": 14,
@@ -1217,7 +1235,8 @@
       "ans": "1",
       "explain": "Khách cảm ơn và xác nhận sẽ lên tầng 3 xem là phù hợp nhất; 2/3 từ chối, 4 không phải là cách đáp sau khi được chỉ dẫn.",
       "explain_en": "The customer thanking them and confirming they will go up to the 3rd floor to look is the most appropriate; 2/3 refuse, and 4 is not a way to respond after being given directions.",
-      "explain_ja": "最も適切なのは、お礼を言って3階へ見に行くことを確認するお客様の返答です。2/3は断っており、4は案内を受けた後の返答ではありません。"
+      "explain_ja": "最も適切なのは、お礼を言って3階へ見に行くことを確認するお客様の返答です。2/3は断っており、4は案内を受けた後の返答ではありません。",
+      "spokenOptions": true
     },
     {
       "n": 15,
@@ -1232,7 +1251,8 @@
       "ans": "2",
       "explain": "Xác nhận lại thứ Tư 14:00 là cách đáp phù hợp; 1/3/4 đều từ chối buổi giới thiệu hoặc hệ thống mới.",
       "explain_en": "Confirming Wednesday at 14:00 again is the appropriate response; 1/3/4 all refuse the introduction session or the new system.",
-      "explain_ja": "水曜日14:00を再確認する返答が適切です。1/3/4はいずれも説明会や新しいシステムを断っています。"
+      "explain_ja": "水曜日14:00を再確認する返答が適切です。1/3/4はいずれも説明会や新しいシステムを断っています。",
+      "spokenOptions": true
     },
     {
       "n": 16,

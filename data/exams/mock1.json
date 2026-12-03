@@ -459,7 +459,9 @@
       "ans": "2",
       "explain": "Người phụ nữ đến sớm; lễ tân bảo chờ ở sảnh (ロビーでお待ちください), đến giờ sẽ gọi — nên cô ấy chờ ở sảnh.",
       "explain_en": "The woman arrived early; the receptionist told her to wait in the lobby (ロビーでお待ちください) and that she would be called when it was time — so she waits in the lobby.",
-      "explain_ja": "女性は早く着いた。受付はロビーで待つよう伝え（ロビーでお待ちください）、時間になったら呼ぶと言ったので、彼女はロビーで待つ。"
+      "explain_ja": "女性は早く着いた。受付はロビーで待つよう伝え（ロビーでお待ちください）、時間になったら呼ぶと言ったので、彼女はロビーで待つ。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -474,7 +476,9 @@
       "ans": "1",
       "explain": "Chuyến xe hôm nay đã xuất phát nên không đổi được; hàng giữ nguyên lịch sáng mai.",
       "explain_en": "Today's truck has already departed, so it cannot be changed; the goods keep tomorrow morning's schedule.",
-      "explain_ja": "今日の便はすでに出発したため変更できず、荷物は明日の朝の予定のままである。"
+      "explain_ja": "今日の便はすでに出発したため変更できず、荷物は明日の朝の予定のままである。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -489,7 +493,9 @@
       "ans": "3",
       "explain": "Cô ấy mở nắp bên hông và lấy tờ giấy bị kẹt ra (取れました).",
       "explain_en": "She opened the side cover and took out the jammed paper (取れました).",
-      "explain_ja": "彼女は横のふたを開けて、詰まった紙を取り出した（取れました）。"
+      "explain_ja": "彼女は横のふたを開けて、詰まった紙を取り出した（取れました）。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -504,7 +510,8 @@
       "ans": "4",
       "explain": "Đáp lại cấp trên phải dùng kính ngữ và nhắc lại hạn chót. 1 có 心配しないでください (mất lịch sự với sếp), 2 đổi hạn, 3 sai kính ngữ.",
       "explain_en": "When replying to a superior, you must use keigo and repeat the deadline. 1 has 心配しないでください (impolite to a boss), 2 changes the deadline, 3 has incorrect keigo.",
-      "explain_ja": "上司への返答は敬語を使い、締め切りを繰り返す必要がある。1は心配しないでくださいがあり（上司に失礼）、2は期限を変え、3は敬語が間違っている。"
+      "explain_ja": "上司への返答は敬語を使い、締め切りを繰り返す必要がある。1は心配しないでくださいがあり（上司に失礼）、2は期限を変え、3は敬語が間違っている。",
+      "spokenOptions": true
     },
     {
       "n": 5,
@@ -519,7 +526,8 @@
       "ans": "3",
       "explain": "Sản phẩm lỗi ngay khi nhận — phải xin lỗi và đề xuất đổi mới ngay. 1/2 đổ lỗi cho khách, 4 từ chối thẳng đều không phù hợp.",
       "explain_en": "The product was defective as soon as it was received — you must apologize and propose an immediate replacement. 1/2 blame the customer, and 4 is a flat refusal, so they are not appropriate.",
-      "explain_ja": "受け取ってすぐに不良品だったため、謝罪してすぐに交換を提案しなければならない。1/2は客のせいにし、4はきっぱり断るもので、どれも適切ではない。"
+      "explain_ja": "受け取ってすぐに不良品だったため、謝罪してすぐに交換を提案しなければならない。1/2は客のせいにし、4はきっぱり断るもので、どれも適切ではない。",
+      "spokenOptions": true
     },
     {
       "n": 6,
@@ -534,7 +542,8 @@
       "ans": "1",
       "explain": "かき入れ時 là thời kỳ buôn bán phát đạt, bận rộn nhất vì khách đông.",
       "explain_en": "かき入れ時 is the most profitable, busiest period because there are many customers.",
-      "explain_ja": "かき入れ時は、客が多く、商売が最も繁盛して忙しい時期である。"
+      "explain_ja": "かき入れ時は、客が多く、商売が最も繁盛して忙しい時期である。",
+      "spokenOptions": true
     },
     {
       "n": 7,

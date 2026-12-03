@@ -1016,7 +1016,9 @@
       "ans": "2",
       "explain": "Trong hình, người phụ nữ đứng trước máy photocopy, đang sao tài liệu; không ai nói điện thoại hay thuyết trình, cũng không có ai viết email trên máy tính.",
       "explain_en": "In the picture, the woman is standing in front of a photocopier, copying documents; no one is talking on the phone or giving a presentation, and no one is writing an email on a computer.",
-      "explain_ja": "写真では、女性がコピー機の前に立って資料をコピーしています。電話で話したりプレゼンテーションをしたりしている人はいませんし、パソコンでメールを書いている人もいません。"
+      "explain_ja": "写真では、女性がコピー機の前に立って資料をコピーしています。電話で話したりプレゼンテーションをしたりしている人はいませんし、パソコンでメールを書いている人もいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 2,
@@ -1031,7 +1033,9 @@
       "ans": "3",
       "explain": "Trong hình, người đàn ông lái xe nâng chở kiện hàng; không ai mở thùng, đặt hàng trên máy tính hay nói điện thoại.",
       "explain_en": "In the picture, the man is driving a forklift carrying a package; no one is opening a box, ordering on a computer, or talking on the phone.",
-      "explain_ja": "写真では、男性がフォークリフトを運転して荷物を運んでいます。箱を開けたり、パソコンで注文したり、電話で話したりしている人はいません。"
+      "explain_ja": "写真では、男性がフォークリフトを運転して荷物を運んでいます。箱を開けたり、パソコンで注文したり、電話で話したりしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 3,
@@ -1046,7 +1050,9 @@
       "ans": "1",
       "explain": "Trong hình, người phụ nữ đội mũ bảo hộ đang kiểm tra máy móc; xe nâng không xuất hiện trong hình này, cũng không ai đặt hàng hay nói điện thoại.",
       "explain_en": "In the picture, the woman wearing a protective helmet is inspecting machinery; no forklift appears in this picture, and no one is ordering or talking on the phone.",
-      "explain_ja": "写真では、ヘルメットをかぶった女性が機械を点検しています。この写真にフォークリフトは写っていませんし、注文したり電話で話したりしている人もいません。"
+      "explain_ja": "写真では、ヘルメットをかぶった女性が機械を点検しています。この写真にフォークリフトは写っていませんし、注文したり電話で話したりしている人もいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 4,
@@ -1061,7 +1067,9 @@
       "ans": "4",
       "explain": "Trong hình, người đàn ông đang xếp hàng hóa lên kệ; không ai đếm tiền ở quầy, mua hàng hay quét dọn.",
       "explain_en": "In the picture, the man is putting goods onto shelves; no one is counting money at the counter, buying goods, or cleaning.",
-      "explain_ja": "写真では、男性が商品を棚に並べています。レジでお金を数えたり、買い物をしたり、掃除をしたりしている人はいません。"
+      "explain_ja": "写真では、男性が商品を棚に並べています。レジでお金を数えたり、買い物をしたり、掃除をしたりしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 5,
@@ -1076,7 +1084,9 @@
       "ans": "3",
       "explain": "Trong hình, người phụ nữ cầm micro phát biểu trên sân khấu; không ai phát thẻ tên, xếp ghế hay phát tài liệu.",
       "explain_en": "In the picture, the woman is holding a microphone and speaking on stage; no one is handing out name tags, arranging chairs, or handing out documents.",
-      "explain_ja": "写真では、女性がマイクを持ってステージで話しています。名札を配ったり、椅子を並べたり、資料を配ったりしている人はいません。"
+      "explain_ja": "写真では、女性がマイクを持ってステージで話しています。名札を配ったり、椅子を並べたり、資料を配ったりしている人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
     },
     {
       "n": 6,
@@ -1091,7 +1101,8 @@
       "ans": "1",
       "explain": "Đáp lại lời xin lỗi của khách, nhân viên phải nhận lỗi về phía mình và đề xuất đổi hàng ngay; 2/3 đổ lỗi hoặc phủ nhận, 4 cắt đứt liên lạc.",
       "explain_en": "In response to the customer's apology, the staff member must take the blame on their own side and propose an exchange right away; 2/3 shift blame or deny it, 4 cuts off contact.",
-      "explain_ja": "お客様の謝罪に対して、社員は自分の側の責任を認め、すぐに交換を提案しなければなりません。2/3は責任を転嫁したり否定したりし、4は連絡を絶ちます。"
+      "explain_ja": "お客様の謝罪に対して、社員は自分の側の責任を認め、すぐに交換を提案しなければなりません。2/3は責任を転嫁したり否定したりし、4は連絡を絶ちます。",
+      "spokenOptions": true
     },
     {
       "n": 7,
@@ -1106,7 +1117,8 @@
       "ans": "2",
       "explain": "Nhân viên phải xác nhận sẽ nộp đúng hạn bằng kính ngữ; 1/3 từ chối hoặc trì hoãn, 4 phủ nhận chi phí.",
       "explain_en": "The staff member must confirm, in keigo, that they will submit it on time; 1/3 refuse or delay, 4 denies the cost.",
-      "explain_ja": "社員は敬語で、期限までに提出することを確認しなければなりません。1/3は断ったり先延ばしにしたりし、4は費用を否定します。"
+      "explain_ja": "社員は敬語で、期限までに提出することを確認しなければなりません。1/3は断ったり先延ばしにしたりし、4は費用を否定します。",
+      "spokenOptions": true
     },
     {
       "n": 8,
@@ -1121,7 +1133,8 @@
       "ans": "4",
       "explain": "Khách xác nhận sẽ thanh toán trước hạn là phù hợp nhất; 1 từ chối trả, 2 mặc cả hạn, 3 từ chối hóa đơn.",
       "explain_en": "The customer confirming that they will pay before the deadline is the most appropriate; 1 refuses to pay, 2 bargains over the deadline, 3 refuses the invoice.",
-      "explain_ja": "お客様が期限前に支払うことを確認するのが最も適切です。1は支払いを断り、2は期限について交渉し、3は請求書を断ります。"
+      "explain_ja": "お客様が期限前に支払うことを確認するのが最も適切です。1は支払いを断り、2は期限について交渉し、3は請求書を断ります。",
+      "spokenOptions": true
     },
     {
       "n": 9,
@@ -1136,7 +1149,8 @@
       "ans": "3",
       "explain": "Đáp lại lời xin lỗi, khách tỏ ý thông cảm là phù hợp; 1 cắt đứt giao hàng, 2/4 gay gắt hoặc đổ lỗi.",
       "explain_en": "In response to the apology, the customer expressing understanding is appropriate; 1 cuts off deliveries, 2/4 are harsh or shift blame.",
-      "explain_ja": "謝罪に対して、お客様が理解を示すのが適切です。1は納品を絶ち、2/4は厳しかったり責任を転嫁したりします。"
+      "explain_ja": "謝罪に対して、お客様が理解を示すのが適切です。1は納品を絶ち、2/4は厳しかったり責任を転嫁したりします。",
+      "spokenOptions": true
     },
     {
       "n": 10,
@@ -1151,7 +1165,8 @@
       "ans": "1",
       "explain": "Thiếu hàng thì phải kiểm tra ngay và gửi bù phần thiếu; 2 coi nhẹ số lượng, 3/4 đổ lỗi cho đơn hàng hoặc cho người kiểm.",
       "explain_en": "If items are missing, they must check immediately and send the missing portion to make up for it; 2 treats the quantity lightly, 3/4 blame the order or the person who checked.",
-      "explain_ja": "不足がある場合は、すぐに確認して不足分を追加で送らなければなりません。2は数量を軽く扱い、3/4は注文や確認した人のせいにします。"
+      "explain_ja": "不足がある場合は、すぐに確認して不足分を追加で送らなければなりません。2は数量を軽く扱い、3/4は注文や確認した人のせいにします。",
+      "spokenOptions": true
     },
     {
       "n": 11,
@@ -1166,7 +1181,8 @@
       "ans": "4",
       "explain": "Cấp trên đồng ý và khuyến khích đề xuất là phù hợp nhất; 1/2/3 đều từ chối mà không có lý do.",
       "explain_en": "The superior agreeing and encouraging the proposal is the most appropriate; 1/2/3 all refuse without a reason.",
-      "explain_ja": "上司が同意して提案を勧めるのが最も適切です。1/2/3はいずれも理由なく断ります。"
+      "explain_ja": "上司が同意して提案を勧めるのが最も適切です。1/2/3はいずれも理由なく断ります。",
+      "spokenOptions": true
     },
     {
       "n": 12,
@@ -1181,7 +1197,8 @@
       "ans": "2",
       "explain": "手が足りない là thành ngữ chỉ thiếu nhân lực, không xoay xở đủ người.",
       "explain_en": "手が足りない is an idiom meaning there is a shortage of manpower, not enough people to manage.",
-      "explain_ja": "「手が足りない」は、人手が不足していて、回すのに十分な人がいないという意味の慣用句です。"
+      "explain_ja": "「手が足りない」は、人手が不足していて、回すのに十分な人がいないという意味の慣用句です。",
+      "spokenOptions": true
     },
     {
       "n": 13,
@@ -1196,7 +1213,8 @@
       "ans": "3",
       "explain": "顔が広い là thành ngữ chỉ quen biết rộng, nhiều mối quan hệ.",
       "explain_en": "顔が広い is an idiom meaning to know many people, to have a wide network of connections.",
-      "explain_ja": "「顔が広い」は、知り合いが多く、人脈が広いという意味の慣用句です。"
+      "explain_ja": "「顔が広い」は、知り合いが多く、人脈が広いという意味の慣用句です。",
+      "spokenOptions": true
     },
     {
       "n": 14,
@@ -1211,7 +1229,8 @@
       "ans": "1",
       "explain": "Cấp trên đồng ý và hướng dẫn nộp đơn xin nghỉ là phù hợp; 2/3/4 đều từ chối quyền nghỉ phép.",
       "explain_en": "The superior agreeing and guiding them to submit a leave application is appropriate; 2/3/4 all refuse the right to take leave.",
-      "explain_ja": "上司が同意し、休暇申請の提出方法を案内するのが適切です。2/3/4はいずれも休暇を取る権利を認めません。"
+      "explain_ja": "上司が同意し、休暇申請の提出方法を案内するのが適切です。2/3/4はいずれも休暇を取る権利を認めません。",
+      "spokenOptions": true
     },
     {
       "n": 15,
@@ -1226,7 +1245,8 @@
       "ans": "4",
       "explain": "Xác nhận lại giờ mới 3 giờ là cách đáp phù hợp; 1/2/3 đều từ chối việc đổi lịch.",
       "explain_en": "Confirming the new time, 3 o'clock, is the appropriate response; 1/2/3 all refuse the schedule change.",
-      "explain_ja": "新しい時刻である3時を確認するのが適切な答え方です。1/2/3はいずれもスケジュール変更を断ります。"
+      "explain_ja": "新しい時刻である3時を確認するのが適切な答え方です。1/2/3はいずれもスケジュール変更を断ります。",
+      "spokenOptions": true
     },
     {
       "n": 16,
