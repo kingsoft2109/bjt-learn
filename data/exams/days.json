@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-03",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 32,
- "totalQuestions": 372,
+ "totalDays": 33,
+ "totalQuestions": 384,
  "days": [
   {
    "day": 1,
@@ -1721,6 +1721,71 @@
    "dataUrl": "data/exams/day32.json",
    "hasJs": false,
    "sizeBytes": 36618
+  },
+  {
+   "day": 33,
+   "id": "day33",
+   "tag": "ngay-33",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第33回 — 練習 聴解",
+   "titleHtml": "第33回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（クレーム・苦情対応） · <span class=\"jp\">発言聴解</span>（採用・面接・人事） · <span class=\"jp\">総合聴解</span>（出張・経費精算 + オフィス移転・設備） · 2026年12月3日（木）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（クレーム・苦情対応）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（採用・面接・人事）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴解（出張・経費精算）",
+     "mp3": "assets/ngay33-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（オフィス移転・設備）",
+     "mp3": "assets/ngay33-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day33-L1-q1.mp3",
+     "assets/day33-L1-q2.mp3",
+     "assets/day33-L1-q3.mp3",
+     "assets/day33-L2-q4.mp3",
+     "assets/day33-L2-q5.mp3",
+     "assets/day33-L2-q6.mp3",
+     "assets/ngay33-doan3.mp3",
+     "assets/ngay33-doan4.mp3"
+    ],
+    "images": [
+     "assets/day33-L1a-scene.jpg",
+     "assets/day33-L1b-scene.jpg",
+     "assets/day33-L1c-scene.jpg",
+     "assets/day33-seg2-q4.jpg",
+     "assets/day33-seg2-q5.jpg",
+     "assets/day33-seg2-q6.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day33.json",
+   "hasJs": false,
+   "sizeBytes": 42556
   }
  ]
 }
