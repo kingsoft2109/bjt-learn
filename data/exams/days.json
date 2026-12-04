@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 33,
- "totalQuestions": 384,
+ "totalDays": 34,
+ "totalQuestions": 396,
  "days": [
   {
    "day": 1,
@@ -1786,6 +1786,55 @@
    "dataUrl": "data/exams/day33.json",
    "hasJs": false,
    "sizeBytes": 42556
+  },
+  {
+   "day": 34,
+   "id": "day34",
+   "tag": "ngay-34",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第34回 — 練習 読解",
+   "titleHtml": "第34回 — 練習 読解",
+   "subtitle": "4セット · 12問 · §1 語彙・文法（請求書の支払い条件の変更） · §2 表現読解（電話の取り次ぎと伝言） · §3 お知らせ（健康保険証の更新） + 社内メール（新聞の取材の申し込み） · 2026年12月4日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：メール — 請求書の支払い条件の変更について",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：電話の取り次ぎと伝言",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：お知らせ — 健康保険証の更新について",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：社内メール — 新聞の取材の申し込み",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day34.json",
+   "hasJs": false,
+   "sizeBytes": 39647
   }
  ]
 }
