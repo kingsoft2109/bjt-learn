@@ -1,0 +1,307 @@
+{
+ "id": "day34",
+ "type": "dokkai",
+ "title": "第34回 — 練習 読解",
+ "subtitle": "4セット · 12問 · §1 語彙・文法（請求書の支払い条件の変更） · §2 表現読解（電話の取り次ぎと伝言） · §3 お知らせ（健康保険証の更新） + 社内メール（新聞の取材の申し込み） · 2026年12月4日（金）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法：メール — 請求書の支払い条件の変更について",
+   "subject": "メール：請求書の支払い条件の変更について",
+   "desc": "請求書の支払い条件の変更についてのメール — 各文の（　　）に入る最も正しい語句を選びましょう。振込手数料の負担、連絡先、支払い期限の変更についての問い合わせの3文です。",
+   "body": "株式会社ABC　営業部　山田様\n\nいつも大変お世話になっております。\n株式会社XYZ 営業部の佐藤でございます。\n\nさて、来月から請求書の支払い条件を変更させていただくことになりました。\n変更後の条件は下記のとおりです。\n\n記\n\n1．支払い期限：請求書発行日の翌月末日\n2．振込先口座：○○銀行○○支店　普通預金　○○○○○○○\n3．振込手数料：お客様の（　　）とさせていただきます\n\n請求書の金額に誤りがございましたら、（　　）までご連絡ください。\nなお、支払い期限の変更に（　　）ご不明な点がございましたら、弊社営業部までお問い合わせください。\n\n以上",
+   "vi": [
+    "Kính gửi anh Yamada, Phòng Kinh doanh, Công ty ABC. Chúng tôi xin chân thành cảm ơn sự hợp tác của quý công ty. Tôi là Sato, Phòng Kinh doanh, Công ty XYZ. Chúng tôi xin thông báo rằng từ tháng tới, điều kiện thanh toán hóa đơn sẽ được thay đổi. Điều kiện sau khi thay đổi như dưới đây. Ghi chú: 1. Hạn thanh toán: ngày cuối tháng sau tháng phát hành hóa đơn. 2. Tài khoản nhận chuyển khoản: Ngân hàng ○○, Chi nhánh ○○, tài khoản thường, số ○○○○○○○. 3. Phí chuyển khoản: xin để quý khách (　　). Nếu có sai sót về số tiền trên hóa đơn, xin vui lòng liên hệ tới (　　). Ngoài ra, nếu quý khách có điểm nào chưa rõ về việc thay đổi hạn thanh toán, xin vui lòng liên hệ Phòng Kinh doanh của chúng tôi. Trân trọng."
+   ],
+   "en": [
+    "Dear Mr. Yamada, Sales Department, ABC Corporation, Thank you very much for your continued support. I am Sato from the Sales Department of XYZ Corporation. We would like to inform you that the payment terms for invoices will change from next month. The revised terms are as follows. Details: 1. Payment deadline: the last day of the month following the invoice issue date. 2. Bank account for transfer: ○○ Bank, ○○ Branch, ordinary account, No. ○○○○○○○. 3. Transfer fee: to be borne (　　) by the customer. If there is an error in the amount on an invoice, please contact (　　). If you have any questions concerning the change of the payment deadline, please contact our Sales Department. Sincerely yours."
+   ],
+   "ja": [
+    "ABC株式会社 営業部の山田様へ。いつもお世話になっています。XYZ株式会社 営業部の佐藤です。来月から、請求書の支払いの条件を変えることになりました。変わったあとの条件は、下のとおりです。1．支払いの期限：請求書を出した日の次の月の末日。2．振り込む口座：○○銀行○○支店 普通預金 ○○○○○○○。3．振込手数料：お客様の（　　）とさせていただきます。請求書の金額が間違っていたら、（　　）まで連絡してください。支払いの期限の変更について、分からないことがあれば、弊社営業部に問い合わせてください。"
+   ]
+  },
+  "2": {
+   "title": "セット2 — 表現読解：電話の取り次ぎと伝言",
+   "subject": "表現読解 — 電話の取り次ぎと伝言",
+   "desc": "電話の取り次ぎと伝言についての会話 — 各文の（　　）に入る最も正しい丁寧な言い方を選びましょう。伝言を承ること、打ち合わせの時間変更の許可を求めること、戻ったら伝えることの3文です。",
+   "body": "山田： もしもし、株式会社ABCの山田と申します。田中課長はいらっしゃいますか。\n佐藤： あいにく、田中はただいま外出しております。（　　）でしょうか。\n山田： では、明日の打ち合わせを午前10時から午後2時に変更（　　）よろしいでしょうか。\n佐藤： かしこまりました。田中が戻りましたら、（　　）いたします。\n山田： よろしくお願いします。",
+   "vi": [
+    "Yamada: Alo, tôi là Yamada của Công ty ABC. Anh Tanaka, trưởng phòng, có ở đó không ạ? Sato: Rất tiếc, anh Tanaka hiện đang ra ngoài. Tôi có thể (　　) được không ạ? Yamada: Vậy thì, tôi có thể đổi buổi họp ngày mai từ 10 giờ sáng sang 2 giờ chiều (　　) được không ạ? Sato: Vâng, tôi hiểu rồi. Khi anh Tanaka quay lại, tôi sẽ (　　) ạ. Yamada: Nhờ anh giúp ạ."
+   ],
+   "en": [
+    "Yamada: Hello, this is Yamada from ABC Corporation. Is Manager Tanaka in? Sato: Unfortunately, Mr. Tanaka is currently out of the office. May I (　　)? Yamada: In that case, may I change tomorrow's meeting from 10 a.m. to 2 p.m. (　　)? Sato: Certainly. When Mr. Tanaka returns, I will (　　). Yamada: Thank you."
+   ],
+   "ja": [
+    "山田：もしもし、ABC会社の山田です。田中課長はいますか。佐藤：あいにく、田中は今、外出しています。（　　）でしょうか。山田：では、明日の打ち合わせを午前10時から午後2時に変更（　　）よろしいでしょうか。佐藤：かしこまりました。田中が戻ったら、（　　）いたします。山田：よろしくお願いします。"
+   ]
+  },
+  "3": {
+   "title": "セット3 — 総合読解：お知らせ — 健康保険証の更新について",
+   "subject": "お知らせ：健康保険証の更新について",
+   "desc": "健康保険証の更新についてのお知らせ — 旧保険証の提出先、新保険証の受け取り場所と時間、更新期間中の受診について、文章を読んで答えましょう。",
+   "body": "各位\n　　　　　　　　　　　　　　　　　　　　　　2026年12月4日\n　　　　　　　　　　　　　　　　　　　　　　厚生部　田中\n\n　　　　　　　　健康保険証の更新について\n\n2027年1月1日（金）から、健康保険証が新しくなります。\n旧保険証の回収と新保険証の交付について、下記のとおりお知らせいたします。\n\n記\n\n1．旧保険証の提出\n旧保険証は、12月11日（金）までに、ご自分の所属する課の総務担当へお渡しください。各課の総務担当がまとめて、厚生部へ提出します。期限までに提出されない場合、新保険証をお渡しできないことがあります。\n\n2．新保険証の受け取り\n新保険証は、12月16日（水）の14時から17時まで、本社診療室でお渡しします。課ごとにまとめてお渡ししますので、時間内にお越しください。\n\n3．更新期間中の受診について\n更新期間中に医療機関を受診される場合は、事前に証明書が必要です。証明書の申請は、総務課で受け付けています。\n\n以上",
+   "vi": [
+    "Kính gửi toàn thể nhân viên. Ngày 4 tháng 12 năm 2026. Phòng Phúc lợi, Tanaka. Về việc cập nhật thẻ bảo hiểm y tế. Từ ngày 1 tháng 1 năm 2027 (thứ Sáu), thẻ bảo hiểm y tế sẽ được đổi mới. Về việc thu hồi thẻ cũ và phát thẻ mới, chúng tôi xin thông báo như dưới đây. Ghi chú: 1. Nộp thẻ cũ — Xin vui lòng nộp thẻ bảo hiểm y tế cũ trước ngày 11 tháng 12 (thứ Sáu) cho nhân viên phụ trách tổng vụ của phòng mình. Nhân viên phụ trách tổng vụ của mỗi phòng sẽ thu lại và nộp cho Phòng Phúc lợi. Trường hợp không nộp đúng hạn, có thể sẽ không nhận được thẻ mới. 2. Nhận thẻ mới — Thẻ bảo hiểm y tế mới sẽ được phát từ 14 giờ đến 17 giờ ngày 16 tháng 12 (thứ Tư) tại Phòng khám của trụ sở chính. Thẻ được phát theo từng phòng, vì vậy xin vui lòng đến trong khung giờ trên. 3. Về việc khám chữa bệnh trong thời gian cập nhật — Trường hợp khám chữa bệnh tại cơ sở y tế trong thời gian cập nhật, cần có giấy chứng nhận trước. Việc đăng ký giấy chứng nhận được tiếp nhận tại Phòng Tổng vụ. Trân trọng."
+   ],
+   "en": [
+    "To all employees. December 4, 2026. Welfare Department, Tanaka. Regarding the renewal of health insurance cards. From Friday, January 1, 2027, health insurance cards will be renewed. Regarding the collection of old cards and the issue of new cards, please note the following. 1. Submitting the old card — Please hand your old health insurance card to the general-affairs staff member of your own section by Friday, December 11. The general-affairs staff of each section will collect them and submit them to the Welfare Department. If you do not submit it by the deadline, you may not receive a new card. 2. Receiving the new card — New health insurance cards will be handed out from 2 p.m. to 5 p.m. on Wednesday, December 16, at the head office clinic. They will be handed out section by section, so please come within that time. 3. Visiting a medical institution during the renewal period — If you visit a medical institution during the renewal period, you will need a certificate in advance. Applications for the certificate are accepted at the General Affairs Section."
+   ],
+   "ja": [
+    "みなさまへ。2026年12月4日。厚生部 田中。健康保険証の更新について。2027年1月1日（金）から、健康保険証が新しくなります。古い保険証の回収と新しい保険証の交付について、下のとおりお知らせします。1．古い保険証の提出 — 古い保険証は、12月11日（金）までに、自分の課の総務担当に渡してください。各課の総務担当が集めて、厚生部に出します。期限までに出さないと、新しい保険証をもらえないことがあります。2．新しい保険証の受け取り — 新しい保険証は、12月16日（水）の14時から17時まで、本社診療室で渡します。課ごとにまとめて渡しますので、時間内に来てください。3．更新期間中の受診について — 更新期間中に病院に行くときは、事前に証明書が必要です。証明書の申請は、総務課で受け付けています。"
+   ]
+  },
+  "4": {
+   "title": "セット4 — 総合読解：社内メール — 新聞の取材の申し込み",
+   "subject": "社内メール：新聞の取材の申し込み",
+   "desc": "新聞の取材の申し込みについての社内メール — 取材の日、店内の写真撮影の日、ご案内する社員の名前の連絡期限について、メールを読んで答えましょう。",
+   "body": "Date：Fri, 4 Dec 2026\nFrom：kouhou@xxxxx.co.jp\nTo：eigyou@xxxxx.co.jp\n\n営業部　新井部長\n\n新聞「日本経済新聞」の山田記者から、新店舗「新宿店」のオープンについて、取材の申し込みがありました。\nつきましては、下記のとおりご協力をお願いいたします。\n\n1．取材希望日　　12月11日（金）　10：00～11：30\n2．取材内容　　　新店舗「新宿店」の紹介と、店長へのインタビュー\n3．取材担当者　　日本経済新聞　山田記者\n4．お願いしたいこと\n　①当日、新店舗のご案内をしてくれる社員の名前を12月7日（月）までにご連絡ください。\n　②取材の前に、店内の写真を撮影させていただきたいとのことです。撮影は12月10日（木）の午後を予定していますので、ご都合のよい時間をお知らせください。\n\n広報課　伊藤",
+   "vi": [
+    "Ngày: Thứ Sáu, 4 tháng 12 năm 2026. Từ: kouhou@xxxxx.co.jp. Tới: eigyou@xxxxx.co.jp. Kính gửi anh Arai, Trưởng phòng Kinh doanh, Phóng viên Yamada của báo Nihon Keizai Shimbun đã đề nghị phỏng vấn về việc khai trương cửa hàng mới 'Shinjuku'. Vì vậy, chúng tôi xin nhờ quý phòng hợp tác như dưới đây. 1. Ngày phỏng vấn mong muốn: Thứ Sáu, 11 tháng 12, 10:00–11:30. 2. Nội dung phỏng vấn: Giới thiệu cửa hàng mới 'Shinjuku' và phỏng vấn quản lý cửa hàng. 3. Người phụ trách phỏng vấn: Phóng viên Yamada, báo Nihon Keizai Shimbun. 4. Việc muốn nhờ: ① Xin vui lòng cho chúng tôi biết tên của nhân viên sẽ dẫn tham quan cửa hàng vào ngày phỏng vấn, trước thứ Hai, 7 tháng 12. ② Phóng viên muốn được chụp ảnh bên trong cửa hàng trước buổi phỏng vấn. Việc chụp ảnh dự kiến vào buổi chiều thứ Năm, 10 tháng 12, vì vậy xin vui lòng cho chúng tôi biết thời gian thuận tiện cho quý phòng. Phòng Quan hệ công chúng, Ito."
+   ],
+   "en": [
+    "Date: Fri, 4 Dec 2026. From: kouhou@xxxxx.co.jp. To: eigyou@xxxxx.co.jp. Dear Mr. Arai, Manager of the Sales Department, Mr. Yamada, a reporter from the Nihon Keizai Shimbun newspaper, has requested an interview about the opening of our new Shinjuku store. We would therefore like to ask for your cooperation as follows. 1. Requested interview date: Friday, December 11, 10:00–11:30. 2. Interview content: An introduction to the new Shinjuku store and an interview with the store manager. 3. Interviewer: Mr. Yamada, reporter, Nihon Keizai Shimbun. 4. What we would like to ask: ① Please let us know the name of the employee who will show the reporter around the new store on the day, by Monday, December 7. ② The reporter would like to take photographs inside the store before the interview. The photography is scheduled for the afternoon of Thursday, December 10, so please let us know a time that is convenient for you. Public Relations Section, Ito."
+   ],
+   "ja": [
+    "Date：2026年12月4日（金）。From：kouhou@xxxxx.co.jp。To：eigyou@xxxxx.co.jp。営業部 新井部長へ。日本経済新聞の山田記者から、新店舗「新宿店」のオープンについて、取材の申し込みがありました。つきましては、下のとおりご協力をお願いします。1．取材希望日 12月11日（金）10：00～11：30。2．取材内容 新店舗「新宿店」の紹介と、店長へのインタビュー。3．取材担当者 日本経済新聞 山田記者。4．お願いしたいこと — ①当日、新店舗のご案内をしてくれる社員の名前を12月7日（月）までに連絡してください。②取材の前に、店内の写真を撮影させていただきたいとのことです。撮影は12月10日（木）の午後を予定していますので、都合のよい時間を教えてください。広報課 伊藤。"
+   ]
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "表現読解 — 電話の取り次ぎと伝言",
+  "3": "総合読解 — お知らせ（健康保険証の更新）",
+  "4": "総合読解 — 社内メール（新聞の取材の申し込み）"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "振込手数料は、お客様の（　　）とさせていただきます。",
+   "opts": [
+    "ご都合",
+    "ご負担",
+    "ご希望",
+    "ご用意"
+   ],
+   "ans": "2",
+   "trap": "固定表現「お客様のご負担」",
+   "explain": "Phí chuyển khoản do khách hàng chịu — cụm cố định 「お客様のご負担」; 1 「ご都合」(sự tiện lợi) không đi với とさせていただきます trong ngữ cảnh phí; 3 「ご希望」(mong muốn) không hợp nghĩa; 4 「ご用意」(chuẩn bị) không hợp nghĩa.",
+   "explain_en": "The transfer fee is borne by the customer — the fixed expression 「お客様のご負担」; 1 「ご都合」 (convenience) does not fit with とさせていただきます for a fee; 3 「ご希望」 (wish) and 4 「ご用意」 (preparation) do not fit the meaning.",
+   "explain_ja": "振込手数料はお客様のご負担です — 「お客様のご負担」という決まった言い方です。1の「ご都合」（都合）は手数料の文脈に合いません。3の「ご希望」、4の「ご用意」も意味が合いません."
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "請求書の金額に誤りがございましたら、（　　）までご連絡ください。",
+   "opts": [
+    "貴社営業部",
+    "お客様の営業部",
+    "弊社営業部",
+    "先方営業部"
+   ],
+   "ans": "3",
+   "trap": "敬語の方向 — 連絡先は弊社営業部",
+   "explain": "Liên hệ với phòng kinh doanh của BÊN MÌNH (công ty gửi thư) → 弊社営業部; 1 貴社営業部 là phòng kinh doanh của BÊN NHẬN thư (chính là người đọc — sai hướng); 2 không phải cách nói (お客様の営業部); 4 先方営業部 cũng là phía đối tác — sai hướng.",
+   "explain_en": "Contact OUR sales department (the sender's company) → 弊社営業部; 1 貴社営業部 is the recipient's own department (the reader — wrong direction); 2 is not a natural expression; 4 先方営業部 is also the other party — wrong direction.",
+   "explain_ja": "連絡するのは送り手（自社）の営業部です → 弊社営業部です。1の貴社営業部は受け手（読む人）の部署で、向きが逆です。2は自然な言い方ではありません。4の先方営業部も相手側で、向きが逆です."
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "支払い期限の変更に（　　）ご不明な点がございましたら、弊社営業部までお問い合わせください。",
+   "opts": [
+    "おかげさまで",
+    "あいにく",
+    "お手数ですが",
+    "つきまして"
+   ],
+   "ans": "4",
+   "trap": "固定表現「〜につきまして」",
+   "explain": "「〜につきまして」(về việc…) là cụm nối trang trọng dùng trước khi nêu vấn đề cần hỏi; 1 おかげさまで (nhờ có…) không hợp ngữ cảnh; 2 あいにく (không may) không hợp; 3 お手数ですが (làm phiền…) dùng trước lời nhờ vả, không đứng trước ご不明な点.",
+   "explain_en": "「〜につきまして」 (concerning…) is the formal connective used before raising a question; 1 おかげさまで (thanks to…) does not fit; 2 あいにく (unfortunately) does not fit; 3 お手数ですが (sorry for the trouble) comes before a request, not before ご不明な点.",
+   "explain_ja": "「〜につきまして」（〜について）は、質問の前に使う丁寧なつなぎ言葉です。1のおかげさまで（おかげで）は場面に合いません。2のあいにくも合いません。3のお手数ですがはお願い事の前に使う言葉で、ご不明な点の前には置きません."
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "あいにく、田中はただいま外出しております。（　　）でしょうか。",
+   "opts": [
+    "ご伝言を承りましょうか",
+    "ご伝言を申し上げましょうか",
+    "ご伝言を差し上げましょうか",
+    "ご伝言をお伝えしましょうか"
+   ],
+   "ans": "1",
+   "trap": "謙譲語「ご伝言を承る」",
+   "explain": "Người nghe điện thoại NHẬN lời nhắn → động từ khiêm nhường đúng là 承る (うけたまわる — nhận lời nhắn/chỉ thị); 2 申し上げる (nói với người trên) là hướng ngược — người nghe sẽ là người NÓI, không phải người NHẬN; 3 差し上げる (tặng/đưa cho người trên) cũng ngược hướng; 4 お伝えする (truyền đạt) cũng là hướng người nghe NÓI ra, không phải NHẬN vào.",
+   "explain_en": "The person answering the phone RECEIVES the message → the correct humble verb is 承る (to receive a message/instruction); 2 申し上げる (to say to a superior) is the opposite direction — the receiver would be speaking, not receiving; 3 差し上げる (to give to a superior) is also the opposite direction; 4 お伝えする (to convey) is also speaking outward, not receiving.",
+   "explain_ja": "電話を受けた人は伝言を「受ける」側です → 謙譲語は承る（うけたまわる）です。2の申し上げる（目上に言う）は逆の向きです — 受ける人が話す側になってしまいます。3の差し上げるも逆の向きです。4のお伝えするも外へ伝える向きで、受ける向きではありません."
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "では、明日の打ち合わせを午前10時から午後2時に変更（　　）よろしいでしょうか。",
+   "opts": [
+    "させてもらっても",
+    "していただいても",
+    "させていただき",
+    "させていただいても"
+   ],
+   "ans": "4",
+   "trap": "許可の求め方「〜させていただいてもよろしいでしょうか」",
+   "explain": "Khách hàng xin phép TỰ MÌNH đổi giờ → mẫu khiêm nhường 「〜させていただいてもよろしいでしょうか」; 1 させてもらっても quá suồng sã (もらう thân mật) cho cuộc gọi với khách hàng; 2 していただいても là nhờ ĐỐI PHƯƠNG đổi (sai hướng — người đổi là khách hàng, không phải佐藤）; 3 させていただき + よろしいでしょうか không nối được (sai ngữ pháp).",
+   "explain_en": "The customer asks permission to change the time HIMSELF → the humble pattern 「〜させていただいてもよろしいでしょうか」; 1 させてもらっても is too casual (もらう is informal) for a client call; 2 していただいても asks the OTHER person to change it (wrong direction — the customer is the one changing, not Sato); 3 させていただき cannot connect to よろしいでしょうか (ungrammatical).",
+   "explain_ja": "お客様は自分で時間を変更する許可を求めています → 謙譲語の「〜させていただいてもよろしいでしょうか」です。1のさせてもらってもはくだけすぎて、取引先への電話には向きません。2のしていただいてもは相手に変更してもらう向きです（変更するのはお客様で、佐藤ではありません）。3のさせていただきは「よろしいでしょうか」とつながりません（文法が間違いです）."
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "かしこまりました。田中が戻りましたら、（　　）いたします。",
+   "opts": [
+    "お伝え申し上げ",
+    "ご伝言",
+    "お伝え",
+    "お知らせ申し上げ"
+   ],
+   "ans": "3",
+   "trap": "謙譲語「お伝えいたします」",
+   "explain": "「田中に伝言をお伝えいたします」— お伝えする là động từ khiêm nhường chuẩn cho việc truyền đạt lại lời nhắn; 1 お伝え申し上げいたします là khiêm nhường kép, sai ngữ pháp; 2 「ご伝言いたします」không phải cách nói (伝言 không đi với ご〜いたします như vậy); 4 お知らせ申し上げいたします cũng là khiêm nhường kép, và お知らせ là báo cho NGƯỜI GỌI chứ không phải truyền lại cho田中.",
+   "explain_en": "「田中に伝言をお伝えいたします」— お伝えする is the standard humble verb for relaying a message; 1 お伝え申し上げいたします is double humble, ungrammatical; 2 「ご伝言いたします」 is not a natural expression; 4 お知らせ申し上げいたします is also double humble, and お知らせ means informing the CALLER, not relaying to Tanaka.",
+   "explain_ja": "「田中に伝言をお伝えいたします」— お伝えするは伝言を伝える謙譲語です。1のお伝え申し上げいたしますは二重敬語で、文法が間違いです。2の「ご伝言いたします」は自然な言い方ではありません。4のお知らせ申し上げいたしますも二重敬語で、お知らせは電話をかけてきた人に知らせることで、田中に伝えることではありません."
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "旧保険証はどこに提出しますか。",
+   "opts": [
+    "厚生部・田中",
+    "本社診療室",
+    "自分が所属する課の総務担当",
+    "総務課"
+   ],
+   "ans": "3",
+   "trap": "提出先の取り違え — 課の総務担当",
+   "explain": "Mỗi nhân viên nộp旧保険証 cho総務担当 của課 mình;総務担当 mới là người gom lại nộp cho厚生部・田中 — 1 là đích đến CUỐI CÙNG, không phải nơi nhân viên nộp (bẫy gắn chéo đích đến); 2 là nơi NHẬN thẻ mới; 4 là nơi nộp đơn xin証明書.",
+   "explain_en": "Each employee hands the old card to their own section's general-affairs staff; that staff member collects them and submits them to Tanaka in the Welfare Department — 1 is the FINAL destination, not where the employee submits (the cross-binding destination trap); 2 is where the NEW card is picked up; 4 is where the certificate application goes.",
+   "explain_ja": "社員は旧保険証を自分の課の総務担当に渡します。総務担当がまとめて厚生部・田中に提出します — 1は最終的な提出先で、社員が直接出す先ではありません（提出先を取り違えるひっかけです）。2は新しい保険証を受け取る場所です。4は証明書の申請先です."
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "新しい保険証はどこで受け取りますか。",
+   "opts": [
+    "厚生部",
+    "総務課",
+    "自分が所属する課の総務担当",
+    "本社診療室（12月16日（水）14時から17時まで）"
+   ],
+   "ans": "4",
+   "trap": "受け取り場所 — 本社診療室",
+   "explain": "新保険証は12月16日（水）14時〜17時、本社診療室で配布; 1/2 là các phòng ban xuất hiện trong thông báo nhưng không phải nơi nhận thẻ; 3 là nơi NỘP thẻ cũ (bẫy đổi vai nộp ↔ nhận).",
+   "explain_en": "The new card is handed out on Wednesday, December 16, 14:00–17:00, at the company clinic; 1/2 are departments named in the notice but not the pickup place; 3 is where the OLD card goes (the submit ↔ receive swap trap).",
+   "explain_ja": "新しい保険証は12月16日（水）14時〜17時、本社診療室で配布します。1・2はお知らせに出てくる部署ですが、受け取り場所ではありません。3は旧保険証の提出先です（出す・受け取るを取り違えるひっかけです）."
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "更新期間中に医療機関を受診する場合は、どうしなければなりませんか。",
+   "opts": [
+    "証明書を事前に申請する",
+    "健康保険証を持っていく",
+    "厚生部・田中に連絡する",
+    "本社診療室で受診する"
+   ],
+   "ans": "1",
+   "trap": "証明書の事前申請",
+   "explain": "Thông báo ghi rõ 「証明書が必要です」— phải xin証明書 TRƯỚC (đơn xin nộp tại総務課）; 2 nghe hợp lý nhưng không phải điều thông báo yêu cầu (thẻ cũ đã thu, thẻ mới chưa có — cần証明書 thay thế); 3/4 dùng tên/địa điểm trong thông báo nhưng không phải việc phải làm.",
+   "explain_en": "The notice clearly says 「証明書が必要です」— a certificate must be applied for IN ADVANCE (applications at the General Affairs Section); 2 sounds reasonable but is not what the notice requires (the old card has been collected and the new one not yet issued — the certificate replaces it); 3/4 use names and places from the notice but are not the required action.",
+   "explain_ja": "お知らせには「証明書が必要です」とはっきり書いてあります — 事前に証明書を申請します（申請は総務課で受け付けています）。2はもっともらしく聞こえますが、お知らせの要求ではありません（旧保険証は回収済みで、新しい保険証はまだありません — 証明書が代わりになります）。3・4はお知らせに出てくる名前や場所ですが、しなければならないことではありません."
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "新店舗のご案内をしてくれる社員の名前は、いつまでに連絡しますか。",
+   "opts": [
+    "12月7日（月）まで",
+    "12月10日（木）まで",
+    "12月11日（金）まで",
+    "取材の当日まで"
+   ],
+   "ans": "1",
+   "trap": "名前の連絡期限 — 12月7日（月）",
+   "explain": "Hạn báo tên là 12月7日（月）; 2 là ngày CHỤP ẢNH (12月10日午後 — bẫy lấy ngày chụp ảnh làm hạn báo tên); 3 là ngày PHỎNG VẤN (12月11日 — bẫy lấy ngày phỏng vấn làm hạn); 4 không có trong thư.",
+   "explain_en": "The deadline for the names is Monday, December 7; 2 is the PHOTO day (Thursday, December 10 afternoon — the trap of taking the photo date for the deadline); 3 is the INTERVIEW day (Friday, December 11 — the trap of taking the interview date for the deadline); 4 is not in the email.",
+   "explain_ja": "名前の連絡期限は12月7日（月）です。2は写真撮影の日（12月10日午後 — 撮影の日を期限と取り違えるひっかけです）。3は取材の日（12月11日 — 取材の日と取り違えるひっかけです）。4はメールにありません."
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "店内の写真撮影について、正しいものはどれですか。",
+   "opts": [
+    "12月11日（金）の午前に撮影する",
+    "12月10日（木）の午後に撮影する",
+    "取材の当日に撮影する",
+    "写真撮影は行わない"
+   ],
+   "ans": "2",
+   "trap": "写真撮影の日 — 12月10日（木）の午後",
+   "explain": "Chụp ảnh店内 vào chiều 12月10日（木）— TRƯỚC ngày phỏng vấn; 1 lấy ngày + giờ phỏng vấn (12月11日 10:00〜11:30) làm lịch chụp (bẫy gắn chéo ngày↔sự kiện); 3 gộp ngày chụp với ngày phỏng vấn; 4 sai (thư có nói sẽ chụp).",
+   "explain_en": "The in-store photos are taken on Thursday, December 10 afternoon — BEFORE the interview day; 1 takes the interview date and time (Friday, December 11, 10:00–11:30) for the photo shoot (the date ↔ event cross-binding trap); 3 merges the photo day with the interview day; 4 is wrong (the email does say photos will be taken).",
+   "explain_ja": "店内の写真は12月10日（木）の午後に撮影します — 取材の日の前です。1は取材の日と時間（12月11日 10：00〜11：30）を撮影の予定としています（日と行事を取り違えるひっかけです）。3は撮影の日と取材の日を同じにしています。4は間違いです（メールに撮影すると書いてあります）."
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "このメールの用件は何ですか。",
+   "opts": [
+    "新店舗のオープン日を知らせること",
+    "店内の写真を送ること",
+    "新聞の取材への協力をお願いすること",
+    "広報課の担当者を変更すること"
+   ],
+   "ans": "3",
+   "trap": "メールの用件 — 取材への協力のお願い",
+   "explain": "Mục đích của thư là NHỜ営業部 hợp tác với cuộc phỏng vấn của báo (báo tên người dẫn + báo giờ chụp ảnh); 1 sai — thư không báo ngày mở cửa hàng (chỉ nói取材 về việc mở cửa hàng); 2 sai hướng — ảnh do PHÓNG VIÊN chụp tại cửa hàng, không phải営業部 gửi đi; 4 không có trong thư.",
+   "explain_en": "The purpose of the email is to ask the Sales Department to cooperate with the newspaper interview (send the guide's name + give a photo time); 1 is wrong — the email does not announce the store's opening date (it only says the interview is about the opening); 2 is the wrong direction — the photos are taken BY the reporter in the store, not sent by Sales; 4 is not in the email.",
+   "explain_ja": "このメールの用件は、新聞の取材への協力を営業部にお願いすることです（案内する社員の名前を連絡することと、撮影の時間を伝えること）。1は間違いです — メールは店舗のオープン日を知らせていません（オープンについての取材だと書いてあるだけです）。2は向きが逆です — 写真は記者が店舗で撮影するもので、営業部が送るものではありません。4はメールにありません."
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（請求書の支払い条件の変更についてのメールの穴埋め）1セット、<span class=\"jp\">表現読解</span>（電話の取り次ぎと伝言の会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">お知らせ</span>（健康保険証の更新）1セット、<span class=\"jp\">社内メール</span>（新聞の取材の申し込み）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 自分側は謙譲（<span class=\"jp\">お〜いたします</span>／<span class=\"jp\">〜させていただく</span>）、相手側は尊敬です。電話のセットでは、<strong>受ける側は承る、伝える側はお伝えする</strong> — 動詞の向きを間違えないようにしましょう。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) <strong>提出先と受け取り場所の取り違え</strong> — 出す先と受け取る場所をメモに分けて書くこと。(2) <strong>数値</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（各日の回数か、合計か）メモに書いてから、問われたペアを正確に選ぶこと。(3) <strong>日付の役割</strong> — 申し込み期限（12月7日月曜日）と撮影日（12月10日木曜日）と取材日（12月11日金曜日）など、似た日付を入れ替えないこと。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第34回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "40分",
+  "format": "語彙・文法 · 表現読解 · お知らせ · 社内メール"
+ },
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。穴埋め問題では、単語ごとの意味ではなく固定表現で選び、敬語の方向は「誰がこの行動をするのか？」という問いで確認しましょう。お知らせ・社内メールでは、まず日付・時間・場所・申し込み期限を確認してから読みましょう。「出す先」と「受け取る場所」、「期限」と「開催日」をメモに分けて書いてから、問われたペアを正確に選びましょう。用件を問われたら、メールが「お願いしていること」を選び、話題（新店舗のオープン）や相手側の行動（写真撮影）と取り違えないようにしましょう。",
+ "footerNote": "第34回 — 練習 読解：メール 請求書の支払い条件の変更（お客様のご負担 / 弊社営業部 / 〜につきまして）、電話の取り次ぎと伝言（ご伝言を承る / 変更させていただいてもよろしいでしょうか / お伝えいたします）、お知らせ 健康保険証の更新、社内メール 新聞の取材の申し込み。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第34回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 固定表現、敬語の方向、日付の役割が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 固定表現、敬語の方向、「出す先」と「受け取る場所」に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "読解の基礎に穴があります — セットごとにテキストを読み直しましょう"
+  }
+ ]
+}
