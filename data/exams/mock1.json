@@ -30,174 +30,446 @@
       "id": "L1a",
       "part": 1,
       "audio": "assets/mock1-L1a.mp3",
-      "title": "セット L1a — 場面把握（受付）",
-      "desc": "受付での短い場面を聞いて答えてください。",
+      "title": "第1問 — 場面把握（会議室でプロジェクターの準備）",
+      "desc": "第1問 · 絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
       "qs": [
         1
       ],
       "lines": [
-        "すみません。3時に営業部の部長とお約束している、物流会社の者です。少し早く着いてしまいました。",
-        "ありがとうございます。では、そちらのロビーでお待ちください。時間になりましたら、こちらからお呼びいたします。",
-        "分かりました。ありがとうございます。"
+        "いちばん。",
+        "いち、",
+        "女の人は会議室でプロジェクターの準備をしています。",
+        "に、",
+        "女の人は電話で取引先と話しています。",
+        "さん、",
+        "男の人は資料をコピーしています。",
+        "し、",
+        "女の人は受付でお客様を待っています。"
       ],
       "vi": [
-        "Xin lỗi. Tôi là người của công ty logistics, có hẹn với Trưởng phòng kinh doanh lúc 3 giờ. Tôi đến hơi sớm một chút.",
-        "Cảm ơn quý khách. Vậy xin quý khách chờ ở sảnh đằng kia. Khi đến giờ, chúng tôi sẽ gọi quý khách từ đây.",
-        "Vâng, tôi hiểu rồi. Cảm ơn anh/chị."
+        "Câu 1.",
+        "1.",
+        "Người phụ nữ đang chuẩn bị máy chiếu trong phòng họp.",
+        "2.",
+        "Người phụ nữ đang nói chuyện điện thoại với đối tác.",
+        "3.",
+        "Người đàn ông đang photocopy tài liệu.",
+        "4.",
+        "Người phụ nữ đang chờ khách ở quầy lễ tân."
       ],
       "en": [
-        "Excuse me. I am from the logistics company, and I have an appointment with the Sales Department Manager at 3 o'clock. I have arrived a little early.",
-        "Thank you. Then please wait in the lobby over there. When it is time, we will call you from here.",
-        "Yes, I understand. Thank you."
+        "Question 1.",
+        "1.",
+        "The woman is setting up the projector in the meeting room.",
+        "2.",
+        "The woman is talking with a client on the phone.",
+        "3.",
+        "The man is copying documents.",
+        "4.",
+        "The woman is waiting for a visitor at the reception desk."
       ],
       "ja": [
-        "すみません。物流会社の者ですが、営業部長と3時にお約束があります。少し早く着いてしまいました。",
-        "ありがとうございます。では、そちらのロビーでお待ちください。時間になりましたら、こちらからお呼びします。",
-        "はい、分かりました。ありがとうございます。"
-      ]
+        "第1問。",
+        "1.",
+        "女の人は会議室でプロジェクターの準備をしています。",
+        "2.",
+        "女の人は電話で取引先と話しています。",
+        "3.",
+        "男の人は資料をコピーしています。",
+        "4.",
+        "女の人は受付でお客様を待っています。"
+      ],
+      "label": "場面把握"
     },
     {
       "id": "L1b",
       "part": 1,
       "audio": "assets/mock1-L1b.mp3",
-      "title": "セット L1b — 場面把握（物流センター）",
-      "desc": "物流センターへの電話を聞いて答えてください。",
+      "title": "第2問 — 場面把握（倉庫で荷物の検品）",
+      "desc": "第2問 · 絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
       "qs": [
         2
       ],
       "lines": [
-        "はい、物流センターです。",
-        "お世話になっております。明日の午前中に届く予定の荷物ですが、今日の夕方に変更できませんか。",
-        "申し訳ございません。本日の便はすでに出発しておりまして、変更はできかねます。",
-        "そうですか。では、予定どおり明日でお願いします。"
+        "にばん。",
+        "いち、",
+        "男の人は荷物をトラックに積んでいます。",
+        "に、",
+        "男の人はリストを見ながら荷物の数を数えています。",
+        "さん、",
+        "男の人はフォークリフトを運転しています。",
+        "し、",
+        "男の人は電話で配達の連絡をしています。"
       ],
       "vi": [
-        "Vâng, trung tâm logistics xin nghe.",
-        "Chào anh/chị, lâu nay vẫn được anh/chị giúp đỡ. Về kiện hàng dự kiến đến vào sáng mai, có thể đổi sang chiều nay được không ạ?",
-        "Tôi rất xin lỗi. Chuyến xe hôm nay đã xuất phát rồi nên không thể thay đổi được ạ.",
-        "Vậy à. Thế thì cứ theo đúng dự kiến ngày mai giúp tôi nhé."
+        "Câu 2.",
+        "1.",
+        "Người đàn ông đang chất hàng lên xe tải.",
+        "2.",
+        "Người đàn ông đang đếm số hàng trong lúc xem danh sách.",
+        "3.",
+        "Người đàn ông đang lái xe nâng.",
+        "4.",
+        "Người đàn ông đang gọi điện liên lạc về việc giao hàng."
       ],
       "en": [
-        "Yes, this is the logistics center.",
-        "Hello, thank you for your continued support. Regarding the package scheduled to arrive tomorrow morning, could it be changed to this afternoon?",
-        "I am very sorry. Today's truck has already departed, so it cannot be changed.",
-        "I see. Then please keep it as scheduled for tomorrow."
+        "Question 2.",
+        "1.",
+        "The man is loading packages onto a truck.",
+        "2.",
+        "The man is counting the packages while looking at a list.",
+        "3.",
+        "The man is driving a forklift.",
+        "4.",
+        "The man is phoning about a delivery."
       ],
       "ja": [
-        "はい、物流センターです。",
-        "お世話になっております。明日の午前中に到着予定の荷物について、今日の午後に変更できますでしょうか。",
-        "申し訳ございません。本日のトラックはすでに出発してしまったので、変更できません。",
-        "そうですか。では、予定どおり明日でお願いします。"
-      ]
+        "第2問。",
+        "1.",
+        "男の人は荷物をトラックに積んでいます。",
+        "2.",
+        "男の人はリストを見ながら荷物の数を数えています。",
+        "3.",
+        "男の人はフォークリフトを運転しています。",
+        "4.",
+        "男の人は電話で配達の連絡をしています。"
+      ],
+      "label": "場面把握"
     },
     {
       "id": "L1c",
       "part": 1,
       "audio": "assets/mock1-L1c.mp3",
-      "title": "セット L1c — 場面把握（コピー機）",
-      "desc": "コピー機での場面を聞いて答えてください。",
+      "title": "第3問 — 場面把握（受付で名刺交換）",
+      "desc": "第3問 · 絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
       "qs": [
         3
       ],
       "lines": [
-        "あのう、このコピー機、紙が詰まってしまったんですが…",
-        "ああ、よくあるんです。横のカバーを開けて、詰まった紙をゆっくり引いてください。",
-        "こうですか。取れました。ありがとうございます。"
+        "さんばん。",
+        "いち、",
+        "二人は会議室に座って話しています。",
+        "に、",
+        "女の人はパソコンでメールを書いています。",
+        "さん、",
+        "二人は立って名刺を交換しています。",
+        "し、",
+        "男の人はお客様に商品を見せています。"
       ],
       "vi": [
-        "À… máy photocopy này bị kẹt giấy rồi ạ…",
-        "À, chuyện này hay xảy ra lắm. Mở nắp ở bên hông ra, rồi kéo từ từ tờ giấy bị kẹt nhé.",
-        "Như thế này ạ? Lấy ra được rồi. Cảm ơn anh/chị."
+        "Câu 3.",
+        "1.",
+        "Hai người đang ngồi nói chuyện trong phòng họp.",
+        "2.",
+        "Người phụ nữ đang viết email trên máy tính.",
+        "3.",
+        "Hai người đang đứng trao danh thiếp.",
+        "4.",
+        "Người đàn ông đang giới thiệu sản phẩm cho khách."
       ],
       "en": [
-        "Ah… this photocopier has a paper jam…",
-        "Ah, that happens often. Open the cover on the side, and slowly pull out the jammed paper.",
-        "Like this? I got it out. Thank you."
+        "Question 3.",
+        "1.",
+        "The two people are sitting and talking in a meeting room.",
+        "2.",
+        "The woman is writing an email on a computer.",
+        "3.",
+        "The two people are standing and exchanging business cards.",
+        "4.",
+        "The man is showing a product to a customer."
       ],
       "ja": [
-        "ああ…このコピー機、紙が詰まってしまいました…",
-        "ああ、それはよくありますよ。横のカバーを開けて、詰まった紙をゆっくり引いてください。",
-        "こうですか？取れました。ありがとうございます。"
-      ]
+        "第3問。",
+        "1.",
+        "二人は会議室に座って話しています。",
+        "2.",
+        "女の人はパソコンでメールを書いています。",
+        "3.",
+        "二人は立って名刺を交換しています。",
+        "4.",
+        "男の人はお客様に商品を見せています。"
+      ],
+      "label": "場面把握"
     },
     {
       "id": "L2a",
       "part": 1,
       "audio": "assets/mock1-L2a.mp3",
-      "title": "セット L2a — 発言聴解（上司の指示）",
-      "desc": "上司の発言を聞いて、最も適切な応答を選びましょう。",
+      "title": "第4問 — 発言聴解（上司の指示）",
+      "desc": "第4問 · 短い発言を聞いて、最も適切な返事を1つ選びなさい。",
       "qs": [
         4
       ],
       "lines": [
-        "悪いけど、この企画書、金曜日の午前中までに直しておいてくれるかな。"
+        "悪いけど、この企画書、金曜日の午前中までに直しておいてくれるかな。",
+        "部下の返事として最も適切なものはどれですか。",
+        "1。",
+        "分かりました。心配しないでください。",
+        "2。",
+        "はい、来週まででいいですか。",
+        "3。",
+        "直しておくので、見ておいてください。",
+        "4。",
+        "かしこまりました。金曜日の午前中までに修正いたします。"
       ],
       "vi": [
-        "Phiền em một chút, bản kế hoạch này, sửa lại trước sáng thứ Sáu giúp anh được không?"
+        "Phiền em một chút, bản kế hoạch này, sửa lại trước sáng thứ Sáu giúp anh được không?",
+        "Câu trả lời của cấp dưới nào là phù hợp nhất?",
+        "1.",
+        "Tôi hiểu rồi. Xin đừng lo.",
+        "2.",
+        "Vâng, để đến tuần sau có được không ạ?",
+        "3.",
+        "Tôi sẽ sửa, anh cứ xem trước đi.",
+        "4.",
+        "Tôi rõ rồi ạ. Tôi sẽ chỉnh sửa xong trước sáng thứ Sáu."
       ],
       "en": [
-        "Sorry to trouble you, but could you revise this plan by Friday morning for me?"
+        "Sorry to trouble you, but could you revise this plan by Friday morning for me?",
+        "Which is the most appropriate reply from the subordinate?",
+        "1.",
+        "Understood. Please don't worry.",
+        "2.",
+        "Yes, is next week all right?",
+        "3.",
+        "I'll fix it, so please take a look.",
+        "4.",
+        "Certainly. I will revise it by Friday morning."
       ],
       "ja": [
-        "悪いけど、この企画書、金曜日の朝までに直してもらえるかな。"
+        "悪いけど、この企画書、金曜日の午前中までに直しておいてくれるかな。",
+        "部下の返事として最も適切なものはどれですか。",
+        "1。",
+        "分かりました。心配しないでください。",
+        "2。",
+        "はい、来週まででいいですか。",
+        "3。",
+        "直しておくので、見ておいてください。",
+        "4。",
+        "かしこまりました。金曜日の午前中までに修正いたします。"
       ],
-      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock1-L2a-scene.jpg\" alt=\"場面の絵：上司の指示の場面\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>"
+      "label": "発言聴解"
     },
     {
       "id": "L2b",
       "part": 1,
       "audio": "assets/mock1-L2b.mp3",
-      "title": "セット L2b — 発言聴解（お客様の相談）",
-      "desc": "お客様の発言を聞いて、社員の最も適切な応答の仕方を選びましょう。",
+      "title": "第5問 — 発言聴解（お客様の相談）",
+      "desc": "第5問 · 短い発言を聞いて、最も適切な返事を1つ選びなさい。",
       "qs": [
         5
       ],
       "lines": [
-        "先日購入した製品が、届いたときから動かないんです。どうしたらいいでしょうか。"
+        "先日購入した製品が、届いたときから動かないんです。どうしたらいいでしょうか。",
+        "店員の対応として最も適切なものはどれですか。",
+        "1。",
+        "それはお客様の使い方の問題です。",
+        "2。",
+        "説明書をもう一度読んでください。",
+        "3。",
+        "申し訳ございません。すぐに新しいものとお取り替えいたします。",
+        "4。",
+        "返品は受け付けておりません。"
       ],
       "vi": [
-        "Sản phẩm tôi mua hôm trước, ngay từ khi nhận hàng đã không hoạt động. Tôi phải làm thế nào đây?"
+        "Sản phẩm tôi mua hôm trước, ngay từ khi nhận hàng đã không hoạt động. Tôi phải làm thế nào đây?",
+        "Cách xử lý của nhân viên cửa hàng nào là phù hợp nhất?",
+        "1.",
+        "Đó là do cách sử dụng của quý khách.",
+        "2.",
+        "Xin hãy đọc lại sách hướng dẫn.",
+        "3.",
+        "Chúng tôi rất xin lỗi. Chúng tôi sẽ đổi ngay cho quý khách một sản phẩm mới.",
+        "4.",
+        "Chúng tôi không nhận trả hàng."
       ],
       "en": [
-        "The product I bought the other day did not work right from the moment I received it. What should I do?"
+        "The product I bought the other day did not work right from the moment I received it. What should I do?",
+        "Which is the most appropriate response from the shop assistant?",
+        "1.",
+        "That is a problem with how you used it.",
+        "2.",
+        "Please read the manual again.",
+        "3.",
+        "We are very sorry. We will exchange it for a new one right away.",
+        "4.",
+        "We do not accept returns."
       ],
       "ja": [
-        "先日買った製品が、受け取ったときから動きません。どうすればいいですか。"
+        "先日購入した製品が、届いたときから動かないんです。どうしたらいいでしょうか。",
+        "店員の対応として最も適切なものはどれですか。",
+        "1。",
+        "それはお客様の使い方の問題です。",
+        "2。",
+        "説明書をもう一度読んでください。",
+        "3。",
+        "申し訳ございません。すぐに新しいものとお取り替えいたします。",
+        "4。",
+        "返品は受け付けておりません。"
       ],
-      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock1-L2b-scene.jpg\" alt=\"場面の絵：お客様の相談の場面\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>"
+      "label": "発言聴解"
     },
     {
       "id": "L2c",
       "part": 1,
       "audio": "assets/mock1-L2c.mp3",
-      "title": "セット L2c — 発言聴解（慣用表現）",
-      "desc": "短い発言を聞いて、慣用表現の正しい意味を選びましょう。",
+      "title": "第6問 — 発言聴解（慣用表現）",
+      "desc": "第6問 · 短い発言を聞いて、意味として正しいものを1つ選びなさい。",
       "qs": [
         6
       ],
       "lines": [
-        "今月は新製品がよく売れていて、まさにかき入れ時だね。"
+        "今月は新製品がよく売れていて、まさにかき入れ時だね。",
+        "「かき入れ時」の意味として正しいものはどれですか。",
+        "1。",
+        "商売が繁盛して忙しい時期",
+        "2。",
+        "商品が売れない時期",
+        "3。",
+        "在庫を処分する時期",
+        "4。",
+        "決算の時期"
       ],
       "vi": [
-        "Tháng này sản phẩm mới bán rất chạy, đúng là đang vào mùa đắt hàng nhất (kakiire-doki) nhỉ."
+        "Tháng này sản phẩm mới bán rất chạy, đúng là đang vào mùa đắt hàng nhất (kakiire-doki) nhỉ.",
+        "Ý nghĩa của 「かき入れ時」 là gì?",
+        "1.",
+        "Thời kỳ buôn bán phát đạt, bận rộn",
+        "2.",
+        "Thời kỳ hàng không bán được",
+        "3.",
+        "Thời kỳ xử lý hàng tồn kho",
+        "4.",
+        "Thời kỳ quyết toán"
       ],
       "en": [
-        "This month the new product is selling very well — it really is the busiest sales season (kakiire-doki), isn't it?"
+        "This month the new product is selling very well — it really is the busiest sales season (kakiire-doki), isn't it?",
+        "What is the correct meaning of \"kakiire-doki\"?",
+        "1.",
+        "A busy period when business is booming",
+        "2.",
+        "A period when products do not sell",
+        "3.",
+        "A period for clearing inventory",
+        "4.",
+        "The closing-of-accounts period"
       ],
       "ja": [
-        "今月は新製品がよく売れていますね。本当に書き入れ時ですね。"
+        "今月は新製品がよく売れていて、まさにかき入れ時だね。",
+        "「かき入れ時」の意味として正しいものはどれですか。",
+        "1。",
+        "商売が繁盛して忙しい時期",
+        "2。",
+        "商品が売れない時期",
+        "3。",
+        "在庫を処分する時期",
+        "4。",
+        "決算の時期"
       ],
-      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock1-L2c-scene.jpg\" alt=\"場面の絵：慣用表現の場面\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>"
+      "label": "発言聴解"
     },
     {
-      "id": "L3",
+      "id": "L3a",
       "part": 1,
-      "audio": "assets/mock1-L3.mp3",
-      "title": "セット L3 — 総合聴解（大阪出張）",
-      "desc": "大阪出張についての会話を聞いて、このセットの3問すべてに答えてください。",
+      "audio": "assets/mock1-L3a.mp3",
+      "title": "第7問 — 総合聴解（大阪出張）",
+      "desc": "第7問 · 会話を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
       "qs": [
-        7,
-        8,
+        7
+      ],
+      "lines": [
+        "来週の大阪出張の件ですが、火曜日の新幹線は予約できました。",
+        "ありがとう。先方との打ち合わせは何時からだったかな。",
+        "水曜日の午後2時からです。火曜日は移動だけなので、ホテルは火曜日の夜から1泊で取ってあります。",
+        "打ち合わせの資料はどうなっている？",
+        "資料は明日までに完成させます。ただ、先方から依頼された売上データは、まだ経理部から届いていません。",
+        "そうか。では、経理部には今日中に催促しておいてくれ。資料が間に合わなければ、打ち合わせの日程を変える必要があるからね。",
+        "かしこまりました。今日中に確認します。"
+      ],
+      "vi": [
+        "Về chuyến công tác Osaka tuần tới, tôi đã đặt được tàu Shinkansen vào thứ Ba rồi ạ.",
+        "Cảm ơn em. Buổi họp với phía đối tác là từ mấy giờ nhỉ?",
+        "Từ 2 giờ chiều thứ Tư ạ. Thứ Ba chỉ là di chuyển, nên khách sạn đã đặt 1 đêm từ tối thứ Ba ạ.",
+        "Tài liệu cho buổi họp thế nào rồi?",
+        "Tài liệu tôi sẽ hoàn thành trước ngày mai ạ. Tuy nhiên, dữ liệu doanh số mà phía đối tác yêu cầu, vẫn chưa được phòng Kế toán gửi tới ạ.",
+        "Vậy à. Thế thì nhắc phòng Kế toán ngay trong hôm nay giúp tôi nhé. Nếu tài liệu không kịp, sẽ phải đổi lịch họp đấy.",
+        "Vâng, tôi đã rõ. Tôi sẽ xác nhận ngay trong hôm nay ạ."
+      ],
+      "en": [
+        "Regarding next week's business trip to Osaka, I have been able to book the Shinkansen for Tuesday.",
+        "Thank you. From what time is the meeting with the other party?",
+        "It is from 2 p.m. on Wednesday. Tuesday is just for travel, so the hotel has been booked for 1 night from Tuesday evening.",
+        "How are the materials for the meeting coming along?",
+        "I will finish the materials by tomorrow. However, the sales data requested by the other party has not yet been sent from the Accounting Department.",
+        "I see. Then please remind the Accounting Department within today. If the materials are not ready in time, we will have to change the meeting schedule.",
+        "Yes, I understand. I will confirm it within today."
+      ],
+      "ja": [
+        "来週の大阪出張について、火曜日の新幹線を予約できました。",
+        "ありがとう。先方との会議は何時からかな。",
+        "水曜日の午後2時からです。火曜日は移動だけなので、ホテルは火曜日の夜から1泊で予約しています。",
+        "会議の資料はどうなっていますか。",
+        "資料は明日までに仕上げます。ただ、先方から依頼された売上データが、まだ経理部から届いていません。",
+        "そうか。じゃあ、今日中に経理部に催促してください。資料が間に合わなければ、会議の日程を変更しなければなりません。",
+        "はい、分かりました。今日中に確認します。"
+      ]
+    },
+    {
+      "id": "L3b",
+      "part": 1,
+      "audio": "assets/mock1-L3b.mp3",
+      "title": "第8問 — 総合聴解（大阪出張）",
+      "desc": "第8問 · 会話を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
+      "qs": [
+        8
+      ],
+      "lines": [
+        "来週の大阪出張の件ですが、火曜日の新幹線は予約できました。",
+        "ありがとう。先方との打ち合わせは何時からだったかな。",
+        "水曜日の午後2時からです。火曜日は移動だけなので、ホテルは火曜日の夜から1泊で取ってあります。",
+        "打ち合わせの資料はどうなっている？",
+        "資料は明日までに完成させます。ただ、先方から依頼された売上データは、まだ経理部から届いていません。",
+        "そうか。では、経理部には今日中に催促しておいてくれ。資料が間に合わなければ、打ち合わせの日程を変える必要があるからね。",
+        "かしこまりました。今日中に確認します。"
+      ],
+      "vi": [
+        "Về chuyến công tác Osaka tuần tới, tôi đã đặt được tàu Shinkansen vào thứ Ba rồi ạ.",
+        "Cảm ơn em. Buổi họp với phía đối tác là từ mấy giờ nhỉ?",
+        "Từ 2 giờ chiều thứ Tư ạ. Thứ Ba chỉ là di chuyển, nên khách sạn đã đặt 1 đêm từ tối thứ Ba ạ.",
+        "Tài liệu cho buổi họp thế nào rồi?",
+        "Tài liệu tôi sẽ hoàn thành trước ngày mai ạ. Tuy nhiên, dữ liệu doanh số mà phía đối tác yêu cầu, vẫn chưa được phòng Kế toán gửi tới ạ.",
+        "Vậy à. Thế thì nhắc phòng Kế toán ngay trong hôm nay giúp tôi nhé. Nếu tài liệu không kịp, sẽ phải đổi lịch họp đấy.",
+        "Vâng, tôi đã rõ. Tôi sẽ xác nhận ngay trong hôm nay ạ."
+      ],
+      "en": [
+        "Regarding next week's business trip to Osaka, I have been able to book the Shinkansen for Tuesday.",
+        "Thank you. From what time is the meeting with the other party?",
+        "It is from 2 p.m. on Wednesday. Tuesday is just for travel, so the hotel has been booked for 1 night from Tuesday evening.",
+        "How are the materials for the meeting coming along?",
+        "I will finish the materials by tomorrow. However, the sales data requested by the other party has not yet been sent from the Accounting Department.",
+        "I see. Then please remind the Accounting Department within today. If the materials are not ready in time, we will have to change the meeting schedule.",
+        "Yes, I understand. I will confirm it within today."
+      ],
+      "ja": [
+        "来週の大阪出張について、火曜日の新幹線を予約できました。",
+        "ありがとう。先方との会議は何時からかな。",
+        "水曜日の午後2時からです。火曜日は移動だけなので、ホテルは火曜日の夜から1泊で予約しています。",
+        "会議の資料はどうなっていますか。",
+        "資料は明日までに仕上げます。ただ、先方から依頼された売上データが、まだ経理部から届いていません。",
+        "そうか。じゃあ、今日中に経理部に催促してください。資料が間に合わなければ、会議の日程を変更しなければなりません。",
+        "はい、分かりました。今日中に確認します。"
+      ]
+    },
+    {
+      "id": "L3c",
+      "part": 1,
+      "audio": "assets/mock1-L3c.mp3",
+      "title": "第9問 — 総合聴解（大阪出張）",
+      "desc": "第9問 · 会話を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
+      "qs": [
         9
       ],
       "lines": [
@@ -238,14 +510,59 @@
       ]
     },
     {
-      "id": "L4",
+      "id": "L4a",
       "part": 1,
-      "audio": "assets/mock1-L4.mp3",
-      "title": "セット L4 — 総合聴解（経費精算システムの案内）",
-      "desc": "1人による説明のお知らせを聞いて、このセットの3問すべてに答えてください。",
+      "audio": "assets/mock1-L4a.mp3",
+      "title": "第10問 — 総合聴解（経費精算システムの案内）",
+      "desc": "第10問 · 説明を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
       "qs": [
-        10,
-        11,
+        10
+      ],
+      "lines": [
+        "総務部から、新しい経費精算システムについてお知らせします。来月の1日から、これまでの紙の申請書に代わり、パソコンやスマートフォンから申請する新しいシステムが始まります。申請は、支出した月の25日までに済ませてください。領収書は、写真を撮ってシステムに登録しますので、元の領収書は登録が終わるまで捨てないでください。申請が承認されると、翌月の10日に給与口座に振り込まれます。今月いっぱいは、これまでどおり紙の申請書も使えます。"
+      ],
+      "vi": [
+        "Phòng Hành chính tổng hợp xin thông báo về hệ thống quyết toán chi phí mới. Từ ngày 1 tháng sau, thay cho đơn xin bằng giấy như trước đây, hệ thống mới cho phép nộp đơn qua máy tính hoặc điện thoại thông minh sẽ bắt đầu. Hãy hoàn tất việc nộp đơn trước ngày 25 của tháng phát sinh chi phí. Hóa đơn, sau khi chụp ảnh và đăng ký lên hệ thống, xin đừng vứt hóa đơn gốc cho đến khi việc đăng ký hoàn tất. Khi đơn được phê duyệt, tiền sẽ được chuyển vào tài khoản lương vào ngày 10 của tháng sau. Trong tháng này, vẫn có thể dùng đơn giấy như trước đây."
+      ],
+      "en": [
+        "The General Affairs Department announces the new expense settlement system. From the 1st of next month, in place of the paper applications used until now, a new system that allows applications to be submitted by computer or smartphone will begin. Please complete your application by the 25th of the month in which the expense was incurred. As for receipts, after photographing them and registering them in the system, please do not discard the original receipts until the registration is complete. When an application is approved, the money will be transferred to your salary account on the 10th of the following month. During this month, paper applications can still be used as before."
+      ],
+      "ja": [
+        "総務部より、新しい経費精算システムについてお知らせします。来月1日から、これまでの紙の申請書に代わり、パソコンやスマートフォンから申請できる新しいシステムが始まります。申請は、経費が発生した月の25日までに完了してください。領収書は、写真を撮ってシステムに登録した後、登録が完了するまで原本を捨てないでください。申請が承認されると、翌月10日に給与口座へ振り込まれます。今月中は、これまでどおり紙の申請書も使えます。"
+      ]
+    },
+    {
+      "id": "L4b",
+      "part": 1,
+      "audio": "assets/mock1-L4b.mp3",
+      "title": "第11問 — 総合聴解（経費精算システムの案内）",
+      "desc": "第11問 · 説明を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
+      "qs": [
+        11
+      ],
+      "lines": [
+        "総務部から、新しい経費精算システムについてお知らせします。来月の1日から、これまでの紙の申請書に代わり、パソコンやスマートフォンから申請する新しいシステムが始まります。申請は、支出した月の25日までに済ませてください。領収書は、写真を撮ってシステムに登録しますので、元の領収書は登録が終わるまで捨てないでください。申請が承認されると、翌月の10日に給与口座に振り込まれます。今月いっぱいは、これまでどおり紙の申請書も使えます。"
+      ],
+      "vi": [
+        "Phòng Hành chính tổng hợp xin thông báo về hệ thống quyết toán chi phí mới. Từ ngày 1 tháng sau, thay cho đơn xin bằng giấy như trước đây, hệ thống mới cho phép nộp đơn qua máy tính hoặc điện thoại thông minh sẽ bắt đầu. Hãy hoàn tất việc nộp đơn trước ngày 25 của tháng phát sinh chi phí. Hóa đơn, sau khi chụp ảnh và đăng ký lên hệ thống, xin đừng vứt hóa đơn gốc cho đến khi việc đăng ký hoàn tất. Khi đơn được phê duyệt, tiền sẽ được chuyển vào tài khoản lương vào ngày 10 của tháng sau. Trong tháng này, vẫn có thể dùng đơn giấy như trước đây."
+      ],
+      "en": [
+        "The General Affairs Department announces the new expense settlement system. From the 1st of next month, in place of the paper applications used until now, a new system that allows applications to be submitted by computer or smartphone will begin. Please complete your application by the 25th of the month in which the expense was incurred. As for receipts, after photographing them and registering them in the system, please do not discard the original receipts until the registration is complete. When an application is approved, the money will be transferred to your salary account on the 10th of the following month. During this month, paper applications can still be used as before."
+      ],
+      "ja": [
+        "総務部より、新しい経費精算システムについてお知らせします。来月1日から、これまでの紙の申請書に代わり、パソコンやスマートフォンから申請できる新しいシステムが始まります。申請は、経費が発生した月の25日までに完了してください。領収書は、写真を撮ってシステムに登録した後、登録が完了するまで原本を捨てないでください。申請が承認されると、翌月10日に給与口座へ振り込まれます。今月中は、これまでどおり紙の申請書も使えます。"
+      ]
+    },
+    {
+      "id": "L4c",
+      "part": 1,
+      "audio": "assets/mock1-L4c.mp3",
+      "title": "第12問 — 総合聴解（経費精算システムの案内）",
+      "desc": "第12問 · 説明を聞いて、質問に答えなさい。",
+      "label": "総合聴解",
+      "qs": [
         12
       ],
       "lines": [
@@ -262,17 +579,85 @@
       ]
     },
     {
-      "id": "LR1",
+      "id": "LR1a",
       "part": 2,
-      "audio": "assets/mock1-LR1.mp3",
-      "title": "セット LR1 — 状況把握（営業会議のメモ）",
-      "desc": "下の会議メモを読みながら変更のお知らせを聞いてください — 音声とメモが異なる場合は、音声を基準にします。",
+      "audio": "assets/mock1-LR1a.mp3",
+      "title": "第13問 — 状況把握（営業会議の場所変更）",
+      "desc": "第13問 · 会話を聞いて、質問に答えなさい。",
+      "label": "状況把握",
       "qs": [
-        13,
-        14,
+        13
+      ],
+      "lines": [
+        "金曜日の営業会議ですが、場所が変更になりました。第2会議室が工事中のため、第5会議室を使います。",
+        "分かりました。時間の変更はありますか。",
+        "時間は同じ10時からです。あと、売上報告書は印刷しなくて大丈夫です。タブレットで共有します。",
+        "了解です。参加者に連絡しておきます。"
+      ],
+      "vi": [
+        "Về cuộc họp kinh doanh vào thứ Sáu, địa điểm đã thay đổi. Vì Phòng họp số 2 đang thi công nên sẽ dùng Phòng họp số 5.",
+        "Vâng, tôi hiểu rồi. Giờ có thay đổi không ạ?",
+        "Giờ vẫn là 10 giờ như cũ. Ngoài ra, báo cáo doanh số không cần in cũng được. Sẽ chia sẻ qua máy tính bảng.",
+        "Rõ rồi ạ. Tôi sẽ liên lạc với những người tham dự."
+      ],
+      "en": [
+        "Regarding Friday's business meeting, the venue has changed. As Meeting Room No. 2 is under construction, we will use Meeting Room No. 5.",
+        "Yes, I understand. Has the time changed?",
+        "The time remains 10 o'clock as before. Also, there is no need to print the sales report. It will be shared via tablet.",
+        "Understood. I will contact the attendees."
+      ],
+      "ja": [
+        "金曜日の商談について、場所が変更になりました。第2会議室は工事中のため、第5会議室を使います。",
+        "はい、承知しました。時間に変更はありますか。",
+        "時間は今まで通り10時です。それから、売上報告書は印刷しなくても結構です。タブレットで共有します。",
+        "承知しました。参加者に連絡します。"
+      ]
+    },
+    {
+      "id": "LR1b",
+      "part": 2,
+      "audio": "assets/mock1-LR1b.mp3",
+      "title": "第14問 — 状況把握（営業会議の場所変更）",
+      "desc": "第14問 · 会話を聞いて、質問に答えなさい。",
+      "label": "状況把握",
+      "qs": [
+        14
+      ],
+      "lines": [
+        "金曜日の営業会議ですが、場所が変更になりました。第2会議室が工事中のため、第5会議室を使います。",
+        "分かりました。時間の変更はありますか。",
+        "時間は同じ10時からです。あと、売上報告書は印刷しなくて大丈夫です。タブレットで共有します。",
+        "了解です。参加者に連絡しておきます。"
+      ],
+      "vi": [
+        "Về cuộc họp kinh doanh vào thứ Sáu, địa điểm đã thay đổi. Vì Phòng họp số 2 đang thi công nên sẽ dùng Phòng họp số 5.",
+        "Vâng, tôi hiểu rồi. Giờ có thay đổi không ạ?",
+        "Giờ vẫn là 10 giờ như cũ. Ngoài ra, báo cáo doanh số không cần in cũng được. Sẽ chia sẻ qua máy tính bảng.",
+        "Rõ rồi ạ. Tôi sẽ liên lạc với những người tham dự."
+      ],
+      "en": [
+        "Regarding Friday's business meeting, the venue has changed. As Meeting Room No. 2 is under construction, we will use Meeting Room No. 5.",
+        "Yes, I understand. Has the time changed?",
+        "The time remains 10 o'clock as before. Also, there is no need to print the sales report. It will be shared via tablet.",
+        "Understood. I will contact the attendees."
+      ],
+      "ja": [
+        "金曜日の商談について、場所が変更になりました。第2会議室は工事中のため、第5会議室を使います。",
+        "はい、承知しました。時間に変更はありますか。",
+        "時間は今まで通り10時です。それから、売上報告書は印刷しなくても結構です。タブレットで共有します。",
+        "承知しました。参加者に連絡します。"
+      ]
+    },
+    {
+      "id": "LR1c",
+      "part": 2,
+      "audio": "assets/mock1-LR1c.mp3",
+      "title": "第15問 — 状況把握（営業会議の場所変更）",
+      "desc": "第15問 · 会話を聞いて、質問に答えなさい。",
+      "label": "状況把握",
+      "qs": [
         15
       ],
-      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">営業会議 — メモ</span>\n\n日時：金曜日 10:00〜11:30\n場所：第2会議室\n参加者：営業部全員\n資料：売上報告書（各自印刷して持参）</div>",
       "lines": [
         "金曜日の営業会議ですが、場所が変更になりました。第2会議室が工事中のため、第5会議室を使います。",
         "分かりました。時間の変更はありますか。",
@@ -302,8 +687,8 @@
       "id": "LR2",
       "part": 2,
       "audio": "assets/mock1-LR2.mp3",
-      "title": "セット LR2 — 資料聴読解（お問い合わせ件数のグラフ）",
-      "desc": "下の棒グラフを見ながらプレゼンを聞いてください。",
+      "title": "第16問～第18問 — 資料聴読解（お問い合わせ件数のグラフ）",
+      "desc": "第16問～第18問 · グラフを見ながら、音声を聞いてください。音声とグラフが違う場合は、音声が正しいです。",
       "qs": [
         16,
         17,
@@ -321,14 +706,15 @@
       ],
       "ja": [
         "こちらは今年度上半期の相談依頼件数の推移です。4月は120件でしたが、5月には150件に増えました。6月は135件に少し減りましたが、7月には180件に増えました。8月は165件で落ち着いていましたが、9月は210件で、上半期で最も多くなりました。これは、9月に実施したキャンペーンの効果によるものと考えられます。"
-      ]
+      ],
+      "label": "資料聴読解"
     },
     {
       "id": "LR3",
       "part": 2,
       "audio": "assets/mock1-LR3.mp3",
-      "title": "セット LR3 — 資料聴読解（配送料金表）",
-      "desc": "下の配送料金表を見ながら配送依頼の電話を聞いてください。",
+      "title": "第19問～第21問 — 資料聴読解（配送料金表）",
+      "desc": "第19問～第21問 · 料金表を見ながら、音声を聞いてください。音声と料金表が違う場合は、音声が正しいです。",
       "qs": [
         19,
         20,
@@ -358,14 +744,15 @@
         "はい、承知しました。速達は1箱につき400円追加になります。",
         "合計はいくらですか。",
         "少々お待ちください。"
-      ]
+      ],
+      "label": "資料聴読解"
     },
     {
       "id": "LR4",
       "part": 2,
       "audio": "assets/mock1-LR4.mp3",
-      "title": "セット LR4 — 総合聴読解（注文書のメール）",
-      "desc": "下の注文メールを読みながら内容修正の電話を聞いてください — 音声とメールが異なる場合は、音声を基準にします。",
+      "title": "第22問～第24問 — 総合聴読解（注文書のメール）",
+      "desc": "第22問～第24問 · 資料を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
       "qs": [
         22,
         23,
@@ -391,111 +778,119 @@
         "注文の件でお電話しました。商品Aの数量ですが、50個ではなく60個に変更できますか。在庫はまだありますので、金曜日の納品でも結構です。",
         "はい、承知しました。60個に変更します。商品Bは予定通り来週の月曜日でよろしいですか。",
         "はい、お願いします。"
-      ]
+      ],
+      "label": "総合聴読解"
     },
     {
       "id": "R1",
       "part": 3,
-      "title": "セット R1 — 語彙",
-      "desc": "文の文脈に最も合う語を選びましょう。",
+      "title": "第25問～第28問 — 語彙・文法",
+      "desc": "第25問～第28問 · 文に最も合うものを1つ選びなさい。",
       "qs": [
         25,
         26,
         27,
         28
-      ]
+      ],
+      "label": "語彙・文法"
     },
     {
       "id": "R2",
       "part": 3,
-      "title": "セット R2 — 文法・表現（メール）",
-      "desc": "下のメールを読んで、空欄 ( 29 )–( 32 ) に入る語句を選びましょう。",
+      "title": "第29問～第32問 — 表現読解（メール）",
+      "desc": "第29問～第32問 · メールを読んで、（　）に入る最も適切なものを1つ選びなさい。",
       "qs": [
         29,
         30,
         31,
         32
       ],
-      "mat": "<div class=\"read-passage jp\">営業部 ご担当者様\n\nいつもお世話になっております。先日お送りした見積書の件で、ご連絡（ 29 ）。\n（ 30 ）のファイルに、製品の仕様書を添付いたしましたので、ご確認ください。\nご不明な点が（ 31 ）、いつでもお問い合わせください。\nお忙しいところ（ 32 ）が、来週木曜日までにご返信いただけますと幸いです。</div>"
+      "mat": "<div class=\"read-passage jp\">営業部 ご担当者様\n\nいつもお世話になっております。先日お送りした見積書の件で、ご連絡（ 29 ）。\n（ 30 ）のファイルに、製品の仕様書を添付いたしましたので、ご確認ください。\nご不明な点が（ 31 ）、いつでもお問い合わせください。\nお忙しいところ（ 32 ）が、来週木曜日までにご返信いただけますと幸いです。</div>",
+      "label": "表現読解"
     },
     {
       "id": "R3",
       "part": 3,
-      "title": "セット R3 — 短文読解（社内のお知らせ）",
-      "desc": "下の社内通知を読んで答えてください。",
+      "title": "第33問～第36問 — 総合読解（社内のお知らせ）",
+      "desc": "第33問～第36問 · 文章を読んで、質問に答えなさい。",
       "qs": [
         33,
         34,
         35,
         36
       ],
-      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">社員のみなさまへ</span>\n\n来月から、本社ビルの3階が改装工事に入ります。工事期間中（来月1日〜末日）、3階の会議室と食堂は使用できません。会議室が必要な場合は、2階または4階の会議室を予約システムから予約してください。食堂の代わりとして、1階ロビーに臨時の休憩スペースを設けますが、食事はできません。ご不便をおかけしますが、ご協力をお願いいたします。</div>"
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">社員のみなさまへ</span>\n\n来月から、本社ビルの3階が改装工事に入ります。工事期間中（来月1日〜末日）、3階の会議室と食堂は使用できません。会議室が必要な場合は、2階または4階の会議室を予約システムから予約してください。食堂の代わりとして、1階ロビーに臨時の休憩スペースを設けますが、食事はできません。ご不便をおかけしますが、ご協力をお願いいたします。</div>",
+      "label": "総合読解"
     },
     {
       "id": "R4",
       "part": 3,
-      "title": "セット R4 — 総合読解（四半期の売上報告）",
-      "desc": "下の四半期活動報告書を読んで答えてください。",
+      "title": "第37問～第40問 — 総合読解（四半期の売上報告）",
+      "desc": "第37問～第40問 · 文章を読んで、質問に答えなさい。",
       "qs": [
         37,
         38,
         39,
         40
       ],
-      "mat": "<div class=\"read-passage jp\">第3四半期（7月〜9月）の売上は、前年同期比で8%増加した。特に、新製品の売上が全体の伸びを支え、計画比でも5%上回った。一方で、既存製品の売上は3%減少しており、価格競争の激化が原因と考えられる。第4四半期は、新製品の販売地域を現在の3地域から5地域に広げるとともに、既存製品については、値引きではなく、サポート体制の強化で差別化を図る方針である。</div>"
+      "mat": "<div class=\"read-passage jp\">第3四半期（7月〜9月）の売上は、前年同期比で8%増加した。特に、新製品の売上が全体の伸びを支え、計画比でも5%上回った。一方で、既存製品の売上は3%減少しており、価格競争の激化が原因と考えられる。第4四半期は、新製品の販売地域を現在の3地域から5地域に広げるとともに、既存製品については、値引きではなく、サポート体制の強化で差別化を図る方針である。</div>",
+      "label": "総合読解"
     }
   ],
   "questions": [
     {
       "n": 1,
       "g": "L1a",
-      "q": "女の人はこのあとどうしますか。",
+      "q": "写真の内容と合っているものはどれですか。",
       "opts": [
-        "すぐに部長の部屋へ行く",
-        "ロビーで待つ",
-        "受付で荷物を預ける",
-        "一度会社に戻る"
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "ans": "2",
-      "explain": "Người phụ nữ đến sớm; lễ tân bảo chờ ở sảnh (ロビーでお待ちください), đến giờ sẽ gọi — nên cô ấy chờ ở sảnh.",
-      "explain_en": "The woman arrived early; the receptionist told her to wait in the lobby (ロビーでお待ちください) and that she would be called when it was time — so she waits in the lobby.",
-      "explain_ja": "女性は早く着いた。受付はロビーで待つよう伝え（ロビーでお待ちください）、時間になったら呼ぶと言ったので、彼女はロビーで待つ。",
+      "ans": "1",
+      "explain": "Trong ảnh, người phụ nữ đang nối laptop và chuẩn bị máy chiếu trong phòng họp — đúng với câu 1. Cô ấy không nói điện thoại (2), không có người đàn ông nào photocopy (3), và đây là phòng họp chứ không phải quầy lễ tân (4).",
+      "explain_en": "In the photo, the woman is connecting a laptop and setting up the projector in the meeting room — statement 1. She is not on the phone (2), no man is copying documents (3), and the scene is a meeting room, not a reception desk (4).",
+      "explain_ja": "写真では女性が会議室でノートパソコンをつなぎ、プロジェクターの準備をしている（1）。電話はしていない（2）、コピーしている男性もいない（3）、受付ではなく会議室である（4）。",
       "spokenOptions": true,
-      "spokenStem": true
+      "spokenStem": true,
+      "img": "assets/mock1-L1a-scene.jpg"
     },
     {
       "n": 2,
       "g": "L1b",
-      "q": "荷物はいつ届きますか。",
+      "q": "写真の内容と合っているものはどれですか。",
       "opts": [
-        "明日の午前中",
-        "今日の夕方",
-        "今日の午前中",
-        "来週の月曜日"
+        "1",
+        "2",
+        "3",
+        "4"
       ],
-      "ans": "1",
-      "explain": "Chuyến xe hôm nay đã xuất phát nên không đổi được; hàng giữ nguyên lịch sáng mai.",
-      "explain_en": "Today's truck has already departed, so it cannot be changed; the goods keep tomorrow morning's schedule.",
-      "explain_ja": "今日の便はすでに出発したため変更できず、荷物は明日の朝の予定のままである。",
+      "ans": "2",
+      "explain": "Trong ảnh, người đàn ông cầm bảng danh sách và đang đếm các thùng hàng trong kho — đúng với câu 2. Anh ấy không chất hàng lên xe tải (1), không lái xe nâng (3), cũng không gọi điện thoại (4).",
+      "explain_en": "In the photo, the man is holding a checklist and counting boxes in the warehouse — statement 2. He is not loading a truck (1), not driving a forklift (3), and not on the phone (4).",
+      "explain_ja": "写真では男性がリストを見ながら倉庫で荷物の数を数えている（2）。トラックへの積み込み（1）、フォークリフトの運転（3）、電話（4）はいずれもしていない。",
       "spokenOptions": true,
-      "spokenStem": true
+      "spokenStem": true,
+      "img": "assets/mock1-L1b-scene.jpg"
     },
     {
       "n": 3,
       "g": "L1c",
-      "q": "女の人は何をしましたか。",
+      "q": "写真の内容と合っているものはどれですか。",
       "opts": [
-        "コピー機の修理を頼んだ",
-        "新しい紙を補充した",
-        "詰まった紙を取り除いた",
-        "コピーをあきらめた"
+        "1",
+        "2",
+        "3",
+        "4"
       ],
       "ans": "3",
-      "explain": "Cô ấy mở nắp bên hông và lấy tờ giấy bị kẹt ra (取れました).",
-      "explain_en": "She opened the side cover and took out the jammed paper (取れました).",
-      "explain_ja": "彼女は横のふたを開けて、詰まった紙を取り出した（取れました）。",
+      "explain": "Trong ảnh, hai người đứng ở quầy lễ tân và đang trao danh thiếp cho nhau — đúng với câu 3. Họ không ngồi trong phòng họp (1), người phụ nữ không viết email (2), và người đàn ông không giới thiệu sản phẩm (4).",
+      "explain_en": "In the photo, the two people are standing at the reception counter exchanging business cards — statement 3. They are not sitting in a meeting room (1), the woman is not writing an email (2), and the man is not showing a product (4).",
+      "explain_ja": "写真では二人が受付で立って名刺を交換している（3）。会議室で座ってはいない（1）、メールも書いていない（2）、商品の紹介でもない（4）。",
       "spokenOptions": true,
-      "spokenStem": true
+      "spokenStem": true,
+      "img": "assets/mock1-L1c-scene.jpg"
     },
     {
       "n": 4,
@@ -511,7 +906,8 @@
       "explain": "Đáp lại cấp trên phải dùng kính ngữ và nhắc lại hạn chót. 1 có 心配しないでください (mất lịch sự với sếp), 2 đổi hạn, 3 sai kính ngữ.",
       "explain_en": "When replying to a superior, you must use keigo and repeat the deadline. 1 has 心配しないでください (impolite to a boss), 2 changes the deadline, 3 has incorrect keigo.",
       "explain_ja": "上司への返答は敬語を使い、締め切りを繰り返す必要がある。1は心配しないでくださいがあり（上司に失礼）、2は期限を変え、3は敬語が間違っている。",
-      "spokenOptions": true
+      "spokenOptions": true,
+      "img": "assets/mock1-L2a-scene.jpg"
     },
     {
       "n": 5,
@@ -527,7 +923,8 @@
       "explain": "Sản phẩm lỗi ngay khi nhận — phải xin lỗi và đề xuất đổi mới ngay. 1/2 đổ lỗi cho khách, 4 từ chối thẳng đều không phù hợp.",
       "explain_en": "The product was defective as soon as it was received — you must apologize and propose an immediate replacement. 1/2 blame the customer, and 4 is a flat refusal, so they are not appropriate.",
       "explain_ja": "受け取ってすぐに不良品だったため、謝罪してすぐに交換を提案しなければならない。1/2は客のせいにし、4はきっぱり断るもので、どれも適切ではない。",
-      "spokenOptions": true
+      "spokenOptions": true,
+      "img": "assets/mock1-L2b-scene.jpg"
     },
     {
       "n": 6,
@@ -543,11 +940,12 @@
       "explain": "かき入れ時 là thời kỳ buôn bán phát đạt, bận rộn nhất vì khách đông.",
       "explain_en": "かき入れ時 is the most profitable, busiest period because there are many customers.",
       "explain_ja": "かき入れ時は、客が多く、商売が最も繁盛して忙しい時期である。",
-      "spokenOptions": true
+      "spokenOptions": true,
+      "img": "assets/mock1-L2c-scene.jpg"
     },
     {
       "n": 7,
-      "g": "L3",
+      "g": "L3a",
       "q": "打ち合わせはいつですか。",
       "opts": [
         "火曜日の午後2時",
@@ -563,7 +961,7 @@
     },
     {
       "n": 8,
-      "g": "L3",
+      "g": "L3b",
       "q": "ホテルについて正しいものはどれですか。",
       "opts": [
         "まだ予約していない",
@@ -579,7 +977,7 @@
     },
     {
       "n": 9,
-      "g": "L3",
+      "g": "L3c",
       "q": "まだできていないことは何ですか。",
       "opts": [
         "経理部からの売上データの受け取り",
@@ -595,7 +993,7 @@
     },
     {
       "n": 10,
-      "g": "L4",
+      "g": "L4a",
       "q": "来月から変わることは何ですか。",
       "opts": [
         "給与の支払日",
@@ -611,7 +1009,7 @@
     },
     {
       "n": 11,
-      "g": "L4",
+      "g": "L4b",
       "q": "領収書について正しいものはどれですか。",
       "opts": [
         "写真を撮ったら捨ててよい",
@@ -627,7 +1025,7 @@
     },
     {
       "n": 12,
-      "g": "L4",
+      "g": "L4c",
       "q": "経費はいつ振り込まれますか。",
       "opts": [
         "申請した月の25日",
@@ -643,48 +1041,51 @@
     },
     {
       "n": 13,
-      "g": "LR1",
-      "q": "会議の場所はどこですか。",
+      "g": "LR1a",
+      "q": "この会話の後、女の人がまずすることは何ですか。",
       "opts": [
-        "第2会議室",
-        "第5会議室",
-        "第1会議室",
-        "オンライン"
+        "会議室を予約し直す",
+        "参加者に場所の変更を連絡する",
+        "売上報告書を印刷する",
+        "会議の時間を10時に変更する"
       ],
       "ans": "2",
-      "explain": "Audio ghi đè memo: phòng 2 đang sửa nên chuyển sang phòng họp số 5.",
-      "explain_en": "The audio overrides the memo: Room 2 is under repair, so it is changed to Meeting Room 5.",
-      "explain_ja": "音声がメモを上書きする：2号室は修理中のため、5号会議室に変更される。"
+      "explain": "Cuối hội thoại, người phụ nữ nói sẽ liên lạc với những người tham dự (参加者に連絡しておきます) — việc cô ấy làm ngay sau đó là thông báo việc đổi phòng. Phòng họp số 5 đã được quyết định dùng (1), báo cáo được chia sẻ bằng máy tính bảng chứ không in (3), và giờ họp vẫn là 10 giờ, không thay đổi (4).",
+      "explain_en": "At the end of the conversation, the woman says she will notify the participants (参加者に連絡しておきます) — her next step is to tell them about the room change. Meeting Room 5 is already decided (1), the report is shared by tablet, not printed (3), and the time stays at 10:00 (4).",
+      "explain_ja": "女性は最後に「参加者に連絡しておきます」と言っているので、次にすることは場所の変更を参加者に知らせること（2）。会議室は第5会議室に決まっている（1）、報告書はタブレットで共有し印刷しない（3）、時間は10時のままで変更はない（4）。",
+      "img": "assets/mock1-LR1a-scene.jpg"
     },
     {
       "n": 14,
-      "g": "LR1",
-      "q": "参加者は資料をどうしますか。",
+      "g": "LR1b",
+      "q": "この会話の目的として最も適切なものはどれですか。",
       "opts": [
-        "印刷して持っていく",
-        "事前にメールで送る",
-        "会議の後で受け取る",
-        "印刷しなくてよい"
+        "売上報告書の内容を説明すること",
+        "新しい会議室の工事を依頼すること",
+        "会議の場所の変更を確認すること",
+        "会議の日程を新しく決めること"
       ],
-      "ans": "4",
-      "explain": "Audio nói không cần in, sẽ chia sẻ qua tablet — khác với memo.",
-      "explain_en": "The audio says there is no need to print; it will be shared by tablet — different from the memo.",
-      "explain_ja": "音声では印刷は不要で、タブレットで共有すると言っている — メモとは異なる。"
+      "ans": "3",
+      "explain": "Toàn bộ hội thoại xoay quanh việc xác nhận thay đổi địa điểm họp (Phòng họp số 2 đang thi công nên chuyển sang Phòng họp số 5) — đó là mục đích chính. Họ không giải thích nội dung báo cáo doanh số (1), không yêu cầu thi công phòng họp (2), và không quyết định lịch họp mới (4).",
+      "explain_en": "The whole conversation confirms the change of meeting venue (Meeting Room 2 is under construction, so they will use Room 5) — that is its purpose. They do not explain the sales report (1), order construction work (2), or set a new meeting date (4).",
+      "explain_ja": "会話全体は会議の場所の変更の確認（第2会議室が工事中のため第5会議室を使う）が目的（3）。売上報告書の説明（1）、工事の依頼（2）、日程の決定（4）ではない。",
+      "img": "assets/mock1-LR1b-scene.jpg"
     },
     {
       "n": 15,
-      "g": "LR1",
-      "q": "会議の時間について正しいものはどれですか。",
+      "g": "LR1c",
+      "q": "この後、参加者が会議の前にしておくことは何ですか。",
       "opts": [
-        "10時からで変更はない",
-        "11時半からになった",
-        "30分早くなった",
-        "まだ決まっていない"
+        "売上報告書を印刷しておく",
+        "タブレットで資料を見られるようにしておく",
+        "第2会議室を予約しておく",
+        "会議の時間を連絡しておく"
       ],
-      "ans": "1",
-      "explain": "Chỉ đổi địa điểm; giờ vẫn 10:00 như cũ.",
-      "explain_en": "Only the place changes; the time is still 10:00 as before.",
-      "explain_ja": "変更は場所だけで、時間はこれまで通り10:00である。"
+      "ans": "2",
+      "explain": "Báo cáo doanh số sẽ được chia sẻ bằng máy tính bảng (タブレットで共有します) nên trước cuộc họp, người tham dự cần chuẩn bị để xem tài liệu trên máy tính bảng. Không cần in báo cáo (1), phòng họp đã được đổi sang Phòng số 5 (3), và giờ họp không thay đổi nên không cần liên lạc về giờ (4).",
+      "explain_en": "The sales report will be shared by tablet (タブレットで共有します), so before the meeting the participants should get ready to view the materials on a tablet. No printing is needed (1), the room has already been changed to Room 5 (3), and the time is unchanged so no time notice is needed (4).",
+      "explain_ja": "売上報告書はタブレットで共有されるので、参加者は事前にタブレットで資料を見られるよう準備しておく（2）。印刷は不要（1）、会議室は第5会議室に変更済み（3）、時間は変更なし（4）。",
+      "img": "assets/mock1-LR1c-scene.jpg"
     },
     {
       "n": 16,
@@ -1146,7 +1547,7 @@
       "explain": "Tài liệu đã xong và đã đặt trên bàn; câu 3 trả lời lịch sự và đúng nội dung sếp hỏi.",
       "explain_en": "The materials are finished and have been placed on the desk; sentence 3 answers the boss's question politely and with the correct content.",
       "explain_ja": "資料は完成して机の上に置かれている。3の文は、上司の質問に丁寧に、正しい内容で答えている。",
-      "img": null,
+      "img": "assets/mock1-practice-l2-scene.jpg",
       "label": "第1部 聴解 — 第2セクション 発言聴解",
       "lines": [
         "練習。発言を聞いて、質問に答えてください。",
@@ -1223,12 +1624,12 @@
       "answer": "1",
       "answerText": "11時半",
       "audio": "assets/mock1-practice-l3.mp3",
-      "beforeGroup": "L3",
+      "beforeGroup": "L3a",
       "desc": "会話を聞いて、質問に答えてください。正しいものを1つ選びなさい。",
       "explain": "Vì 12 giờ căng tin sẽ đông nên hai người quyết định đi sớm lúc 11 giờ rưỡi.",
       "explain_en": "Because the canteen will be crowded at 12 o'clock, the two of them decide to go early at half past eleven.",
       "explain_ja": "12時には食堂が混むため、2人は11時半に早めに行くことにした。",
-      "img": null,
+      "img": "assets/mock1-practice-l3-scene.jpg",
       "label": "第1部 聴解 — 第3セクション 総合聴解",
       "lines": [
         "練習。会話を聞いて、質問に答えてください。",
@@ -1310,57 +1711,56 @@
       ]
     },
     {
-      "answer": "4",
-      "answerText": "11時",
+      "answer": "2",
+      "answerText": "会議の時間が変更になった",
       "audio": "assets/mock1-practice-lr1.mp3",
-      "beforeGroup": "LR1",
-      "desc": "資料を見ながら、音声を聞いてください。質問に答えて、正しいものを1つ選びなさい。",
-      "explain": "Bản ghi nhớ ghi 10 giờ nhưng cuộc gọi đã đổi thành 11 giờ, nên phải theo thông tin mới nhất trong audio.",
-      "explain_en": "The memo says 10 o'clock, but the call changed it to 11 o'clock, so you must follow the latest information in the audio.",
-      "explain_ja": "メモには10時とあるが、電話で11時に変更されたため、音声の最新情報に従う。",
-      "img": null,
+      "beforeGroup": "LR1a",
+      "desc": "会話を聞いて、質問に答えなさい。",
+      "explain": "Hội thoại thông báo cuộc họp thứ Sáu đổi giờ từ 10 giờ sang 11 giờ — nội dung chính là thay đổi thời gian họp (2). Địa điểm (1), việc hủy họp (3) và người tham dự (4) đều không được nhắc đến.",
+      "explain_en": "The conversation announces that Friday's meeting moves from 10:00 to 11:00 — it is about a time change (2). The place (1), cancellation (3) and participants (4) are never mentioned.",
+      "explain_ja": "金曜日の会議が10時から11時に変更になったという知らせなので、内容は時間の変更（2）。場所（1）、中止（3）、参加者（4）には触れていない。",
+      "img": "assets/mock1-practice-lr1-scene.jpg",
       "label": "第2部 聴読解 — 第1セクション 状況把握",
       "lines": [
-        "練習。資料を見ながら、音声を聞いてください。",
+        "練習。会話を聞いて、質問に答えなさい。",
         "すみません、金曜日の会議ですが、10時から11時に変更になりました。",
         "分かりました。11時ですね。",
-        "会議は何時からですか。",
-        "正しい答えは4番です。",
+        "この会話の内容として最も適切なものはどれですか。",
+        "正しい答えは2番です。",
         "これで練習を終わります。"
       ],
-      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">会議メモ</span>\n\n日時：金曜日 10時から\n場所：第2会議室\n参加者：営業部 全員</div>",
       "options": [
-        "9時",
-        "10時",
-        "10時半",
-        "11時"
+        "会議の場所が変更になった",
+        "会議の時間が変更になった",
+        "会議が中止になった",
+        "会議の参加者が変更になった"
       ],
-      "question": "会議は何時からですか。",
+      "question": "この会話の内容として最も適切なものはどれですか。",
       "section": "part2-1",
       "title": "練習 — 状況把握",
       "vi": [
-        "Luyện tập. Hãy vừa xem tài liệu vừa nghe audio.",
-        "Xin lỗi, về cuộc họp thứ Sáu, giờ đã đổi từ 10 giờ thành 11 giờ.",
-        "Tôi hiểu rồi. 11 giờ nhé.",
-        "Cuộc họp bắt đầu lúc mấy giờ?",
-        "Đáp án đúng là số 4.",
+        "Luyện tập. Hãy nghe hội thoại và trả lời câu hỏi.",
+        "Xin lỗi, cuộc họp vào thứ Sáu đã đổi từ 10 giờ sang 11 giờ.",
+        "Tôi hiểu rồi. 11 giờ phải không ạ.",
+        "Nội dung phù hợp nhất của hội thoại này là gì?",
+        "Đáp án đúng là số 2.",
         "Phần luyện tập kết thúc ở đây."
       ],
       "en": [
-        "Practice. Listen to the audio while looking at the document.",
-        "Excuse me, regarding Friday's meeting, the time has been changed from 10 o'clock to 11 o'clock.",
-        "I understand. 11 o'clock, then.",
-        "What time does the meeting start?",
-        "The correct answer is number 4.",
-        "The practice section ends here."
+        "Practice. Listen to the conversation and answer the question.",
+        "Excuse me, Friday's meeting has been changed from 10:00 to 11:00.",
+        "I see. 11:00, then.",
+        "Which best describes this conversation?",
+        "The correct answer is number 2.",
+        "This is the end of the practice."
       ],
       "ja": [
-        "練習。資料を見ながら音声を聞いてください。",
-        "すみません、金曜日の会議ですが、時間が10時から11時に変更になりました。",
+        "練習。会話を聞いて、質問に答えなさい。",
+        "すみません、金曜日の会議ですが、10時から11時に変更になりました。",
         "分かりました。11時ですね。",
-        "会議は何時に始まりますか。",
-        "正解は4番です。",
-        "練習はここまでです。"
+        "この会話の内容として最も適切なものはどれですか。",
+        "正しい答えは2番です。",
+        "これで練習を終わります。"
       ]
     },
     {
