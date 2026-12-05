@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "tehai-logistics",
+   "date": "2026-12-05",
+   "dialogue": [
+    {
+     "speaker": "tanaka",
+     "jp": "12月8日火曜日から12月9日水曜日までの大阪出張の件でご相談があります。",
+     "vi": "Tôi muốn trao đổi về chuyến công tác Osaka từ thứ Ba ngày 8 tháng 12 đến thứ Tư ngày 9 tháng 12.",
+     "en": "I would like to discuss the business trip to Osaka from Tuesday, December 8 to Wednesday, December 9."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "はい。飛行機はどうなっているかな。",
+     "vi": "Ừ. Vé máy bay thế nào rồi?",
+     "en": "Yes. How is the flight?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "飛行機は、12月8日火曜日午前8時の便で、すでに予約しました。",
+     "vi": "Vé máy bay chuyến 8 giờ sáng thứ Ba ngày 8 tháng 12 tôi đã đặt rồi.",
+     "en": "The flight is the 8 a.m. flight on Tuesday, December 8, and I have already booked it."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "午前8時か。",
+     "vi": "8 giờ sáng à.",
+     "en": "8 a.m., right?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "ホテルは、1泊15,000円で、2泊で30,000円です。",
+     "vi": "Khách sạn là 15.000 yên một đêm, 2 đêm là 30.000 yên.",
+     "en": "The hotel is 15,000 yen per night, so 30,000 yen for two nights."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "2泊で30,000円だな。",
+     "vi": "2 đêm là 30.000 yên nhỉ.",
+     "en": "30,000 yen for two nights, right."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "なお、ホテルの予約は、まだ完了していません。",
+     "vi": "Ngoài ra, việc đặt khách sạn vẫn chưa hoàn tất.",
+     "en": "Please note that the hotel reservation is not yet complete."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "分かった。ホテルの予約は、今日中に完了してくれ。",
+     "vi": "Tôi hiểu rồi. Việc đặt khách sạn thì hoàn tất trong hôm nay nhé.",
+     "en": "Understood. Please complete the hotel reservation today."
+    },
+    {
+     "speaker": "yamamoto",
+     "jp": "経費精算書は、12月11日金曜日までに提出してくれ。",
+     "vi": "Bản kê khai chi phí thì nộp trước thứ Sáu ngày 11 tháng 12 nhé.",
+     "en": "Please submit the expense report by Friday, December 11."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "はい、承知いたしました。",
+     "vi": "Vâng, tôi hiểu rồi ạ.",
+     "en": "Yes, understood."
+    }
+   ],
+   "duration_sec": 66,
+   "situation": {
+    "jp": "出張・経費精算",
+    "vi": "Công tác và kê khai chi phí",
+    "en": "Business trip and expense report"
+   },
+   "slug": "shuccho-keihi-seisan",
+   "vocabulary": [
+    {
+     "jp": "出張",
+     "reading": "しゅっちょう",
+     "vi": "chuyến công tác",
+     "en": "business trip"
+    },
+    {
+     "jp": "飛行機",
+     "reading": "ひこうき",
+     "vi": "máy bay",
+     "en": "airplane"
+    },
+    {
+     "jp": "便",
+     "reading": "びん",
+     "vi": "chuyến bay",
+     "en": "flight"
+    },
+    {
+     "jp": "予約",
+     "reading": "よやく",
+     "vi": "đặt trước, đặt chỗ",
+     "en": "reservation, booking"
+    },
+    {
+     "jp": "ホテル",
+     "reading": "ホテル",
+     "vi": "khách sạn",
+     "en": "hotel"
+    },
+    {
+     "jp": "完了",
+     "reading": "かんりょう",
+     "vi": "hoàn tất",
+     "en": "completion"
+    },
+    {
+     "jp": "経費精算書",
+     "reading": "けいひせいさんしょ",
+     "vi": "bản kê khai chi phí",
+     "en": "expense report"
+    },
+    {
+     "jp": "提出",
+     "reading": "ていしゅつ",
+     "vi": "nộp",
+     "en": "to submit"
+    },
+    {
+     "jp": "承知",
+     "reading": "しょうち",
+     "vi": "hiểu rõ, nhận lời",
+     "en": "to understand, accept"
+    }
+   ]
+  },
+  {
    "category": "sekkyaku-outai",
    "date": "2026-12-04",
    "dialogue": [
