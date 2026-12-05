@@ -1,0 +1,612 @@
+{
+ "id": "day35",
+ "type": "choukai",
+ "title": "第35回 — 練習 <span class=\"jp\">聴解</span>",
+ "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（店舗・接客） · <span class=\"jp\">発言聴解</span>（顧客訪問・アポイント） · <span class=\"jp\">総合聴解</span>（見積り・価格交渉 + 在庫・発注・検品） · 2026年12月5日（土）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 場面把握（店舗・接客）",
+   "desc": "店のレジ前・値札・店内の時計 — 1番は店員の行動、2番は値札の値段、3番は時計の時刻について、4つの発言を聞いて絵に合うものを選びましょう。絵をよく見てから聞きましょう。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その問題番号のあと、4つの発言（1・2・3・4）を読みます。"
+  },
+  "2": {
+   "title": "セット2 — 発言聴解（顧客訪問・アポイント）",
+   "desc": "顧客訪問・アポイント — 訪問の遅れの連絡、初対面のあいさつ、打ち合わせの時間の確認の3つの場面です。会話を聞き、次に言うのに最もふさわしい発言を選びましょう。音声は問題ごとに分かれています。各問題カードの音声ボタンを押すと、その場面の会話のあと、質問と4つの発言（1・2・3・4）を読みます。"
+  },
+  "3": {
+   "title": "セット3 — 総合聴解（見積り・価格交渉）",
+   "mp3": "assets/ngay35-doan3.mp3",
+   "desc": "見積り・価格交渉 — 会話を聞き、3つの質問に答えましょう。商品代は80万円、設置費は15万円で、合計95万円です。5万円値引きして、90万円でご提案します。見積書は、まだ部長の承認を受けていません。12月10日木曜日までにA社に提出します。",
+   "lines": [
+    "A社への見積書の件でご相談があります。商品代は80万円、設置費は15万円で、合計95万円です。",
+    "分かった。値引きはどうなっているかな。",
+    "5万円値引きして、90万円でご提案したいと思います。なお、見積書は、まだ部長の承認を受けていません。",
+    "分かった。部長の承認を受けてから、12月10日木曜日までにA社に提出してくれ。",
+    "はい、承知いたしました。"
+   ],
+   "vi": [
+    "Tôi muốn trao đổi về báo giá gửi cho công ty A. Tiền hàng là 800.000 yên, phí lắp đặt là 150.000 yên, tổng cộng 950.000 yên. / Hiểu rồi. Giảm giá thì sao? / Tôi muốn giảm 50.000 yên và đề xuất với giá 900.000 yên. Báo giá vẫn chưa được trưởng phòng phê duyệt. / Hiểu rồi. Sau khi được trưởng phòng phê duyệt thì nộp cho công ty A trước thứ Năm ngày 10 tháng 12 nhé. / Vâng, tôi hiểu rồi."
+   ],
+   "en": [
+    "I would like to discuss the quotation for Company A. The product costs 800,000 yen and installation is 150,000 yen, for a total of 950,000 yen. / Understood. What about the discount? / I would like to discount 50,000 yen and propose 900,000 yen. The quotation has not yet received the manager's approval. / Understood. After getting the manager's approval, submit it to Company A by Thursday, December 10. / Yes, understood."
+   ],
+   "ja": [
+    "A社への見積書の件でご相談があります。商品代は80万円、設置費は15万円で、合計95万円です。",
+    "分かった。値引きはどうなっているかな。",
+    "5万円値引きして、90万円でご提案したいと思います。なお、見積書は、まだ部長の承認を受けていません。",
+    "分かった。部長の承認を受けてから、12月10日木曜日までにA社に提出してくれ。",
+    "はい、承知いたしました。"
+   ]
+  },
+  "4": {
+   "title": "セット4 — 総合聴解（在庫・発注・検品）",
+   "mp3": "assets/ngay35-doan4.mp3",
+   "desc": "在庫・発注・検品 — 会話を聞き、3つの質問に答えましょう。新商品は1,000個発注しました。検品が終わったのは850個で、そのうち不良品が20個ありました。残りの150個は、まだ検品が終わっていません。残りの150個の検品は12月11日金曜日までに終わる予定です。検品が終わった商品は12月14日月曜日から出荷できます。",
+   "lines": [
+    "新商品の在庫の件でご報告があります。新商品は、1,000個発注しました。検品が終わったのは、850個です。そのうち、不良品が20個ありました。残りの150個は、まだ検品が終わっていません。",
+    "分かった。残りの150個の検品はいつ終わるかな。",
+    "12月11日金曜日までに終わる予定です。なお、検品が終わった商品は、12月14日月曜日から出荷できます。",
+    "分かった。よろしくお願いします。"
+   ],
+   "vi": [
+    "Tôi xin báo cáo về hàng tồn kho của sản phẩm mới. Sản phẩm mới đã đặt 1.000 cái. Đã kiểm tra xong 850 cái. Trong đó có 20 cái bị lỗi. 150 cái còn lại vẫn chưa kiểm tra xong. / Hiểu rồi. 150 cái còn lại thì khi nào kiểm tra xong? / Dự kiến xong trước thứ Sáu ngày 11 tháng 12. Hàng đã kiểm tra xong thì có thể xuất kho từ thứ Hai ngày 14 tháng 12. / Hiểu rồi. Nhờ anh nhé."
+   ],
+   "en": [
+    "I would like to report on the new product's stock. We ordered 1,000 units of the new product. 850 units have been inspected. Of those, 20 were defective. The remaining 150 units have not yet been inspected. / Understood. When will the inspection of the remaining 150 units be finished? / It is scheduled to finish by Friday, December 11. Inspected products can be shipped from Monday, December 14. / Understood. Thank you."
+   ],
+   "ja": [
+    "新商品の在庫の件でご報告があります。新商品は、1,000個発注しました。検品が終わったのは、850個です。そのうち、不良品が20個ありました。残りの150個は、まだ検品が終わっていません。",
+    "分かった。残りの150個の検品はいつ終わるかな。",
+    "12月11日金曜日までに終わる予定です。なお、検品が終わった商品は、12月14日月曜日から出荷できます。",
+    "分かった。よろしくお願いします。"
+   ]
+  }
+ },
+ "segNames": [
+  "場面把握",
+  "発言聴解",
+  "総合聴解",
+  "総合聴解"
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "店員が商品を紙袋に入れています",
+    "店員が商品を包装しています",
+    "お客様が商品を受け取っています",
+    "店員がレシートを渡しています"
+   ],
+   "ans": "1",
+   "trap": "袋に入れる・包装する・受け取る・レシートを渡すを見分けること",
+   "explain": "Trong ảnh, nhân viên đang bỏ hàng vào túi giấy, khách đứng nhìn — hành động là 「袋に入れる」; 2 là bẫy (包装する là gói quà/giấy gói, không phải bỏ vào túi giấy); 3 sai (khách chưa nhận hàng — hàng vẫn trong tay nhân viên); 4 sai (nhân viên chưa đưa hóa đơn).",
+   "explain_en": "In the photo, the clerk is putting the product into a paper bag while the customer watches — the action is 「袋に入れる」; 2 is a trap (包装する means gift-wrapping, not putting into a bag); 3 is wrong (the customer has not received the product yet — it is still in the clerk's hands); 4 is wrong (no receipt is being handed over).",
+   "explain_ja": "写真では、店員が商品を紙袋に入れています（お客様は見ています）— 「袋に入れる」です。2はひっかけです（包装するはプレゼントを包むことで、袋に入れることではありません）。3は間違いです（お客様はまだ商品を受け取っていません — 商品はまだ店員の手にあります）。4も間違いです（レシートを渡していません）.",
+   "img": "assets/day35-L1a-scene.jpg",
+   "audio": "assets/day35-L1-q1.mp3",
+   "lines": [
+    "１番。",
+    "１。",
+    "店員が商品を紙袋に入れています。",
+    "２。",
+    "店員が商品を包装しています。",
+    "３。",
+    "お客様が商品を受け取っています。",
+    "４。",
+    "店員がレシートを渡しています。"
+   ],
+   "vi": [
+    "Câu 1.",
+    "1。",
+    "Nhân viên đang bỏ hàng vào túi giấy.",
+    "2。",
+    "Nhân viên đang gói hàng.",
+    "3。",
+    "Khách hàng đang nhận hàng.",
+    "4。",
+    "Nhân viên đang đưa hóa đơn."
+   ],
+   "en": [
+    "Question 1.",
+    "1。",
+    "The clerk is putting the product into a paper bag.",
+    "2。",
+    "The clerk is wrapping the product.",
+    "3。",
+    "The customer is receiving the product.",
+    "4。",
+    "The clerk is handing over the receipt."
+   ],
+   "ja": [
+    "第1問。",
+    "1。",
+    "店員が商品を紙袋に入れています。",
+    "2。",
+    "店員が商品を包装しています。",
+    "3。",
+    "お客様が商品を受け取っています。",
+    "4。",
+    "店員がレシートを渡しています。"
+   ],
+   "spokenOptions": true,
+   "spokenStem": true
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "値段は1,890円です",
+    "値段は1,980円です",
+    "値段は2,980円です",
+    "値段は1,090円です"
+   ],
+   "ans": "2",
+   "trap": "数字の聞き取り — 1,980円と1,890円を見分けること",
+   "explain": "Giá trên bảng là 1,980円; 1 là bẫy nghe nhầm 1,890 (chỉ khác một chữ số 9→8 ở hàng chục); 3 nghe nhầm 2,980 (chỉ khác chữ số đầu); 4 nghe nhầm 1,090 (chỉ khác hàng trăm).",
+   "explain_en": "The price tag says 1,980 yen; 1 is the mishearing trap 1,890 (only one digit differs, 9→8 in the tens place); 3 is the mishearing trap 2,980 (only the first digit differs); 4 is the mishearing trap 1,090 (the hundreds digit differs).",
+   "explain_ja": "値札には1,980円と書いてあります。1は聞き間違いのひっかけです（1,890円 — 十の位の9と8だけが違います）。3も聞き間違いのひっかけです（2,980円 — 最初の数字だけが違います）。4も聞き間違いのひっかけです（1,090円 — 百の位が違います）.",
+   "img": "assets/day35-L1b-scene.jpg",
+   "audio": "assets/day35-L1-q2.mp3",
+   "lines": [
+    "２番。",
+    "１。",
+    "値段は1,890円です。",
+    "２。",
+    "値段は1,980円です。",
+    "３。",
+    "値段は2,980円です。",
+    "４。",
+    "値段は1,090円です。"
+   ],
+   "vi": [
+    "Câu 2.",
+    "1。",
+    "Giá là 1.890 yên.",
+    "2。",
+    "Giá là 1.980 yên.",
+    "3。",
+    "Giá là 2.980 yên.",
+    "4。",
+    "Giá là 1.090 yên."
+   ],
+   "en": [
+    "Question 2.",
+    "1。",
+    "The price is 1,890 yen.",
+    "2。",
+    "The price is 1,980 yen.",
+    "3。",
+    "The price is 2,980 yen.",
+    "4。",
+    "The price is 1,090 yen."
+   ],
+   "ja": [
+    "第2問。",
+    "1。",
+    "値段は1,890円です。",
+    "2。",
+    "値段は1,980円です。",
+    "3。",
+    "値段は2,980円です。",
+    "4。",
+    "値段は1,090円です。"
+   ],
+   "spokenOptions": true,
+   "spokenStem": true
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "写真の内容と合っているものはどれですか。",
+   "opts": [
+    "時計は午後2時を指しています",
+    "時計は午前3時を指しています",
+    "時計は午後3時を指しています",
+    "時計は午後4時を指しています"
+   ],
+   "ans": "3",
+   "trap": "時計の時刻 — ポスターのセール時間と時計の針を取り違えないこと",
+   "explain": "Kim giờ chỉ số 3, kim phút chỉ số 12 → 午後3時 (đồng hồ treo trong cửa hàng ban ngày); 2 lấy cùng số 3 nhưng sai buổi (午前 — bẫy午前/午後）; 4 là giờセール ghi trênポスター (午後4時から), không phải giờ đồng hồ chỉ — bẫy lấy thông tin trênポスター làm giờ đồng hồ (mẫu Ngày 33 câu 3); 1 là giờ không có trong ảnh.",
+   "explain_en": "The hour hand points at 3 and the minute hand at 12 → 3 p.m. (a daytime shop clock); 2 takes the same number 3 but the wrong half of the day (a.m. — the a.m./p.m. trap); 4 is the sale time written on the poster (from 4 p.m.), not the time shown by the clock — the trap of taking the poster's information for the clock's time (as in Day 33, Q3); 1 is a time not in the photo.",
+   "explain_ja": "短針は3、長針は12を指しています → 午後3時です（昼間の店の時計です）。2は同じ数字3ですが、午前と午後を間違えています — 午前・午後のひっかけです。4はポスターに書いてあるセールの時間（午後4時から）で、時計の時間ではありません — ポスターの情報を時計の時間と取り違えるひっかけです（Day 33の問3と同じ型）。1は写真にない時間です.",
+   "img": "assets/day35-L1c-scene.jpg",
+   "audio": "assets/day35-L1-q3.mp3",
+   "lines": [
+    "３番。",
+    "１。",
+    "時計は午後2時を指しています。",
+    "２。",
+    "時計は午前3時を指しています。",
+    "３。",
+    "時計は午後3時を指しています。",
+    "４。",
+    "時計は午後4時を指しています。"
+   ],
+   "vi": [
+    "Câu 3.",
+    "1。",
+    "Đồng hồ chỉ 2 giờ chiều.",
+    "2。",
+    "Đồng hồ chỉ 3 giờ sáng.",
+    "3。",
+    "Đồng hồ chỉ 3 giờ chiều.",
+    "4。",
+    "Đồng hồ chỉ 4 giờ chiều."
+   ],
+   "en": [
+    "Question 3.",
+    "1。",
+    "The clock shows 2 p.m.",
+    "2。",
+    "The clock shows 3 a.m.",
+    "3。",
+    "The clock shows 3 p.m.",
+    "4。",
+    "The clock shows 4 p.m."
+   ],
+   "ja": [
+    "第3問。",
+    "1。",
+    "時計は午後2時を指しています。",
+    "2。",
+    "時計は午前3時を指しています。",
+    "3。",
+    "時計は午後3時を指しています。",
+    "4。",
+    "時計は午後4時を指しています。"
+   ],
+   "spokenOptions": true,
+   "spokenStem": true
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "会話のあと、顧客が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "お気をつけてお越しください。",
+    "お気をつけてお帰りください。",
+    "お気をつけてお出かけください。",
+    "お気をつけてお伺いください。"
+   ],
+   "ans": "1",
+   "trap": "お越しください・お帰りください・お出かけください・お伺いくださいの方向の取り違え",
+   "explain": "Người đến thăm ĐANG ĐẾN chỗ khách → khách nói 「お気をつけてお越しください」(đi cẩn thận nhé — hướng về phía mình); 2 お帰りください là tiễn khách VỀ (hướng ngược — khách chưa đến, chưa về); 3 お出かけください là tiễn người khác ĐI RA NGOÀI (sai hướng); 4 お伺いください là \"mời đến thăm\" — người NÓI (khách) không phải người đi thăm, sai hướng (người đi thăm là営業担当）.",
+   "explain_en": "The visitor is ON THE WAY to the customer → the customer says 「お気をつけてお越しください」 (please come carefully — direction toward the speaker); 2 お帰りください sends someone HOME (the opposite direction — the visitor has not arrived yet, let alone left); 3 お出かけください sends someone OUT (wrong direction); 4 お伺いください means \"please visit\" — the SPEAKER (the customer) is not the one visiting, so the direction is wrong (the visitor is the sales rep).",
+   "explain_ja": "訪問者は今、お客様のところに来る途中です → お客様は「お気をつけてお越しください」と言います（自分のほうへ来る向きです）。2のお帰りくださいは帰る人を送る言葉です（逆の向き — 訪問者はまだ来ていません）。3のお出かけくださいは外へ出る人を送る言葉です（向きが違います）。4のお伺いくださいは「訪問してください」という意味で、話す人（お客様）は訪問する側ではありません — 向きが逆です（訪問するのは営業担当です）.",
+   "img": "assets/day35-seg2-q4.jpg",
+   "audio": "assets/day35-L2-q4.mp3",
+   "lines": [
+    "12月7日月曜日午前10時の訪問ですが、電車の遅れで、午前10時30分ごろになりそうです。申し訳ございません。",
+    "はい、分かりました。",
+    "次に、顧客が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "お気をつけてお越しください。",
+    "２。",
+    "お気をつけてお帰りください。",
+    "３。",
+    "お気をつけてお出かけください。",
+    "４。",
+    "お気をつけてお伺いください。"
+   ],
+   "vi": [
+    "Cuộc hẹn thăm vào thứ Hai ngày 7 tháng 12 lúc 10 giờ sáng, nhưng do tàu chậm nên tôi sẽ đến khoảng 10 giờ 30. Xin lỗi.",
+    "Vâng, tôi hiểu rồi.",
+    "Tiếp theo, câu nào khách hàng nói là phù hợp nhất?",
+    "1。",
+    "Xin hãy đến cẩn thận nhé.",
+    "2。",
+    "Xin hãy về cẩn thận nhé.",
+    "3。",
+    "Xin hãy đi cẩn thận nhé.",
+    "4。",
+    "Xin hãy đến thăm cẩn thận nhé."
+   ],
+   "en": [
+    "About the visit on Monday, December 7 at 10 a.m. — the train is delayed, so I will arrive around 10:30. I am sorry.",
+    "Yes, I understand.",
+    "Next, which is the most appropriate thing for the customer to say?",
+    "1。",
+    "Please come carefully.",
+    "2。",
+    "Please go home carefully.",
+    "3。",
+    "Please go out carefully.",
+    "4。",
+    "Please visit carefully."
+   ],
+   "ja": [
+    "12月7日月曜日午前10時の訪問ですが、電車の遅れで、午前10時30分ごろになりそうです。申し訳ございません。",
+    "はい、分かりました。",
+    "次に、顧客が言うのに最もふさわしいものはどれですか。",
+    "1。",
+    "お気をつけてお越しください。",
+    "2。",
+    "お気をつけてお帰りください。",
+    "3。",
+    "お気をつけてお出かけください。",
+    "4。",
+    "お気をつけてお伺いください。"
+   ],
+   "spokenOptions": true
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "会話のあと、顧客が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "はじめまして。よろしくお願いいたします。",
+    "お世話になっております。",
+    "こちらこそ、はじめまして。",
+    "ご苦労さまです。"
+   ],
+   "ans": "1",
+   "trap": "初対面のあいさつ — 決まった言い方を選ぶこと",
+   "explain": "Lần đầu gặp mặt → đáp lại bằng câu chào初対面 chuẩn 「はじめまして。よろしくお願いいたします」; 2 お世話になっております là câu chào với người ĐÃ quen biết/có quan hệ làm ăn — sai ngữ cảnh初対面； 3 「こちらこそ、はじめまして」là cách nói không tự nhiên (こちらこそ đi với よろしくお願いいたします, không đi với はじめまして); 4 ご苦労さまです là cấp trên nói với cấp dưới — sai hướng kính ngữ (khách nói với営業担当 không dùng câu này).",
+   "explain_en": "This is a first meeting → the standard first-meeting reply is 「はじめまして。よろしくお願いいたします」; 2 お世話になっております is a greeting for someone you ALREADY know or do business with — wrong for a first meeting; 3 「こちらこそ、はじめまして」 is unnatural (こちらこそ goes with よろしくお願いいたします, not with はじめまして); 4 ご苦労さまです is said by a superior to a subordinate — the wrong keigo direction (the customer does not say this to a sales rep).",
+   "explain_ja": "初対面です → 決まった初対面のあいさつ「はじめまして。よろしくお願いいたします」です。2のお世話になっておりますは、すでに知っている人・取引のある人へのあいさつで、初対面には合いません。3の「こちらこそ、はじめまして」は不自然な言い方です（こちらこそは「よろしくお願いいたします」と使います）。4のご苦労さまですは目上の人が目下の人に言う言葉で、向きが逆です（お客様が営業担当に言う言葉ではありません）.",
+   "img": "assets/day35-seg2-q5.jpg",
+   "audio": "assets/day35-L2-q5.mp3",
+   "lines": [
+    "はじめまして。ABC商事の佐藤と申します。",
+    "はい。",
+    "次に、顧客が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "はじめまして。よろしくお願いいたします。",
+    "２。",
+    "お世話になっております。",
+    "３。",
+    "こちらこそ、はじめまして。",
+    "４。",
+    "ご苦労さまです。"
+   ],
+   "vi": [
+    "Xin chào, tôi là Sato của công ty thương mại ABC.",
+    "Vâng.",
+    "Tiếp theo, câu nào khách hàng nói là phù hợp nhất?",
+    "1。",
+    "Xin chào, rất mong được hợp tác.",
+    "2。",
+    "Cảm ơn anh đã luôn giúp đỡ.",
+    "3。",
+    "Tôi cũng vậy, xin chào.",
+    "4。",
+    "Anh vất vả rồi."
+   ],
+   "en": [
+    "Hello, I am Sato from ABC Trading.",
+    "Yes.",
+    "Next, which is the most appropriate thing for the customer to say?",
+    "1。",
+    "Hello, I look forward to working with you.",
+    "2。",
+    "Thank you for your continued support.",
+    "3。",
+    "Likewise, hello.",
+    "4。",
+    "Good work."
+   ],
+   "ja": [
+    "はじめまして。ABC商事の佐藤と申します。",
+    "はい。",
+    "次に、顧客が言うのに最もふさわしいものはどれですか。",
+    "1。",
+    "はじめまして。よろしくお願いいたします。",
+    "2。",
+    "お世話になっております。",
+    "3。",
+    "こちらこそ、はじめまして。",
+    "4。",
+    "ご苦労さまです。"
+   ],
+   "spokenOptions": true
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "会話のあと、営業担当が次に言うのに最もふさわしいものはどれですか。",
+   "opts": [
+    "ありがとうございます。では、12月8日火曜日の午後2時にお伺いいたします。",
+    "ありがとうございます。では、12月8日火曜日の午前2時にお伺いいたします。",
+    "ありがとうございます。では、12月8日火曜日の午後3時にお伺いいたします。",
+    "ありがとうございます。では、12月8日火曜日の午後2時に変更します。"
+   ],
+   "ans": "1",
+   "trap": "決まった打ち合わせの時間の確認 — 合意済みの日時をそのまま繰り返すこと",
+   "explain": "Giờ打ち合わせ đã chốt là 12月8日火曜日 午後2時 (khách đã đồng ý) → xác nhận lại đúng ngày + đúng giờ + cảm ơn; 2 đổi sang午前2時 (bẫy午前/午後 — giờ họp không bao giờ là 2 giờ sáng); 3 đổi sang午後3時 (bẫy lấy giờ khác); 4 nói \"tôi sẽ đổi (sang午後2時)\" trong khi hai bên đã thống nhất xong — sai vai (người đổi là営業担当 đã chốt rồi, không còn \"đổi\" nữa; mẫu Ngày 33 câu 5/6).",
+   "explain_en": "The meeting time is already agreed as Tuesday, December 8, 2 p.m. (the customer has accepted) → confirm the exact date and time and thank them; 2 switches to 2 a.m. (the a.m./p.m. trap — a meeting is never at 2 a.m.); 3 switches to 3 p.m. (the trap of taking another time); 4 says \"I will change it (to 2 p.m.)\" even though both sides have already agreed — the wrong role (as in Day 33, Q5/Q6).",
+   "explain_ja": "打ち合わせは12月8日火曜日の午後2時に決まっています（お客様は了承済みです）→ その日と時間をそのまま確認して、お礼を言います。2は午前2時にしています（午前・午後のひっかけ — 打ち合わせが午前2時になることはありません）。3は午後3時にしています（ほかの時間を使うひっかけです）。4は両方とも合意済みなのに「変更します」と言っています — 立場が違います（Day 33の問5・問6と同じ型）.",
+   "img": "assets/day35-seg2-q6.jpg",
+   "audio": "assets/day35-L2-q6.mp3",
+   "lines": [
+    "12月8日火曜日の打ち合わせは、午後2時でよろしいでしょうか。",
+    "はい、問題ありません。",
+    "次に、営業担当が言うのに最もふさわしいものはどれですか。",
+    "１。",
+    "ありがとうございます。では、12月8日火曜日の午後2時にお伺いいたします。",
+    "２。",
+    "ありがとうございます。では、12月8日火曜日の午前2時にお伺いいたします。",
+    "３。",
+    "ありがとうございます。では、12月8日火曜日の午後3時にお伺いいたします。",
+    "４。",
+    "ありがとうございます。では、12月8日火曜日の午後2時に変更します。"
+   ],
+   "vi": [
+    "Cuộc họp vào thứ Ba ngày 8 tháng 12 lúc 2 giờ chiều có được không ạ?",
+    "Vâng, không có vấn đề gì.",
+    "Tiếp theo, câu nào nhân viên kinh doanh nói là phù hợp nhất?",
+    "1。",
+    "Cảm ơn anh. Vậy tôi sẽ đến thăm vào thứ Ba ngày 8 tháng 12 lúc 2 giờ chiều.",
+    "2。",
+    "… lúc 2 giờ sáng.",
+    "3。",
+    "… lúc 3 giờ chiều.",
+    "4。",
+    "… tôi sẽ đổi sang 2 giờ chiều."
+   ],
+   "en": [
+    "Is 2 p.m. on Tuesday, December 8 all right for the meeting?",
+    "Yes, no problem.",
+    "Next, which is the most appropriate thing for the sales rep to say?",
+    "1。",
+    "Thank you. Then I will visit on Tuesday, December 8 at 2 p.m.",
+    "2。",
+    "… at 2 a.m.",
+    "3。",
+    "… at 3 p.m.",
+    "4。",
+    "… I will change it to 2 p.m."
+   ],
+   "ja": [
+    "12月8日火曜日の打ち合わせは、午後2時でよろしいでしょうか。",
+    "はい、問題ありません。",
+    "次に、営業担当が言うのに最もふさわしいものはどれですか。",
+    "1。",
+    "ありがとうございます。では、12月8日火曜日の午後2時にお伺いいたします。",
+    "2。",
+    "ありがとうございます。では、12月8日火曜日の午前2時にお伺いいたします。",
+    "3。",
+    "ありがとうございます。では、12月8日火曜日の午後3時にお伺いいたします。",
+    "4。",
+    "ありがとうございます。では、12月8日火曜日の午後2時に変更します。"
+   ],
+   "spokenOptions": true
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "値引き後の見積りの金額はいくらですか。",
+   "opts": [
+    "80万円",
+    "90万円",
+    "95万円",
+    "100万円"
+   ],
+   "ans": "2",
+   "trap": "値引き後の金額 — 95万円−5万円",
+   "explain": "合計95万円 − 値引き5万円 = 90万円; 1 là商品代のみ (80万円 — quên cộng設置費 và quên trừ値引き）; 3 là合計値引き前 (95万円 — quên trừ 5万円）; 4 là 95万円 + 5万円 (cộng nhầm値引き thay vì trừ).",
+   "explain_en": "Total 950,000 yen − 50,000 yen discount = 900,000 yen; 1 is only the product price (800,000 yen — forgot to add the installation fee and forgot the discount); 3 is the pre-discount total (950,000 yen — forgot to subtract 50,000 yen); 4 is 950,000 + 50,000 yen (added the discount instead of subtracting it).",
+   "explain_ja": "合計95万円 − 値引き5万円 = 90万円です。1は商品代だけです（80万円 — 設置費を足すのを忘れ、値引きを引くのを忘れています）。3は値引き前の合計です（95万円 — 5万円を引くのを忘れています）。4は95万円 + 5万円です（値引きを足してしまっています）."
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "見積書について正しいものはどれですか。",
+   "opts": [
+    "すでに部長の承認を受けている",
+    "まだ部長の承認を受けていないので、承認を受けてから提出する",
+    "12月10日木曜日に部長の承認を受ける",
+    "A社にすでに提出している"
+   ],
+   "ans": "2",
+   "trap": "見積書の承認 — まだ〜ていない（未承認）",
+   "explain": "見積書はまだ部長の承認を受けていない — bẫy まだ〜ていない; hệ quả: 承認を受けてから提出する (課長 đã dặn); 1 là bẫy \"đã xong rồi\"; 3 lấy hạn提出 (12月10日) làm ngày承認 — bẫy gắn chéo ngày↔sự kiện; 4 sai (chưa nộp — phải承認 xong mới nộp).",
+   "explain_en": "The quotation has not yet received the manager's approval — the まだ〜ていない trap; the consequence is to submit it after getting approval (as the section chief instructed); 1 is the \"already done\" trap; 3 takes the submission deadline (December 10) for the approval date — the date ↔ event cross-binding trap; 4 is wrong (it has not been submitted — approval comes first).",
+   "explain_ja": "見積書はまだ部長の承認を受けていません — まだ〜ていないのひっかけです。結果として、承認を受けてから提出します（課長の指示です）。1は「もう終わった」というひっかけです。3は提出期限（12月10日）を承認の日としています — 日と行事を取り違えるひっかけです。4は間違いです（まだ提出していません — 承認を受けてから提出します）."
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "見積書はいつまでにA社に提出しますか。",
+   "opts": [
+    "12月9日水曜日まで",
+    "12月10日木曜日まで",
+    "12月11日金曜日まで",
+    "12月14日月曜日まで"
+   ],
+   "ans": "2",
+   "trap": "提出期限 — 12月10日木曜日",
+   "explain": "提出期限は12月10日木曜日まで; 1 là ngày trước期限 (12月9日 — không được nhắc trong hội thoại về提出）; 3 là ngày trong bộ 4 (12月11日 là hạn検品 — bẫy lấy ngày của bộ khác); 4 là ngày trong bộ 4 (12月14日 là ngày出荷 — bẫy lấy ngày của sự kiện khác).",
+   "explain_en": "The submission deadline is Thursday, December 10; 1 is the day before the deadline (December 9 — never mentioned for the submission); 3 is a date from set 4 (December 11 is the inspection deadline — the trap of taking another set's date); 4 is a date from set 4 (December 14 is the shipping date — the trap of taking another event's date).",
+   "explain_ja": "提出期限は12月10日木曜日までです。1は期限の前の日です（12月9日 — 提出について出てきません）。3はセット4の日です（12月11日は検品の期限 — ほかのセットの日を使うひっかけです）。4もセット4の日です（12月14日は出荷の日 — ほかの行事の日を使うひっかけです）."
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "検品が終わった商品は何個ですか。",
+   "opts": [
+    "1,000個",
+    "150個",
+    "20個",
+    "850個"
+   ],
+   "ans": "4",
+   "trap": "検品が終わった数 — 850個",
+   "explain": "検品済みは850個; 1 là số発注 (1,000個 — bẫy lấy tổng số đặt hàng làm số đã kiểm); 2 là số CHƯA kiểm (150個 — bẫy lấy số còn lại); 3 là số不良品 (20個 — bẫy lấy số lỗi).",
+   "explain_en": "850 items have been inspected; 1 is the ordered quantity (1,000 items — the trap of taking the total order for the inspected count); 2 is the NOT-YET-inspected count (150 items — the trap of taking the remaining count); 3 is the defective count (20 items — the trap of taking the defect number).",
+   "explain_ja": "検品が終わったのは850個です。1は発注数です（1,000個 — 発注数を検品数と取り違えるひっかけです）。2はまだ検品していない数です（150個 — 残りの数を使うひっかけです）。3は不良品の数です（20個 — 不良品の数を使うひっかけです）."
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "不良品は何個ありましたか。",
+   "opts": [
+    "150個",
+    "850個",
+    "20個",
+    "830個"
+   ],
+   "ans": "3",
+   "trap": "不良品の数 — 20個（良品830個との取り違え）",
+   "explain": "不良品は20個; 1 là số CHƯA kiểm (150個）; 2 là số検品済み (850個）; 4 là số良品 (850 − 20 = 830個 — bẫy tính ra số hàng tốt rồi chọn nhầm).",
+   "explain_en": "There were 20 defective items; 1 is the not-yet-inspected count (150 items); 2 is the inspected count (850 items); 4 is the number of GOOD items (850 − 20 = 830 — the trap of computing the good count and picking it by mistake).",
+   "explain_ja": "不良品は20個ありました。1はまだ検品していない数です（150個）。2は検品が終わった数です（850個）。4は良品の数です（850 − 20 = 830個 — 良品の数を計算して、間違えて選ぶひっかけです）."
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "残りの商品の検品について正しいものはどれですか。",
+   "opts": [
+    "すでに終わっている",
+    "12月14日月曜日に終わる予定だ",
+    "検品する必要はない",
+    "12月11日金曜日までに終わる予定だ"
+   ],
+   "ans": "4",
+   "trap": "残りの検品 — まだ〜ていない + 検品完了日と出荷日の取り違え",
+   "explain": "残り150個はまだ検品が終わっていない — bẫy まだ〜ていない; dự kiến xong trước 12月11日金曜日; 1 là bẫy \"đã xong rồi\"; 2 lấy ngày出荷 (12月14日月曜日) làm ngày検品 xong — bẫy gắn chéo ngày↔sự kiện; 3 sai (vẫn cần kiểm — 150個 chưa kiểm xong).",
+   "explain_en": "The remaining 150 items have not yet been inspected — the まだ〜ていない trap; they are scheduled to be finished by Friday, December 11; 1 is the \"already done\" trap; 2 takes the shipping date (Monday, December 14) for the inspection date — the date ↔ event cross-binding trap; 3 is wrong (inspection is still needed — 150 items are not yet inspected).",
+   "explain_ja": "残りの150個はまだ検品が終わっていません — まだ〜ていないのひっかけです。12月11日金曜日までに終わる予定です。1は「もう終わった」というひっかけです。2は出荷の日（12月14日月曜日）を検品の日としています — 日と行事を取り違えるひっかけです。3は間違いです（検品は必要です — 150個はまだ検品が終わっていません）."
+  }
+ ],
+ "instructions": "<li>聴解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>聴解4セット</strong> で、各セットに問題が3問あり、<strong>セットの3問はすべて1画面に一緒に</strong>、そのセットの再生ボタンのすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">場面把握</span></strong>：店舗・接客 — 1番は店員の行動（商品を紙袋に入れる）、2番は値札の値段（1,980円）、3番は時計の時刻（午後3時）について、4つの発言を聞いて絵に合うものを選びます。絵をよく見てから聞きましょう。セット2は <strong><span class=\"jp\">発言聴解</span></strong>（顧客訪問・アポイント）：訪問の遅れの連絡、初対面のあいさつ、打ち合わせの時間の確認 — 会話のあと、次に言うのに最もふさわしい発言を選びます。会話のあと、質問と4つの発言も音声で読みます。セット3は <strong><span class=\"jp\">総合聴解</span></strong>（見積り・価格交渉）：商品代80万円と設置費15万円で合計95万円、5万円値引きして90万円、見積書はまだ部長の承認を受けていません。セット4は <strong><span class=\"jp\">総合聴解</span></strong>（在庫・発注・検品）：新商品は1,000個発注し、検品が終わったのは850個、そのうち不良品が20個、残りの150個はまだ検品が終わっていません。</li>\n          <li>セット3とセット4に <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋対象」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。セット3の問8は見積書の承認、セット4の問12は残り150個の検品が対象です。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴解 — 第35回 聴解練習（タイムテスト）",
+  "questionInfo": "12問 · 4セット",
+  "time": "40分",
+  "format": "場面把握 · 発言聴解（顧客訪問・アポイント） · 総合聴解（見積り・価格交渉 + 在庫・発注・検品）"
+ },
+ "tips": "<p><strong>場面把握の見方：</strong>音声を聞く前に、絵をよく見て、誰が・何をしているか、値段、時計をメモしましょう。1番は店員の行動、2番は値札の値段、3番は時計の時刻 — 4つの発言はどれも絵の一部について述べていますが、絵に合うのは1つだけです。袋に入れることと包装すること、受け取ることとレシートを渡すことを見分けましょう。数字の問題では、1,980円と1,890円のように、1桁だけ違う数字に注意しましょう。時計の問題では、ポスターに書いてあるセールの時間（午後4時から）と、時計の針が指す時刻（午後3時）を取り違えないようにしましょう。</p>\n<p><strong>数字の項目名と <span class=\"jp\">まだ〜ていない</span>：</strong>セット3 — 数字ごとに項目名を付けましょう（見積りの合計95万円＝商品代80万円＋設置費15万円、値引き5万円→90万円）。問われている金額だけを正確に読みます。「見積書の提出→12/10木まで」「承認→まだ」と、聞いたらすぐ行を書きましょう。セット4 — 「発注→1,000個」「検品済み→850個」「不良品→20個」「残り→150個（まだ検品が終わっていない）」と、聞いたらすぐ行を書きましょう。良品は850−20＝830個です。見積書の承認と残りの検品は「まだ〜ていない」— 「未＋対象」をメモしましょう。「残りの検品→12/11金までに終わる予定」「出荷→12/14月から」と、日と行事を取り違えないようにしましょう。</p>\n<p><strong>発言聴解の聞き方：</strong>会話が終わったらまず決まった事実（訪問は12月7日月曜日午前10時→午前10時30分ごろ、打ち合わせは12月8日火曜日午後2時）をメモしてから、4つの発言を聞きましょう。敬語の方向に注意しましょう — お越しください（相手が自分のほうへ来る）とお伺いください（自分が相手のところへ行く）は向きが逆です。初対面は決まったあいさつ「はじめまして。よろしくお願いいたします」です。古い日を守る発言、役割を間違えた発言、取り消しの発言はすぐに除外できます。</p>",
+ "footerNote": "第35回 — 練習 聴解（タイムテスト）：場面把握 店舗・接客（商品を紙袋に入れる店員・1,980円の値札・午後3時の時計）、発言聴解 顧客訪問・アポイント（訪問の遅れの連絡・初対面のあいさつ・打ち合わせの時間の確認）、総合聴解 見積り・価格交渉（商品代80万円と設置費15万円で合計95万円、5万円値引きして90万円、見積書はまだ部長の承認を受けていない）と在庫・発注・検品（新商品は1,000個発注し、検品が終わったのは850個、そのうち不良品が20個、残りの150個はまだ検品が終わっていない）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第35回の聴解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
+  },
+  {
+   "min": 0,
+   "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+  }
+ ]
+}
