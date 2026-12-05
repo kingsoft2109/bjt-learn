@@ -187,7 +187,27 @@
     vexWrong:      {ja:'❌ 不正解', vi:'❌ Chưa đúng', en:'❌ Not quite'},
     vexAnswerIs:   {ja:'正解：', vi:'Đáp án đúng: ', en:'Correct answer: '},
     vexReview:     {ja:'このグループの単語まとめ', vi:'Ôn nhanh các từ trong nhóm', en:"Quick review — this group's words"},
-    vexLoadErr:    {ja:'問題データを読み込めませんでした。通信環境を確認して、もう一度お試しください。', vi:'Không tải được dữ liệu bài tập. Kiểm tra kết nối rồi thử lại nhé.', en:'Could not load the exercise data. Check your connection and try again.'}
+    vexLoadErr:    {ja:'問題データを読み込めませんでした。通信環境を確認して、もう一度お試しください。', vi:'Không tải được dữ liệu bài tập. Kiểm tra kết nối rồi thử lại nhé.', en:'Could not load the exercise data. Check your connection and try again.'},
+    /* --- v2 real-exam session (Mock 01 pilot) --- */
+    v2SessLabel:   {ja:'受験形式：', vi:'Hình thức làm bài:', en:'Session format:'},
+    v2SessTest:    {ja:'模擬試験 — 本番形式（順番どおり・移動不可）', vi:'Thi thử — như thi thật (làm tuần tự, không nhảy câu)', en:'Mock test — real-exam format (sequential, no jumping)'},
+    v2SessPrac:    {ja:'練習 — 自由に移動・聞き直し可能', vi:'Luyện tập — di chuyển tự do, nghe lại được', en:'Practice — move freely, replay allowed'},
+    v2SessTestNote:{ja:'本番形式：3部を順番に進み、セクションを飛ばすことはできません。第1部・第2部の音声は自動で1回だけ再生され、終わると次の問題へ進みます。途中で閉じても、同じ問題から再開できます。', vi:'Hình thức thi thật: làm lần lượt cả 3 phần, không nhảy section. Audio Phần 1–2 tự phát đúng 1 lần, hết audio tự chuyển câu. Đóng trang giữa chừng vẫn mở lại đúng câu đang làm.', en:'Real-exam format: work through all 3 parts in order — no skipping sections. Part 1–2 audio plays automatically, once only, and the test advances when it ends. You can close the page and resume at the same question.'},
+    v2SessPracNote:{ja:'練習形式：問題一覧から自由に移動でき、音声も聞き直せます（従来どおり）。', vi:'Hình thức luyện tập: di chuyển tự do bằng danh sách câu hỏi, nghe lại audio thoải mái (như trước nay).', en:'Practice format: jump freely via the question list and replay audio (the existing behaviour).'},
+    v2ResumeBtn:   {ja:'▶ 途中から再開する', vi:'▶ Làm tiếp từ chỗ đang dở', en:'▶ Resume where you left off'},
+    v2Discard:     {ja:'破棄して最初から', vi:'Xoá và làm lại từ đầu', en:'Discard & start over'},
+    v2ResumeInfo:  {ja:'前回の模擬試験が途中で保存されています：第{p}部 · 問題{q}から再開できます。', vi:'Bài thi thử trước đang lưu dở: mở lại từ Phần {p} · Câu {q}.', en:'An unfinished mock test is saved: resume at Part {p} · Question {q}.'},
+    v2BreakTitle:  {ja:'休憩 — 次のセクションの準備', vi:'Nghỉ — chuẩn bị cho section tiếp theo', en:'Break — get ready for the next section'},
+    v2BreakText:   {ja:'1分間の休憩です。タイマーは止まっています。準備ができたら「セクションを開始」を押してください。', vi:'Nghỉ 1 phút. Đồng hồ của phần đang tạm dừng. Sẵn sàng thì bấm "Bắt đầu section".', en:'A 1-minute break. The part timer is paused. Press "Start section" when you are ready.'},
+    v2BreakStart:  {ja:'セクションを開始', vi:'Bắt đầu section', en:'Start section'},
+    v2EstScore:    {ja:'推定スコア（800点満点）', vi:'Điểm ước lượng (thang 800)', en:'Estimated score (out of 800)'},
+    v2EstLevel:    {ja:'推定レベル', vi:'Mức ước lượng', en:'Estimated level'},
+    v2EstimateWord:{ja:'推定', vi:'ước lượng', en:'estimated'},
+    v2EstDisclaimer:{ja:'※ /800のスコアとレベルは正答率からの推定であり、公式のスコアではありません。', vi:'※ Điểm /800 và mức J ở trên là ước lượng từ tỉ lệ đúng, không phải điểm chính thức.', en:'※ The /800 score and level above are estimates from your accuracy, not official scores.'},
+    v2AnswerGrid:  {ja:'回答一覧（色分け）', vi:'Lưới đáp án (theo màu)', en:'Answer grid'},
+    v2FmtTitle:    {ja:'出題形式別の結果', vi:'Kết quả theo dạng đề', en:'Results by question format'},
+    v2HistoryTitle:{ja:'受験履歴（この端末に保存）', vi:'Lịch sử làm bài (lưu trên máy này)', en:'Attempt history (saved on this device)'},
+    v2AutoNote:    {ja:'本番形式：音声は自動で1回だけ再生されます。', vi:'Chế độ thi thật: audio tự phát đúng 1 lần.', en:'Mock-test mode: audio plays automatically, once only.'}
   };
 
   function t(key){
