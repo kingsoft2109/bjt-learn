@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "houkoku-renraku",
+   "date": "2026-12-06",
+   "dialogue": [
+    {
+     "speaker": "kobayashi",
+     "jp": "本日は、お時間をいただき、ありがとうございます。",
+     "vi": "Hôm nay, cảm ơn chị đã dành thời gian cho tôi.",
+     "en": "Thank you for taking the time to meet me today."
+    },
+    {
+     "speaker": "murakami",
+     "jp": "ええ。納品の件ですね。",
+     "vi": "Vâng. Chuyện giao hàng đúng không?",
+     "en": "Yes. It's about the delivery, isn't it?"
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "はい、申し訳ございません。12月4日の納品が遅れてしまいまして…",
+     "vi": "Vâng, tôi vô cùng xin lỗi. Đơn hàng giao ngày 4 tháng 12 đã bị chậm trễ…",
+     "en": "Yes, I'm terribly sorry. The delivery scheduled for December 4th has been delayed…"
+    },
+    {
+     "speaker": "murakami",
+     "jp": "そうですか。",
+     "vi": "Vậy à.",
+     "en": "I see."
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "言い訳になりますが、生産ラインに不具合が出たんです。",
+     "vi": "Nói ra thì như biện minh, nhưng dây chuyền sản xuất đã gặp sự cố.",
+     "en": "This may sound like an excuse, but there was a malfunction on the production line."
+    },
+    {
+     "speaker": "murakami",
+     "jp": "そうですか。いつ納品できるんですか。",
+     "vi": "Vậy à. Vậy khi nào thì giao được?",
+     "en": "I see. Then when can you deliver?"
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "はい。12月7日に300個を先に、分割納品させていただきます。",
+     "vi": "Vâng. Ngày 7 tháng 12, chúng tôi sẽ giao trước 300 chiếc, chia làm hai đợt.",
+     "en": "Yes. On December 7th, we will first deliver 300 units as a split delivery."
+    },
+    {
+     "speaker": "murakami",
+     "jp": "300個あれば、まず現場は回りますね。",
+     "vi": "Có 300 chiếc thì trước mắt hiện trường vẫn chạy được.",
+     "en": "With 300 units, the site can keep running for now."
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "残りの200個は、12月8日に納品いたします。",
+     "vi": "200 chiếc còn lại sẽ được giao vào ngày 8 tháng 12.",
+     "en": "The remaining 200 units will be delivered on December 8th."
+    },
+    {
+     "speaker": "murakami",
+     "jp": "分かりました。正式な日程を、今日中にメールで送ってください。",
+     "vi": "Tôi hiểu rồi. Hãy gửi lịch trình chính thức qua email trong hôm nay nhé.",
+     "en": "Understood. Please send me the official schedule by email today."
+    }
+   ],
+   "duration_sec": 66,
+   "situation": {
+    "jp": "言いわけをする",
+    "vi": "Giải thích lý do giao hàng trễ",
+    "en": "Giving an excuse for a late delivery"
+   },
+   "slug": "iiwake-wo-suru",
+   "vocabulary": [
+    {
+     "jp": "言い訳",
+     "reading": "いいわけ",
+     "vi": "lời biện minh",
+     "en": "excuse"
+    },
+    {
+     "jp": "納品",
+     "reading": "のうひん",
+     "vi": "giao hàng",
+     "en": "delivery"
+    },
+    {
+     "jp": "遅れる",
+     "reading": "おくれる",
+     "vi": "bị chậm trễ",
+     "en": "to be delayed"
+    },
+    {
+     "jp": "生産ライン",
+     "reading": "せいさんらいん",
+     "vi": "dây chuyền sản xuất",
+     "en": "production line"
+    },
+    {
+     "jp": "不具合",
+     "reading": "ふぐあい",
+     "vi": "sự cố, trục trặc",
+     "en": "malfunction, defect"
+    },
+    {
+     "jp": "分割納品",
+     "reading": "ぶんかつのうひん",
+     "vi": "giao hàng chia đợt",
+     "en": "split delivery"
+    },
+    {
+     "jp": "申し訳ございません",
+     "reading": "もうしわけございません",
+     "vi": "tôi vô cùng xin lỗi",
+     "en": "I'm terribly sorry"
+    },
+    {
+     "jp": "正式",
+     "reading": "せいしき",
+     "vi": "chính thức",
+     "en": "official, formal"
+    },
+    {
+     "jp": "現場",
+     "reading": "げんば",
+     "vi": "hiện trường, công trường",
+     "en": "work site"
+    }
+   ]
+  },
+  {
    "category": "tehai-logistics",
    "date": "2026-12-05",
    "dialogue": [
