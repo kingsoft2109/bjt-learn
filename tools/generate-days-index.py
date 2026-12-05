@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EXAMS = ROOT / "data" / "exams"
 OUT = EXAMS / "days.json"
-GENERATED_AT = "2026-12-02"  # bump when regenerating
+GENERATED_AT = "2026-12-05"  # bump when regenerating
 
 TYPE_LABELS = {
     "choukai":    {"ja": "聴解",   "vi": "Nghe hiểu",        "en": "Listening"},
@@ -54,11 +54,12 @@ def ans_format(questions):
     return "mixed"
 
 def main():
+    day_files = [p for p in EXAMS.glob("day*.json")
+                 if re.fullmatch(r"day\d+\.json", p.name)]
     day_files = sorted(
-        EXAMS.glob("day*.json"),
+        day_files,
         key=lambda p: int(re.search(r"day(\d+)\.json$", p.name).group(1)),
     )
-    day_files = [p for p in day_files if re.fullmatch(r"day\d+\.json", p.name)]
     if not day_files:
         sys.exit("No day*.json files found in data/exams/")
 

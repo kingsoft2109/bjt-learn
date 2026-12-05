@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-04",
+ "generatedAt": "2026-12-05",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 34,
- "totalQuestions": 396,
+ "totalDays": 35,
+ "totalQuestions": 408,
  "days": [
   {
    "day": 1,
@@ -144,7 +144,7 @@
    },
    "dataUrl": "data/exams/day3.json",
    "hasJs": true,
-   "sizeBytes": 17939
+   "sizeBytes": 17956
   },
   {
    "day": 4,
@@ -192,7 +192,7 @@
    },
    "dataUrl": "data/exams/day4.json",
    "hasJs": true,
-   "sizeBytes": 20517
+   "sizeBytes": 20542
   },
   {
    "day": 5,
@@ -349,7 +349,7 @@
    },
    "dataUrl": "data/exams/day7.json",
    "hasJs": true,
-   "sizeBytes": 24976
+   "sizeBytes": 24782
   },
   {
    "day": 8,
@@ -506,7 +506,7 @@
    },
    "dataUrl": "data/exams/day10.json",
    "hasJs": true,
-   "sizeBytes": 24882
+   "sizeBytes": 24642
   },
   {
    "day": 11,
@@ -761,7 +761,7 @@
    },
    "dataUrl": "data/exams/day15.json",
    "hasJs": true,
-   "sizeBytes": 28360
+   "sizeBytes": 28340
   },
   {
    "day": 16,
@@ -815,7 +815,7 @@
    },
    "dataUrl": "data/exams/day16.json",
    "hasJs": true,
-   "sizeBytes": 22467
+   "sizeBytes": 22114
   },
   {
    "day": 17,
@@ -918,7 +918,7 @@
    },
    "dataUrl": "data/exams/day18.json",
    "hasJs": true,
-   "sizeBytes": 31644
+   "sizeBytes": 31624
   },
   {
    "day": 19,
@@ -1075,7 +1075,7 @@
    },
    "dataUrl": "data/exams/day21.json",
    "hasJs": true,
-   "sizeBytes": 30694
+   "sizeBytes": 30674
   },
   {
    "day": 22,
@@ -1129,7 +1129,7 @@
    },
    "dataUrl": "data/exams/day22.json",
    "hasJs": true,
-   "sizeBytes": 36136
+   "sizeBytes": 35083
   },
   {
    "day": 23,
@@ -1245,7 +1245,7 @@
    },
    "dataUrl": "data/exams/day24.json",
    "hasJs": true,
-   "sizeBytes": 33532
+   "sizeBytes": 33512
   },
   {
    "day": 25,
@@ -1318,7 +1318,7 @@
    },
    "dataUrl": "data/exams/day25.json",
    "hasJs": false,
-   "sizeBytes": 37106
+   "sizeBytes": 37445
   },
   {
    "day": 26,
@@ -1378,7 +1378,7 @@
    },
    "dataUrl": "data/exams/day26.json",
    "hasJs": false,
-   "sizeBytes": 40012
+   "sizeBytes": 40216
   },
   {
    "day": 27,
@@ -1449,7 +1449,7 @@
    },
    "dataUrl": "data/exams/day27.json",
    "hasJs": false,
-   "sizeBytes": 39125
+   "sizeBytes": 39377
   },
   {
    "day": 28,
@@ -1498,7 +1498,7 @@
    },
    "dataUrl": "data/exams/day28.json",
    "hasJs": false,
-   "sizeBytes": 37804
+   "sizeBytes": 37784
   },
   {
    "day": 29,
@@ -1552,7 +1552,7 @@
    },
    "dataUrl": "data/exams/day29.json",
    "hasJs": false,
-   "sizeBytes": 38496
+   "sizeBytes": 37422
   },
   {
    "day": 30,
@@ -1617,7 +1617,7 @@
    },
    "dataUrl": "data/exams/day30.json",
    "hasJs": false,
-   "sizeBytes": 43952
+   "sizeBytes": 44204
   },
   {
    "day": 31,
@@ -1666,7 +1666,7 @@
    },
    "dataUrl": "data/exams/day31.json",
    "hasJs": false,
-   "sizeBytes": 36270
+   "sizeBytes": 36250
   },
   {
    "day": 32,
@@ -1720,7 +1720,7 @@
    },
    "dataUrl": "data/exams/day32.json",
    "hasJs": false,
-   "sizeBytes": 36618
+   "sizeBytes": 35692
   },
   {
    "day": 33,
@@ -1785,7 +1785,7 @@
    },
    "dataUrl": "data/exams/day33.json",
    "hasJs": false,
-   "sizeBytes": 42556
+   "sizeBytes": 42781
   },
   {
    "day": 34,
@@ -1835,6 +1835,71 @@
    "dataUrl": "data/exams/day34.json",
    "hasJs": false,
    "sizeBytes": 39647
+  },
+  {
+   "day": 35,
+   "id": "day35",
+   "tag": "ngay-35",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第35回 — 練習 聴解",
+   "titleHtml": "第35回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（店舗・接客） · <span class=\"jp\">発言聴解</span>（顧客訪問・アポイント） · <span class=\"jp\">総合聴解</span>（見積り・価格交渉 + 在庫・発注・検品） · 2026年12月5日（土）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（店舗・接客）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（顧客訪問・アポイント）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴解（見積り・価格交渉）",
+     "mp3": "assets/ngay35-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（在庫・発注・検品）",
+     "mp3": "assets/ngay35-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day35-L1-q1.mp3",
+     "assets/day35-L1-q2.mp3",
+     "assets/day35-L1-q3.mp3",
+     "assets/day35-L2-q4.mp3",
+     "assets/day35-L2-q5.mp3",
+     "assets/day35-L2-q6.mp3",
+     "assets/ngay35-doan3.mp3",
+     "assets/ngay35-doan4.mp3"
+    ],
+    "images": [
+     "assets/day35-L1a-scene.jpg",
+     "assets/day35-L1b-scene.jpg",
+     "assets/day35-L1c-scene.jpg",
+     "assets/day35-seg2-q4.jpg",
+     "assets/day35-seg2-q5.jpg",
+     "assets/day35-seg2-q6.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day35.json",
+   "hasJs": false,
+   "sizeBytes": 44089
   }
  ]
 }
