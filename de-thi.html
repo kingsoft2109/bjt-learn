@@ -1960,6 +1960,7 @@ try{ window.BJT_DEEP_LINK = examFromHash(); }catch(e){}
 <script>
 var mkGroupById = {};
 mkGroups.forEach(function(g){ mkGroupById[g.id] = g; });
+function mkGLabel(gid){ var g = mkGroupById[gid]; return (g && g.label) ? g.label : gid; }
 var mkSel = {}, mkFlag = {}, mkPlays = {};
 var mkPart = 0, mkStarted = false, mkFinished = false, mkMode = 'real';
 var mkCurrent = 1, mkRemain = 0, mkTimerId = null;
@@ -2142,13 +2143,13 @@ function mkBuildGroups(){
     var banner = document.createElement('div'); banner.className = 'seg-banner';
     var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mkMode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    sd.textContent = g.desc + (g.audio ? (mkMode==='real' ? ' · 本番モード：この音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
       var pb = document.createElement('button');
       pb.type = 'button'; pb.className = 'play-btn'; pb.id = 'mkPlayBtn' + g.id;
-      pb.innerHTML = '<span class="tri">▶</span><span>音声 セット ' + g.id + '</span>';
+      pb.innerHTML = '<span class="tri">▶</span><span>音声 ' + mkGLabel(g.id) + '</span>';
       (function(gid){ pb.addEventListener('click', function(){ mkPlay(gid); }); })(g.id);
       var ps = document.createElement('span'); ps.className = 'play-state'; ps.id = 'mkPlayState' + g.id;
       arow.appendChild(pb); arow.appendChild(ps);
@@ -2166,7 +2167,7 @@ function mkBuildGroups(){
       card.className = 'qcard'; card.id = 'mkqcard-' + n;
       var meta = document.createElement('div'); meta.className = 'q-meta';
       var qn = document.createElement('span'); qn.className = 'q-num';
-      qn.textContent = '問題 ' + n + ' / 40 · セット ' + g.id;
+      qn.textContent = '問題 ' + n + ' / 40 · ' + mkGLabel(g.id);
       var fb = document.createElement('button');
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mkToggleFlag(nn); }); })(n);
@@ -2262,7 +2263,7 @@ function mkRenderPalette(){
     var b = document.createElement('button');
     b.className = 'pal-btn'; b.setAttribute('aria-label','問題 ' + n);
     b.innerHTML = '<span class="pnum">' + n + '</span><span class="plabel"></span><span class="pstat"></span>';
-    b.querySelector('.plabel').textContent = 'セット ' + item.g + ' · ' + part.jp;
+    b.querySelector('.plabel').textContent = mkGLabel(item.g) + ' · ' + part.jp;
     var st = b.querySelector('.pstat');
     if(mkSel[n]) b.classList.add('answered');
     if(mkSel[n]) st.textContent = '✓';
@@ -2323,11 +2324,11 @@ function mkRefreshOnePlayUI(gid){
   var btn = document.getElementById('mkPlayBtn' + gid), st = document.getElementById('mkPlayState' + gid);
   if(!btn || !st) return;
   var plays = mkPlays[gid] || 0;
-  if(mkSpeaking && mkAudioId===gid){ btn.disabled = true; st.textContent = '再生中：音声 セット ' + gid + '… よく聞いて、このセットの問題に答えましょう。'; return; }
-  if(mkMode==='real' && plays>=1){ btn.disabled = true; st.textContent = '音声 セット ' + gid + ' は1/1回再生済みです（本番モード）。'; return; }
+  if(mkSpeaking && mkAudioId===gid){ btn.disabled = true; st.textContent = '再生中：音声 ' + mkGLabel(gid) + '… よく聞いて、問題に答えましょう。'; return; }
+  if(mkMode==='real' && plays>=1){ btn.disabled = true; st.textContent = '音声 ' + mkGLabel(gid) + ' は1/1回再生済みです（本番モード）。'; return; }
   btn.disabled = false;
-  if(mkSpeaking){ st.textContent = '再生中：音声 セット ' + mkAudioId + ' — このボタンを押すとその音声を停止して、音声 セット ' + gid + '.'; return; }
-  st.textContent = plays>0 ? ('再生済み ' + plays + ' 回' + (mkMode==='practice' ? ' — 聞き直しできます。' : '')) : '未再生 — 押して音声 セット ' + gid + '.';
+  if(mkSpeaking){ st.textContent = '再生中：音声 ' + mkGLabel(mkAudioId) + ' — このボタンを押すとその音声を停止して、音声 ' + mkGLabel(gid) + '.'; return; }
+  st.textContent = plays>0 ? ('再生済み ' + plays + ' 回' + (mkMode==='practice' ? ' — 聞き直しできます。' : '')) : '未再生 — 押して音声 ' + mkGLabel(gid) + '.';
 }
 function mkSetPlayState(gid, msg){
   var st = document.getElementById('mkPlayState' + gid);
@@ -2366,7 +2367,7 @@ function mkPlay(gid){
     if(mkWatchdog){ clearTimeout(mkWatchdog); mkWatchdog = null; }
     mkPlayer = null; mkSpeaking = false;
     mkRefreshPlayUI();
-    mkSetPlayState(gid, '音声ファイルを読み込めませんでした：セット ' + gid + ' — ネットワーク接続を確認して、もう一度再生してください。');
+    mkSetPlayState(gid, '音声ファイルを読み込めませんでした：' + mkGLabel(gid) + ' — ネットワーク接続を確認して、もう一度再生してください。');
   };
   var wdWaits = 0;
   function armStartWatchdog(){
@@ -2377,31 +2378,31 @@ function mkPlay(gid){
       var loading = false;
       try{ loading = (a.readyState > 0) || (a.networkState === 2) || (a.buffered && a.buffered.length > 0); }catch(e){}
       if(loading && wdWaits < 5){
-        mkSetPlayState(gid, '読み込み中：音声 セット ' + gid + '… ネットワークが少し遅いです。もう少しお待ちください — もう一度押さないでください。');
+        mkSetPlayState(gid, '読み込み中：音声 ' + mkGLabel(gid) + '… ネットワークが少し遅いです。もう少しお待ちください — もう一度押さないでください。');
         armStartWatchdog();
         return;
       }
       if(!loading && wdWaits === 1 && typeof bjtAutoRetryOnce === 'function' && bjtAutoRetryOnce('mk-' + gid)){
         mkStopAudio();
         mkPlay(gid);
-        mkSetPlayState(gid, '最初の再生が止まりました — 自動でもう一度再生を試みています：音声 セット ' + gid + '…');
+        mkSetPlayState(gid, '最初の再生が止まりました — 自動でもう一度再生を試みています：音声 ' + mkGLabel(gid) + '…');
         return;
       }
       mkStopAudio();
       mkRefreshPlayUI();
-      mkSetPlayState(gid, '音声 セット ' + gid + ' はまだ再生できません（ネットワークが遅いか、ブラウザが止まっています）— もう一度再生ボタンを押してください：音声 セット ' + gid + '.');
+      mkSetPlayState(gid, '音声 ' + mkGLabel(gid) + ' はまだ再生できません（ネットワークが遅いか、ブラウザが止まっています）— もう一度再生ボタンを押してください：音声 ' + mkGLabel(gid) + '.');
     }, 8000);
   }
   bjtStartAudio(a, mkGroupById[gid].audio, {
     isCurrent: function(){ return mkPlayer===a; },
     arm: armStartWatchdog,
-    onLoading: function(){ mkSetPlayState(gid, '読み込み中：音声 セット ' + gid + ' を端末にダウンロード中… ダウンロードが終わるとページが自動で再生します。もう一度押さないでください。'); },
+    onLoading: function(){ mkSetPlayState(gid, '読み込み中：音声 ' + mkGLabel(gid) + ' を端末にダウンロード中… ダウンロードが終わるとページが自動で再生します。もう一度押さないでください。'); },
     onBlocked: function(){
       if(mkPlayer!==a || counted) return;
       if(mkWatchdog){ clearTimeout(mkWatchdog); mkWatchdog = null; }
       mkPlayer = null; mkSpeaking = false;
       mkRefreshPlayUI();
-      mkSetPlayState(gid, 'ブラウザが音声の再生をブロックしました — もう一度再生ボタンを押してください：音声 セット ' + gid + '.');
+      mkSetPlayState(gid, 'ブラウザが音声の再生をブロックしました — もう一度再生ボタンを押してください：音声 ' + mkGLabel(gid) + '.');
     }
   });
 }
@@ -2503,7 +2504,7 @@ function mkFinish(auto){
     }
     var card = document.createElement('div'); card.className = 'review-card';
     var isOk = mkSel[item.n] === item.ans;
-    var html = '<div class="q-num">問題 ' + item.n + ' · セット ' + item.g + '</div>';
+    var html = '<div class="q-num">問題 ' + item.n + ' · ' + mkGLabel(item.g) + '</div>';
     html += '<p class="q-text jp" style="font-size:17px;margin:6px 0 10px">' + item.q + '</p>';
     html += '<p style="margin:0 0 6px">' + t('yourAnswer') + '<strong>' + (mkSel[item.n] ? mkSel[item.n] + ' — ' : t('notSelected')) + '</strong>' + (mkSel[item.n] ? '<span class="jp">' + item.opts['1234'.indexOf(mkSel[item.n])] + '</span>' : '') + '</p>';
     html += '<p style="margin:0 0 6px">正しい答え：<strong>' + item.ans + ' — </strong><span class="jp">' + item.opts['1234'.indexOf(item.ans)] + '</span></p>';
@@ -2513,9 +2514,9 @@ function mkFinish(auto){
     if(grp && grp.lines && !shownTr[item.g]){
       shownTr[item.g] = true;
       var tr = grp.lines.join('\n');
-      html += reviewAudioHtml(grp.audio, t('replaySet') + item.g);
-      html += '<div class="transcript jp"><strong>トランスクリプト：セット ' + item.g + ':</strong>\n' + tr + '</div>';
-      html += viTrHtml(grp, t('translationSet') + item.g);
+      html += reviewAudioHtml(grp.audio, t('replayLabel') + mkGLabel(item.g));
+      html += '<div class="transcript jp"><strong>トランスクリプト：' + mkGLabel(item.g) + ':</strong>\n' + tr + '</div>';
+      html += viTrHtml(grp, t('translationLabel') + mkGLabel(item.g));
     }
     card.innerHTML = html;
     rv.appendChild(card);

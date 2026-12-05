@@ -148,6 +148,8 @@
     vietTranslation:{ja:'ベトナム語訳', vi:'Bản dịch tiếng Việt', en:'Vietnamese translation'},
     replaySet:     {ja:'聞き直し：セット ', vi:'Nghe lại: phần ', en:'Replay: set '},
     translationSet:{ja:'翻訳：セット ', vi:'Bản dịch: phần ', en:'Translation: set '},
+    replayLabel:   {ja:'聞き直し：', vi:'Nghe lại: ', en:'Replay: '},
+    translationLabel:{ja:'翻訳：', vi:'Bản dịch: ', en:'Translation: '},
     scoreLine:     {ja:'全体：正解 ', vi:'Tổng: đúng ', en:'Overall: correct '},
     refLevel:      {ja:'%) · 参考レベル：', vi:'%) · Cấp độ tham khảo: ', en:'%) · Reference level: '},
     estLevel:      {ja:'%）· 目安のレベル：', vi:'%) · Cấp độ ước tính: ', en:'%) · Estimated level: '},
