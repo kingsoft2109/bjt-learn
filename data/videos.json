@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "sekkyaku-outai",
+   "date": "2026-12-07",
+   "dialogue": [
+    {
+     "speaker": "sato",
+     "jp": "12月7日月曜日午前10時の訪問ですが、電車の遅れで、午前10時30分ごろになりそうです。申し訳ございません。",
+     "vi": "Về buổi thăm vào thứ Hai ngày 7 tháng 12 lúc 10 giờ sáng, nhưng do tàu chậm nên tôi sẽ đến khoảng 10 giờ 30. Xin lỗi.",
+     "en": "About the visit on Monday, December 7 at 10 a.m. — the train is delayed, so I will arrive around 10:30. I am sorry."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "はい、分かりました。",
+     "vi": "Vâng, tôi hiểu rồi.",
+     "en": "Yes, I understand."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "お気をつけてお越しください。",
+     "vi": "Chị đi cẩn thận nhé.",
+     "en": "Please come safely."
+    },
+    {
+     "speaker": "sato",
+     "jp": "ありがとうございます。気をつけてまいります。",
+     "vi": "Cảm ơn chị. Tôi sẽ đi cẩn thận ạ.",
+     "en": "Thank you. I will come carefully."
+    },
+    {
+     "speaker": "sato",
+     "jp": "はじめまして。ABC商事の佐藤と申します。",
+     "vi": "Xin chào, tôi là Sato của công ty thương mại ABC.",
+     "en": "Hello, I am Sato from ABC Trading."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "はい。",
+     "vi": "Vâng.",
+     "en": "Yes."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "はじめまして。よろしくお願いいたします。",
+     "vi": "Xin chào, rất mong được hợp tác.",
+     "en": "Hello, I look forward to working with you."
+    },
+    {
+     "speaker": "sato",
+     "jp": "12月8日火曜日の打ち合わせは、午後2時でよろしいでしょうか。",
+     "vi": "Cuộc họp vào thứ Ba ngày 8 tháng 12 lúc 2 giờ chiều có được không ạ?",
+     "en": "Is 2 p.m. on Tuesday, December 8 all right for the meeting?"
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "はい、問題ありません。",
+     "vi": "Vâng, không có vấn đề gì.",
+     "en": "Yes, no problem."
+    },
+    {
+     "speaker": "sato",
+     "jp": "ありがとうございます。では、12月8日火曜日の午後2時にお伺いいたします。",
+     "vi": "Cảm ơn chị. Vậy tôi sẽ đến vào lúc 2 giờ chiều thứ Ba ngày 8 tháng 12.",
+     "en": "Thank you. Then I will visit at 2 p.m. on Tuesday, December 8."
+    }
+   ],
+   "duration_sec": 65,
+   "situation": {
+    "jp": "顧客訪問・アポイント ― 訪問の遅れの連絡と初対面の挨拶",
+    "vi": "Thăm khách hàng & hẹn gặp: báo trễ vì tàu chậm & chào lần đầu",
+    "en": "Client visit & appointment: reporting a delay & first-meeting greeting"
+   },
+   "slug": "kokyaku-houmon-apointo",
+   "vocabulary": [
+    {
+     "jp": "訪問",
+     "reading": "ほうもん",
+     "vi": "chuyến thăm",
+     "en": "visit"
+    },
+    {
+     "jp": "遅れ",
+     "reading": "おくれ",
+     "vi": "sự chậm trễ",
+     "en": "delay"
+    },
+    {
+     "jp": "申し訳ございません",
+     "reading": "もうしわけございません",
+     "vi": "tôi vô cùng xin lỗi",
+     "en": "I'm terribly sorry"
+    },
+    {
+     "jp": "お越しください",
+     "reading": "おこしください",
+     "vi": "xin mời đến (kính ngữ)",
+     "en": "please come (keigo)"
+    },
+    {
+     "jp": "はじめまして",
+     "reading": "はじめまして",
+     "vi": "xin chào (lần đầu gặp)",
+     "en": "nice to meet you"
+    },
+    {
+     "jp": "申します",
+     "reading": "もうします",
+     "vi": "tôi tên là (khiêm nhường)",
+     "en": "to be called (humble)"
+    },
+    {
+     "jp": "打ち合わせ",
+     "reading": "うちあわせ",
+     "vi": "buổi họp, trao đổi",
+     "en": "meeting"
+    },
+    {
+     "jp": "問題ありません",
+     "reading": "もんだいありません",
+     "vi": "không có vấn đề gì",
+     "en": "no problem"
+    },
+    {
+     "jp": "お伺いする",
+     "reading": "おうかがいする",
+     "vi": "đến thăm (khiêm nhường)",
+     "en": "to visit (humble)"
+    }
+   ]
+  },
+  {
    "category": "houkoku-renraku",
    "date": "2026-12-06",
    "dialogue": [
