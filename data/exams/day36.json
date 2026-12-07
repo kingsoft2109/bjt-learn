@@ -1,0 +1,307 @@
+{
+ "id": "day36",
+ "type": "dokai",
+ "title": "第36回 — 練習 読解",
+ "subtitle": "4セット · 12問 · §1 語彙・文法（新製品発表会のプレゼン資料の送付） · §2 表現読解（新システム導入の相談） · §3 報告書（A社向け製品の誤配送） + 手紙（新製品展示会のご案内） · 2026年12月7日（月）",
+ "timeSeconds": 1800,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法：メール — 新製品発表会のプレゼン資料の送付",
+   "subject": "メール：新製品発表会のプレゼン資料の送付",
+   "desc": "新製品発表会のプレゼン資料の送付についてのメール — 各文の（　　）に入る最も正しい語句を選びましょう。資料の送付、連絡先、完成の連絡についての3文です。",
+   "body": "株式会社ABC　企画部　鈴木様\n\nいつも大変お世話になっております。\n株式会社XYZ 営業部の佐藤でございます。\n\nさて、12月16日（水）に開催いたします新製品発表会のプレゼン資料について、ご連絡いたします。\n\n発表会の資料は、12月9日（水）までに、メールで（　　）いたします。\n資料の内容に誤りがございましたら、（　　）佐藤までご連絡ください。\n資料が完成（　　）、ご連絡いたします。\n\n以上",
+   "vi": [
+    "Kính gửi anh Suzuki, Phòng Kế hoạch, Công ty ABC. Chúng tôi xin chân thành cảm ơn sự hợp tác của quý công ty. Tôi là Sato, Phòng Kinh doanh, Công ty XYZ. Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 16 tháng 12 (thứ Tư), chúng tôi xin liên hệ như sau. Tài liệu của buổi giới thiệu sẽ được (　　) qua email trước ngày 9 tháng 12 (thứ Tư). Nếu có sai sót trong nội dung tài liệu, xin vui lòng liên hệ với (　　) Sato. Khi tài liệu hoàn thành (　　), chúng tôi sẽ liên hệ. Trân trọng."
+   ],
+   "en": [
+    "Dear Mr. Suzuki, Planning Department, ABC Corporation, Thank you very much for your continued support. I am Sato from the Sales Department of XYZ Corporation. Regarding the presentation materials for the new product launch event to be held on Wednesday, December 16, I am writing to inform you as follows. The event materials will be (　　) by email by Wednesday, December 9. If there are any errors in the materials, please contact (　　) Sato. Once the materials are complete (　　), I will contact you. Sincerely yours."
+   ],
+   "ja": [
+    "ABC株式会社 企画部の鈴木様へ。いつもお世話になっています。XYZ株式会社 営業部の佐藤です。12月16日（水）に開く新製品発表会のプレゼン資料について、連絡します。発表会の資料は、12月9日（水）までに、メールで（　　）します。資料の内容が間違っていたら、（　　）佐藤まで連絡してください。資料ができたら（　　）、連絡します。"
+   ]
+  },
+  "2": {
+   "title": "セット2 — 表現読解：新システム導入の相談",
+   "subject": "表現読解 — 新システム導入の相談",
+   "desc": "新システム導入の相談についての会話 — 各文の（　　）に入る最も正しい丁寧な言い方を選びましょう。お願いするときの言い方、パスワードの再設定、データの入力についての3文です。",
+   "body": "山田： はい、情報システム課の山田です。どうされましたか。\n田中： お忙しいところ（　　）、営業部の田中です。新規市場開拓のプロジェクトで使う新しい受注システムに、ログインできないのですが。\n山田： 申し訳ございません。確認いたしますので、少々お待ちください。……原因が分かりました。パスワードの有効期限が切れております。こちらで再設定（　　）ので、新しいパスワードをお渡しします。\n田中： ありがとうございます。本格稼働は12月8日（火）ですね。稼働が間近に迫っていますので、明日の朝までに、テスト用のデータを入力（　　）。\n山田： よろしくお願いいたします。操作方法で分からないことがあれば、気軽にお声がけください。",
+   "vi": [
+    "Yamada: Vâng, tôi là Yamada, Phòng Hệ thống thông tin. Anh có việc gì ạ. Tanaka: Xin lỗi đã làm phiền lúc anh đang bận (　　), tôi là Tanaka, Phòng Kinh doanh. Tôi không đăng nhập được vào hệ thống đặt hàng mới sẽ dùng cho dự án khai thác thị trường mới. Yamada: Tôi xin lỗi. Tôi sẽ kiểm tra nên xin anh chờ một lát. … Tôi đã tìm ra nguyên nhân. Mật khẩu của anh đã hết hạn. Tôi sẽ đặt lại (　　) nên tôi sẽ đưa mật khẩu mới cho anh. Tanaka: Cảm ơn anh. Hệ thống chính thức vận hành vào ngày 8 tháng 12 (thứ Ba) phải không ạ. Vì ngày vận hành đang đến gần nên trước sáng mai, tôi sẽ nhập (　　) dữ liệu thử nghiệm. Yamada: Vâng, cảm ơn anh. Nếu có điều gì chưa rõ về cách sử dụng, xin cứ thoải mái hỏi tôi nhé."
+   ],
+   "en": [
+    "Yamada: Yes, this is Yamada from the Information Systems Department. How can I help you? Tanaka: Sorry to bother you while you are busy (　　), I am Tanaka from the Sales Department. I cannot log in to the new ordering system we will use for the new market development project. Yamada: I am sorry. I will check it, so please wait a moment. … I found the cause. Your password has expired. I will reset (　　) it, so I will give you a new password. Tanaka: Thank you. The full launch is on Tuesday, December 8, isn't it? Since the launch is approaching, I will enter (　　) the test data by tomorrow morning. Yamada: Thank you. If you have any questions about how to use it, please feel free to ask me."
+   ],
+   "ja": [
+    "山田：はい、情報システム課の山田です。どうされましたか。田中：お忙しいところ（　　）、営業部の田中です。新規市場開拓のプロジェクトで使う新しい受注システムに、ログインできないのですが。山田：申し訳ございません。確認いたしますので、少々お待ちください。……原因が分かりました。パスワードの有効期限が切れております。こちらで再設定（　　）ので、新しいパスワードをお渡しします。田中：ありがとうございます。本格稼働は12月8日（火）ですね。稼働が間近に迫っていますので、明日の朝までに、テスト用のデータを入力（　　）。山田：よろしくお願いいたします。操作方法で分からないことがあれば、気軽にお声がけください。"
+   ]
+  },
+  "3": {
+   "title": "セット3 — 総合読解：報告書 — A社向け製品の誤配送について",
+   "subject": "報告書：A社向け製品の誤配送について",
+   "desc": "A社向け製品の誤配送についての報告書 — 誤配送の原因、再配送の日程、再発防止について、報告書を読んで答えましょう。",
+   "body": "報告書\n件名：A社向け製品の誤配送について\n日付：2026年12月7日（月）\n報告者：営業部・鈴木\n宛先：営業部長\n\n1．経緯\n12月3日（木）、A社に製品「加湿器X」を配送しましたが、配達先の住所を間違え、B社の倉庫に届けてしまいました。翌日の12月4日（金）、A社からの連絡で間違いが分かりました。\n\n2．原因\nベテランの担当ドライバーが先月、定年で退職し、新しいドライバーが配送を担当しました。新しいドライバーは、住所を十分に確認しないまま出発しました。また、出発前の住所確認は担当者一人に任されており、別の社員による確認は行われていませんでした。\n\n3．対応\n（1）A社には、12月5日（土）に営業部長が訪問し、お詫びを申し上げました。\n（2）製品は、12月8日（火）に、A社の正しい住所へ再配送します。\n（3）B社には、届いた製品の引き取りについて、ご取り計らいをお願いする連絡をしました。\n\n4．再発防止\n来週から、出発前に別の社員が住所を声に出して確認する手順を追加します。ただし、この手順はまだ全ドライバーに伝わっていません。新しいドライバーには、先輩ドライバーが最初の1週間、同行します。",
+   "vi": [
+    "Báo cáo. Chủ đề: Về việc giao nhầm sản phẩm cho Công ty A. Ngày: thứ Hai, ngày 7 tháng 12 năm 2026. Người báo cáo: Suzuki, Phòng Kinh doanh. Gửi: Trưởng phòng Kinh doanh. 1. Diễn biến — Ngày 3 tháng 12 (thứ Năm), chúng tôi đã giao sản phẩm \"Máy tạo ẩm X\" cho Công ty A, nhưng đã ghi nhầm địa chỉ giao hàng nên đã giao tới kho của Công ty B. Hôm sau, ngày 4 tháng 12 (thứ Sáu), nhờ liên lạc từ Công ty A mà chúng tôi phát hiện ra sai sót. 2. Nguyên nhân — Tài xế phụ trách kỳ cựu đã nghỉ hưu vì đến tuổi nghỉ hưu tháng trước, và tài xế mới đảm nhận việc giao hàng. Tài xế mới đã xuất phát mà không kiểm tra kỹ địa chỉ. Ngoài ra, việc kiểm tra địa chỉ trước khi xuất phát được giao cho một mình người phụ trách, và không có nhân viên khác kiểm tra lại. 3. Đối ứng — (1) Đối với Công ty A, Trưởng phòng Kinh doanh đã đến thăm và xin lỗi vào ngày 5 tháng 12 (thứ Bảy). (2) Sản phẩm sẽ được giao lại tới địa chỉ đúng của Công ty A vào ngày 8 tháng 12 (thứ Ba). (3) Đối với Công ty B, chúng tôi đã liên lạc nhờ sắp xếp việc nhận lại sản phẩm đã giao tới. 4. Ngăn tái diễn — Từ tuần tới, chúng tôi sẽ bổ sung quy trình nhân viên khác đọc to địa chỉ để kiểm tra trước khi xuất phát. Tuy nhiên, quy trình này vẫn chưa được truyền đạt tới toàn bộ tài xế. Đối với tài xế mới, tài xế kỳ cựu sẽ đi cùng trong tuần đầu tiên."
+   ],
+   "en": [
+    "Report. Subject: On the misdelivery of products to Company A. Date: Monday, December 7, 2026. Reported by: Suzuki, Sales Department. To: Sales Manager. 1. Background — On Thursday, December 3, we delivered the product \"Humidifier X\" to Company A, but we wrote the wrong delivery address and delivered it to Company B's warehouse. The next day, Friday, December 4, we discovered the mistake through a contact from Company A. 2. Cause — The veteran driver in charge retired last month upon reaching retirement age, and a new driver took over deliveries. The new driver left without checking the address carefully. In addition, the pre-departure address check was left to a single person, and no other staff member checked it. 3. Response — (1) For Company A, the Sales Manager visited and apologized on Saturday, December 5. (2) The product will be re-delivered to Company A's correct address on Tuesday, December 8. (3) For Company B, we contacted them to ask for their arrangement regarding the collection of the delivered products. 4. Prevention — From next week, we will add a step in which another staff member reads the address aloud to check it before departure. However, this step has not yet been communicated to all drivers. For the new driver, a senior driver will accompany them for the first week."
+   ],
+   "ja": [
+    "報告書です。件名は「A社向け製品の誤配送について」です。日付は2026年12月7日（月）で、報告者は営業部の鈴木、宛先は営業部長です。1．経緯 — 12月3日（木）、A社に製品「加湿器X」を配送しましたが、配達先の住所を間違え、B社の倉庫に届けてしまいました。翌日の12月4日（金）、A社からの連絡で間違いが分かりました。2．原因 — ベテランの担当ドライバーが先月、定年で退職し、新しいドライバーが配送を担当しました。新しいドライバーは、住所を十分に確認しないまま出発しました。また、出発前の住所確認は担当者一人に任されており、別の社員による確認は行われていませんでした。3．対応 — （1）A社には、12月5日（土）に営業部長が訪問し、お詫びを申し上げました。（2）製品は、12月8日（火）に、A社の正しい住所へ再配送します。（3）B社には、届いた製品の引き取りについて、ご取り計らいをお願いする連絡をしました。4．再発防止 — 来週から、出発前に別の社員が住所を声に出して確認する手順を追加します。ただし、この手順はまだ全ドライバーに伝わっていません。新しいドライバーには、先輩ドライバーが最初の1週間、同行します。"
+   ]
+  },
+  "4": {
+   "title": "セット4 — 総合読解：手紙 — 新製品展示会のご案内",
+   "subject": "手紙：新製品展示会のご案内",
+   "desc": "新製品展示会のご案内についての手紙 — 展示会の日程、説明会の回数、手紙の用件について、手紙を読んで答えましょう。",
+   "body": "拝啓　時下ますますご清祥のこととお慶び申し上げます。\n平素は格別のご高配を賜り、厚く御礼申し上げます。\n\nさて、弊社では、来る12月18日（金）から12月19日（土）までの2日間、東京ビッグサイトにて「新製品展示会」を開催いたします。\n当日は、新製品「加湿器X」の実演と、開発担当者による説明会を行います。説明会は、両日とも午前10時と午後2時の2回行います。\nつきましては、ご多用中とは存じますが、ぜひご来場くださいますようお願い申し上げます。\nなお、ご来場の際は、同封の招待状をお持ちください。招待状をお持ちの方には、粗品を進呈いたします。\nご不明な点がございましたら、弊社営業部までお問い合わせください。\n\nまずは、展示会のご案内まで。\n\n敬具\n2026年12月7日\n株式会社XYZ　営業部　佐藤\n株式会社ABC　営業部　山田様",
+   "vi": [
+    "Kính thưa quý vị, chúng tôi xin chúc quý vị ngày càng thịnh vượng. Chúng tôi xin chân thành cảm ơn sự quan tâm đặc biệt mà quý vị vẫn dành cho chúng tôi. Về việc này, công ty chúng tôi sẽ tổ chức \"Triển lãm sản phẩm mới\" trong 2 ngày, từ thứ Sáu, ngày 18 tháng 12 đến thứ Bảy, ngày 19 tháng 12, tại Tokyo Big Sight. Trong ngày diễn ra, chúng tôi sẽ trình diễn sản phẩm mới \"Máy tạo ẩm X\" và tổ chức buổi thuyết minh do nhân viên phụ trách phát triển trình bày. Buổi thuyết minh sẽ được tổ chức 2 lần mỗi ngày, vào lúc 10 giờ sáng và 2 giờ chiều, trong cả hai ngày. Vì vậy, dù biết quý vị đang bận rộn, chúng tôi rất mong quý vị đến tham dự. Ngoài ra, khi đến tham dự, xin vui lòng mang theo thư mời đính kèm. Những vị mang theo thư mời sẽ được tặng quà. Nếu có điểm nào chưa rõ, xin vui lòng liên hệ Phòng Kinh doanh của chúng tôi. Trước hết, xin gửi thư này để giới thiệu về triển lãm. Kính thư. Ngày 7 tháng 12 năm 2026. Sato, Phòng Kinh doanh, Công ty XYZ. Kính gửi anh Yamada, Phòng Kinh doanh, Công ty ABC."
+   ],
+   "en": [
+    "Dear Sir or Madam, We hope you are in ever greater prosperity. Thank you very much for your exceptional patronage. We are pleased to inform you that we will hold a \"New Product Exhibition\" for two days, from Friday, December 18 to Saturday, December 19, at Tokyo Big Sight. On the day, we will demonstrate the new product \"Humidifier X\" and hold a briefing by the development staff. The briefing will be held twice on each day, at 10 a.m. and 2 p.m. We know you are busy, but we cordially invite you to attend. Please bring the enclosed invitation when you visit. Visitors who bring the invitation will receive a small gift. If you have any questions, please contact our Sales Department. We write first of all to inform you about the exhibition. Respectfully yours. December 7, 2026. Sato, Sales Department, XYZ Corporation. To Mr. Yamada, Sales Department, ABC Corporation."
+   ],
+   "ja": [
+    "拝啓、時下ますますご清祥のこととお慶び申し上げます。平素は格別のご高配を賜り、厚く御礼申し上げます。さて、弊社では、来る12月18日（金）から12月19日（土）までの2日間、東京ビッグサイトにて「新製品展示会」を開催いたします。当日は、新製品「加湿器X」の実演と、開発担当者による説明会を行います。説明会は、両日とも午前10時と午後2時の2回行います。つきましては、ご多用中とは存じますが、ぜひご来場くださいますようお願い申し上げます。なお、ご来場の際は、同封の招待状をお持ちください。招待状をお持ちの方には、粗品を進呈いたします。ご不明な点がございましたら、弊社営業部までお問い合わせください。まずは、展示会のご案内まで。敬具。2026年12月7日。株式会社XYZ 営業部 佐藤。株式会社ABC 営業部 山田様。"
+   ]
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "表現読解 — 新システム導入の相談",
+  "3": "総合読解 — 報告書（A社向け製品の誤配送）",
+  "4": "総合読解 — 手紙（新製品展示会のご案内）"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "発表会の資料は、12月9日（水）までに、メールで（　　）いたします。",
+   "opts": [
+    "ご送付",
+    "ご案内",
+    "ご報告",
+    "ご相談"
+   ],
+   "ans": "1",
+   "trap": "固定表現「ご送付いたします」",
+   "explain": "Gửi tài liệu qua email → cụm cố định 「ご送付いたします」(khiêm nhường của 送付する）; 2 ご案内いたします là thông báo/hướng dẫn (không phải gửi tài liệu); 3 ご報告いたします là báo cáo (không phải gửi tài liệu); 4 ご相談いたします là trao đổi/tham khảo ý kiến (không phải gửi tài liệu).",
+   "explain_en": "Sending materials by email → the fixed humble expression 「ご送付いたします」; 2 ご案内いたします means to inform or guide (not to send materials); 3 ご報告いたします means to report (not to send materials); 4 ご相談いたします means to consult (not to send materials).",
+   "explain_ja": "資料をメールで送ります → 決まった謙譲語は「ご送付いたします」です。2のご案内いたしますは知らせる・案内することで、資料を送ることではありません。3のご報告いたしますは報告することで、資料を送ることではありません。4のご相談いたしますは相談することで、資料を送ることではありません."
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "資料の内容に誤りがございましたら、（　　）佐藤までご連絡ください。",
+   "opts": [
+    "貴社の",
+    "お客様の",
+    "先方の",
+    "弊社の"
+   ],
+   "ans": "4",
+   "trap": "敬語の方向（弊社／貴社）",
+   "explain": "佐藤 là nhân viên của BÊN MÌNH (công ty gửi thư) → 弊社の佐藤; 1 貴社の佐藤 là佐藤 của BÊN NHẬN thư (sai hướng — 鈴木 mới là người của貴社）; 2 không phải cách nói (お客様の佐藤）; 3 先方の佐藤 cũng là phía đối tác — sai hướng (mẫu Ngày 34 câu 2).",
+   "explain_en": "Sato belongs to OUR company (the sender) → 弊社の佐藤; 1 貴社の佐藤 would be Sato of the RECIPIENT's company (wrong direction — Suzuki is the one from 貴社）; 2 is not a natural expression; 3 先方の佐藤 is also the other party — wrong direction (as in Day 34, Q2).",
+   "explain_ja": "佐藤は送り手（自社）の社員です → 弊社の佐藤です。1の貴社の佐藤は受け手の会社の佐藤で、向きが逆です（鈴木が貴社の人です）。2は自然な言い方ではありません。3の先方の佐藤も相手側で、向きが逆です（Day 34の問2と同じ型）."
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "資料が完成（　　）、ご連絡いたします。",
+   "opts": [
+    "次第で",
+    "次第に",
+    "次第",
+    "次第です"
+   ],
+   "ans": "3",
+   "trap": "文法「〜次第」",
+   "explain": "「〜次第、…いたします」(ngay khi… xong thì…) là mẫu ngữ pháp cố định; 1 「完成次第で」không nối được (sai ngữ pháp); 2 次第に nghĩa là \"dần dần\" (sai nghĩa); 4 「完成次第です」không nối được với ご連絡いたします (sai ngữ pháp; mẫu Ngày 31 終わり次第）.",
+   "explain_en": "「〜次第、…いたします」 (as soon as… is done, I will…) is the fixed grammar pattern; 1 「完成次第で」 cannot connect (ungrammatical); 2 次第に means \"gradually\" (wrong meaning); 4 「完成次第です」 cannot connect to ご連絡いたします (ungrammatical; as in Day 31, 終わり次第）.",
+   "explain_ja": "「〜次第、…いたします」（〜が終わったらすぐに…します）は決まった文法です。1の「完成次第で」はつながりません（文法が間違いです）。2の次第には「だんだん」という意味で、ここには合いません。4の「完成次第です」は「ご連絡いたします」とつながりません（文法が間違いです。Day 31の「終わり次第」と同じ型）."
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "お忙しいところ（　　）、営業部の田中です。",
+   "opts": [
+    "おかげさまで",
+    "ご無沙汰しております",
+    "お世話になっております",
+    "恐れ入りますが"
+   ],
+   "ans": "4",
+   "trap": "固定表現「お忙しいところ恐れ入りますが」",
+   "explain": "田中 đến nhờ phía hệ thống giúp lúc họ đang bận → cụm đệm xin lỗi cố định trước khi nhờ vả là 「お忙しいところ恐れ入りますが」; 1 おかげさまで dùng khi báo tin tốt/bày tỏ nhờ ơn ai (không đứng sau お忙しいところ）; 2 ご無沙汰しております là lời chào khi lâu ngày không gặp (không phải cụm đệm nhờ vả); 3 お世話になっております là câu chào mở đầu đứng ĐỘC LẬP, không nối sau お忙しいところ được.",
+   "explain_en": "Tanaka comes to ask the system staff for help while they are busy → the fixed cushion phrase before a request is 「お忙しいところ恐れ入りますが」; 1 おかげさまで is used when reporting good news thanks to someone (it does not follow お忙しいところ）; 2 ご無沙汰しております is a greeting after a long silence (not a request cushion); 3 お世話になっております is an opening greeting that stands ALONE and cannot connect after お忙しいところ.",
+   "explain_ja": "田中は忙しい相手に助けをお願いしに来ました → お願いの前のクッション言葉は「お忙しいところ恐れ入りますが」です。1のおかげさまで は良い知らせを伝えるときの言葉で、「お忙しいところ」の後には来ません。2のご無沙汰しておりますは久しぶりに会ったときのあいさつで、お願いのクッションではありません。3のお世話になっておりますは独立したあいさつで、「お忙しいところ」の後にはつながりません."
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "パスワードの有効期限が切れております。こちらで再設定（　　）ので、新しいパスワードをお渡しします。",
+   "opts": [
+    "なさいます",
+    "いたします",
+    "くださいます",
+    "されます"
+   ],
+   "ans": "2",
+   "trap": "謙譲語「再設定いたします」",
+   "explain": "Người LÀM việc đặt lại mật khẩu là phía hệ thống （山田 — bên đang nói, tự hạ mình) → khiêm nhường 「再設定いたします」; 1 なさいます là kính ngữ nâng việc của ĐỐI PHƯƠNG (sai hướng — 田中 không đặt lại); 3 くださいます là \"đối phương làm CHO mình\" (sai hướng); 4 されます là kính ngữ bị động/thụ động nâng đối phương (sai hướng — việc này do bên nói tự làm).",
+   "explain_en": "The one resetting the password is the system staff (Yamada — the speaker's own side, lowering themselves) → the humble form 「再設定いたします」; 1 なさいます is the honorific for the OTHER party's action (wrong direction — Tanaka is not resetting it); 3 くださいます means the other party does something FOR the speaker (wrong direction); 4 されます is the honorific/passive for the other party (wrong direction — the speaker's side does this themselves).",
+   "explain_ja": "パスワードを再設定するのはシステム側（山田 — 話し手側で、自分を下げます） → 謙譲語の「再設定いたします」です。1のなさいますは相手の動作を上げる尊敬語で、向きが逆です（田中が再設定するのではありません）。3のくださいますは相手が自分のためにしてくれる向きです（向きが逆です）。4のされますも相手を上げる形で、向きが逆です（この作業は話し手側が自分でします）。"
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "稼働が間近に迫っていますので、明日の朝までに、テスト用のデータを入力（　　）。",
+   "opts": [
+    "しておきます",
+    "していただきます",
+    "しておられます",
+    "してございます"
+   ],
+   "ans": "1",
+   "trap": "「〜ておく」（準備）",
+   "explain": "田中 nói việc TỰ MÌNH sẽ làm sẵn trước sáng mai → 「入力しておきます」 (〜ておく = làm sẵn trước một thời điểm); 2 していただきます là nhờ NGƯỜI KHÁC làm cho mình (sai hướng — 田中 tự nhập dữ liệu); 3 しておられます là kính ngữ tiến hành chỉ việc của ĐỐI PHƯƠNG (sai hướng — không dùng cho việc của mình); 4 してございます không phải dạng chuẩn (dạng đúng phải là しております, và cũng không mang nghĩa \"làm sẵn trước\").",
+   "explain_en": "Tanaka says what HE himself will do in advance by tomorrow morning → 「入力しておきます」 (〜ておく = do something ahead of time); 2 していただきます means having SOMEONE ELSE do it for you (wrong direction — Tanaka inputs the data himself); 3 しておられます is the honorific progressive for the OTHER party's action (wrong direction — never for one's own action); 4 してございます is not a standard form (the correct form would be しております, and it does not mean \"do in advance\" either).",
+   "explain_ja": "田中は明日の朝までに自分でする用意を言っています → 「入力しておきます」（〜ておく = 前もってしておく）です。2のしていただきますは相手にしてもらう向きで、逆です（データ入力は田中が自分でします）。3のしておられますは相手の動作を上げる形で、自分の動作には使いません。4のしてございますは正しい形ではありません（正しくはしておりますで、「前もってする」という意味もありません）。"
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "誤配送の原因として、正しいものはどれですか。",
+   "opts": [
+    "A社が、間違えた住所を連絡したこと",
+    "製品の在庫が、足りなかったこと",
+    "新しいドライバーが、住所を十分に確認しなかったこと",
+    "ベテランのドライバーが、配達先を間違えたこと"
+   ],
+   "ans": "3",
+   "trap": "原因 — 人の取り違え",
+   "explain": "Nguyên nhân văn bản nêu rõ là tài xế MỚI không kiểm tra kỹ địa chỉ trước khi xuất phát (kèm việc kiểm tra chỉ giao cho một người); 1 sai — A社 là bên BÁO cho biết sai sót （翌日、A社からの連絡で間違いが分かりました）, không phải bên đưa sai địa chỉ (bẫy đổi phía); 2 không có trong văn bản (bẫy nguyên nhân ngoài văn bản); 4 sai NGƯỜI — tài xế kỳ cựu đã nghỉ hưu vì定年， người giao nhầm là tài xế mới (bẫy đổi người; việc定年退職 chỉ là BỐI CẢNH, không phải nguyên nhân trực tiếp văn bản nêu).",
+   "explain_en": "The cause stated in the report is that the NEW driver left without checking the address carefully (together with the one-person check system); 1 is wrong — Company A is the one who REPORTED the mistake (the error was discovered through A's contact the next day), not the one who gave a wrong address (the party-swap trap); 2 is not in the text (the cause-absent-from-text trap); 4 is the wrong PERSON — the veteran driver had already retired at 定年， and the one who delivered wrongly was the new driver (the person-swap trap; the retirement is only BACKGROUND, not the direct cause the report states).",
+   "explain_ja": "報告書が原因として挙げているのは、新しいドライバーが出発前に住所を十分に確認しなかったことです（確認が一人に任されていたことも含みます）。1は間違いです — A社は間違いを連絡して知らせた側で（翌日、A社からの連絡で間違いが分かりました）、間違えた住所を伝えた側ではありません（側を取り違えるひっかけです）。2は文書にない原因です（文書にない原因を使うひっかけです）。4は人が違います — ベテランドライバーは定年で退職しており、間違えて届けたのは新しいドライバーです（人を取り違えるひっかけです。定年退職は背景で、報告書が挙げる直接の原因ではありません）。"
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "製品の再配送について、正しいものはどれですか。",
+   "opts": [
+    "12月7日（月）に、B社の倉庫へ再配送する",
+    "12月8日（火）に、A社の正しい住所へ再配送する",
+    "A社が、B社の倉庫まで製品を取りに行く",
+    "新しい製品を、工場から直接A社へ送る"
+   ],
+   "ans": "2",
+   "trap": "日付と行事の取り違え",
+   "explain": "再配送は12月8日（火）にA社の正しい住所へ; 1 sai cả ngày lẫn nơi đến — 12月7日（月） là ngày của BÁO CÁO, và nơi giao lại là A社 chứ không phải kho của B社 (bẫy gắn chéo ngày↔sự kiện + đổi nơi đến); 3 sai hướng — phía công ty giao lại tận nơi, A社 không phải tự đi lấy (văn bản chỉ nói đã liên hệ B社 về việc NHẬN LẠI hàng đã giao nhầm); 4 không có trong văn bản — hàng giao lại là chính sản phẩm đã giao nhầm, không phải hàng mới từ nhà máy (bẫy chi tiết ngoài văn bản).",
+   "explain_en": "The re-delivery is on Tuesday, December 8, to Company A's correct address; 1 is wrong on both date and destination — Monday, December 7 is the REPORT date, and the re-delivery goes to A, not to B's warehouse (the date ↔ event cross-binding trap plus destination swap); 3 reverses the direction — the company delivers it back; A does not come to pick it up (the text only says B was contacted about collecting the wrongly delivered goods); 4 is not in the text — what is re-delivered is the very product that was misdelivered, not a new one from the factory (the detail-absent-from-text trap).",
+   "explain_ja": "再配送は12月8日（火）にA社の正しい住所へ行います。1は日も届け先も違います — 12月7日（月）は報告書の日付で、再配送の届け先はA社で、B社の倉庫ではありません（日と行事を取り違えるひっかけ＋届け先の取り違えです）。3は向きが逆です — 会社側が届け直すので、A社が取りに行くのではありません（文書は、B社へ製品の引き取りについて連絡したことだけを書いています）。4は文書にありません — 再配送するのは間違えて届けた製品そのもので、工場からの新しい製品ではありません（文書にない詳しさを使うひっかけです）。"
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "再発防止について、正しいものはどれですか。",
+   "opts": [
+    "新しい手順は、すでに全ドライバーに伝わっている",
+    "配送は、来週から外部の会社に任せる",
+    "出発前の確認は、今までどおり担当者一人が行う",
+    "出発前に、別の社員が住所を声に出して確認する手順を追加する"
+   ],
+   "ans": "4",
+   "trap": "「まだ〜ていない」",
+   "explain": "Biện pháp mới là THÊM bước một nhân viên KHÁC đọc to địa chỉ để kiểm tra trước khi xuất phát (bắt đầu từ tuần sau); 1 sai vì手順はまだ全ドライバーに伝わっていない (bẫy まだ〜ていない — quy trình mới chưa truyền đạt hết); 2 không có trong văn bản (bẫy biện pháp ngoài văn bản); 3 là quy trình CŨ — chính cách kiểm tra một người là một phần nguyên nhân, văn bản nói sẽ THÊM người kiểm tra chứ không giữ nguyên (bẫy lấy quy trình cũ làm biện pháp mới).",
+   "explain_en": "The new measure ADDS a step in which ANOTHER staff member reads the address aloud to check it before departure (starting next week); 1 is wrong because the procedure has NOT yet been communicated to all drivers (the まだ〜ていない trap — it is not yet fully rolled out); 2 is not in the text (the measure-absent-from-text trap); 3 is the OLD procedure — the one-person check was itself part of the cause, and the report says a second checker will be ADDED, not kept as-is (the trap of taking the old procedure as the new measure).",
+   "explain_ja": "新しい対策は、出発前に別の社員が住所を声に出して確認する手順を追加することです（来週から始めます）。1は間違いです — 手順はまだ全ドライバーに伝わっていません（まだ〜ていないのひっかけです）。2は文書にない対策です（文書にない対策を使うひっかけです）。3は今までのやり方です — 一人だけの確認が原因の一部で、文書は確認する人を追加すると書いています（古い手順を新しい対策と取り違えるひっかけです）。"
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "展示会はいつ開催されますか。",
+   "opts": [
+    "12月18日（金）のみ",
+    "12月19日（土）から12月20日（日）まで",
+    "12月18日（金）から12月19日（土）まで",
+    "12月7日（月）から12月8日（火）まで"
+   ],
+   "ans": "3",
+   "trap": "日付の取り違え",
+   "explain": "展示会は12月18日（金）から12月19日（土）までの2日間; 1 chỉ lấy ngày đầu (bẫy một ngày); 2 dời cả khoảng sang 1 ngày sau (12月19日–20日 — bẫy dịch ngày); 4 lấy ngày VIẾT THƯ (12月7日 — ngày ghi dưới敬具） và ngày trong bộ 2 (12月8日 là ngày hệ thống mới bắt đầu hoạt động) làm ngày展示会 (bẫy gắn chéo ngày↔sự kiện).",
+   "explain_en": "The exhibition runs for two days, Friday, December 18 to Saturday, December 19; 1 takes only the first day (the one-day trap); 2 shifts the whole range one day later (December 19–20 — the shifted-date trap); 4 takes the LETTER date (December 7 — the date under 敬具） and the date from set 2 (December 8 is the new system's go-live day) for the exhibition dates (the date ↔ event cross-binding trap).",
+   "explain_ja": "展示会は12月18日（金）から12月19日（土）までの2日間です。1は最初の日だけです（1日だけのひっかけです）。2は期間を1日ずらしています（12月19日〜20日 — 日をずらすひっかけです）。4は手紙の日付（12月7日 — 敬具の下の日付）とセット2の日（12月8日は新システムの稼働日）を展示会の日としています（日と行事を取り違えるひっかけです）."
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "説明会について、正しいものはどれですか。",
+   "opts": [
+    "両日とも午前10時と午後2時の2回行う",
+    "12月18日（金）の午前10時に1回だけ行う",
+    "12月19日（土）の午後2時に1回だけ行う",
+    "毎日午前10時、午後2時、午後4時の3回行う"
+   ],
+   "ans": "1",
+   "trap": "回数の取り違え",
+   "explain": "説明会は両日とも午前10時と午後2時の2回; 2/3 chỉ lấy 1 trong 4 buổi (bẫy một buổi); 4 thêm buổi午後4時 không có trong thư (bẫy thêm giờ).",
+   "explain_en": "The briefing is held twice on each day, at 10 a.m. and 2 p.m.; 2/3 take only one of the four sessions (the one-session trap); 4 adds a 4 p.m. session that is not in the letter (the added-time trap).",
+   "explain_ja": "説明会は両日とも午前10時と午後2時の2回行います。2・3は4回のうち1回だけです（1回だけのひっかけです）。4は手紙にない午後4時の回を足しています（時間を足すひっかけです）。"
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "この手紙の用件は何ですか。",
+   "opts": [
+    "新製品「加湿器X」の実演の内容を知らせること",
+    "展示会へのご来場をお願いすること",
+    "招待状を送ること",
+    "開発担当者の説明会の日程を知らせること"
+   ],
+   "ans": "2",
+   "trap": "用件と内容の取り違え",
+   "explain": "Mục đích của thư là MỜI khách đến展示会 (ぜひご来場くださいますようお願い申し上げます）; 1 sai — thư chỉ nói sẽ có実演， không giải thích nội dung実演 (bẫy lấy chủ đề thư nói tới làm用件 — mẫu Quyển 8 24番）; 3 sai — gửi招待状 chỉ là PHƯƠNG TIỆN kèm theo thư, không phải用件； 4 sai — lịch説明会 chỉ là chi tiết trong thư, không phải用件.",
+   "explain_en": "The purpose of the letter is to INVITE the customer to the exhibition (ぜひご来場くださいますようお願い申し上げます）; 1 is wrong — the letter only says there will be a demonstration, it does not explain its content (the trap of taking the letter's topic for its purpose — as in Quyển 8, 24番）; 3 is wrong — sending the invitation is only the MEANS attached to the letter, not its purpose; 4 is wrong — the briefing schedule is only a detail in the letter, not its purpose.",
+   "explain_ja": "この手紙の用件は、お客様に展示会へ来ていただくようお願いすることです（ぜひご来場くださいますようお願い申し上げます）。1は間違いです — 手紙は実演があると書いてあるだけで、実演の内容を説明していません（手紙の話題を用件と取り違えるひっかけです — Quyển 8の24番と同じ型）。3は間違いです — 招待状を送るのは手紙に添えた手段で、用件ではありません。4も間違いです — 説明会の日程は手紙の中の詳しい内容で、用件ではありません."
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約30分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料の送付についてのメールの穴埋め）1セット、<span class=\"jp\">表現読解</span>（新システム導入の相談の会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">報告書</span>（A社向け製品の誤配送）1セット、<span class=\"jp\">手紙</span>（新製品展示会のご案内）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 自分側は謙譲（<span class=\"jp\">お〜いたします</span>／<span class=\"jp\">〜させていただく</span>）、相手側は尊敬です。お願いするときは <strong>お忙しいところ恐れ入りますが</strong>、自分で前もってする用意は <strong>〜ておきます</strong> です。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) <strong>人と出来事の取り違え</strong> — 原因を起こした人と、背景にいる人を分けてメモすること。(2) <strong>日付の役割</strong> — 報告書の日付（12月7日月曜日）と再配送の日（12月8日火曜日）と展示会の日（12月18日金曜日〜12月19日土曜日）など、似た日付を入れ替えないこと。(3) <strong>まだ〜ていない</strong> — 手順が「まだ伝わっていない」ことに注意し、「すでに伝わっている」という選択肢を消すこと。用件を問われたら、手紙が「お願いしていること」を選び、話題（実演・説明会）や手段（招待状の送付）と取り違えないようにしましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第36回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約30分",
+  "format": "語彙・文法 · 表現読解 · 報告書 · 手紙"
+ },
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。穴埋め問題では、単語ごとの意味ではなく固定表現で選び、敬語の方向は「誰がこの行動をするのか？」という問いで確認しましょう。報告書・手紙では、まず人と出来事のペア（誰が・何をしたか）と日付の役割（報告書の日付・再配送の日・展示会の日）をメモに分けて書いてから、問われたペアを正確に選びましょう。「まだ〜ていない」が出たら「まだ終わっていない」とメモし、「すでに終わった」という選択肢を消しましょう。用件を問われたら、手紙が「お願いしていること」を選び、話題（実演・説明会）や手段（招待状）と取り違えないようにしましょう。",
+ "footerNote": "第36回 — 練習 読解：メール 新製品発表会のプレゼン資料の送付（ご送付・弊社の・〜次第）、新システム導入の相談（恐れ入りますが・再設定いたします・入力しておきます）、報告書 A社向け製品の誤配送（原因・再配送・再発防止）、手紙 新製品展示会のご案内。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第36回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 固定表現、敬語の方向、人と出来事の対応が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 日付の役割と「まだ〜ていない」にまだ注意が必要です"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 固定表現、敬語の方向、「誰が・何をしたか」に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "読解の基礎に穴があります — セットごとにテキストを読み直しましょう"
+  }
+ ]
+}
