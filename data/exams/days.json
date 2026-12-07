@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-05",
+ "generatedAt": "2026-12-07",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 35,
- "totalQuestions": 408,
+ "totalDays": 36,
+ "totalQuestions": 420,
  "days": [
   {
    "day": 1,
@@ -1900,6 +1900,55 @@
    "dataUrl": "data/exams/day35.json",
    "hasJs": false,
    "sizeBytes": 44089
+  },
+  {
+   "day": 36,
+   "id": "day36",
+   "tag": "ngay-36",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第36回 — 練習 読解",
+   "titleHtml": "第36回 — 練習 読解",
+   "subtitle": "4セット · 12問 · §1 語彙・文法（新製品発表会のプレゼン資料の送付） · §2 表現読解（新システム導入の相談） · §3 報告書（A社向け製品の誤配送） + 手紙（新製品展示会のご案内） · 2026年12月7日（月）",
+   "timeSeconds": 1800,
+   "timeMinutes": 30,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：メール — 新製品発表会のプレゼン資料の送付",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：新システム導入の相談",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：報告書 — A社向け製品の誤配送について",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：手紙 — 新製品展示会のご案内",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day36.json",
+   "hasJs": false,
+   "sizeBytes": 46845
   }
  ]
 }
