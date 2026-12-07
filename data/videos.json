@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "category": "iken-kokan",
+   "date": "2026-12-08",
+   "dialogue": [
+    {
+     "speaker": "yoshida",
+     "jp": "部長、先日お渡しした仕入先の提案書なのですが、ご覧いただけましたでしょうか。",
+     "vi": "Trưởng phòng, về bản đề xuất của nhà cung cấp em đưa hôm trước, anh đã xem qua chưa ạ?",
+     "en": "Manager, have you had a chance to look at the supplier proposal I gave you the other day?"
+    },
+    {
+     "speaker": "fujita",
+     "jp": "ああ、ざっと目を通したよ。品質のほうは、どう評価しているんだ。",
+     "vi": "À, anh đã xem qua rồi. Về chất lượng thì em đánh giá thế nào?",
+     "en": "Yes, I skimmed through it. How do you evaluate the quality?"
+    },
+    {
+     "speaker": "yoshida",
+     "jp": "はい、サンプルを見る限り、品質は十分だと思います。ただ、納期が少し心配です。",
+     "vi": "Dạ, xét theo mẫu thì chất lượng đủ tốt ạ. Chỉ có điều tiến độ giao hàng hơi đáng lo.",
+     "en": "Yes, judging from the samples, the quality seems sufficient. But I am a bit worried about the delivery schedule."
+    },
+    {
+     "speaker": "fujita",
+     "jp": "なるほど。見積書の金額は、他社と比べてどうなんだ。",
+     "vi": "Ra vậy. Số tiền trên báo giá so với công ty khác thì sao?",
+     "en": "I see. How does the quoted price compare with other companies?"
+    },
+    {
+     "speaker": "yoshida",
+     "jp": "ええ、単価は他社より2割ほど安くなっています。",
+     "vi": "Dạ, đơn giá rẻ hơn các công ty khác khoảng 2 phần ạ.",
+     "en": "Yes, the unit price is about twenty percent lower than other companies'."
+    },
+    {
+     "speaker": "fujita",
+     "jp": "そうか。10点満点でつけるとしたら、何点くらいだ。",
+     "vi": "Vậy à. Nếu chấm trên thang 10 điểm thì được khoảng mấy điểm?",
+     "en": "I see. If you scored it out of ten, how many points would you give?"
+    },
+    {
+     "speaker": "yoshida",
+     "jp": "うーん、7点といったところでしょうか。平均点よりは上だと思います。",
+     "vi": "Ừm, khoảng 7 điểm ạ. Tôi nghĩ là trên mức trung bình.",
+     "en": "Hmm, about seven points, I'd say. I think it is above average."
+    },
+    {
+     "speaker": "fujita",
+     "jp": "7点か。及第点は超えているな。じゃあ、来週、仕入先と直接話してみよう。",
+     "vi": "7 điểm à. Vậy là qua điểm đạt rồi. Thế thì tuần sau mình nói chuyện trực tiếp với nhà cung cấp nhé.",
+     "en": "Seven points. That clears the passing mark. Then let's talk directly with the supplier next week."
+    },
+    {
+     "speaker": "yoshida",
+     "jp": "はい、承知いたしました。日程を調整して、ご連絡いたします。",
+     "vi": "Dạ, em đã rõ ạ. Em sẽ sắp xếp lịch rồi liên lạc ạ.",
+     "en": "Yes, understood. I will arrange the schedule and contact them."
+    },
+    {
+     "speaker": "fujita",
+     "jp": "よろしく頼むよ。検討の結果は、また報告してくれ。",
+     "vi": "Nhờ em nhé. Kết quả xem xét thì báo cáo lại cho anh.",
+     "en": "Thanks. Please report the results of the review."
+    }
+   ],
+   "duration_sec": 65,
+   "situation": {
+    "jp": "評価する ― 仕入先の提案の評価",
+    "vi": "Đánh giá đề xuất của nhà cung cấp",
+    "en": "Evaluating a supplier's proposal"
+   },
+   "slug": "hyoka-suru",
+   "vocabulary": [
+    {
+     "jp": "評価",
+     "reading": "ひょうか",
+     "vi": "đánh giá",
+     "en": "evaluation"
+    },
+    {
+     "jp": "提案",
+     "reading": "ていあん",
+     "vi": "đề xuất",
+     "en": "proposal"
+    },
+    {
+     "jp": "仕入先",
+     "reading": "しいれさき",
+     "vi": "nhà cung cấp",
+     "en": "supplier"
+    },
+    {
+     "jp": "見積書",
+     "reading": "みつもりしょ",
+     "vi": "báo giá",
+     "en": "quotation"
+    },
+    {
+     "jp": "品質",
+     "reading": "ひんしつ",
+     "vi": "chất lượng",
+     "en": "quality"
+    },
+    {
+     "jp": "納期",
+     "reading": "のうき",
+     "vi": "hạn giao hàng",
+     "en": "delivery deadline"
+    },
+    {
+     "jp": "満点",
+     "reading": "まんてん",
+     "vi": "điểm tuyệt đối",
+     "en": "perfect score"
+    },
+    {
+     "jp": "平均点",
+     "reading": "へいきんてん",
+     "vi": "điểm trung bình",
+     "en": "average score"
+    },
+    {
+     "jp": "及第点",
+     "reading": "きゅうだいてん",
+     "vi": "điểm đạt",
+     "en": "passing mark"
+    }
+   ]
+  },
+  {
    "category": "sekkyaku-outai",
    "date": "2026-12-07",
    "dialogue": [
