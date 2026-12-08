@@ -69,6 +69,129 @@
  ],
  "videos": [
   {
+   "category": "kaigi-nittei",
+   "date": "2026-12-09",
+   "dialogue": [
+    {
+     "speaker": "nakamura",
+     "jp": "来週の面接のスケジュールについて、確認します。",
+     "vi": "Tôi xin xác nhận lịch phỏng vấn tuần tới.",
+     "en": "Let me confirm next week's interview schedule."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "12月10日（木）の佐藤健一さんの面接は、午前10時から会議室Aで、田中課長が担当します。",
+     "vi": "Cuộc phỏng vấn của anh Sato Kenichi vào thứ Năm ngày 10 tháng 12, từ 10 giờ sáng tại phòng họp A, do trưởng phòng Tanaka phụ trách ạ.",
+     "en": "Mr. Sato Kenichi's interview on Thursday, December 10, is from 10 a.m. in Meeting Room A, conducted by Manager Tanaka."
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "はい。鈴木美咲さんは、同じ日の午後1時から、山田部長が会議室Bで面接します。",
+     "vi": "Vâng. Chị Suzuki Misaki thì cùng ngày đó, từ 1 giờ chiều, do giám đốc Yamada phỏng vấn tại phòng họp B ạ.",
+     "en": "Yes. Ms. Suzuki Misaki will be interviewed the same day from 1 p.m. by Director Yamada in Meeting Room B."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "高橋翔太さんの面接ですが、会議室の都合で、会議室Aから会議室Bに変更になりました。",
+     "vi": "Về cuộc phỏng vấn của anh Takahashi Shota, do phòng họp bận nên đã đổi từ phòng họp A sang phòng họp B.",
+     "en": "Regarding Mr. Takahashi Shota's interview, due to room availability it has been changed from Meeting Room A to Meeting Room B."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "時間は午後3時からのままです。",
+     "vi": "Thời gian vẫn từ 3 giờ chiều ạ.",
+     "en": "The time remains from 3 p.m."
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "分かりました。12月11日（金）の渡辺由美さんは、午前10時から山田部長が会議室Bで面接しますね。",
+     "vi": "Tôi hiểu rồi. Chị Watanabe Yumi vào thứ Sáu ngày 11 tháng 12, từ 10 giờ sáng, do giám đốc Yamada phỏng vấn tại phòng họp B, đúng không ạ?",
+     "en": "Understood. Ms. Watanabe Yumi on Friday, December 11, from 10 a.m., interviewed by Director Yamada in Meeting Room B, correct?"
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "はい。伊藤大輔さんは、同じ日の午後2時から、田中課長が会議室Aで面接します。",
+     "vi": "Vâng. Anh Ito Daisuke thì cùng ngày đó, từ 2 giờ chiều, do trưởng phòng Tanaka phỏng vấn tại phòng họp A ạ.",
+     "en": "Yes. Mr. Ito Daisuke will be interviewed the same day from 2 p.m. by Manager Tanaka in Meeting Room A."
+    },
+    {
+     "speaker": "nakamura",
+     "jp": "なお、面接の資料は、ペーパレスで共有しますので、紙の資料は用意しなくて大丈夫です。",
+     "vi": "Ngoài ra, tài liệu phỏng vấn sẽ được chia sẻ không dùng giấy nên không cần chuẩn bị tài liệu giấy ạ.",
+     "en": "Also, the interview materials will be shared paperlessly, so there is no need to prepare paper materials."
+    },
+    {
+     "speaker": "kobayashi",
+     "jp": "承知しました。",
+     "vi": "Tôi hiểu rồi ạ.",
+     "en": "Understood."
+    }
+   ],
+   "duration_sec": 65,
+   "situation": {
+    "en": "Confirming the interview schedule: checking the interview timetable",
+    "jp": "面接のスケジュール確認 ― 面接スケジュール表の確認",
+    "vi": "Xác nhận lịch phỏng vấn: đối chiếu bảng lịch phỏng vấn"
+   },
+   "slug": "mensetsu-sukejuuru-no-kakunin",
+   "vocabulary": [
+    {
+     "en": "interview",
+     "jp": "面接",
+     "reading": "めんせつ",
+     "vi": "phỏng vấn"
+    },
+    {
+     "en": "schedule",
+     "jp": "スケジュール",
+     "reading": "すけじゅーる",
+     "vi": "lịch trình"
+    },
+    {
+     "en": "confirmation",
+     "jp": "確認",
+     "reading": "かくにん",
+     "vi": "xác nhận"
+    },
+    {
+     "en": "meeting room",
+     "jp": "会議室",
+     "reading": "かいぎしつ",
+     "vi": "phòng họp"
+    },
+    {
+     "en": "in charge",
+     "jp": "担当",
+     "reading": "たんとう",
+     "vi": "phụ trách"
+    },
+    {
+     "en": "change",
+     "jp": "変更",
+     "reading": "へんこう",
+     "vi": "thay đổi"
+    },
+    {
+     "en": "paperless",
+     "jp": "ペーパレス",
+     "reading": "ペーパレス",
+     "vi": "không dùng giấy"
+    },
+    {
+     "en": "sharing",
+     "jp": "共有",
+     "reading": "きょうゆう",
+     "vi": "chia sẻ"
+    },
+    {
+     "en": "preparation",
+     "jp": "用意",
+     "reading": "ようい",
+     "vi": "chuẩn bị"
+    }
+   ]
+  },
+  {
    "category": "iken-kokan",
    "date": "2026-12-08",
    "dialogue": [
