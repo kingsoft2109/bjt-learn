@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 36,
- "totalQuestions": 420,
+ "totalDays": 37,
+ "totalQuestions": 432,
  "days": [
   {
    "day": 1,
@@ -1949,6 +1949,60 @@
    "dataUrl": "data/exams/day36.json",
    "hasJs": false,
    "sizeBytes": 46845
+  },
+  {
+   "day": 37,
+   "id": "day37",
+   "tag": "ngay-37",
+   "type": "choudokkai",
+   "typeLabel": {
+    "ja": "聴読解",
+    "vi": "Nghe–Đọc hiểu",
+    "en": "Listening & Reading"
+   },
+   "title": "第37回 — 練習 聴読解",
+   "titleHtml": "第37回 — 練習 <span class=\"jp\">聴読解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（クレームの電話 — 電気ケトルの水漏れ） · <span class=\"jp\">資料聴読解</span>（面接スケジュール表・引越し会社の広告） · <span class=\"jp\">総合聴読解</span>（システムメンテナンスのお知らせ＋手順書） · 2026年12月8日（火）",
+   "timeSeconds": 1800,
+   "timeMinutes": 30,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 状況把握（クレームの電話 — 電気ケトルの水漏れ）",
+     "mp3": "assets/ngay37-doan1.mp3"
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 資料聴読解（面接スケジュール表）",
+     "mp3": "assets/ngay37-doan2.mp3"
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 資料聴読解（引越し会社の広告）",
+     "mp3": "assets/ngay37-doan3.mp3"
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴読解（システムメンテナンスのお知らせ＋手順書）",
+     "mp3": "assets/ngay37-doan4.mp3"
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/ngay37-doan1.mp3",
+     "assets/ngay37-doan2.mp3",
+     "assets/ngay37-doan3.mp3",
+     "assets/ngay37-doan4.mp3"
+    ],
+    "images": []
+   },
+   "dataUrl": "data/exams/day37.json",
+   "hasJs": false,
+   "sizeBytes": 50205
   }
  ]
 }
