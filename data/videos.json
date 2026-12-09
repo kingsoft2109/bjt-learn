@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "slug": "sasoi-wo-kotowaru-supotsu-taikai",
+   "date": "2026-12-09",
+   "duration_sec": 66.8,
+   "category": "irai-koushou",
+   "situation": {
+    "en": "Turning down an invitation: politely declining the company sports day",
+    "jp": "誘いを断る ― スポーツ大会の誘いを丁寧に断る",
+    "vi": "Từ chối lời mời: khéo léo từ chối lời mời dự ngày hội thể thao của công ty"
+   },
+   "dialogue": [
+    {
+     "speaker": "takahashi",
+     "jp": "佐藤さん、来週の日曜日の社内スポーツ大会なんだけど、テニスに一緒に出てもらえないかな。",
+     "vi": "Sato này, ngày hội thể thao nội bộ vào Chủ nhật tuần tới ấy, em có thể cùng tôi tham gia môn tennis được không?",
+     "en": "Sato, about the company sports day next Sunday — could you join me for the tennis?"
+    },
+    {
+     "speaker": "sato",
+     "jp": "スポーツ大会ですか。お誘いありがとうございます。",
+     "vi": "Ngày hội thể thao ạ? Cảm ơn anh đã mời em.",
+     "en": "The sports day? Thank you for inviting me."
+    },
+    {
+     "speaker": "takahashi",
+     "jp": "実は、代表ペアを探していてね。佐藤さん、テニスが上手だってね。",
+     "vi": "Thật ra tôi đang tìm một cặp đại diện thi tennis. Nghe nói em chơi tennis giỏi lắm phải không?",
+     "en": "Actually, I'm looking for a pair to represent our section. I hear you're good at tennis."
+    },
+    {
+     "speaker": "sato",
+     "jp": "いえいえ、それほどでも。あの、25日ですか。",
+     "vi": "Không đâu, em cũng thường thôi ạ. À, hôm đó là ngày 25 ạ?",
+     "en": "Not really, I'm not that good. Oh — is that the 25th?"
+    },
+    {
+     "speaker": "takahashi",
+     "jp": "そう、25日。午前9時から会社のグラウンドで。",
+     "vi": "Ừ, ngày 25. Từ 9 giờ sáng tại sân của công ty.",
+     "en": "Yes, the 25th — from 9 a.m. at the company ground."
+    },
+    {
+     "speaker": "sato",
+     "jp": "申し訳ありません。その日は友人の結婚式で、都合がつかないんです。",
+     "vi": "Em rất xin lỗi. Hôm đó em phải dự đám cưới của bạn, thật sự không thu xếp được ạ.",
+     "en": "I'm very sorry. That day I have a friend's wedding, so I really can't make it."
+    },
+    {
+     "speaker": "takahashi",
+     "jp": "そうか、それは残念だな。",
+     "vi": "Vậy à, tiếc quá nhỉ.",
+     "en": "I see — that's a pity."
+    },
+    {
+     "speaker": "sato",
+     "jp": "せっかくお誘いいただいたのに、申し訳ありません。代わりに、テニス部の山田さんはどうですか。",
+     "vi": "Anh đã có lòng mời mà em lại không đi được, em xin lỗi. Thay vào đó, anh mời anh Yamada ở câu lạc bộ tennis có được không ạ?",
+     "en": "I'm so sorry to turn down your kind invitation. How about asking Yamada from the tennis club instead?"
+    },
+    {
+     "speaker": "takahashi",
+     "jp": "おお、それはいいことを聞いた。じゃあ、山田さんに声をかけてみるよ。",
+     "vi": "Ồ, hay đấy. Vậy để tôi thử rủ Yamada xem sao.",
+     "en": "Oh, that's good to know. Then I'll ask Yamada."
+    },
+    {
+     "speaker": "sato",
+     "jp": "ありがとうございます。次回はぜひ参加させてください。",
+     "vi": "Em cảm ơn anh. Lần sau nhất định cho em tham gia nhé.",
+     "en": "Thank you. Please let me join next time."
+    }
+   ],
+   "vocabulary": [
+    {
+     "en": "invitation",
+     "jp": "お誘い",
+     "reading": "おさそい",
+     "vi": "lời mời"
+    },
+    {
+     "en": "sports festival",
+     "jp": "スポーツ大会",
+     "reading": "スポーツたいかい",
+     "vi": "ngày hội thể thao"
+    },
+    {
+     "en": "representative",
+     "jp": "代表",
+     "reading": "だいひょう",
+     "vi": "đại diện"
+    },
+    {
+     "en": "pair",
+     "jp": "ペア",
+     "reading": "ペア",
+     "vi": "cặp, đôi"
+    },
+    {
+     "en": "I'm very sorry (polite)",
+     "jp": "申し訳ありません",
+     "reading": "もうしわけありません",
+     "vi": "tôi rất xin lỗi (kính ngữ)"
+    },
+    {
+     "en": "can't make it / schedule doesn't work",
+     "jp": "都合がつかない",
+     "reading": "つごうがつかない",
+     "vi": "không thu xếp được thời gian"
+    },
+    {
+     "en": "with special effort / kindly (done for me)",
+     "jp": "せっかく",
+     "reading": "せっかく",
+     "vi": "khó khăn lắm mới…; nhân dịp quý"
+    },
+    {
+     "en": "instead, in place of",
+     "jp": "代わりに",
+     "reading": "かわりに",
+     "vi": "thay vào đó, thay cho"
+    },
+    {
+     "en": "next time",
+     "jp": "次回",
+     "reading": "じかい",
+     "vi": "lần sau"
+    }
+   ]
+  },
+  {
    "category": "kaigi-nittei",
    "date": "2026-12-09",
    "dialogue": [
