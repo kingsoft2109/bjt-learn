@@ -1,0 +1,307 @@
+{
+ "id": "day38",
+ "type": "dokkai",
+ "title": "第38回 — 練習 読解",
+ "subtitle": "4セット · 12問 · §1 語彙・文法（社内連絡・情報セキュリティ） · §2 表現読解（電話：慶弔休暇の申請） · §3 手順書（不良品が見つかったときの対応） + 製品説明文（新型タブレット） · 2026年12月10日（木）",
+ "timeSeconds": 1800,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法：社内連絡 — 情報セキュリティのルール変更",
+   "subject": "社内連絡：情報セキュリティのルール変更について",
+   "desc": "情報セキュリティのルール変更についての社内連絡 — 各文の（　　）に入る最も正しい語句を選びましょう。パスワードの変更、私物のUSBメモリ、件名が要領を得ないメールについての3文です。",
+   "body": "件名：情報セキュリティのルール変更について\n社員の皆様へ\n上層部の見解により、来月から情報セキュリティのルールが一部変更になります。皆様のご理解とご協力をお願いいたします。\n1．パスワードは、3か月に一度、必ず変更（　1　）ください。\n2．会社のパソコンに、私物のUSBメモリを接続する（　2　）は、お控えください。\n3．件名が要領を得ないメールや、差出人が不明なメールは、開かずに削除する（　3　）お願いいたします。\n情報システム課",
+   "vi": [
+    "Chủ đề: Về việc thay đổi quy tắc an toàn thông tin. Kính gửi toàn thể nhân viên. Theo quan điểm của tầng lớp lãnh đạo, từ tháng sau, một phần quy tắc an toàn thông tin sẽ được thay đổi. Rất mong nhận được sự thấu hiểu và hợp tác của mọi người. 1. Mật khẩu nhất định phải thay đổi (　1　) 3 tháng một lần. 2. Xin vui lòng không (　2　) việc cắm USB cá nhân vào máy tính của công ty. 3. Những email có tiêu đề không rõ nội dung hay email không rõ người gửi, xin vui lòng xóa mà không mở ra (　3　). Phòng Hệ thống thông tin."
+   ],
+   "en": [
+    "Subject: Changes to the information security rules. To all employees. In line with the view of senior management, some of the information security rules will change from next month. We ask for your understanding and cooperation. 1. Please be sure to change (　1　) your password once every three months. 2. Please refrain from (　2　) connecting a personal USB memory stick to a company computer. 3. Please delete without opening (　3　) emails whose subject does not make the content clear, or whose sender is unknown. Information Systems Department."
+   ],
+   "ja": [
+    "情報セキュリティのルール変更についてのお知らせです。社員の皆さんへ。上層部の考えで、来月から情報セキュリティのルールが一部変わります。皆さんの理解と協力をお願いします。1．パスワードは、3か月に一度、必ず変更（　1　）してください。2．会社のパソコンに、自分のUSBメモリをつなぐ（　2　）は、やめてください。3．件名を見ても内容が分からないメールや、送った人が分からないメールは、開かずに消す（　3　）お願いします。情報システム課から。"
+   ]
+  },
+  "2": {
+   "title": "セット2 — 表現読解：電話 — 慶弔休暇の申請",
+   "subject": "表現読解 — 電話：慶弔休暇の申請",
+   "desc": "慶弔休暇の申請についての電話の会話 — 各文の（　　）に入る最も正しい丁寧な言い方を選びましょう。お悔やみの言葉、休暇の日数と申請書の受け取り、電話の切り方についての3文です。",
+   "body": "人事部員： はい、人事部でございます。\n社員： お世話になっております。営業部の佐藤です。実は、祖母が亡くなりまして、慶弔休暇を取らせていただきたいのですが。\n人事部員： それはお気の毒に存じます。（　4　）。\n社員： ありがとうございます。慶弔休暇は、何日間いただけるのでしょうか。\n人事部員： 祖母の場合は、3日間です。申請書は、休暇の前日までに、総務課へご提出ください。\n社員： （　5　）。申請書は、どこでいただけますか。\n人事部員： 人事部の受付でお渡ししております。ご不明な点がございましたら、いつでもお気軽にお尋ねください。\n社員： ありがとうございました。（　6　）。\n人事部員： お大事になさってください。",
+   "vi": [
+    "Nhân viên Phòng Nhân sự: Vâng, đây là Phòng Nhân sự. Nhân viên: Cảm ơn anh đã luôn giúp đỡ. Tôi là Sato, Phòng Kinh doanh. Thật ra, bà tôi đã qua đời nên tôi muốn xin nghỉ phép hiếu hỷ. Nhân viên Phòng Nhân sự: Tôi xin chia buồn cùng anh. (　4　). Nhân viên: Cảm ơn anh. Nghỉ phép hiếu hỷ thì tôi được nghỉ bao nhiêu ngày ạ? Nhân viên Phòng Nhân sự: Trường hợp bà thì là 3 ngày. Đơn xin nghỉ vui lòng nộp cho Phòng Tổng vụ trước ngày hôm trước ngày nghỉ. Nhân viên: (　5　). Tôi có thể nhận đơn xin nghỉ ở đâu ạ? Nhân viên Phòng Nhân sự: Chúng tôi đang phát tại quầy lễ tân của Phòng Nhân sự. Nếu có điểm nào chưa rõ, xin cứ thoải mái hỏi bất cứ lúc nào. Nhân viên: Cảm ơn anh. (　6　). Nhân viên Phòng Nhân sự: Xin anh hãy giữ gìn sức khỏe."
+   ],
+   "en": [
+    "HR staff: Yes, this is the Human Resources Department. Employee: Thank you for your continued support. I am Sato from the Sales Department. Actually, my grandmother has passed away, and I would like to take bereavement leave. HR staff: I am very sorry to hear that. (　4　). Employee: Thank you. How many days of bereavement leave can I take? HR staff: For a grandmother, it is three days. Please submit the application form to the General Affairs Section by the day before your leave. Employee: (　5　). Where can I get the application form? HR staff: We hand them out at the Human Resources reception desk. If anything is unclear, please feel free to ask at any time. Employee: Thank you very much. (　6　). HR staff: Please take care of yourself."
+   ],
+   "ja": [
+    "人事部の人：はい、人事部です。社員：お世話になっております。営業部の佐藤です。実は、祖母が亡くなって、慶弔休暇を取りたいのですが。人事部の人：それはお気の毒に存じます。（　4　）。社員：ありがとうございます。慶弔休暇は、何日間もらえますか。人事部の人：祖母の場合は、3日間です。申請書は、休みの前の日までに、総務課に出してください。社員：（　5　）。申請書は、どこでもらえますか。人事部の人：人事部の受付で渡しています。分からないことがあれば、いつでも気軽に聞いてください。社員：ありがとうございました。（　6　）。人事部の人：お大事にしてください。"
+   ]
+  },
+  "3": {
+   "title": "セット3 — 総合読解：手順書 — 不良品が見つかったときの対応手順",
+   "subject": "手順書：不良品が見つかったときの対応手順",
+   "desc": "不良品が見つかったときの対応手順についての手順書 — 手順の順番、報告の順番、出荷の停止について、手順書を読んで答えましょう。",
+   "body": "不良品が見つかったときの対応手順\n1．不良品を見つけたら、すぐに作業を止め、現品をそのまま保管してください。\n2．直属の上司に、口頭で報告してください。後進の社員は、必ず先輩社員に報告してから、上司に連絡してください。\n3．報告を受けた上司は、その日のうちに、品質管理課へ連絡してください。\n4．品質管理課が調査を行い、原因が分かり次第、再発防止策を関係する部署へ連絡します。\n5．調査の結果が出るまでは、同じ製品の出荷を止めてください。\n※連絡の際は、製品名・製造番号・不良の内容を、必ず伝えてください。",
+   "vi": [
+    "Quy trình xử lý khi phát hiện sản phẩm lỗi. 1. Khi phát hiện sản phẩm lỗi, hãy dừng công việc ngay và giữ nguyên hiện vật. 2. Hãy báo cáo bằng lời nói với cấp trên trực tiếp. Nhân viên hậu bối nhất định phải báo cáo với nhân viên tiền bối trước rồi mới liên hệ với cấp trên. 3. Cấp trên nhận được báo cáo phải liên hệ với Phòng Quản lý chất lượng trong ngày. 4. Phòng Quản lý chất lượng sẽ tiến hành điều tra, và ngay khi biết được nguyên nhân sẽ liên hệ biện pháp ngăn tái diễn tới các bộ phận liên quan. 5. Cho tới khi có kết quả điều tra, hãy dừng việc xuất hàng cùng sản phẩm đó. ※ Khi liên hệ, nhất định phải cho biết tên sản phẩm, số sản xuất và nội dung lỗi."
+   ],
+   "en": [
+    "Procedure to follow when a defective product is found. 1. When you find a defective product, stop work immediately and keep the item as it is. 2. Report it verbally to your immediate superior. Junior staff must first report to a senior colleague, and then contact their superior. 3. A superior who receives the report must contact the Quality Control Section on the same day. 4. The Quality Control Section will investigate, and as soon as the cause is known, it will inform the departments concerned of measures to prevent a recurrence. 5. Until the investigation result comes out, stop shipping the same product. ※ When contacting, be sure to give the product name, the manufacturing number, and the details of the defect."
+   ],
+   "ja": [
+    "不良品が見つかったときの対応の手順です。1．不良品を見つけたら、すぐに仕事を止めて、そのまま置いておいてください。2．直接の上司に、口で報告してください。後輩の社員は、必ず先輩に報告してから、上司に連絡してください。3．報告を受けた上司は、その日のうちに、品質管理課へ連絡してください。4．品質管理課が調べて、原因が分かったらすぐに、再発防止策を関係する部署へ連絡します。5．調査の結果が出るまでは、同じ製品の出荷を止めてください。※連絡するときは、製品名・製造番号・不良の内容を、必ず伝えてください。"
+   ]
+  },
+  "4": {
+   "title": "セット4 — 総合読解：製品説明文 — 新型タブレット「ABCタブレット Pro」のご紹介",
+   "subject": "製品説明文：新型タブレット「ABCタブレット Pro」のご紹介",
+   "desc": "新型タブレット「ABCタブレット Pro」の製品説明文 — 従来のモデルとの違い、価格、購入の特典について、説明文を読んで答えましょう。",
+   "body": "新型タブレット「ABCタブレット Pro」のご紹介\nABC株式会社は、来月、新型タブレット「ABCタブレット Pro」を発売します。従来のモデルと比べて、バッテリーの持続時間が2倍の20時間になり、重さも約300グラムと、従来のモデルより100グラム軽くなりました。画面の大きさは10インチのままで、価格も39,800円と、従来のモデルと同じです。操作は、画面をタッチするだけで、キーボードは必要ありません。外出先での仕事や、会議での資料の確認に、便利にお使いいただけます。なお、発売を記念して、来月末までにご購入の方には、専用のケースを差し上げます。",
+   "vi": [
+    "Giới thiệu máy tính bảng mới \"ABCタブレット Pro\". Công ty ABC sẽ phát hành máy tính bảng mới \"ABCタブレット Pro\" vào tháng sau. So với mẫu cũ, thời lượng pin dài gấp 2 lần thành 20 giờ, trọng lượng cũng khoảng 300 gam, nhẹ hơn mẫu cũ 100 gam. Kích thước màn hình vẫn là 10 inch, giá cũng 39.800 yên, giống như mẫu cũ. Thao tác chỉ cần chạm vào màn hình, không cần bàn phím. Quý khách có thể tiện lợi sử dụng khi làm việc ở ngoài hay khi kiểm tra tài liệu trong cuộc họp. Nhân dịp phát hành, những quý khách mua trước cuối tháng sau sẽ được tặng bao chuyên dụng."
+   ],
+   "en": [
+    "Introducing the new tablet \"ABC Tablet Pro\". ABC Corporation will release the new tablet \"ABC Tablet Pro\" next month. Compared with the previous model, the battery lasts twice as long at 20 hours, and the weight is about 300 grams, 100 grams lighter than the previous model. The screen size remains 10 inches, and the price is also 39,800 yen, the same as the previous model. Operation is by touch only; no keyboard is needed. You can use it conveniently for work outside the office or for checking documents in meetings. To celebrate the launch, customers who purchase by the end of next month will receive a dedicated case."
+   ],
+   "ja": [
+    "新しいタブレット「ABCタブレット Pro」の紹介です。ABC株式会社は、来月、新しいタブレット「ABCタブレット Pro」を売り出します。古いモデルと比べると、バッテリーが2倍の20時間もち、重さも約300グラムで、古いモデルより100グラム軽くなりました。画面の大きさは10インチのままで、価格も39,800円と、古いモデルと同じです。操作は、画面をタッチするだけで、キーボードはいりません。外出先での仕事や、会議での資料の確認に、便利に使えます。発売を記念して、来月末までに買った方には、専用のケースを差し上げます。"
+   ]
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "表現読解 — 電話：慶弔休暇の申請",
+  "3": "総合読解 — 手順書（不良品が見つかったときの対応）",
+  "4": "総合読解 — 製品説明文（新型タブレット「ABCタブレット Pro」）"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "パスワードは、3か月に一度、必ず変更（　　）ください。",
+   "opts": [
+    "していただきます",
+    "してください",
+    "させていただきます",
+    "しております"
+   ],
+   "ans": "2",
+   "trap": "敬語の方向（してください／していただきます）",
+   "explain": "Đây là lời YÊU CẦU người đọc làm việc gì đó → mẫu 「〜してください」; 1 sai — 「していただきます」 là người nói NHẬN việc làm từ người khác (hướng ngược: người nói là người làm, không phải người yêu cầu); 3 sai — 「させていただきます」 là người nói XIN PHÉP được làm (người nói là người làm); 4 sai — 「しております」 chỉ miêu tả trạng thái, không phải lời yêu cầu (bẫy hướng chủ thể keigo — ai là người làm việc đó).",
+   "explain_en": "This is a REQUEST asking the reader to do something → 「〜してください」; 1 is wrong — 「していただきます」 means the speaker RECEIVES the action from someone else (the direction is reversed: the speaker would be the doer, not the requester); 3 is wrong — 「させていただきます」 means the speaker ASKS PERMISSION to do it (again the speaker is the doer); 4 is wrong — 「しております」 merely describes a state, it is not a request (the keigo-direction trap — who performs the action).",
+   "explain_ja": "これは読者に何かをしてもらう依頼です → 「〜してください」が正しいです。1は間違いです — 「していただきます」は話し手が相手にしてもらう表現です（方向が逆です。話し手がする側になってしまいます）。3も間違いです — 「させていただきます」は話し手がさせてもらう表現です（話し手がする側です）。4も間違いです — 「しております」は状態の説明で、依頼ではありません（敬語の向きを取り違えるひっかけです — 誰がするのか）."
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "会社のパソコンに、私物のUSBメモリを接続する（　　）は、お控えください。",
+   "opts": [
+    "もの",
+    "ところ",
+    "こと",
+    "ため"
+   ],
+   "ans": "3",
+   "trap": "名詞化（こと／もの・ところ・ため）",
+   "explain": "Động từ + 「こと」 danh từ hoá hành động để nói \"việc … thì xin đừng làm\" （〜することは、お控えください）; 1 sai — 「もの」 chỉ vật cụ thể, không danh từ hoá hành động cấm đoán này; 2 sai — 「ところ」 chỉ nơi chốn/thời điểm; 4 sai — 「ため」 chỉ mục đích/lý do (bẫy danh từ hoá — chọn đúng từ nối danh từ hoá hành động).",
+   "explain_en": "Verb + 「こと」 nominalises the action to say \"please refrain from doing…\" （〜することは、お控えください）; 1 is wrong — 「もの」 refers to a concrete thing, it does not nominalise a prohibited action like this; 2 is wrong — 「ところ」 means a place or a point in time; 4 is wrong — 「ため」 means purpose or reason (the nominalisation trap — pick the right nominaliser for the action).",
+   "explain_ja": "動詞＋「こと」で動作を名詞化して「〜することは、お控えください」と言います。1は間違いです — 「もの」は具体的な物を指し、このような禁止の動作を名詞化しません。2も間違いです — 「ところ」は場所や時点です。4も間違いです — 「ため」は目的や理由です（名詞化のひっかけです — 動作を名詞化する語を選びます）."
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "件名が要領を得ないメールや、差出人が不明なメールは、開かずに削除する（　　）お願いいたします。",
+   "opts": [
+    "ことに",
+    "ものに",
+    "ため",
+    "ように"
+   ],
+   "ans": "4",
+   "trap": "固定表現「〜するようにお願いいたします」",
+   "explain": "Mẫu cố định 「〜するようにお願いいたします」 (xin hãy làm như vậy); 1 sai — 「ことに」 không đi với お願いいたします theo nghĩa này; 2 sai — 「ものに」 không phải mẫu câu yêu cầu; 3 sai — 「ため」 chỉ mục đích, không dùng để nhờ vả (bẫy mẫu cố định — 「〜するようにお願いいたします」 phải thuộc nguyên văn, như bài học Ngày 28).",
+   "explain_en": "The fixed pattern is 「〜するようにお願いいたします」 (please do it this way); 1 is wrong — 「ことに」 does not combine with お願いいたします in this sense; 2 is wrong — 「ものに」 is not a request pattern; 3 is wrong — 「ため」 expresses purpose, not a request (the fixed-pattern trap — 「〜するようにお願いいたします」 must be memorised verbatim, as in the Day 28 lesson).",
+   "explain_ja": "「〜するようにお願いいたします」という決まった表現です。1は間違いです — 「ことに」はこの意味でお願いいたしますと結びつきません。2も間違いです — 「ものに」は依頼の表現ではありません。3も間違いです — 「ため」は目的を表し、依頼には使いません（決まった表現のひっかけです — 「〜するようにお願いいたします」はそのまま覚えます。28日のレッスンのとおりです）."
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "人事部員は、社員の祖母が亡くなったと聞いて、何と言いますか。",
+   "opts": [
+    "お悔やみ申し上げます",
+    "おめでとうございます",
+    "お疲れさまでした",
+    "よろしくお願いします"
+   ],
+   "ans": "1",
+   "trap": "固定表現（お悔やみ申し上げます）",
+   "explain": "Nghe tin người thân của đối phương qua đời → mẫu cố định 「お悔やみ申し上げます」 (xin chia buồn); 2 sai — chúc mừng, dùng khi có tin vui (trái nghĩa hoàn toàn); 3 sai — câu chào khi kết thúc công việc; 4 sai — câu nhờ vả/xã giao, không phải lời chia buồn (bẫy mẫu cố định theo tình huống — phải chọn đúng mẫu cho hoàn cảnh tang lễ, như bài học Ngày 28).",
+   "explain_en": "On hearing that the other person's relative has died → the fixed expression 「お悔やみ申し上げます」 (my condolences); 2 is wrong — it congratulates, for good news (the exact opposite); 3 is wrong — a greeting for the end of work; 4 is wrong — a general greeting/request, not a condolence (the situation-fixed-pattern trap — pick the right stock phrase for a bereavement, as in the Day 28 lesson).",
+   "explain_ja": "相手のご家族が亡くなったと聞いたら、決まった表現「お悔やみ申し上げます」です。2は間違いです — お祝いの言葉で、うれしい知らせのときのものです（正反対です）。3も間違いです — 仕事が終わるときのあいさつです。4も間違いです — 一般的なあいさつや依頼で、お悔やみではありません（場面に合った決まり文句のひっかけです — 28日のレッスンのとおりです）."
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "社員は、休暇の日数と申請書の提出先を聞いて、何と言いますか。",
+   "opts": [
+    "そうですか",
+    "いいえ、結構です",
+    "かしこまりました",
+    "どういたしまして"
+   ],
+   "ans": "3",
+   "trap": "丁寧な受け答え（かしこまりました）",
+   "explain": "Nghe hướng dẫn từ 人事部 → đáp lại lịch sự bằng 「かしこまりました」 (đã rõ, tôi sẽ làm theo); 1 sai — 「そうですか」 quá suồng sã/thờ ơ khi nói với bộ phận nhân sự về thủ tục; 2 sai — từ chối, ngược với ý (người nói ĐANG muốn xin nghỉ); 4 sai — 「どういたしまして」 là câu đáp khi ĐƯỢC cảm ơn, không phải khi nhận hướng dẫn (bẫy mức độ lịch sự + hướng câu nói).",
+   "explain_en": "On receiving instructions from HR → the polite acknowledgement 「かしこまりました」 (understood, I will follow it); 1 is wrong — 「そうですか」 is too casual/detached when speaking to HR about a procedure; 2 is wrong — it refuses, the opposite of the intent (he DOES want the leave); 4 is wrong — 「どういたしまして」 answers being thanked, not receiving instructions (the politeness-level + direction trap).",
+   "explain_ja": "人事部から案内を聞いたら、丁寧に「かしこまりました」と答えます。1は間違いです — 「そうですか」は人事部への手続きの話にはぞんざいすぎます。2も間違いです — 断る言葉で、意図と逆です（休暇を取りたいのです）。4も間違いです — 「どういたしまして」はお礼を言われたときの返事で、案内を受けたときではありません（丁寧さと向きのひっかけです）."
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "社員は、電話を切る前に、何と言いますか。",
+   "opts": [
+    "どうもすみません",
+    "失礼いたします",
+    "お帰りなさい",
+    "いらっしゃいませ"
+   ],
+   "ans": "2",
+   "trap": "固定表現（失礼いたします）",
+   "explain": "Kết thúc cuộc gọi → mẫu cố định 「失礼いたします」; 1 sai — xin lỗi, không có gì phải xin lỗi ở đây (đã được giúp đỡ, phải cảm ơn rồi tạm biệt); 3 sai — \"chào mừng về nhà\", dùng khi người khác về nhà; 4 sai — câu chào khách vào cửa hàng (bẫy mẫu cố định theo tình huống — kết thúc điện thoại thì dùng 失礼いたします）.",
+   "explain_en": "To end the call → the fixed expression 「失礼いたします」; 1 is wrong — an apology, and there is nothing to apologise for here (he was helped; he thanks and says goodbye); 3 is wrong — \"welcome home\", said to someone returning home; 4 is wrong — a shop greeting for customers entering (the situation-fixed-pattern trap — ending a phone call takes 失礼いたします）.",
+   "explain_ja": "電話を切るときは、決まった表現「失礼いたします」です。1は間違いです — 謝る言葉で、ここでは謝ることはありません（助けてもらったので、お礼を言って別れます）。3は間違いです — 「お帰りなさい」は家に帰ってきた人に言う言葉です。4も間違いです — 店に入るお客様へのあいさつです（場面に合った決まり文句のひっかけです — 電話を切るときは失礼いたします）."
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "不良品を見つけたら、まず何をしますか。",
+   "opts": [
+    "同じ製品の出荷を続ける",
+    "原因を自分で調べる",
+    "品質管理課へ直接連絡する",
+    "作業を止め、現品をそのまま保管する"
+   ],
+   "ans": "4",
+   "trap": "手順の順番と実行者",
+   "explain": "Bước ĐẦU TIÊN trong手順書 là \"すぐに作業を止め、現品をそのまま保管してください\" (bước 1); 1 sai NGƯỢC — phải DỪNG xuất hàng cùng sản phẩm cho tới khi có kết quả điều tra (bước 5); 2 không có trong văn bản (bẫy việc ngoài văn bản — điều tra là việc của 品質管理課, bước 4); 3 sai — liên hệ 品質管理課 là việc của CẤP TRÊN sau khi nhận báo cáo (bước 3), không phải việc đầu tiên của người phát hiện (bẫy thứ tự thủ tục + nhầm người thực hiện).",
+   "explain_en": "The FIRST step in the procedure is \"stop work immediately and keep the item as it is\" (step 1); 1 is the OPPOSITE — shipment of the same product must be STOPPED until the investigation result comes out (step 5); 2 is not in the document (the action-absent-from-text trap — the investigation is the quality-control section's job, step 4); 3 is wrong — contacting quality control is the SUPERIOR's job after receiving the report (step 3), not the first action of the person who found the defect (the procedure-order + wrong-actor trap).",
+   "explain_ja": "手順書の最初のステップは「すぐに作業を止め、現品をそのまま保管してください」（手順1）です。1は逆です — 調査の結果が出るまで、同じ製品の出荷を止めなければなりません（手順5）。2は文書にありません（文書にない行動のひっかけです — 調査は品質管理課の仕事です、手順4）。3も間違いです — 品質管理課への連絡は、報告を受けた上司の仕事です（手順3）。見つけた人の最初の行動ではありません（手順の順番と実行者を取り違えるひっかけです）."
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "後進の社員は、不良品を見つけたとき、どうしますか。",
+   "opts": [
+    "直接、品質管理課へ連絡する",
+    "先輩社員に報告してから、上司に連絡する",
+    "自分で原因を調べてから報告する",
+    "報告せずに作業を続ける"
+   ],
+   "ans": "2",
+   "trap": "後進の報告の順番",
+   "explain": "手順書 bước 2: \"後進の社員は、必ず先輩社員に報告してから、上司に連絡してください\" — nhân viên mới phải báo SENPAI trước rồi mới báo cấp trên; 1 sai — liên hệ trực tiếp 品質管理課 là việc của cấp trên (bước 3); 3 không có trong văn bản (bẫy việc ngoài văn bản); 4 sai NGƯỢC — phải DỪNG việc và báo cáo ngay (bước 1–2).",
+   "explain_en": "Procedure step 2: \"Junior staff must report to a senior colleague first, and then contact their superior\" — a new employee reports to the SENPAI before the boss; 1 is wrong — contacting quality control directly is the superior's job (step 3); 3 is not in the document (the action-absent-from-text trap); 4 is the OPPOSITE — work must be STOPPED and reported immediately (steps 1–2).",
+   "explain_ja": "手順書の手順2に「後進の社員は、必ず先輩社員に報告してから、上司に連絡してください」とあります — 新人は先輩に報告してから上司に連絡します。1は間違いです — 品質管理課への直接の連絡は上司の仕事です（手順3）。3は文書にありません（文書にない行動のひっかけです）。4は逆です — 作業を止めて、すぐに報告しなければなりません（手順1・2）."
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "調査の結果が出るまで、どうなりますか。",
+   "opts": [
+    "同じ製品の出荷を止める",
+    "同じ製品の出荷を続ける",
+    "不良品を修理して出荷する",
+    "品質管理課が製品を回収する"
+   ],
+   "ans": "1",
+   "trap": "調査の結果が出るまで",
+   "explain": "手順書 bước 5: \"調査の結果が出るまでは、同じ製品の出荷を止めてください\" — dừng xuất hàng cùng sản phẩm tới khi có kết quả; 2 sai NGƯỢC — tiếp tục xuất là điều bị cấm; 3/4 không có trong văn bản (bẫy việc ngoài văn bản — sửa chữa hay thu hồi đều không được nhắc tới).",
+   "explain_en": "Procedure step 5: \"Until the investigation result comes out, stop shipping the same product\" — shipment stops until the result; 2 is the OPPOSITE — continuing shipment is what is forbidden; 3/4 are not in the document (the action-absent-from-text trap — neither repair nor recall is mentioned).",
+   "explain_ja": "手順書の手順5に「調査の結果が出るまでは、同じ製品の出荷を止めてください」とあります — 結果が出るまで出荷を止めます。2は逆です — 出荷を続けることは禁止されています。3・4は文書にありません（文書にない行動のひっかけです — 修理も回収も出てきません）."
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "新型モデルが従来のモデルと違うのは、どんな点ですか。",
+   "opts": [
+    "画面の大きさ",
+    "価格",
+    "バッテリーの持続時間と重さ",
+    "キーボードの有無"
+   ],
+   "ans": "3",
+   "trap": "違う点と変わらない点",
+   "explain": "Khác biệt là pin LÂU HƠN (20時間, gấp 2 lần) và NHẸ HƠN (約300グラム, nhẹ hơn 100グラム）; 1 sai — màn hình vẫn 10インチ, KHÔNG đổi; 2 sai — giá vẫn 39,800円, KHÔNG đổi; 4 sai — cả hai mẫu đều không cần bàn phím (mẫu mới \"キーボードは必要ありません\" — không phải điểm khác biệt) (bẫy phân biệt \"đổi\" vs \"không đổi\" — mẫu Quyển 8 §3 30番: chỉ chọn điểm văn bản nói là KHÁC).",
+   "explain_en": "The differences are the LONGER battery life (20 hours, twice as long) and the LIGHTER weight (about 300 grams, 100 grams lighter); 1 is wrong — the screen stays 10 inches, UNCHANGED; 2 is wrong — the price stays 39,800 yen, UNCHANGED; 4 is wrong — neither model needs a keyboard (the new model \"does not need a keyboard\" — not a difference) (the changed-vs-unchanged trap — the Quyển 8 §3 No. 30 pattern: pick only what the text says is DIFFERENT).",
+   "explain_ja": "違うのは、バッテリーの持続時間が長くなったこと（20時間、2倍）と、重さが軽くなったこと（約300グラム、100グラム軽い）です。1は間違いです — 画面は10インチのままで、変わりません。2も間違いです — 価格は39,800円のままで、変わりません。4も間違いです — キーボードは新しいモデルでは必要ありませんが、違いではありません（変わった点と変わらない点を取り違えるひっかけです — Quyển 8 §3 30番と同じ形です。違うと言っている点だけを選びます）."
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "新型モデルの価格はいくらですか。",
+   "opts": [
+    "29,800円",
+    "39,800円",
+    "49,800円",
+    "19,800円"
+   ],
+   "ans": "2",
+   "trap": "数字の取り違え",
+   "explain": "Giá 39,800円, bằng mẫu cũ (văn bản ghi rõ \"価格も39,800円と、従来のモデルと同じです\"); 1/3 sai — lệch ±10,000円 so với giá thật (bẫy số gần đúng); 4 sai — lệch −20,000円.",
+   "explain_en": "The price is 39,800 yen, the same as the old model (the text says \"the price is also 39,800 yen, the same as the previous model\"); 1/3 are wrong — off by ±10,000 yen from the real price (the near-number trap); 4 is wrong — off by −20,000 yen.",
+   "explain_ja": "価格は39,800円で、従来のモデルと同じです（「価格も39,800円と、従来のモデルと同じです」と書いてあります）。1・3は間違いです — 本当の価格から±10,000円ずれています（近い数字のひっかけです）。4も間違いです — 20,000円安いです."
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "新型モデルについて、正しいものはどれですか。",
+   "opts": [
+    "来月末までに買うと、専用のケースがもらえる",
+    "キーボードが付いている",
+    "画面は12インチである",
+    "重さは400グラムである"
+   ],
+   "ans": "1",
+   "trap": "文書にない内容・古いモデルの数字",
+   "explain": "Mua trước cuối tháng sau được TẶNG bao chuyên dụng (văn bản: \"来月末までにご購入の方には、専用のケースを差し上げます\"); 2 sai — mẫu mới KHÔNG cần bàn phím (văn bản: \"キーボードは必要ありません\" — bẫy khẳng định ngược); 3 sai — màn hình 10インチ, không phải 12インチ; 4 sai — nặng 約300グラム, không phải 400グラム (mẫu cũ nặng ~400グラム — 300+100 — bẫy lấy số của mẫu CŨ).",
+   "explain_en": "Buying by the end of next month earns a FREE dedicated case (the text: \"those who purchase by the end of next month will receive a dedicated case\"); 2 is wrong — the new model does NOT need a keyboard (the text: \"a keyboard is not necessary\" — the reversed-assertion trap); 3 is wrong — the screen is 10 inches, not 12; 4 is wrong — it weighs about 300 grams, not 400 (the old model weighed ~400 grams — 300+100 — the old-model-number trap).",
+   "explain_ja": "来月末までに買うと、専用のケースがもらえます（「来月末までにご購入の方には、専用のケースを差し上げます」と書いてあります）。2は間違いです — 新しいモデルはキーボードが必要ありません（「キーボードは必要ありません」と書いてあります — 肯定を逆にするひっかけです）。3も間違いです — 画面は10インチで、12インチではありません。4も間違いです — 重さは約300グラムで、400グラムではありません（400グラムは古いモデルの重さです — 300＋100 — 古いモデルの数字のひっかけです）."
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約30分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（社内連絡 情報セキュリティのルール変更の穴埋め）1セット、<span class=\"jp\">表現読解</span>（電話 慶弔休暇の申請の会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">手順書</span>（不良品が見つかったときの対応）1セット、<span class=\"jp\">製品説明文</span>（新型タブレットのご紹介）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 自分側は謙譲（<span class=\"jp\">お〜いたします</span>／<span class=\"jp\">〜させていただく</span>）、相手側は尊敬です。お願いするときは <strong>〜してください</strong> と <strong>〜するようにお願いいたします</strong>、お悔やみのときは <strong>お悔やみ申し上げます</strong>、電話を切るときは <strong>失礼いたします</strong> です。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) <strong>手順の順番と実行者</strong> — 何を先にするか、誰が連絡するか、手順書の番号と実行者をメモすること。(2) <strong>違う点と変わらない点</strong> — 新型と従来のモデルで、変わった点（バッテリー・重さ）と変わらない点（画面・価格）を分けてメモすること。(3) <strong>まだ〜ていない</strong> — 手順が「まだ伝わっていない」ことに注意し、「すでに伝わっている」という選択肢を消すこと。用件を問われたら、手紙が「お願いしていること」を選び、話題（実演・説明会）や手段（招待状の送付）と取り違えないようにしましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第38回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約30分",
+  "format": "語彙・文法 · 表現読解 · 手順書 · 製品説明文"
+ },
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。穴埋め問題では、単語ごとの意味ではなく固定表現で選び、敬語の方向は「誰がこの行動をするのか？」という問いで確認しましょう。手順書では、まず手順の順番（何を先にするか）と実行者（誰が連絡するか）をメモしてから、問われた順番・実行者を正確に選びましょう。製品説明文では、新型と従来のモデルの「違う点」と「変わらない点」を分けてメモし、違うと言っている点だけを選びましょう。「まだ〜ていない」が出たら「まだ終わっていない」とメモし、「すでに終わった」という選択肢を消しましょう。",
+ "footerNote": "第38回 — 練習 読解：社内連絡 情報セキュリティのルール変更（してください・〜すること・〜するようにお願いいたします）、電話 慶弔休暇の申請（お悔やみ申し上げます・かしこまりました・失礼いたします）、手順書 不良品が見つかったときの対応（手順の順番・報告の順番・出荷の停止）、製品説明文 新型タブレット「ABCタブレット Pro」（違う点と変わらない点・価格・ケース）。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第38回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 固定表現、敬語の方向、手順の順番が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 新型と従来のモデルの違いと「まだ〜ていない」にまだ注意が必要です"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 固定表現、敬語の方向、「誰が・何をするか」に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "読解の基礎に穴があります — セットごとにテキストを読み直しましょう"
+  }
+ ]
+}
