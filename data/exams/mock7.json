@@ -1,0 +1,4123 @@
+{
+  "sessionMode": "v2",
+  "parts": [
+    {
+      "num": 1,
+      "jp": "聴解",
+      "name": "第1部 — 聴解",
+      "time": 2700,
+      "from": 1,
+      "to": 25
+    },
+    {
+      "num": 2,
+      "jp": "聴読解",
+      "name": "第2部 — 聴読解",
+      "time": 1800,
+      "from": 26,
+      "to": 50
+    },
+    {
+      "num": 3,
+      "jp": "読解",
+      "name": "第3部 — 読解",
+      "time": 1800,
+      "from": 51,
+      "to": 80
+    }
+  ],
+  "groups": [
+    {
+      "id": "L1a",
+      "part": 1,
+      "audio": "assets/mock7-L1a.mp3",
+      "title": "セット L1a — 場面把握（スーパーのレジでバーコードを読み取る女性）",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "qs": [
+        1
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L1a-scene.jpg\" alt=\"場面の絵：スーパーのレジでバーコードを読み取る女性\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "いちばん。",
+        "いち、",
+        "女の人がレジで商品のバーコードを読み取っています。",
+        "に、",
+        "男の人が倉庫で荷物を運んでいます。",
+        "さん、",
+        "女の人が商品を棚に並べています。",
+        "し、",
+        "女の人が店の入口でお客様を迎えています。"
+      ],
+      "vi": [
+        "Câu 1.",
+        "1.",
+        "Người phụ nữ đang quét mã vạch của sản phẩm ở quầy thu ngân.",
+        "2.",
+        "Người đàn ông đang chuyển hàng hóa trong kho.",
+        "3.",
+        "Người phụ nữ đang xếp sản phẩm lên kệ.",
+        "4.",
+        "Người phụ nữ đang đón khách ở cửa ra vào của cửa hàng."
+      ],
+      "ja": [
+        "いちばん。",
+        "いち、",
+        "女の人がレジで商品のバーコードを読み取っています。",
+        "に、",
+        "男の人が倉庫で荷物を運んでいます。",
+        "さん、",
+        "女の人が商品を棚に並べています。",
+        "し、",
+        "女の人が店の入口でお客様を迎えています。"
+      ],
+      "label": "場面把握"
+    },
+    {
+      "id": "L1b",
+      "part": 1,
+      "audio": "assets/mock7-L1b.mp3",
+      "title": "セット L1b — 場面把握（セミナーの受付で名札を渡す女性）",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "qs": [
+        2
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L1b-scene.jpg\" alt=\"場面の絵：セミナーの受付で名札を渡す女性\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "にばん。",
+        "いち、",
+        "男の人が会場で椅子を並べています。",
+        "に、",
+        "女の人が壇上で講演をしています。",
+        "さん、",
+        "男の人が展示品の写真を撮っています。",
+        "し、",
+        "女の人が受付で参加者に名札を渡しています。"
+      ],
+      "vi": [
+        "Câu 2.",
+        "1.",
+        "Người đàn ông đang xếp ghế trong hội trường.",
+        "2.",
+        "Người phụ nữ đang thuyết trình trên sân khấu.",
+        "3.",
+        "Người đàn ông đang chụp ảnh sản phẩm trưng bày.",
+        "4.",
+        "Người phụ nữ đang đưa thẻ tên cho người tham dự ở quầy tiếp tân."
+      ],
+      "ja": [
+        "にばん。",
+        "いち、",
+        "男の人が会場で椅子を並べています。",
+        "に、",
+        "女の人が壇上で講演をしています。",
+        "さん、",
+        "男の人が展示品の写真を撮っています。",
+        "し、",
+        "女の人が受付で参加者に名札を渡しています。"
+      ],
+      "label": "場面把握"
+    },
+    {
+      "id": "L1c",
+      "part": 1,
+      "audio": "assets/mock7-L1c.mp3",
+      "title": "セット L1c — 場面把握（オフィス移転で段ボール箱に荷物を詰める男性）",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "qs": [
+        3
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L1c-scene.jpg\" alt=\"場面の絵：オフィス移転で段ボール箱に荷物を詰める男性\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "さんばん。",
+        "いち、",
+        "男の人が段ボール箱に荷物を詰めています。",
+        "に、",
+        "女の人が新しいオフィスで電話をしています。",
+        "さん、",
+        "男の人が会議室で資料を配っています。",
+        "し、",
+        "女の人がパソコンの画面を見ています。"
+      ],
+      "vi": [
+        "Câu 3.",
+        "1.",
+        "Người đàn ông đang cho hành lý vào thùng carton.",
+        "2.",
+        "Người phụ nữ đang nói chuyện điện thoại ở văn phòng mới.",
+        "3.",
+        "Người đàn ông đang phát tài liệu trong phòng họp.",
+        "4.",
+        "Người phụ nữ đang nhìn vào màn hình máy tính."
+      ],
+      "ja": [
+        "さんばん。",
+        "いち、",
+        "男の人が段ボール箱に荷物を詰めています。",
+        "に、",
+        "女の人が新しいオフィスで電話をしています。",
+        "さん、",
+        "男の人が会議室で資料を配っています。",
+        "し、",
+        "女の人がパソコンの画面を見ています。"
+      ],
+      "label": "場面把握"
+    },
+    {
+      "id": "L1d",
+      "part": 1,
+      "audio": "assets/mock7-L1d.mp3",
+      "title": "セット L1d — 場面把握（工場で部品の検査をする女性）",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "qs": [
+        4
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L1d-scene.jpg\" alt=\"場面の絵：工場で部品の検査をする女性\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "よんばん。",
+        "いち、",
+        "男の人が倉庫で商品を数えています。",
+        "に、",
+        "女の人が会議で発表をしています。",
+        "さん、",
+        "女の人が工場で部品の検査をしています。",
+        "し、",
+        "男の人がトラックに荷物を積んでいます。"
+      ],
+      "vi": [
+        "Câu 4.",
+        "1.",
+        "Người đàn ông đang đếm sản phẩm trong kho.",
+        "2.",
+        "Người phụ nữ đang thuyết trình trong cuộc họp.",
+        "3.",
+        "Người phụ nữ đang kiểm tra linh kiện trong nhà máy.",
+        "4.",
+        "Người đàn ông đang chất hàng lên xe tải."
+      ],
+      "ja": [
+        "よんばん。",
+        "いち、",
+        "男の人が倉庫で商品を数えています。",
+        "に、",
+        "女の人が会議で発表をしています。",
+        "さん、",
+        "女の人が工場で部品の検査をしています。",
+        "し、",
+        "男の人がトラックに荷物を積んでいます。"
+      ],
+      "label": "場面把握"
+    },
+    {
+      "id": "L1e",
+      "part": 1,
+      "audio": "assets/mock7-L1e.mp3",
+      "title": "セット L1e — 場面把握（壊れた荷物の中身を確認する男性）",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "qs": [
+        5
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L1e-scene.jpg\" alt=\"場面の絵：壊れた荷物の中身を確認する男性\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "ごばん。",
+        "いち、",
+        "男の人が商品を棚に並べています。",
+        "に、",
+        "男の人が壊れた荷物の中身を確認しています。",
+        "さん、",
+        "女の人がお客様に商品を渡しています。",
+        "し、",
+        "男の人が配達の伝票にサインをしています。"
+      ],
+      "vi": [
+        "Câu 5.",
+        "1.",
+        "Người đàn ông đang xếp sản phẩm lên kệ.",
+        "2.",
+        "Người đàn ông đang kiểm tra bên trong kiện hàng bị hỏng.",
+        "3.",
+        "Người phụ nữ đang trao sản phẩm cho khách hàng.",
+        "4.",
+        "Người đàn ông đang ký vào phiếu giao hàng."
+      ],
+      "ja": [
+        "ごばん。",
+        "いち、",
+        "男の人が商品を棚に並べています。",
+        "に、",
+        "男の人が壊れた荷物の中身を確認しています。",
+        "さん、",
+        "女の人がお客様に商品を渡しています。",
+        "し、",
+        "男の人が配達の伝票にサインをしています。"
+      ],
+      "label": "場面把握"
+    },
+    {
+      "id": "L2a",
+      "part": 1,
+      "audio": "assets/mock7-L2a.mp3",
+      "title": "セット L2a — 発言聴解（電話の取次ぎ（課長は席を外している））",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        6
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2a-scene.jpg\" alt=\"場面の絵：電話の取次ぎ（課長は席を外している）\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "営業部の課長はいらっしゃいますか。",
+        "担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "課長はいません。",
+        "に、",
+        "課長は忙しいです。",
+        "さん、",
+        "課長はただいま席を外しております。少々お待ちいただけますか。",
+        "し、",
+        "課長に電話してください。"
+      ],
+      "vi": [
+        "Trưởng phòng kinh doanh có ở đó không ạ?",
+        "Đâu là câu trả lời phù hợp nhất của người phụ trách?",
+        "1.",
+        "Trưởng phòng không có ở đây.",
+        "2.",
+        "Trưởng phòng đang bận.",
+        "3.",
+        "Trưởng phòng hiện đang ra ngoài. Xin quý khách chờ một lát được không ạ?",
+        "4.",
+        "Hãy gọi điện cho trưởng phòng đi."
+      ],
+      "ja": [
+        "営業部の課長はいらっしゃいますか。",
+        "担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "課長はいません。",
+        "に、",
+        "課長は忙しいです。",
+        "さん、",
+        "課長はただいま席を外しております。少々お待ちいただけますか。",
+        "し、",
+        "課長に電話してください。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2b",
+      "part": 1,
+      "audio": "assets/mock7-L2b.mp3",
+      "title": "セット L2b — 発言聴解（訪問先に遅れたときのあいさつ）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        7
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2b-scene.jpg\" alt=\"場面の絵：訪問先に遅れたときのあいさつ\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "お約束の時間に遅れてしまい、申し訳ございません。",
+        "訪問先の担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "遅れたので、もう帰ってください。",
+        "に、",
+        "いえ、どうぞお気になさらずにお入りください。",
+        "さん、",
+        "時間を守ってください。",
+        "し、",
+        "遅刻は困ります。"
+      ],
+      "vi": [
+        "Tôi xin lỗi vì đã đến muộn so với giờ đã hẹn.",
+        "Đâu là câu trả lời phù hợp nhất của người phụ trách bên khách hàng?",
+        "1.",
+        "Vì anh đến muộn nên hãy về đi.",
+        "2.",
+        "Không sao đâu, xin mời anh cứ vào ạ.",
+        "3.",
+        "Hãy giữ đúng giờ.",
+        "4.",
+        "Đến muộn là phiền lắm."
+      ],
+      "ja": [
+        "お約束の時間に遅れてしまい、申し訳ございません。",
+        "訪問先の担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "遅れたので、もう帰ってください。",
+        "に、",
+        "いえ、どうぞお気になさらずにお入りください。",
+        "さん、",
+        "時間を守ってください。",
+        "し、",
+        "遅刻は困ります。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2c",
+      "part": 1,
+      "audio": "assets/mock7-L2c.mp3",
+      "title": "セット L2c — 発言聴解（面接結果の連絡）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        8
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2c-scene.jpg\" alt=\"場面の絵：面接結果の連絡\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "面接の結果は、来週（らいしゅう）の金曜日までにご連絡いたします。",
+        "応募者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "結果はもう知っています。",
+        "に、",
+        "面接は受けません。",
+        "さん、",
+        "金曜日は都合が悪いです。",
+        "し、",
+        "承知いたしました。ご連絡をお待ちしております。"
+      ],
+      "vi": [
+        "Về kết quả phỏng vấn, chúng tôi sẽ liên hệ với anh trước thứ Sáu tuần sau.",
+        "Đâu là câu trả lời phù hợp nhất của ứng viên?",
+        "1.",
+        "Tôi đã biết kết quả rồi.",
+        "2.",
+        "Tôi sẽ không tham gia phỏng vấn.",
+        "3.",
+        "Thứ Sáu tôi không tiện.",
+        "4.",
+        "Tôi đã hiểu. Tôi sẽ chờ liên hệ của quý công ty."
+      ],
+      "ja": [
+        "面接の結果は、来週（らいしゅう）の金曜日までにご連絡いたします。",
+        "応募者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "結果はもう知っています。",
+        "に、",
+        "面接は受けません。",
+        "さん、",
+        "金曜日は都合が悪いです。",
+        "し、",
+        "承知いたしました。ご連絡をお待ちしております。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2d",
+      "part": 1,
+      "audio": "assets/mock7-L2d.mp3",
+      "title": "セット L2d — 発言聴解（請求書の支払い延期の依頼）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        9
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2d-scene.jpg\" alt=\"場面の絵：請求書の支払い延期の依頼\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "今月の請求書（せいきゅうしょ）のお支払いについて、来月（らいげつ）の10日までお待ちいただけないでしょうか。",
+        "取引先の担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "承知いたしました。来月（らいげつ）の10日までにお支払いください。",
+        "に、",
+        "支払いはしません。",
+        "さん、",
+        "請求書（せいきゅうしょ）は送りません。",
+        "し、",
+        "支払いはいつでも結構です。"
+      ],
+      "vi": [
+        "Về việc thanh toán hóa đơn tháng này, liệu quý công ty có thể chờ đến ngày 10 tháng sau được không ạ?",
+        "Đâu là câu trả lời phù hợp nhất của người phụ trách bên đối tác?",
+        "1.",
+        "Tôi đã hiểu. Xin quý công ty thanh toán trước ngày 10 tháng sau.",
+        "2.",
+        "Tôi sẽ không thanh toán.",
+        "3.",
+        "Tôi sẽ không gửi hóa đơn.",
+        "4.",
+        "Thanh toán lúc nào cũng được."
+      ],
+      "ja": [
+        "今月の請求書（せいきゅうしょ）のお支払いについて、来月（らいげつ）の10日までお待ちいただけないでしょうか。",
+        "取引先の担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "承知いたしました。来月（らいげつ）の10日までにお支払いください。",
+        "に、",
+        "支払いはしません。",
+        "さん、",
+        "請求書（せいきゅうしょ）は送りません。",
+        "し、",
+        "支払いはいつでも結構です。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2e",
+      "part": 1,
+      "audio": "assets/mock7-L2e.mp3",
+      "title": "セット L2e — 発言聴解（納品した商品の不具合への謝罪）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        10
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2e-scene.jpg\" alt=\"場面の絵：納品した商品の不具合への謝罪\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "このたびは、納品（のうひん）した商品に不具合があり、誠に申し訳ございませんでした。",
+        "お客様の返事として最も適切なものはどれですか。",
+        "いち、",
+        "不具合はありませんでした。",
+        "に、",
+        "商品は買いませんでした。",
+        "さん、",
+        "謝罪は受け付けません。",
+        "し、",
+        "早急に交換していただけますか。"
+      ],
+      "vi": [
+        "Lần này, do sản phẩm đã giao có lỗi nên chúng tôi thành thật xin lỗi.",
+        "Đâu là câu trả lời phù hợp nhất của khách hàng?",
+        "1.",
+        "Không có lỗi gì cả.",
+        "2.",
+        "Tôi đã không mua sản phẩm.",
+        "3.",
+        "Tôi không chấp nhận lời xin lỗi.",
+        "4.",
+        "Quý công ty có thể đổi hàng gấp giúp tôi được không?"
+      ],
+      "ja": [
+        "このたびは、納品（のうひん）した商品に不具合があり、誠に申し訳ございませんでした。",
+        "お客様の返事として最も適切なものはどれですか。",
+        "いち、",
+        "不具合はありませんでした。",
+        "に、",
+        "商品は買いませんでした。",
+        "さん、",
+        "謝罪は受け付けません。",
+        "し、",
+        "早急に交換していただけますか。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2f",
+      "part": 1,
+      "audio": "assets/mock7-L2f.mp3",
+      "title": "セット L2f — 発言聴解（商品Bの在庫の確認）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        11
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2f-scene.jpg\" alt=\"場面の絵：商品Bの在庫の確認\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "商品Bの在庫は、まだございますか。",
+        "担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "現在、在庫は50個ございます。ご注文はいかがなさいますか。",
+        "に、",
+        "在庫は知りません。",
+        "さん、",
+        "商品Bはありません。",
+        "し、",
+        "在庫は確認しません。"
+      ],
+      "vi": [
+        "Sản phẩm B còn hàng không ạ?",
+        "Đâu là câu trả lời phù hợp nhất của người phụ trách?",
+        "1.",
+        "Hiện tại còn 50 sản phẩm ạ. Quý khách có đặt hàng không ạ?",
+        "2.",
+        "Tôi không biết hàng tồn kho.",
+        "3.",
+        "Không có sản phẩm B.",
+        "4.",
+        "Tôi sẽ không kiểm tra hàng tồn kho."
+      ],
+      "ja": [
+        "商品Bの在庫は、まだございますか。",
+        "担当者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "現在、在庫は50個ございます。ご注文はいかがなさいますか。",
+        "に、",
+        "在庫は知りません。",
+        "さん、",
+        "商品Bはありません。",
+        "し、",
+        "在庫は確認しません。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2g",
+      "part": 1,
+      "audio": "assets/mock7-L2g.mp3",
+      "title": "セット L2g — 発言聴解（慣用表現「腰を据える」）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        12
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2g-scene.jpg\" alt=\"場面の絵：慣用表現「腰を据える」\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "このプロジェクトには腰を据えて取り組みたいと思います。",
+        "「腰を据える」の意味として正しいものはどれですか。",
+        "いち、",
+        "腰を痛める",
+        "に、",
+        "すぐにやめる",
+        "さん、",
+        "落ち着いてじっくりと取り組む",
+        "し、",
+        "腰を下ろして休む"
+      ],
+      "vi": [
+        "Tôi muốn tập trung một cách nghiêm túc vào dự án này.",
+        "Đâu là nghĩa đúng của 「腰を据える」?",
+        "1.",
+        "Bị đau lưng.",
+        "2.",
+        "Bỏ ngay lập tức.",
+        "3.",
+        "Bình tĩnh và tập trung làm một cách kỹ lưỡng.",
+        "4.",
+        "Ngồi xuống nghỉ ngơi."
+      ],
+      "ja": [
+        "このプロジェクトには腰を据えて取り組みたいと思います。",
+        "「腰を据える」の意味として正しいものはどれですか。",
+        "いち、",
+        "腰を痛める",
+        "に、",
+        "すぐにやめる",
+        "さん、",
+        "落ち着いてじっくりと取り組む",
+        "し、",
+        "腰を下ろして休む"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2h",
+      "part": 1,
+      "audio": "assets/mock7-L2h.mp3",
+      "title": "セット L2h — 発言聴解（慣用表現「耳を傾ける」）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        13
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2h-scene.jpg\" alt=\"場面の絵：慣用表現「耳を傾ける」\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "お客様のご意見には、いつも耳を傾けるようにしています。",
+        "「耳を傾ける」の意味として正しいものはどれですか。",
+        "いち、",
+        "耳をふさぐ",
+        "に、",
+        "話をさえぎる",
+        "さん、",
+        "注意してよく聞く",
+        "し、",
+        "耳が痛くなる"
+      ],
+      "vi": [
+        "Tôi luôn cố gắng lắng nghe ý kiến của khách hàng.",
+        "Đâu là nghĩa đúng của 「耳を傾ける」?",
+        "1.",
+        "Bịt tai lại.",
+        "2.",
+        "Ngắt lời người nói.",
+        "3.",
+        "Chú ý lắng nghe kỹ.",
+        "4.",
+        "Bị đau tai."
+      ],
+      "ja": [
+        "お客様のご意見には、いつも耳を傾けるようにしています。",
+        "「耳を傾ける」の意味として正しいものはどれですか。",
+        "いち、",
+        "耳をふさぐ",
+        "に、",
+        "話をさえぎる",
+        "さん、",
+        "注意してよく聞く",
+        "し、",
+        "耳が痛くなる"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2i",
+      "part": 1,
+      "audio": "assets/mock7-L2i.mp3",
+      "title": "セット L2i — 発言聴解（出張のホテルの手配）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        14
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2i-scene.jpg\" alt=\"場面の絵：出張のホテルの手配\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "出張の際のホテルは、駅から近いところを手配しておきました。",
+        "社員の返事として最も適切なものはどれですか。",
+        "いち、",
+        "ホテルは自分で探します。",
+        "に、",
+        "出張には行きません。",
+        "さん、",
+        "ホテルはいりません。",
+        "し、",
+        "ありがとうございます。助かります。"
+      ],
+      "vi": [
+        "Khách sạn cho chuyến công tác tôi đã đặt trước chỗ gần nhà ga rồi ạ.",
+        "Đâu là câu trả lời phù hợp nhất của nhân viên?",
+        "1.",
+        "Khách sạn tôi sẽ tự tìm.",
+        "2.",
+        "Tôi sẽ không đi công tác.",
+        "3.",
+        "Tôi không cần khách sạn.",
+        "4.",
+        "Cảm ơn chị. Chị giúp tôi quá."
+      ],
+      "ja": [
+        "出張の際のホテルは、駅から近いところを手配しておきました。",
+        "社員の返事として最も適切なものはどれですか。",
+        "いち、",
+        "ホテルは自分で探します。",
+        "に、",
+        "出張には行きません。",
+        "さん、",
+        "ホテルはいりません。",
+        "し、",
+        "ありがとうございます。助かります。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L2j",
+      "part": 1,
+      "audio": "assets/mock7-L2j.mp3",
+      "title": "セット L2j — 発言聴解（会議の日程変更）",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        15
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L2j-scene.jpg\" alt=\"場面の絵：会議の日程変更\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "明日の会議ですが、都合により、午後3時から午後4時に変更させていただきたいのですが。",
+        "参加者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "承知いたしました。午後4時ですね。",
+        "に、",
+        "会議は中止してください。",
+        "さん、",
+        "明日は会議がありません。",
+        "し、",
+        "午後3時に来てください。"
+      ],
+      "vi": [
+        "Về cuộc họp ngày mai, vì có việc nên tôi muốn đổi từ 3 giờ chiều sang 4 giờ chiều.",
+        "Đâu là câu trả lời phù hợp nhất của người tham dự?",
+        "1.",
+        "Tôi đã hiểu. Là 4 giờ chiều đúng không ạ?",
+        "2.",
+        "Hãy hủy cuộc họp đi.",
+        "3.",
+        "Ngày mai không có cuộc họp.",
+        "4.",
+        "Hãy đến lúc 3 giờ chiều."
+      ],
+      "ja": [
+        "明日の会議ですが、都合により、午後3時から午後4時に変更させていただきたいのですが。",
+        "参加者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "承知いたしました。午後4時ですね。",
+        "に、",
+        "会議は中止してください。",
+        "さん、",
+        "明日は会議がありません。",
+        "し、",
+        "午後3時に来てください。"
+      ],
+      "label": "発言聴解"
+    },
+    {
+      "id": "L3a",
+      "part": 1,
+      "audio": "assets/mock7-L3a.mp3",
+      "title": "セット L3a — 総合聴解（新製品の発表会の準備）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        16
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3a-scene.jpg\" alt=\"場面の絵：新製品の発表会の準備\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新製品の発表会の準備について確認します。発表は来週（らいしゅう）の水曜日、午前10時から行います。",
+        "資料の提出期限はいつですか。",
+        "資料は来週（らいしゅう）の月曜日までに提出してください。印刷は30部お願いします。",
+        "発表時間は何分ですか。",
+        "20分です。発表の後、質疑応答の時間を10分取ります。",
+        "発表の資料の提出期限はいつですか。",
+        "いち、",
+        "来週（らいしゅう）の水曜日",
+        "に、",
+        "今週の金曜日",
+        "さん、",
+        "来週（らいしゅう）の月曜日",
+        "し、",
+        "来週（らいしゅう）の金曜日"
+      ],
+      "vi": [
+        "Tôi xin xác nhận về việc chuẩn bị cho buổi giới thiệu sản phẩm mới. Buổi giới thiệu sẽ diễn ra vào thứ Tư tuần sau, từ 10 giờ sáng.",
+        "Hạn nộp tài liệu là khi nào ạ?",
+        "Xin nộp tài liệu trước thứ Hai tuần sau. In giúp tôi 30 bản.",
+        "Thời gian thuyết trình là bao nhiêu phút ạ?",
+        "20 phút. Sau phần thuyết trình sẽ có 10 phút hỏi đáp.",
+        "Hạn nộp tài liệu thuyết trình là khi nào?",
+        "1.",
+        "Thứ Tư tuần sau.",
+        "2.",
+        "Thứ Sáu tuần này.",
+        "3.",
+        "Thứ Hai tuần sau.",
+        "4.",
+        "Thứ Sáu tuần sau."
+      ],
+      "ja": [
+        "新製品の発表会の準備について確認します。発表は来週（らいしゅう）の水曜日、午前10時から行います。",
+        "資料の提出期限はいつですか。",
+        "資料は来週（らいしゅう）の月曜日までに提出してください。印刷は30部お願いします。",
+        "発表時間は何分ですか。",
+        "20分です。発表の後、質疑応答の時間を10分取ります。",
+        "発表の資料の提出期限はいつですか。",
+        "いち、",
+        "来週（らいしゅう）の水曜日",
+        "に、",
+        "今週の金曜日",
+        "さん、",
+        "来週（らいしゅう）の月曜日",
+        "し、",
+        "来週（らいしゅう）の金曜日"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3b",
+      "part": 1,
+      "audio": "assets/mock7-L3b.mp3",
+      "title": "セット L3b — 総合聴解（福岡への出張の案内）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        17
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3b-scene.jpg\" alt=\"場面の絵：福岡への出張の案内\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "再来週の出張についてお知らせします。出張は再来週の月曜日から水曜日まで、福岡へ行きます。",
+        "集合場所と時間を教えてください。",
+        "月曜日の午前8時に、東京駅に集合してください。ホテルは博多駅の近くです。",
+        "帰りは何時ですか。",
+        "水曜日の午後6時の新幹線で帰ります。",
+        "集合場所と時間はどこですか。",
+        "いち、",
+        "福岡駅の午前8時",
+        "に、",
+        "東京駅の午後6時",
+        "さん、",
+        "博多駅の午前8時",
+        "し、",
+        "東京駅の午前8時"
+      ],
+      "vi": [
+        "Tôi xin thông báo về chuyến công tác tuần sau nữa. Chuyến công tác sẽ đi Fukuoka từ thứ Hai đến thứ Tư tuần sau nữa.",
+        "Xin cho tôi biết địa điểm và thời gian tập trung.",
+        "Xin tập trung tại ga Tokyo lúc 8 giờ sáng thứ Hai. Khách sạn ở gần ga Hakata.",
+        "Lúc về là mấy giờ ạ?",
+        "Chúng ta sẽ về bằng tàu Shinkansen lúc 6 giờ chiều thứ Tư.",
+        "Địa điểm và thời gian tập trung là ở đâu?",
+        "1.",
+        "Ga Fukuoka lúc 8 giờ sáng.",
+        "2.",
+        "Ga Tokyo lúc 6 giờ chiều.",
+        "3.",
+        "Ga Hakata lúc 8 giờ sáng.",
+        "4.",
+        "Ga Tokyo lúc 8 giờ sáng."
+      ],
+      "ja": [
+        "再来週の出張についてお知らせします。出張は再来週の月曜日から水曜日まで、福岡へ行きます。",
+        "集合場所と時間を教えてください。",
+        "月曜日の午前8時に、東京駅に集合してください。ホテルは博多駅の近くです。",
+        "帰りは何時ですか。",
+        "水曜日の午後6時の新幹線で帰ります。",
+        "集合場所と時間はどこですか。",
+        "いち、",
+        "福岡駅の午前8時",
+        "に、",
+        "東京駅の午後6時",
+        "さん、",
+        "博多駅の午前8時",
+        "し、",
+        "東京駅の午前8時"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3c",
+      "part": 1,
+      "audio": "assets/mock7-L3c.mp3",
+      "title": "セット L3c — 総合聴解（見積りの価格交渉）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        18
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3c-scene.jpg\" alt=\"場面の絵：見積りの価格交渉\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "見積書（みつもりしょ）をお送りしました。単価は1,200円で、100個のご注文の場合、合計は12万円になります。",
+        "単価を1,000円にしていただけないでしょうか。",
+        "1,000円は難しいのですが、150個ご注文いただければ、単価を1,100円にさせていただきます。",
+        "分かりました。150個でお願いします。",
+        "最終的に合意した単価はいくらですか。",
+        "いち、",
+        "1,000円",
+        "に、",
+        "1,100円",
+        "さん、",
+        "1,200円",
+        "し、",
+        "1,500円"
+      ],
+      "vi": [
+        "Tôi đã gửi bảng báo giá. Đơn giá là 1.200 yên, nếu đặt 100 sản phẩm thì tổng cộng là 120.000 yên.",
+        "Liệu quý công ty có thể giảm đơn giá xuống 1.000 yên được không?",
+        "1.000 yên thì khó, nhưng nếu quý công ty đặt 150 sản phẩm thì chúng tôi có thể để đơn giá là 1.100 yên.",
+        "Tôi hiểu rồi. Vậy đặt 150 sản phẩm nhé.",
+        "Đơn giá cuối cùng đã thỏa thuận là bao nhiêu?",
+        "1.",
+        "1.000 yên.",
+        "2.",
+        "1.100 yên.",
+        "3.",
+        "1.200 yên.",
+        "4.",
+        "1.500 yên."
+      ],
+      "ja": [
+        "見積書（みつもりしょ）をお送りしました。単価は1,200円で、100個のご注文の場合、合計は12万円になります。",
+        "単価を1,000円にしていただけないでしょうか。",
+        "1,000円は難しいのですが、150個ご注文いただければ、単価を1,100円にさせていただきます。",
+        "分かりました。150個でお願いします。",
+        "最終的に合意した単価はいくらですか。",
+        "いち、",
+        "1,000円",
+        "に、",
+        "1,100円",
+        "さん、",
+        "1,200円",
+        "し、",
+        "1,500円"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3d",
+      "part": 1,
+      "audio": "assets/mock7-L3d.mp3",
+      "title": "セット L3d — 総合聴解（在庫管理システムの導入説明会）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        19
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3d-scene.jpg\" alt=\"場面の絵：在庫管理システムの導入説明会\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新しい在庫管理システムの説明会についてお知らせします。説明会は来月の5日、午後2時から4時まで、本社2階の会議室で行います。",
+        "参加の申込（もうしこみ）はいつまでですか。",
+        "今月末までにお申し込みください。なお、操作研修は導入後の来月10日に行います。",
+        "説明会は何月何日に行われますか。",
+        "いち、",
+        "今月の末日",
+        "に、",
+        "来月の10日",
+        "さん、",
+        "今月の5日",
+        "し、",
+        "来月の5日"
+      ],
+      "vi": [
+        "Tôi xin thông báo về buổi giới thiệu hệ thống quản lý tồn kho mới. Buổi giới thiệu sẽ diễn ra vào ngày 5 tháng sau, từ 2 giờ đến 4 giờ chiều, tại phòng họp tầng 2 của trụ sở chính.",
+        "Hạn đăng ký tham dự là đến khi nào ạ?",
+        "Xin đăng ký trước cuối tháng này. Nhân tiện, buổi đào tạo thao tác sẽ diễn ra vào ngày 10 tháng sau, sau khi đưa hệ thống vào sử dụng.",
+        "Buổi giới thiệu diễn ra vào ngày tháng nào?",
+        "1.",
+        "Ngày cuối tháng này.",
+        "2.",
+        "Ngày 10 tháng sau.",
+        "3.",
+        "Ngày 5 tháng này.",
+        "4.",
+        "Ngày 5 tháng sau."
+      ],
+      "ja": [
+        "新しい在庫管理システムの説明会についてお知らせします。説明会は来月の5日、午後2時から4時まで、本社2階の会議室で行います。",
+        "参加の申込（もうしこみ）はいつまでですか。",
+        "今月末までにお申し込みください。なお、操作研修は導入後の来月10日に行います。",
+        "説明会は何月何日に行われますか。",
+        "いち、",
+        "今月の末日",
+        "に、",
+        "来月の10日",
+        "さん、",
+        "今月の5日",
+        "し、",
+        "来月の5日"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3e",
+      "part": 1,
+      "audio": "assets/mock7-L3e.mp3",
+      "title": "セット L3e — 総合聴解（新商品の開発会議）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        20
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3e-scene.jpg\" alt=\"場面の絵：新商品の開発会議\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新商品の発売について確認します。発売は3月、価格は2,980円です。ターゲットは20代の女性です。",
+        "初回の生産数は何個ですか。",
+        "5,000個です。広告は2月から始めます。",
+        "新商品の初回生産数は何個ですか。",
+        "いち、",
+        "2,980個",
+        "に、",
+        "3,000個",
+        "さん、",
+        "5,000個",
+        "し、",
+        "20,000個"
+      ],
+      "vi": [
+        "Tôi xin xác nhận về việc phát hành sản phẩm mới. Phát hành vào tháng 3, giá là 2.980 yên. Đối tượng là phụ nữ độ tuổi 20.",
+        "Số lượng sản xuất đợt đầu là bao nhiêu ạ?",
+        "5.000 sản phẩm. Quảng cáo sẽ bắt đầu từ tháng 2.",
+        "Số lượng sản xuất đợt đầu của sản phẩm mới là bao nhiêu?",
+        "1.",
+        "2.980 sản phẩm.",
+        "2.",
+        "3.000 sản phẩm.",
+        "3.",
+        "5.000 sản phẩm.",
+        "4.",
+        "20.000 sản phẩm."
+      ],
+      "ja": [
+        "新商品の発売について確認します。発売は3月、価格は2,980円です。ターゲットは20代の女性です。",
+        "初回の生産数は何個ですか。",
+        "5,000個です。広告は2月から始めます。",
+        "新商品の初回生産数は何個ですか。",
+        "いち、",
+        "2,980個",
+        "に、",
+        "3,000個",
+        "さん、",
+        "5,000個",
+        "し、",
+        "20,000個"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3f",
+      "part": 1,
+      "audio": "assets/mock7-L3f.mp3",
+      "title": "セット L3f — 総合聴解（銀行での融資の相談）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        21
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3f-scene.jpg\" alt=\"場面の絵：銀行での融資の相談\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "融資（ゆうし）の申込（もうしこみ）について相談します。申込額は5,000万円で、返済期間は10年を希望しています。",
+        "金利は年1.5%です。審査（しんさ）結果は来月の15日にご連絡いたします。",
+        "融資（ゆうし）の返済期間は何年ですか。",
+        "いち、",
+        "15年",
+        "に、",
+        "10年",
+        "さん、",
+        "5年",
+        "し、",
+        "1.5年"
+      ],
+      "vi": [
+        "Tôi xin trao đổi về việc đăng ký vay vốn. Số tiền đăng ký vay là 50 triệu yên, thời gian trả nợ mong muốn là 10 năm.",
+        "Lãi suất là 1,5% một năm. Kết quả thẩm định chúng tôi sẽ liên hệ vào ngày 15 tháng sau.",
+        "Thời gian trả nợ của khoản vay là bao nhiêu năm?",
+        "1.",
+        "15 năm.",
+        "2.",
+        "10 năm.",
+        "3.",
+        "5 năm.",
+        "4.",
+        "1,5 năm."
+      ],
+      "ja": [
+        "融資（ゆうし）の申込（もうしこみ）について相談します。申込額は5,000万円で、返済期間は10年を希望しています。",
+        "金利は年1.5%です。審査（しんさ）結果は来月の15日にご連絡いたします。",
+        "融資（ゆうし）の返済期間は何年ですか。",
+        "いち、",
+        "15年",
+        "に、",
+        "10年",
+        "さん、",
+        "5年",
+        "し、",
+        "1.5年"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3g",
+      "part": 1,
+      "audio": "assets/mock7-L3g.mp3",
+      "title": "セット L3g — 総合聴解（採用面接の進め方の確認）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        22
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3g-scene.jpg\" alt=\"場面の絵：採用面接の進め方の確認\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "来週（らいしゅう）の面接について確認します。面接は来週（らいしゅう）の月曜日と火曜日、午前10時から午後4時まで行います。",
+        "面接官は何名ですか。",
+        "3名です。応募者は20名です。結果の通知は面接の翌週の金曜日に行います。",
+        "面接は何曜日に行われますか。",
+        "いち、",
+        "月曜日と火曜日",
+        "に、",
+        "金曜日",
+        "さん、",
+        "月曜日と金曜日",
+        "し、",
+        "火曜日と水曜日"
+      ],
+      "vi": [
+        "Tôi xin xác nhận về buổi phỏng vấn tuần sau. Phỏng vấn sẽ diễn ra vào thứ Hai và thứ Ba tuần sau, từ 10 giờ sáng đến 4 giờ chiều.",
+        "Có bao nhiêu người phỏng vấn ạ?",
+        "3 người. Ứng viên có 20 người. Việc thông báo kết quả sẽ diễn ra vào thứ Sáu của tuần sau buổi phỏng vấn.",
+        "Phỏng vấn diễn ra vào thứ mấy?",
+        "1.",
+        "Thứ Hai và thứ Ba.",
+        "2.",
+        "Thứ Sáu.",
+        "3.",
+        "Thứ Hai và thứ Sáu.",
+        "4.",
+        "Thứ Ba và thứ Tư."
+      ],
+      "ja": [
+        "来週（らいしゅう）の面接について確認します。面接は来週（らいしゅう）の月曜日と火曜日、午前10時から午後4時まで行います。",
+        "面接官は何名ですか。",
+        "3名です。応募者は20名です。結果の通知は面接の翌週の金曜日に行います。",
+        "面接は何曜日に行われますか。",
+        "いち、",
+        "月曜日と火曜日",
+        "に、",
+        "金曜日",
+        "さん、",
+        "月曜日と金曜日",
+        "し、",
+        "火曜日と水曜日"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3h",
+      "part": 1,
+      "audio": "assets/mock7-L3h.mp3",
+      "title": "セット L3h — 総合聴解（品質検査の結果報告）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        23
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3h-scene.jpg\" alt=\"場面の絵：品質検査の結果報告\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "品質検査の結果を報告します。検査した製品は1,000個で、不良品は15個でした。不良率（ふりょうりつ）は1.5%です。",
+        "原因は何ですか。",
+        "部品の寸法（すんぽう）の誤差です。再検査は来週（らいしゅう）の月曜日に行います。",
+        "不良品は何個ありましたか。",
+        "いち、",
+        "1,000個",
+        "に、",
+        "10個",
+        "さん、",
+        "15個",
+        "し、",
+        "100個"
+      ],
+      "vi": [
+        "Tôi xin báo cáo kết quả kiểm tra chất lượng. Số sản phẩm đã kiểm tra là 1.000, sản phẩm lỗi là 15. Tỉ lệ lỗi là 1,5%.",
+        "Nguyên nhân là gì ạ?",
+        "Là sai số kích thước của linh kiện. Kiểm tra lại sẽ diễn ra vào thứ Hai tuần sau.",
+        "Có bao nhiêu sản phẩm lỗi?",
+        "1.",
+        "1.000 sản phẩm.",
+        "2.",
+        "10 sản phẩm.",
+        "3.",
+        "15 sản phẩm.",
+        "4.",
+        "100 sản phẩm."
+      ],
+      "ja": [
+        "品質検査の結果を報告します。検査した製品は1,000個で、不良品は15個でした。不良率（ふりょうりつ）は1.5%です。",
+        "原因は何ですか。",
+        "部品の寸法（すんぽう）の誤差です。再検査は来週（らいしゅう）の月曜日に行います。",
+        "不良品は何個ありましたか。",
+        "いち、",
+        "1,000個",
+        "に、",
+        "10個",
+        "さん、",
+        "15個",
+        "し、",
+        "100個"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3i",
+      "part": 1,
+      "audio": "assets/mock7-L3i.mp3",
+      "title": "セット L3i — 総合聴解（展示会の案内）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        24
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3i-scene.jpg\" alt=\"場面の絵：展示会の案内\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "来月の展示会（てんじかい）についてお知らせします。展示会（てんじかい）は来月の12日から14日まで、東京ビッグサイトで開催します。時間は午前10時から午後6時までです。ブースは3階のA-12です。",
+        "自社の発表はいつですか。",
+        "13日の午後2時から行います。",
+        "自社の発表はいつ行われますか。",
+        "いち、",
+        "12日の午前10時",
+        "に、",
+        "13日の午後2時",
+        "さん、",
+        "14日の午後6時",
+        "し、",
+        "12日の午後2時"
+      ],
+      "vi": [
+        "Tôi xin thông báo về triển lãm tháng sau. Triển lãm sẽ diễn ra từ ngày 12 đến ngày 14 tháng sau tại Tokyo Big Sight, từ 10 giờ sáng đến 6 giờ chiều. Gian hàng là A-12 ở tầng 3.",
+        "Buổi thuyết trình của công ty chúng ta là khi nào ạ?",
+        "Sẽ diễn ra từ 2 giờ chiều ngày 13.",
+        "Buổi thuyết trình của công ty diễn ra khi nào?",
+        "1.",
+        "10 giờ sáng ngày 12.",
+        "2.",
+        "2 giờ chiều ngày 13.",
+        "3.",
+        "6 giờ chiều ngày 14.",
+        "4.",
+        "2 giờ chiều ngày 12."
+      ],
+      "ja": [
+        "来月の展示会（てんじかい）についてお知らせします。展示会（てんじかい）は来月の12日から14日まで、東京ビッグサイトで開催します。時間は午前10時から午後6時までです。ブースは3階のA-12です。",
+        "自社の発表はいつですか。",
+        "13日の午後2時から行います。",
+        "自社の発表はいつ行われますか。",
+        "いち、",
+        "12日の午前10時",
+        "に、",
+        "13日の午後2時",
+        "さん、",
+        "14日の午後6時",
+        "し、",
+        "12日の午後2時"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "L3j",
+      "part": 1,
+      "audio": "assets/mock7-L3j.mp3",
+      "title": "セット L3j — 総合聴解（契約の更新の会議）",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        25
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-L3j-scene.jpg\" alt=\"場面の絵：契約の更新の会議\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "契約の更新について確認します。現在の契約は来年の3月末までです。更新後の契約期間は2年間です。",
+        "月額料金はどうなりますか。",
+        "現在の10万円から12万円に変更になります。更新の最終決定は今月の25日までに行います。",
+        "更新後の月額料金はいくらですか。",
+        "いち、",
+        "10万円",
+        "に、",
+        "11万円",
+        "さん、",
+        "25万円",
+        "し、",
+        "12万円"
+      ],
+      "vi": [
+        "Tôi xin xác nhận về việc gia hạn hợp đồng. Hợp đồng hiện tại đến cuối tháng 3 năm sau. Sau khi gia hạn, thời hạn hợp đồng là 2 năm.",
+        "Phí hàng tháng sẽ như thế nào ạ?",
+        "Sẽ thay đổi từ 100.000 yên hiện tại lên 120.000 yên. Quyết định cuối cùng về việc gia hạn sẽ được đưa ra trước ngày 25 tháng này.",
+        "Phí hàng tháng sau khi gia hạn là bao nhiêu?",
+        "1.",
+        "100.000 yên.",
+        "2.",
+        "110.000 yên.",
+        "3.",
+        "250.000 yên.",
+        "4.",
+        "120.000 yên."
+      ],
+      "ja": [
+        "契約の更新について確認します。現在の契約は来年の3月末までです。更新後の契約期間は2年間です。",
+        "月額料金はどうなりますか。",
+        "現在の10万円から12万円に変更になります。更新の最終決定は今月の25日までに行います。",
+        "更新後の月額料金はいくらですか。",
+        "いち、",
+        "10万円",
+        "に、",
+        "11万円",
+        "さん、",
+        "25万円",
+        "し、",
+        "12万円"
+      ],
+      "label": "総合聴解"
+    },
+    {
+      "id": "LR1-Q26",
+      "part": 2,
+      "audio": "assets/mock7-LR1-Q26.mp3",
+      "title": "セット LR1-Q26 — 状況把握（会議・プレゼン：新製品の発売日を決める会議）",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "qs": [
+        26
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR1-Q26-scene.jpg\" alt=\"場面の絵：会議・プレゼン：新製品の発売日を決める会議\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新製品の発売日について、12月18日を提案します。",
+        "18日はサンプルの準備が間に合いません。サンプルは16日までに送る予定です。",
+        "では、発売日を21日にしましょう。サンプルは16日までに送ります。",
+        "価格はまだ決まっていませんが、発売日は21日で決まりですね。",
+        "新製品の発売日はいつに決まりましたか。"
+      ],
+      "vi": [
+        "Về ngày ra mắt sản phẩm mới, tôi đề xuất ngày 18 tháng 12.",
+        "Ngày 18 thì việc chuẩn bị mẫu sẽ không kịp. Mẫu dự định gửi trước ngày 16.",
+        "Vậy thì hãy để ngày ra mắt là ngày 21. Mẫu sẽ gửi trước ngày 16.",
+        "Giá vẫn chưa được quyết định, nhưng ngày ra mắt là ngày 21 đã chốt rồi nhỉ.",
+        "新製品の発売日はいつに決まりましたか。"
+      ],
+      "ja": [
+        "新製品の発売日について、12月18日を提案します。",
+        "18日はサンプルの準備が間に合いません。サンプルは16日までに送る予定です。",
+        "では、発売日を21日にしましょう。サンプルは16日までに送ります。",
+        "価格はまだ決まっていませんが、発売日は21日で決まりですね。",
+        "新製品の発売日はいつに決まりましたか。"
+      ],
+      "label": "状況把握"
+    },
+    {
+      "id": "LR1-Q27",
+      "part": 2,
+      "audio": "assets/mock7-LR1-Q27.mp3",
+      "title": "セット LR1-Q27 — 状況把握（出張・経費精算：大阪出張の飛行機の時間変更）",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "qs": [
+        27
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR1-Q27-scene.jpg\" alt=\"場面の絵：出張・経費精算：大阪出張の飛行機の時間変更\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "大阪出張は12月8日から9日の予定でしたが、飛行機の時間が変更になりました。",
+        "何時に変わりましたか。",
+        "午前8時の便から、午前10時の便に変わりました。出張の日程は変わりません。",
+        "わかりました。ホテルの予約はどうなりますか。",
+        "ホテルはもう予約してあります。経費精算書は12月11日までに提出してください。",
+        "出張について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Chuyến công tác Osaka dự định từ ngày 8 đến ngày 9 tháng 12, nhưng giờ bay đã thay đổi.",
+        "Đổi thành mấy giờ ạ?",
+        "Đổi từ chuyến 8 giờ sáng thành chuyến 10 giờ sáng. Lịch trình công tác không thay đổi.",
+        "Tôi hiểu rồi. Việc đặt khách sạn thì sao ạ?",
+        "Khách sạn đã đặt rồi. Xin nộp đơn quyết toán chi phí trước ngày 11 tháng 12.",
+        "出張について正しいものはどれですか。"
+      ],
+      "ja": [
+        "大阪出張は12月8日から9日の予定でしたが、飛行機の時間が変更になりました。",
+        "何時に変わりましたか。",
+        "午前8時の便から、午前10時の便に変わりました。出張の日程は変わりません。",
+        "わかりました。ホテルの予約はどうなりますか。",
+        "ホテルはもう予約してあります。経費精算書は12月11日までに提出してください。",
+        "出張について正しいものはどれですか。"
+      ],
+      "label": "状況把握"
+    },
+    {
+      "id": "LR1-Q28",
+      "part": 2,
+      "audio": "assets/mock7-LR1-Q28.mp3",
+      "title": "セット LR1-Q28 — 状況把握（クレーム・苦情対応：プリンターの不具合の電話）",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "qs": [
+        28
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR1-Q28-scene.jpg\" alt=\"場面の絵：クレーム・苦情対応：プリンターの不具合の電話\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "先月買ったプリンターが、急に印刷できなくなったのですが。",
+        "大変申し訳ございません。修理の手配をいたします。お客様のご都合のよい日を教えていただけますか。",
+        "来週（らいしゅう）の火曜日なら家にいます。",
+        "では、来週（らいしゅう）の火曜日に伺います。修理が終わるまで、代わりのプリンターをお貸しします。",
+        "店は何をしますか。"
+      ],
+      "vi": [
+        "Chiếc máy in tôi mua tháng trước đột nhiên không in được nữa.",
+        "Chúng tôi rất xin lỗi. Chúng tôi sẽ sắp xếp việc sửa chữa. Anh/chị có thể cho biết ngày nào tiện cho mình không ạ?",
+        "Thứ Ba tuần sau thì tôi ở nhà.",
+        "Vậy thì thứ Ba tuần sau chúng tôi sẽ đến. Cho đến khi sửa xong, chúng tôi sẽ cho mượn một chiếc máy in thay thế.",
+        "店は何をしますか。"
+      ],
+      "ja": [
+        "先月買ったプリンターが、急に印刷できなくなったのですが。",
+        "大変申し訳ございません。修理の手配をいたします。お客様のご都合のよい日を教えていただけますか。",
+        "来週（らいしゅう）の火曜日なら家にいます。",
+        "では、来週（らいしゅう）の火曜日に伺います。修理が終わるまで、代わりのプリンターをお貸しします。",
+        "店は何をしますか。"
+      ],
+      "label": "状況把握"
+    },
+    {
+      "id": "LR1-Q29",
+      "part": 2,
+      "audio": "assets/mock7-LR1-Q29.mp3",
+      "title": "セット LR1-Q29 — 状況把握（システム導入・トラブル：販売管理システムの障害）",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "qs": [
+        29
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR1-Q29-scene.jpg\" alt=\"場面の絵：システム導入・トラブル：販売管理システムの障害\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "販売管理システムが午前10時から使えなくなっています。",
+        "原因はわかっていますか。",
+        "サーバーの容量が不足しています。復旧は午後4時の見込みです。",
+        "それまではどうすればいいですか。",
+        "注文は手書きで受け付けて、午後4時以降にシステムに入力してください。",
+        "復旧まで、注文はどうしますか。"
+      ],
+      "vi": [
+        "Hệ thống quản lý bán hàng đã không dùng được từ 10 giờ sáng.",
+        "Đã biết nguyên nhân chưa ạ?",
+        "Dung lượng máy chủ không đủ. Dự kiến khôi phục vào lúc 4 giờ chiều.",
+        "Cho đến lúc đó thì phải làm thế nào ạ?",
+        "Xin hãy nhận đơn hàng bằng cách viết tay, rồi sau 4 giờ chiều nhập vào hệ thống.",
+        "復旧まで、注文はどうしますか。"
+      ],
+      "ja": [
+        "販売管理システムが午前10時から使えなくなっています。",
+        "原因はわかっていますか。",
+        "サーバーの容量が不足しています。復旧は午後4時の見込みです。",
+        "それまではどうすればいいですか。",
+        "注文は手書きで受け付けて、午後4時以降にシステムに入力してください。",
+        "復旧まで、注文はどうしますか。"
+      ],
+      "label": "状況把握"
+    },
+    {
+      "id": "LR1-Q30",
+      "part": 2,
+      "audio": "assets/mock7-LR1-Q30.mp3",
+      "title": "セット LR1-Q30 — 状況把握（採用・面接・人事：面接の日程変更の連絡）",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "qs": [
+        30
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR1-Q30-scene.jpg\" alt=\"場面の絵：採用・面接・人事：面接の日程変更の連絡\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "面接の日程についてご連絡します。12月4日の面接は、都合により12月7日に変更になりました。",
+        "12月7日の何時からですか。",
+        "午前10時からです。場所は本社の3階の会議室です。",
+        "わかりました。12月7日午前10時に本社に伺います。",
+        "面接について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về lịch phỏng vấn. Buổi phỏng vấn ngày 4 tháng 12 vì lý do công việc đã đổi sang ngày 7 tháng 12.",
+        "Ngày 7 tháng 12 thì bắt đầu lúc mấy giờ ạ?",
+        "Từ 10 giờ sáng ạ. Địa điểm là phòng họp tầng 3 của trụ sở chính.",
+        "Tôi hiểu rồi. Tôi sẽ đến trụ sở chính lúc 10 giờ sáng ngày 7 tháng 12.",
+        "面接について正しいものはどれですか。"
+      ],
+      "ja": [
+        "面接の日程についてご連絡します。12月4日の面接は、都合により12月7日に変更になりました。",
+        "12月7日の何時からですか。",
+        "午前10時からです。場所は本社の3階の会議室です。",
+        "わかりました。12月7日午前10時に本社に伺います。",
+        "面接について正しいものはどれですか。"
+      ],
+      "label": "状況把握"
+    },
+    {
+      "id": "LR2a",
+      "part": 2,
+      "audio": "assets/mock7-LR2a.mp3",
+      "title": "セット LR2a — 資料聴読解（見積書：イベント開催費用）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        31
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2a-doc.jpg\" alt=\"資料：見積書：イベント開催費用\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "イベントの見積書について確認します。会場費は400,000円から350,000円に変更になりました。",
+        "合計はいくらになりますか。",
+        "機材レンタル費150,000円と懇親会費200,000円は変わりません。合計は700,000円になります。",
+        "変更後の合計はいくらですか。"
+      ],
+      "vi": [
+        "Tôi xin xác nhận về báo giá sự kiện. Phí hội trường đã đổi từ 400.000 yên thành 350.000 yên.",
+        "Tổng cộng là bao nhiêu ạ?",
+        "Phí thuê thiết bị 150.000 yên và phí tiệc giao lưu 200.000 yên không thay đổi. Tổng cộng là 700.000 yên.",
+        "変更後の合計はいくらですか。"
+      ],
+      "ja": [
+        "イベントの見積書について確認します。会場費は400,000円から350,000円に変更になりました。",
+        "合計はいくらになりますか。",
+        "機材レンタル費150,000円と懇親会費200,000円は変わりません。合計は700,000円になります。",
+        "変更後の合計はいくらですか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Báo giá (chi phí tổ chức sự kiện): phí hội trường 400.000 yên, phí thuê thiết bị 150.000 yên, phí tiệc giao lưu 200.000 yên, tổng cộng 750.000 yên.",
+      "docEn": "Quotation (event costs): venue fee 400,000 yen, equipment rental 150,000 yen, reception fee 200,000 yen, total 750,000 yen.",
+      "docJa": "見積書（イベント開催費用）：会場費400,000円、機材レンタル費150,000円、懇親会費200,000円、合計750,000円。"
+    },
+    {
+      "id": "LR2b",
+      "part": 2,
+      "audio": "assets/mock7-LR2b.mp3",
+      "title": "セット LR2b — 資料聴読解（広告：プリンター発売キャンペーン）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        32
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2b-doc.jpg\" alt=\"資料：広告：プリンター発売キャンペーン\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "プリンターXのキャンペーンについてお知らせします。割引は10%引きから15%引きに変更になりました。",
+        "期間と特典は変わりますか。",
+        "期間は12月31日までで、特典も先着100名様のままです。",
+        "キャンペーンについて正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin thông báo về chiến dịch máy in X. Mức giảm giá đã đổi từ giảm 10% thành giảm 15%.",
+        "Thời gian và ưu đãi có thay đổi không ạ?",
+        "Thời gian vẫn đến ngày 31 tháng 12, ưu đãi cũng vẫn là 100 người đầu tiên.",
+        "キャンペーンについて正しいものはどれですか。"
+      ],
+      "ja": [
+        "プリンターXのキャンペーンについてお知らせします。割引は10%引きから15%引きに変更になりました。",
+        "期間と特典は変わりますか。",
+        "期間は12月31日までで、特典も先着100名様のままです。",
+        "キャンペーンについて正しいものはどれですか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Quảng cáo (chiến dịch ra mắt máy in X): thời gian 1/12–31/12, sản phẩm áp dụng máy in X, giảm giá 10%, ưu đãi: 100 người đầu tiên được tặng quà.",
+      "docEn": "Advertisement (Printer X launch campaign): period 12/1–12/31, product: Printer X, discount: 10% off, bonus: a gift for the first 100 customers.",
+      "docJa": "広告（プリンターX発売キャンペーン）：期間12月1日〜12月31日、対象商品プリンターX、割引10%引き、特典：先着100名様に景品をプレゼント。"
+    },
+    {
+      "id": "LR2c",
+      "part": 2,
+      "audio": "assets/mock7-LR2c.mp3",
+      "title": "セット LR2c — 資料聴読解（イベントプログラム：新製品セミナー）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        33
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2c-doc.jpg\" alt=\"資料：イベントプログラム：新製品セミナー\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "セミナーのプログラムについてご連絡します。講演の開始が10時30分から11時に変更になりました。",
+        "ほかの時間は変わりますか。",
+        "いいえ、開会は10時、昼食は12時、閉会は15時のままです。",
+        "講演は何時に始まりますか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về chương trình hội thảo. Giờ bắt đầu bài giảng đã đổi từ 10 giờ 30 thành 11 giờ.",
+        "Các giờ khác có thay đổi không ạ?",
+        "Không, khai mạc vẫn 10 giờ, ăn trưa vẫn 12 giờ, bế mạc vẫn 15 giờ.",
+        "講演は何時に始まりますか。"
+      ],
+      "ja": [
+        "セミナーのプログラムについてご連絡します。講演の開始が10時30分から11時に変更になりました。",
+        "ほかの時間は変わりますか。",
+        "いいえ、開会は10時、昼食は12時、閉会は15時のままです。",
+        "講演は何時に始まりますか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Chương trình sự kiện (hội thảo sản phẩm mới, ngày 12/12): 10:00 khai mạc, 10:30 bài giảng \"Giới thiệu sản phẩm mới\", 12:00 ăn trưa, 13:00 thảo luận nhóm, 15:00 bế mạc.",
+      "docEn": "Event program (new product seminar, 12/12): 10:00 opening, 10:30 lecture \"Introducing the New Product\", 12:00 lunch, 13:00 panel discussion, 15:00 closing.",
+      "docJa": "イベントプログラム（新製品セミナー・12月12日）：10:00開会、10:30講演「新製品の紹介」、12:00昼食、13:00パネルディスカッション、15:00閉会。"
+    },
+    {
+      "id": "LR2d",
+      "part": 2,
+      "audio": "assets/mock7-LR2d.mp3",
+      "title": "セット LR2d — 資料聴読解（スケジュール表：出張スケジュール）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        34
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2d-doc.jpg\" alt=\"資料：スケジュール表：出張スケジュール\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "出張のスケジュールを確認します。14日は午前9時に東京駅に集合して、午後1時に名古屋で商談を行います。",
+        "15日の工場見学は何時からですか。",
+        "午前10時からでしたが、午前11時に変更になりました。帰京は午後5時のままです。",
+        "工場見学は何時に変更になりましたか。"
+      ],
+      "vi": [
+        "Tôi xin xác nhận lịch trình chuyến công tác. Ngày 14, chúng ta tập trung tại ga Tokyo lúc 9 giờ sáng và đàm phán ở Nagoya lúc 1 giờ chiều.",
+        "Buổi tham quan nhà máy ngày 15 bắt đầu lúc mấy giờ ạ?",
+        "Trước đây là từ 10 giờ sáng, nhưng đã đổi thành 11 giờ sáng. Giờ về Tokyo vẫn là 5 giờ chiều.",
+        "工場見学は何時に変更になりましたか。"
+      ],
+      "ja": [
+        "出張のスケジュールを確認します。14日は午前9時に東京駅に集合して、午後1時に名古屋で商談を行います。",
+        "15日の工場見学は何時からですか。",
+        "午前10時からでしたが、午前11時に変更になりました。帰京は午後5時のままです。",
+        "工場見学は何時に変更になりましたか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Bảng lịch trình (lịch công tác): ngày 14/12: 9 giờ sáng tập trung tại ga Tokyo, 1 giờ chiều đàm phán ở Nagoya; ngày 15/12: 10 giờ sáng tham quan nhà máy, 5 giờ chiều về Tokyo.",
+      "docEn": "Schedule (business trip): 12/14: 9 a.m. meet at Tokyo Station, 1 p.m. meeting in Nagoya; 12/15: 10 a.m. factory tour, 5 p.m. return to Tokyo.",
+      "docJa": "スケジュール表（出張スケジュール）：12月14日：午前9時東京駅集合、午後1時名古屋で商談。12月15日：午前10時工場見学、午後5時帰京。"
+    },
+    {
+      "id": "LR2e",
+      "part": 2,
+      "audio": "assets/mock7-LR2e.mp3",
+      "title": "セット LR2e — 資料聴読解（地図：新オフィスへの行き方）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        35
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2e-doc.jpg\" alt=\"資料：地図：新オフィスへの行き方\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新オフィスへの行き方についてご案内します。駅から徒歩5分で、交差点を右に曲がると、コンビニのとなりにあります。",
+        "駅からどのくらいかかりますか。",
+        "徒歩5分です。交差点を左ではなく、右に曲がってください。",
+        "新オフィスはどこにありますか。"
+      ],
+      "vi": [
+        "Tôi xin hướng dẫn đường đến văn phòng mới. Cách ga 5 phút đi bộ, rẽ phải ở ngã tư thì văn phòng nằm cạnh cửa hàng tiện lợi.",
+        "Từ ga mất bao lâu ạ?",
+        "Đi bộ 5 phút ạ. Xin rẽ phải ở ngã tư, không phải rẽ trái.",
+        "新オフィスはどこにありますか。"
+      ],
+      "ja": [
+        "新オフィスへの行き方についてご案内します。駅から徒歩5分で、交差点を右に曲がると、コンビニのとなりにあります。",
+        "駅からどのくらいかかりますか。",
+        "徒歩5分です。交差点を左ではなく、右に曲がってください。",
+        "新オフィスはどこにありますか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Sơ đồ (đường đến văn phòng mới): văn phòng mới cách ga 5 phút đi bộ. Ra khỏi ga, rẽ phải ở ngã tư, văn phòng nằm cạnh cửa hàng tiện lợi.",
+      "docEn": "Map (directions to the new office): the new office is a 5-minute walk from the station. Exit the station, turn right at the intersection; it is next to the convenience store.",
+      "docJa": "地図（新オフィスへの行き方）：新オフィスは駅から徒歩5分。駅を出て、交差点を右に曲がり、コンビニのとなりにある。"
+    },
+    {
+      "id": "LR2f",
+      "part": 2,
+      "audio": "assets/mock7-LR2f.mp3",
+      "title": "セット LR2f — 資料聴読解（カタログ：オフィス機器）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        36
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2f-doc.jpg\" alt=\"資料：カタログ：オフィス機器\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "カタログの価格についてご連絡します。チェアの価格が18,000円から15,000円に変更になりました。",
+        "ほかの商品の価格は変わりますか。",
+        "いいえ、デスクは25,000円、プリンターは45,000円のままです。",
+        "チェアの変更後の価格はいくらですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về giá trong catalog. Giá ghế đã đổi từ 18.000 yên thành 15.000 yên.",
+        "Giá các sản phẩm khác có thay đổi không ạ?",
+        "Không, bàn làm việc vẫn 25.000 yên, máy in vẫn 45.000 yên.",
+        "チェアの変更後の価格はいくらですか。"
+      ],
+      "ja": [
+        "カタログの価格についてご連絡します。チェアの価格が18,000円から15,000円に変更になりました。",
+        "ほかの商品の価格は変わりますか。",
+        "いいえ、デスクは25,000円、プリンターは45,000円のままです。",
+        "チェアの変更後の価格はいくらですか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Catalog (thiết bị văn phòng): bàn làm việc 25.000 yên, ghế 18.000 yên, máy in 45.000 yên, mua gộp giảm 5%.",
+      "docEn": "Catalog (office equipment): desk 25,000 yen, chair 18,000 yen, printer 45,000 yen, 5% off when bought together.",
+      "docJa": "カタログ（オフィス機器）：デスク25,000円、チェア18,000円、プリンター45,000円、まとめ買いで5%引き。"
+    },
+    {
+      "id": "LR2g",
+      "part": 2,
+      "audio": "assets/mock7-LR2g.mp3",
+      "title": "セット LR2g — 資料聴読解（折れ線グラフ：月別お問い合わせ件数）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        37
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2g-doc.jpg\" alt=\"資料：折れ線グラフ：月別お問い合わせ件数\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "このグラフは、月別のお問い合わせ件数を示したものです。4月は80件、5月は100件、6月は120件、7月は110件です。",
+        "6月の数字は合っていますか。",
+        "いいえ、6月は120件から130件に修正されました。最も多いのは6月で、130件です。",
+        "修正後、最も多いのはいつですか。"
+      ],
+      "vi": [
+        "Biểu đồ này thể hiện số lượng hỏi đáp theo từng tháng. Tháng 4 là 80 lượt, tháng 5 là 100 lượt, tháng 6 là 120 lượt, tháng 7 là 110 lượt.",
+        "Con số của tháng 6 có đúng không ạ?",
+        "Không, tháng 6 đã được sửa từ 120 lượt thành 130 lượt. Tháng nhiều nhất là tháng 6 với 130 lượt.",
+        "修正後、最も多いのはいつですか。"
+      ],
+      "ja": [
+        "このグラフは、月別のお問い合わせ件数を示したものです。4月は80件、5月は100件、6月は120件、7月は110件です。",
+        "6月の数字は合っていますか。",
+        "いいえ、6月は120件から130件に修正されました。最も多いのは6月で、130件です。",
+        "修正後、最も多いのはいつですか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Biểu đồ đường: số lượng hỏi đáp theo tháng (đơn vị: lượt): tháng 4: 80 lượt, tháng 5: 100 lượt, tháng 6: 120 lượt, tháng 7: 110 lượt.",
+      "docEn": "Line graph: monthly inquiries (unit: cases): April 80, May 100, June 120, July 110.",
+      "docJa": "折れ線グラフ：月別お問い合わせ件数（単位：件）：4月80件、5月100件、6月120件、7月110件。"
+    },
+    {
+      "id": "LR2h",
+      "part": 2,
+      "audio": "assets/mock7-LR2h.mp3",
+      "title": "セット LR2h — 資料聴読解（メール：商品の価格改定のお知らせ）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        38
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2h-doc.jpg\" alt=\"資料：メール：商品の価格改定のお知らせ\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "商品Hの価格改定についてご連絡します。価格は5,000円から5,500円に上がりますが、開始日が変更になりました。",
+        "開始日はいつになりますか。",
+        "12月1日からではなく、12月15日からになります。",
+        "値上げはいつからですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về việc điều chỉnh giá sản phẩm H. Giá sẽ tăng từ 5.000 yên lên 5.500 yên, nhưng ngày bắt đầu đã thay đổi.",
+        "Ngày bắt đầu là khi nào ạ?",
+        "Không phải từ ngày 1 tháng 12 mà từ ngày 15 tháng 12.",
+        "値上げはいつからですか。"
+      ],
+      "ja": [
+        "商品Hの価格改定についてご連絡します。価格は5,000円から5,500円に上がりますが、開始日が変更になりました。",
+        "開始日はいつになりますか。",
+        "12月1日からではなく、12月15日からになります。",
+        "値上げはいつからですか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Email (từ phòng kinh doanh): tiêu đề \"Thông báo điều chỉnh giá sản phẩm H\" — giá sản phẩm H tăng từ 5.000 yên lên 5.500 yên, ngày bắt đầu tăng giá: 1/12.",
+      "docEn": "Email (from the sales department): subject \"Notice of Price Revision for Product H\" — Product H rises from 5,000 yen to 5,500 yen, effective 12/1.",
+      "docJa": "メール（営業部から）：件名「商品Hの価格改定のお知らせ」— 商品Hの価格：5,000円から5,500円に値上げ、値上げの開始日：12月1日。"
+    },
+    {
+      "id": "LR2i",
+      "part": 2,
+      "audio": "assets/mock7-LR2i.mp3",
+      "title": "セット LR2i — 資料聴読解（申込書：展示会の出展申込）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        39
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2i-doc.jpg\" alt=\"資料：申込書：展示会の出展申込\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "展示会の出展申込についてご連絡します。申込締切が11月30日から12月5日に延長になりました。",
+        "出展料は変わりますか。",
+        "いいえ、出展料は200,000円のままです。ブース数も1ブースのままです。",
+        "申込締切はいつになりましたか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về việc đăng ký gian hàng triển lãm. Hạn đăng ký đã được gia hạn từ ngày 30 tháng 11 sang ngày 5 tháng 12.",
+        "Phí gian hàng có thay đổi không ạ?",
+        "Không, phí gian hàng vẫn là 200.000 yên. Số gian cũng vẫn là 1 gian.",
+        "申込締切はいつになりましたか。"
+      ],
+      "ja": [
+        "展示会の出展申込についてご連絡します。申込締切が11月30日から12月5日に延長になりました。",
+        "出展料は変わりますか。",
+        "いいえ、出展料は200,000円のままです。ブース数も1ブースのままです。",
+        "申込締切はいつになりましたか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Đơn đăng ký (đăng ký gian hàng triển lãm): tên triển lãm: Triển lãm Kinh doanh Tokyo, hạn đăng ký: 30/11, phí gian hàng: 200.000 yên, số gian: 1 gian.",
+      "docEn": "Application form (exhibition booth): event: Tokyo Business Exhibition, deadline: 11/30, booth fee: 200,000 yen, booths: 1.",
+      "docJa": "申込書（展示会の出展申込）：展示会名：東京ビジネス展示会、申込締切：11月30日、出展料：200,000円、ブース数：1ブース。"
+    },
+    {
+      "id": "LR2j",
+      "part": 2,
+      "audio": "assets/mock7-LR2j.mp3",
+      "title": "セット LR2j — 資料聴読解（請求書：サービス利用料）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "qs": [
+        40
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2j-doc.jpg\" alt=\"資料：請求書：サービス利用料\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "請求書の支払期限についてご連絡します。支払期限が11月30日から12月10日に変更になりました。",
+        "請求金額は変わりますか。",
+        "いいえ、請求金額は120,000円のままです。振込先も変わりません。",
+        "支払期限はいつになりましたか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về hạn thanh toán của hóa đơn. Hạn thanh toán đã đổi từ ngày 30 tháng 11 sang ngày 10 tháng 12.",
+        "Số tiền phải trả có thay đổi không ạ?",
+        "Không, số tiền vẫn là 120.000 yên. Tài khoản nhận cũng không thay đổi.",
+        "支払期限はいつになりましたか。"
+      ],
+      "ja": [
+        "請求書の支払期限についてご連絡します。支払期限が11月30日から12月10日に変更になりました。",
+        "請求金額は変わりますか。",
+        "いいえ、請求金額は120,000円のままです。振込先も変わりません。",
+        "支払期限はいつになりましたか。"
+      ],
+      "label": "資料聴読解",
+      "docVi": "Hóa đơn (phí dịch vụ tháng 10): số tiền phải trả 120.000 yên, hạn thanh toán 30/11, tài khoản nhận: Ngân hàng ○○, chi nhánh chính, tài khoản thường 1234567.",
+      "docEn": "Invoice (October service fee): amount 120,000 yen, payment due 11/30, bank transfer to ○○ Bank, Head Office, ordinary account 1234567.",
+      "docJa": "請求書（10月分サービス利用料）：請求金額120,000円、支払期限11月30日、振込先：○○銀行 本店営業部 普通預金1234567。"
+    },
+    {
+      "id": "LR3a",
+      "part": 2,
+      "audio": "assets/mock7-LR3a.mp3",
+      "title": "セット LR3a — 総合聴読解（アンケート結果＋メール：顧客満足度調査）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        41
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3a-doc.jpg\" alt=\"資料：アンケート結果＋メール：顧客満足度調査\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "顧客満足度調査の結果についてご連絡します。満足が300名から320名に増えました。",
+        "普通は何名になりましたか。",
+        "普通は150名から130名になりました。不満は50名のままです。回答数は500名のままです。",
+        "満足と普通の合計は何名ですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về kết quả khảo sát mức độ hài lòng khách hàng. Số hài lòng đã tăng từ 300 lên 320 người.",
+        "Số bình thường là bao nhiêu người ạ?",
+        "Số bình thường đã đổi từ 150 thành 130 người. Số không hài lòng vẫn là 50 người. Tổng số người trả lời vẫn là 500 người.",
+        "満足と普通の合計は何名ですか。"
+      ],
+      "ja": [
+        "顧客満足度調査の結果についてご連絡します。満足が300名から320名に増えました。",
+        "普通は何名になりましたか。",
+        "普通は150名から130名になりました。不満は50名のままです。回答数は500名のままです。",
+        "満足と普通の合計は何名ですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Kết quả khảo sát (khảo sát mức độ hài lòng khách hàng): số người trả lời 500, hài lòng 300, bình thường 150, không hài lòng 50. (2) Email (từ phòng kinh doanh): \"Về kết quả khảo sát mức độ hài lòng khách hàng\" — số hài lòng tăng từ 300 lên 320 người. Bình thường đổi từ 150 thành 130 người. Không hài lòng vẫn 50 người.",
+      "docEn": "(1) Survey results (customer satisfaction survey): 500 respondents, satisfied 300, neutral 150, dissatisfied 50. (2) Email (from sales): \"About the customer satisfaction survey results\" — satisfied rose from 300 to 320, neutral changed from 150 to 130, dissatisfied stays at 50.",
+      "docJa": "(1) アンケート結果（顧客満足度調査）：回答数500名、満足300名、普通150名、不満50名。(2) メール（営業部から）：件名「顧客満足度調査の結果について」— 満足が300名から320名に増えました。普通は150名から130名になりました。不満は50名のままです。"
+    },
+    {
+      "id": "LR3b",
+      "part": 2,
+      "audio": "assets/mock7-LR3b.mp3",
+      "title": "セット LR3b — 総合聴読解（発注書＋納期表：商品Kの発注）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        42
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3b-doc.jpg\" alt=\"資料：発注書＋納期表：商品Kの発注\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "発注書の件で連絡します。商品Kの発注数ですが、400個から500個に変更をお願いします。",
+        "納品はどうなりますか。",
+        "納品は2回に分けます。1回目は250個を12月20日に、2回目は250個を12月27日に納品します。",
+        "変更後の合計金額はいくらですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về đơn đặt hàng. Về số lượng đặt hàng của sản phẩm K, xin đổi từ 400 thành 500 cái.",
+        "Việc giao hàng thì sao ạ?",
+        "Việc giao hàng sẽ chia làm 2 lần. Lần thứ nhất giao 250 cái vào ngày 20 tháng 12, lần thứ hai giao 250 cái vào ngày 27 tháng 12.",
+        "変更後の合計金額はいくらですか。"
+      ],
+      "ja": [
+        "発注書の件で連絡します。商品Kの発注数ですが、400個から500個に変更をお願いします。",
+        "納品はどうなりますか。",
+        "納品は2回に分けます。1回目は250個を12月20日に、2回目は250個を12月27日に納品します。",
+        "変更後の合計金額はいくらですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Đơn đặt hàng: sản phẩm K: đơn giá 3.000 yên × 400 cái = 1.200.000 yên, cách giao: giao 1 lần, ngày giao: 20/12. (2) Bảng thời hạn giao hàng: lần 1: 20/12, 200 cái; lần 2: 27/12, 200 cái.",
+      "docEn": "(1) Purchase order: Product K: unit price 3,000 yen × 400 units = 1,200,000 yen, delivery: in one shipment, delivery date 12/20. (2) Delivery schedule: 1st shipment 12/20, 200 units; 2nd shipment 12/27, 200 units.",
+      "docJa": "(1) 発注書：商品K：単価3,000円×400個＝1,200,000円、納品方法：1回で納品、納品日：12月20日。(2) 納期表：1回目：12月20日200個、2回目：12月27日200個。"
+    },
+    {
+      "id": "LR3c",
+      "part": 2,
+      "audio": "assets/mock7-LR3c.mp3",
+      "title": "セット LR3c — 総合聴読解（検査レポート＋メール：製品の品質検査）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        43
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3c-doc.jpg\" alt=\"資料：検査レポート＋メール：製品の品質検査\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "検査結果についてご連絡します。不良品が16個から20個に修正されました。",
+        "不良率は何%になりましたか。",
+        "不良率は2.5%になりました。原因は包装のミスです。",
+        "不良品の数と出荷の条件を合わせると、正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về kết quả kiểm tra. Số hàng lỗi đã được sửa từ 16 cái thành 20 cái.",
+        "Tỉ lệ lỗi là bao nhiêu phần trăm ạ?",
+        "Tỉ lệ lỗi đã thành 2,5%. Nguyên nhân là lỗi đóng gói.",
+        "不良品の数と出荷の条件を合わせると、正しいものはどれですか。"
+      ],
+      "ja": [
+        "検査結果についてご連絡します。不良品が16個から20個に修正されました。",
+        "不良率は何%になりましたか。",
+        "不良率は2.5%になりました。原因は包装のミスです。",
+        "不良品の数と出荷の条件を合わせると、正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Báo cáo kiểm tra (ngày 10/12): số lượng kiểm tra 800 cái, hàng lỗi 16 cái, tỉ lệ lỗi 2%, nguyên nhân: lỗi đóng gói. (2) Email (từ phòng quản lý chất lượng): \"Về kết quả kiểm tra\" — xin liên hệ với khách hàng trước ngày 14/12. Việc xuất hàng xin thực hiện sau khi có kết quả kiểm tra lại.",
+      "docEn": "(1) Inspection report (12/10): inspected 800 units, defective 16, defect rate 2%, cause: packaging error. (2) Email (from quality control): \"About the inspection results\" — please contact customers by 12/14; ship only after the re-inspection results are out.",
+      "docJa": "(1) 検査レポート（12月10日）：検査数800個、不良品16個、不良率2%、原因：包装のミス。(2) メール（品質管理部から）：件名「検査結果について」— お客様への連絡は12月14日までにしてください。出荷は再検査の結果が出てから行ってください。"
+    },
+    {
+      "id": "LR3d",
+      "part": 2,
+      "audio": "assets/mock7-LR3d.mp3",
+      "title": "セット LR3d — 総合聴読解（面接スケジュール表＋人事部メモ：採用面接）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        44
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3d-doc.jpg\" alt=\"資料：面接スケジュール表＋人事部メモ：採用面接\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "面接のスケジュールについてご連絡します。山田さんの面接が午後2時から午後3時に変更になりました。",
+        "田中さんの面接は変わりますか。",
+        "いいえ、田中さんの面接は午前10時のままです。面接官は高橋です。",
+        "変更後の面接について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về lịch phỏng vấn. Buổi phỏng vấn của anh Yamada đã đổi từ 2 giờ chiều thành 3 giờ chiều.",
+        "Buổi phỏng vấn của anh Tanaka có thay đổi không ạ?",
+        "Không, buổi phỏng vấn của anh Tanaka vẫn là 10 giờ sáng. Người phỏng vấn là Takahashi.",
+        "変更後の面接について正しいものはどれですか。"
+      ],
+      "ja": [
+        "面接のスケジュールについてご連絡します。山田さんの面接が午後2時から午後3時に変更になりました。",
+        "田中さんの面接は変わりますか。",
+        "いいえ、田中さんの面接は午前10時のままです。面接官は高橋です。",
+        "変更後の面接について正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Bảng lịch phỏng vấn: ngày 3/12, 10 giờ sáng: anh Tanaka (người phỏng vấn: Sato); ngày 3/12, 2 giờ chiều: anh Yamada (người phỏng vấn: Suzuki). (2) Ghi chú phòng nhân sự: người phỏng vấn của anh Tanaka đã đổi từ Sato sang Takahashi. Người phỏng vấn của anh Yamada vẫn là Suzuki.",
+      "docEn": "(1) Interview schedule: 12/3 10 a.m.: Mr. Tanaka (interviewer: Sato); 12/3 2 p.m.: Mr. Yamada (interviewer: Suzuki). (2) HR memo: Mr. Tanaka's interviewer changed from Sato to Takahashi. Mr. Yamada's interviewer remains Suzuki.",
+      "docJa": "(1) 面接スケジュール表：12月3日午前10時：田中さん（面接官：佐藤）、12月3日午後2時：山田さん（面接官：鈴木）。(2) 人事部メモ：田中さんの面接官が佐藤から高橋に変更になりました。山田さんの面接官は鈴木のままです。"
+    },
+    {
+      "id": "LR3e",
+      "part": 2,
+      "audio": "assets/mock7-LR3e.mp3",
+      "title": "セット LR3e — 総合聴読解（イベント申込書＋案内メール：新製品発表会）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        45
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3e-doc.jpg\" alt=\"資料：イベント申込書＋案内メール：新製品発表会\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新製品発表会の申込状況についてご連絡します。申込者が30名から35名に増えました。",
+        "参加費と申込締切はどうなりますか。",
+        "参加費は4,000円、申込締切は12月10日のままです。",
+        "イベントについて正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về tình hình đăng ký lễ ra mắt sản phẩm mới. Số người đăng ký đã tăng từ 30 lên 35 người.",
+        "Phí tham gia và hạn đăng ký thì sao ạ?",
+        "Phí tham gia là 4.000 yên, hạn đăng ký vẫn là ngày 10 tháng 12.",
+        "イベントについて正しいものはどれですか。"
+      ],
+      "ja": [
+        "新製品発表会の申込状況についてご連絡します。申込者が30名から35名に増えました。",
+        "参加費と申込締切はどうなりますか。",
+        "参加費は4,000円、申込締切は12月10日のままです。",
+        "イベントについて正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Đơn đăng ký sự kiện: tên sự kiện: Lễ ra mắt sản phẩm mới, số người đăng ký: 30, phí tham gia: 5.000 yên, hạn đăng ký: 10/12. (2) Email hướng dẫn (từ phòng kinh doanh): \"Hướng dẫn về lễ ra mắt sản phẩm mới\" — phí tham gia đã đổi từ 5.000 yên thành 4.000 yên. Hạn đăng ký vẫn là 10/12.",
+      "docEn": "(1) Event application: event: New Product Launch, applicants: 30, fee: 5,000 yen, deadline: 12/10. (2) Notice email (from sales): \"About the New Product Launch\" — the fee changed from 5,000 yen to 4,000 yen; the deadline remains 12/10.",
+      "docJa": "(1) イベント申込書：イベント名：新製品発表会、申込者：30名、参加費：5,000円、申込締切：12月10日。(2) 案内メール（営業部から）：件名「新製品発表会のご案内」— 参加費が5,000円から4,000円に変更になりました。申込締切は12月10日のままです。"
+    },
+    {
+      "id": "LR3f",
+      "part": 2,
+      "audio": "assets/mock7-LR3f.mp3",
+      "title": "セット LR3f — 総合聴読解（銀行融資メール＋審査書類リスト：運転資金の融資）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        46
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3f-doc.jpg\" alt=\"資料：銀行融資メール＋審査書類リスト：運転資金の融資\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "銀行からの融資についてご連絡します。融資金額が800万円から1,000万円に変更になりました。",
+        "必要書類は変わりますか。",
+        "はい、必要書類に見積書が追加されました。金利は年2.0%、申込締切は12月20日のままです。",
+        "融資について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về khoản vay từ ngân hàng. Số tiền vay đã đổi từ 8 triệu yên thành 10 triệu yên.",
+        "Giấy tờ cần thiết có thay đổi không ạ?",
+        "Vâng, giấy tờ cần thiết đã thêm báo giá. Lãi suất vẫn là 2,0%/năm, hạn đăng ký vẫn là ngày 20 tháng 12.",
+        "融資について正しいものはどれですか。"
+      ],
+      "ja": [
+        "銀行からの融資についてご連絡します。融資金額が800万円から1,000万円に変更になりました。",
+        "必要書類は変わりますか。",
+        "はい、必要書類に見積書が追加されました。金利は年2.0%、申込締切は12月20日のままです。",
+        "融資について正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Email vay vốn ngân hàng (từ Ngân hàng ○○): tiêu đề \"Hướng dẫn về khoản vay\" — số tiền vay: 8 triệu yên, lãi suất: 2,0%/năm, thời hạn trả: 7 năm, hạn đăng ký: 20/12. (2) Danh sách giấy tờ thẩm định: giấy tờ cần thiết: báo cáo quyết toán, kế hoạch kinh doanh, giấy chứng nhận nộp thuế.",
+      "docEn": "(1) Bank loan email (from ○○ Bank): subject \"About Your Loan\" — loan amount 8,000,000 yen, interest 2.0% per year, repayment period 7 years, application deadline 12/20. (2) Required-documents list: financial statements, business plan, tax payment certificate.",
+      "docJa": "(1) 銀行融資メール（○○銀行から）：件名「融資のご案内」— 融資金額800万円、金利年2.0%、返済期間7年、申込締切12月20日。(2) 審査書類リスト：必要書類：決算書、事業計画書、納税証明書。"
+    },
+    {
+      "id": "LR3g",
+      "part": 2,
+      "audio": "assets/mock7-LR3g.mp3",
+      "title": "セット LR3g — 総合聴読解（システムメンテナンス案内＋手順書：システム停止の連絡）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        47
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3g-doc.jpg\" alt=\"資料：システムメンテナンス案内＋手順書：システム停止の連絡\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "システムメンテナンスについてご連絡します。メンテナンスの日が12月18日から12月19日に変更になりました。",
+        "時間は変わりますか。",
+        "いいえ、時間は午前0時から午前4時までで、停止前にデータを保存してください。",
+        "メンテナンスについて正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về việc bảo trì hệ thống. Ngày bảo trì đã đổi từ ngày 18 tháng 12 sang ngày 19 tháng 12.",
+        "Thời gian có thay đổi không ạ?",
+        "Không, thời gian vẫn là từ 0 giờ sáng đến 4 giờ sáng, và xin lưu dữ liệu trước khi dừng hệ thống.",
+        "メンテナンスについて正しいものはどれですか。"
+      ],
+      "ja": [
+        "システムメンテナンスについてご連絡します。メンテナンスの日が12月18日から12月19日に変更になりました。",
+        "時間は変わりますか。",
+        "いいえ、時間は午前0時から午前4時までで、停止前にデータを保存してください。",
+        "メンテナンスについて正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Thông báo bảo trì hệ thống: thời gian bảo trì: ngày 18/12, 0 giờ sáng–4 giờ sáng; trong thời gian bảo trì không dùng được hệ thống. (2) Hướng dẫn (ứng phó khi bảo trì): 1. Xin lưu dữ liệu trước khi dừng hệ thống. 2. Sau khi khởi động lại, xin kiểm tra xem có đăng nhập được không.",
+      "docEn": "(1) System maintenance notice: maintenance 12/18, 0:00–4:00 a.m.; the system is unavailable during maintenance. (2) Procedure (during maintenance): 1. Save your data before the shutdown. 2. After restart, check that you can log in.",
+      "docJa": "(1) システムメンテナンス案内：メンテナンス日時：12月18日午前0時〜午前4時、メンテナンス中はシステムが使えません。(2) 手順書（メンテナンス時の対応）：1. 停止前にデータを保存してください。2. 再開後にログインできるか確認してください。"
+    },
+    {
+      "id": "LR3h",
+      "part": 2,
+      "audio": "assets/mock7-LR3h.mp3",
+      "title": "セット LR3h — 総合聴読解（売上表＋報告書：12月の売上）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        48
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3h-doc.jpg\" alt=\"資料：売上表＋報告書：12月の売上\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "12月の売上についてご連絡します。12月の売上が400万円から420万円に修正されました。",
+        "目標は超えましたか。",
+        "はい、目標の380万円を超えました。11月より70万円増えました。",
+        "売上について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về doanh số tháng 12. Doanh số tháng 12 đã được sửa từ 4 triệu yên thành 4,2 triệu yên.",
+        "Đã vượt mục tiêu chưa ạ?",
+        "Vâng, đã vượt mục tiêu 3,8 triệu yên. Tăng 700.000 yên so với tháng 11.",
+        "売上について正しいものはどれですか。"
+      ],
+      "ja": [
+        "12月の売上についてご連絡します。12月の売上が400万円から420万円に修正されました。",
+        "目標は超えましたか。",
+        "はい、目標の380万円を超えました。11月より70万円増えました。",
+        "売上について正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Bảng doanh số (đơn vị: 10.000 yên): tháng 10: 3 triệu yên, tháng 11: 3,5 triệu yên, tháng 12: 4 triệu yên. (2) Báo cáo (phòng kinh doanh): doanh số tháng 12 đã vượt mục tiêu 3,8 triệu yên. Tăng 500.000 yên so với tháng 11.",
+      "docEn": "(1) Sales table (unit: 10,000 yen): October 3,000,000 yen, November 3,500,000 yen, December 4,000,000 yen. (2) Report (sales department): December sales exceeded the 3,800,000 yen target, up 500,000 yen from November.",
+      "docJa": "(1) 売上表（単位：万円）：10月300万円、11月350万円、12月400万円。(2) 報告書（営業部）：12月の売上は目標の380万円を超えました。11月より50万円増えました。"
+    },
+    {
+      "id": "LR3i",
+      "part": 2,
+      "audio": "assets/mock7-LR3i.mp3",
+      "title": "セット LR3i — 総合聴読解（展示会案内＋申込書：東京ビジネス展示会）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        49
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3i-doc.jpg\" alt=\"資料：展示会案内＋申込書：東京ビジネス展示会\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "展示会についてご連絡します。会場が東京ビッグサイトから幕張メッセに変更になりました。",
+        "申込締切は変わりますか。",
+        "いいえ、申込締切は12月25日のままです。会期も1月15日から17日のままです。",
+        "展示会について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về triển lãm. Địa điểm đã đổi từ Tokyo Big Sight sang Makuhari Messe.",
+        "Hạn đăng ký có thay đổi không ạ?",
+        "Không, hạn đăng ký vẫn là ngày 25 tháng 12. Thời gian triển lãm cũng vẫn là từ ngày 15 đến ngày 17 tháng 1.",
+        "展示会について正しいものはどれですか。"
+      ],
+      "ja": [
+        "展示会についてご連絡します。会場が東京ビッグサイトから幕張メッセに変更になりました。",
+        "申込締切は変わりますか。",
+        "いいえ、申込締切は12月25日のままです。会期も1月15日から17日のままです。",
+        "展示会について正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Thông báo triển lãm: tên triển lãm: Triển lãm Kinh doanh Tokyo, thời gian: 15–17/1, địa điểm: Tokyo Big Sight, phí vào cửa: miễn phí. (2) Đơn đăng ký (đăng ký gian hàng): hạn đăng ký: 25/12, phí gian hàng: 300.000 yên.",
+      "docEn": "(1) Exhibition notice: event: Tokyo Business Exhibition, dates 1/15–17, venue Tokyo Big Sight, admission free. (2) Application form: deadline 12/25, booth fee 300,000 yen.",
+      "docJa": "(1) 展示会案内：展示会名：東京ビジネス展示会、会期：1月15日〜17日、会場：東京ビッグサイト、入場料：無料。(2) 申込書（出展申込）：申込締切：12月25日、出展料：300,000円。"
+    },
+    {
+      "id": "LR3j",
+      "part": 2,
+      "audio": "assets/mock7-LR3j.mp3",
+      "title": "セット LR3j — 総合聴読解（新製品アンケート＋会議メモ：新製品のデザインと価格）",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "qs": [
+        50
+      ],
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3j-doc.jpg\" alt=\"資料：新製品アンケート＋会議メモ：新製品のデザインと価格\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "lines": [
+        "新製品のアンケートについてご連絡します。価格が高いと答えた人が80名から90名に増えました。",
+        "デザインが好きな人はどうなりましたか。",
+        "デザインが好きな人は120名のままです。価格は4,500円に下げます。",
+        "新製品について正しいものはどれですか。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về khảo sát sản phẩm mới. Số người trả lời rằng giá cao đã tăng từ 80 lên 90 người.",
+        "Số người thích thiết kế thì sao ạ?",
+        "Số người thích thiết kế vẫn là 120 người. Giá sẽ được giảm xuống 4.500 yên.",
+        "新製品について正しいものはどれですか。"
+      ],
+      "ja": [
+        "新製品のアンケートについてご連絡します。価格が高いと答えた人が80名から90名に増えました。",
+        "デザインが好きな人はどうなりましたか。",
+        "デザインが好きな人は120名のままです。価格は4,500円に下げます。",
+        "新製品について正しいものはどれですか。"
+      ],
+      "label": "総合聴読解",
+      "docVi": "(1) Kết quả khảo sát sản phẩm mới: số người trả lời 200, thích thiết kế: 120, cho rằng giá cao: 80. (2) Biên bản họp (họp phát triển sản phẩm): giữ nguyên thiết kế. Giảm giá từ 5.000 yên xuống 4.500 yên.",
+      "docEn": "(1) New product survey results: 200 respondents, like the design 120, price too high 80. (2) Meeting memo (product development meeting): keep the design as is; lower the price from 5,000 yen to 4,500 yen.",
+      "docJa": "(1) 新製品アンケートの結果：回答数200名、デザインが好き120名、価格が高い80名。(2) 会議メモ（商品開発会議）：デザインはこのままにする。価格を5,000円から4,500円に下げる。"
+    },
+    {
+      "id": "R1a",
+      "part": 3,
+      "title": "セット R1a — 語彙・文法（発注手続きの変更）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        51
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1b",
+      "part": 3,
+      "title": "セット R1b — 語彙・文法（プレゼン資料の作成）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        52
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1c",
+      "part": 3,
+      "title": "セット R1c — 語彙・文法（クレーム対応）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        53
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1d",
+      "part": 3,
+      "title": "セット R1d — 語彙・文法（契約更新）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        54
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1e",
+      "part": 3,
+      "title": "セット R1e — 語彙・文法（出張報告）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        55
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1f",
+      "part": 3,
+      "title": "セット R1f — 語彙・文法（在庫管理）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        56
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1g",
+      "part": 3,
+      "title": "セット R1g — 語彙・文法（採用・面接）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        57
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1h",
+      "part": 3,
+      "title": "セット R1h — 語彙・文法（イベント準備）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        58
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1i",
+      "part": 3,
+      "title": "セット R1i — 語彙・文法（システム障害の報告）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        59
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R1j",
+      "part": 3,
+      "title": "セット R1j — 語彙・文法（価格改定のお知らせ）",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "qs": [
+        60
+      ],
+      "label": "語彙・文法"
+    },
+    {
+      "id": "R2a",
+      "part": 3,
+      "title": "セット R2a — 表現読解（顧客訪問）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        61
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「来週、山田部長にお目にかかりたいのですが、ご都合はいかがでしょうか。」\nB（お客様の秘書）: 「来週の火曜日でしたら、午後3時から大丈夫です。」\nA: 「ありがとうございます。では、火曜日の午後3時に（　）。」</div>"
+    },
+    {
+      "id": "R2b",
+      "part": 3,
+      "title": "セット R2b — 表現読解（見積り依頼）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        62
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「新製品のパンフレット制作について、お見積もりをお願いしたいのですが。」\nB（業者）: 「かしこまりました。仕様を教えていただけますか。」\nA: 「はい。部数500部、A4判、カラーです。お見積もりは、来週までに（　）。」</div>"
+    },
+    {
+      "id": "R2c",
+      "part": 3,
+      "title": "セット R2c — 表現読解（クレーム謝罪）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        63
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（お客様）: 「先日購入した商品が、届いたときから壊れていました。」\nB（社員）: 「大変申し訳ございません。（　）」</div>"
+    },
+    {
+      "id": "R2d",
+      "part": 3,
+      "title": "セット R2d — 表現読解（面接）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        64
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（応募者）: 「面接の日時について、お伺いしたいのですが。」\nB（人事部）: 「来週の水曜日の午前10時を予定しております。」\nA: 「ありがとうございます。（　）」</div>"
+    },
+    {
+      "id": "R2e",
+      "part": 3,
+      "title": "セット R2e — 表現読解（出張手配）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        65
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「来週の出張のホテルを予約したいのですが。」\nB（総務部）: 「かしこまりました。ご希望のホテルはございますか。」\nA: 「駅の近くのホテルで、シングルルームを（　）。」</div>"
+    },
+    {
+      "id": "R2f",
+      "part": 3,
+      "title": "セット R2f — 表現読解（在庫確認）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        66
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「商品Cの在庫について、確認させていただきたいのですが。」\nB（仕入先）: 「はい、商品Cですね。現在、200個ございます。」\nA: 「ありがとうございます。では、追加で300個、来週までに（　）。」</div>"
+    },
+    {
+      "id": "R2g",
+      "part": 3,
+      "title": "セット R2g — 表現読解（契約交渉）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        67
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「月額料金について、ご相談させていただきたいのですが。」\nB（取引先）: 「はい、どのようなご相談でしょうか。」\nA: 「月額料金を、もう少し（　）いただけないでしょうか。」</div>"
+    },
+    {
+      "id": "R2h",
+      "part": 3,
+      "title": "セット R2h — 表現読解（社内依頼）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        68
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「鈴木さん、明日の会議の資料ができました。」\nB（同僚）: 「そうですか。確認しましょうか。」\nA: 「はい。お手数ですが、内容に誤りがないか、（　）。」</div>"
+    },
+    {
+      "id": "R2i",
+      "part": 3,
+      "title": "セット R2i — 表現読解（展示会案内）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        69
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「来月、東京で新製品の展示会を開催いたします。」\nB（お客様）: 「そうですか。ぜひ参加したいですね。」\nA: 「ありがとうございます。（　）。」</div>"
+    },
+    {
+      "id": "R2j",
+      "part": 3,
+      "title": "セット R2j — 表現読解（納期連絡）",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "qs": [
+        70
+      ],
+      "label": "表現読解",
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「ご注文いただいた商品の納期について、ご連絡いたします。」\nB（お客様）: 「はい、どうなりましたか。」\nA: 「誠に申し訳ございません。納期が3日ほど（　）。」</div>"
+    },
+    {
+      "id": "R3a",
+      "part": 3,
+      "title": "セット R3a — 総合読解（掲示：定期健康診断のご案内）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        71
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">掲示：定期健康診断のご案内</span>\n\n定期健康診断のご案内 — 今年の定期健康診断は、12月3日（木）と4日（金）の2日間、本社1階の健康管理室で実施いたします。受付時間は午前8時30分から午後5時までです。受診の際は、問診票と健康保険証を必ずお持ちください。なお、4日は午後のみの受付となりますので、ご注意ください。対象者は、全社員です。</div>",
+      "passVi": "Thông báo khám sức khỏe định kỳ — Khám sức khỏe định kỳ năm nay được tổ chức trong 2 ngày, ngày 3 (thứ Năm) và ngày 4 (thứ Sáu) tháng 12, tại phòng quản lý sức khỏe tầng 1 trụ sở chính. Giờ tiếp nhận từ 8 giờ 30 sáng đến 5 giờ chiều. Khi đi khám, xin nhất định mang theo phiếu hỏi khám bệnh và thẻ bảo hiểm y tế. Lưu ý, ngày 4 chỉ tiếp nhận buổi chiều. Đối tượng là toàn thể nhân viên.",
+      "passEn": "Notice of the Regular Health Check — This year's regular health check will be held over two days, Thursday December 3rd and Friday December 4th, in the health management room on the 1st floor of the head office. Reception hours are from 8:30 a.m. to 5 p.m. Please be sure to bring your medical questionnaire and health insurance card. Please note that on the 4th, reception is in the afternoon only. All employees are eligible.",
+      "passJa": "（要約）定期健康診断は12月3日と4日の2日間、本社1階の健康管理室で実施されます。受付時間は午前8時30分から午後5時までです。受診には問診票と健康保険証が必要です。4日は午後のみの受付です。対象は全社員です。"
+    },
+    {
+      "id": "R3b",
+      "part": 3,
+      "title": "セット R3b — 総合読解（お知らせ：営業時間の変更）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        72
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">お知らせ：営業時間の変更</span>\n\n営業時間変更のお知らせ — 平素は格別のご愛顧を賜り、誠にありがとうございます。さて、来月1日より、当社の営業時間を変更させていただきます。変更前は午前9時から午後6時まででしたが、変更後は午前9時30分から午後5時30分までとなります。なお、土曜日と日曜日は休業です。お客様にはご不便をおかけしますが、ご理解のほど、よろしくお願い申し上げます。</div>",
+      "passVi": "Thông báo thay đổi giờ làm việc — Chân thành cảm ơn quý khách đã luôn ủng hộ chúng tôi. Kể từ ngày 1 tháng sau, giờ làm việc của công ty chúng tôi sẽ thay đổi. Trước đây là từ 9 giờ sáng đến 6 giờ chiều, sau khi thay đổi sẽ là từ 9 giờ 30 sáng đến 5 giờ 30 chiều. Thứ Bảy và Chủ nhật nghỉ. Xin lỗi vì gây bất tiện cho quý khách, mong quý khách thông cảm.",
+      "passEn": "Notice of Change in Business Hours — Thank you very much for your continued patronage. From the 1st of next month, our business hours will change. Previously 9 a.m. to 6 p.m., they will become 9:30 a.m. to 5:30 p.m. Saturdays and Sundays are closed. We apologise for any inconvenience and appreciate your understanding.",
+      "passJa": "（要約）来月1日から営業時間が変更されます。変更前は午前9時から午後6時まで、変更後は午前9時30分から午後5時30分までです。土曜日と日曜日は休業です。"
+    },
+    {
+      "id": "R3c",
+      "part": 3,
+      "title": "セット R3c — 総合読解（新聞記事：新型スマートウォッチの発売）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        73
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">新聞記事：新型スマートウォッチの発売</span>\n\n新型スマートウォッチを発売 — A社は、来月15日に、新型のスマートウォッチを発売すると発表した。価格は2万8,000円で、従来の製品と比べて、電池の持ちが2倍になり、画面も大きくなった。初年度の販売目標は5万台で、来年春には海外での販売も始める予定だという。また、防水機能も備えており、雨の日でも安心して使うことができます。</div>",
+      "passVi": "Ra mắt đồng hồ thông minh thế hệ mới — Công ty A đã thông báo sẽ ra mắt đồng hồ thông minh thế hệ mới vào ngày 15 tháng sau. Giá là 28.000 yên; so với sản phẩm trước, thời lượng pin gấp 2 lần và màn hình cũng lớn hơn. Mục tiêu bán hàng năm đầu là 50.000 chiếc, và dự kiến sẽ bắt đầu bán ở nước ngoài từ mùa xuân năm sau. Ngoài ra, đồng hồ còn có chức năng chống nước nên có thể yên tâm sử dụng ngay cả vào ngày mưa.",
+      "passEn": "New Smartwatch Released — Company A has announced that it will release a new smartwatch on the 15th of next month. Priced at 28,000 yen, it has twice the battery life and a larger screen than the previous model. The first-year sales target is 50,000 units, and overseas sales are planned to start next spring. It is also waterproof, so it can be used with confidence even on rainy days.",
+      "passJa": "（要約）A社は来月15日に新型のスマートウォッチを発売します。価格は2万8,000円で、電池の持ちは従来の2倍、画面も大きくなりました。初年度の販売目標は5万台で、来年春から海外での販売も始める予定です。防水機能も備えており、雨の日でも安心して使えます。"
+    },
+    {
+      "id": "R3d",
+      "part": 3,
+      "title": "セット R3d — 総合読解（社内規則：情報セキュリティ規程（抜粋））",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        74
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">社内規則：情報セキュリティ規程（抜粋）</span>\n\n情報セキュリティ規程（抜粋）— 第5条（パスワードの管理） パスワードは、8文字以上で、英字と数字を組み合わせて設定しなければなりません。パスワードは、3か月ごとに変更しなければなりません。また、パスワードを他人に教えたり、付箋に書いて机に貼ったりしてはいけません。第6条（情報の持ち出し） 社外に情報を持ち出す場合は、事前に部長の許可を得なければなりません。</div>",
+      "passVi": "Quy định bảo mật thông tin (trích đoạn) — Điều 5 (Quản lý mật khẩu): Mật khẩu phải được đặt từ 8 ký tự trở lên, kết hợp chữ cái và chữ số. Mật khẩu phải đổi 3 tháng một lần. Ngoài ra, không được cho người khác biết mật khẩu hay viết lên giấy nhớ dán trên bàn. Điều 6 (Mang thông tin ra ngoài): Khi mang thông tin ra ngoài công ty, phải được sự cho phép của trưởng phòng trước.",
+      "passEn": "Information Security Regulations (Excerpt) — Article 5 (Password Management): Passwords must be at least 8 characters long, combining letters and numbers. Passwords must be changed every 3 months. You must not tell your password to others or write it on a sticky note and attach it to your desk. Article 6 (Taking Information Out): When taking information outside the company, you must obtain the department manager's permission in advance.",
+      "passJa": "（要約）パスワードは8文字以上で、英字と数字を組み合わせて設定し、3か月ごとに変更しなければなりません。パスワードを他人に教えたり、付箋に書いて机に貼ったりしてはいけません。社外に情報を持ち出す場合は、事前に部長の許可が必要です。"
+    },
+    {
+      "id": "R3e",
+      "part": 3,
+      "title": "セット R3e — 総合読解（議事録：商品開発会議）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        75
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">議事録：商品開発会議</span>\n\n議事録（商品開発会議）— 日時：今月20日 午後3時から ／ 参加者：商品開発部・営業部・総務部 ／ 議題：試作品のテスト結果について — 新製品の試作品のテストが終わり、改善点が3つ見つかった。改善の担当は商品開発部で、来月10日までに修正を終える。修正後の試作品は、来月15日に営業部へ送る。次回の会議は、来月18日に行う。</div>",
+      "passVi": "Biên bản họp (họp phát triển sản phẩm) — Thời gian: ngày 20 tháng này, từ 3 giờ chiều / Người tham gia: phòng phát triển sản phẩm, phòng kinh doanh, phòng tổng vụ / Chủ đề: kết quả thử nghiệm mẫu thử — Việc thử nghiệm mẫu thử sản phẩm mới đã xong, tìm ra 3 điểm cần cải thiện. Phòng phát triển sản phẩm phụ trách cải thiện, hoàn thành sửa chữa trước ngày 10 tháng sau. Mẫu thử đã sửa sẽ gửi cho phòng kinh doanh ngày 15 tháng sau. Kỳ họp tiếp theo diễn ra ngày 18 tháng sau.",
+      "passEn": "Minutes (Product Development Meeting) — Date: the 20th of this month, from 3 p.m. / Participants: Product Development, Sales, and General Affairs departments / Agenda: test results of the prototype — Testing of the new product prototype is complete, and three points for improvement were found. The Product Development department is in charge of improvements, to be finished by the 10th of next month. The revised prototype will be sent to the Sales department on the 15th of next month. The next meeting will be held on the 18th of next month.",
+      "passJa": "（要約）今月20日の商品開発会議では、試作品のテストが終わり、改善点が3つ見つかりました。改善の担当は商品開発部で、来月10日までに修正を終えます。修正後の試作品は来月15日に営業部へ送ります。次回の会議は来月18日です。"
+    },
+    {
+      "id": "R3f",
+      "part": 3,
+      "title": "セット R3f — 総合読解（報告書：10月の売上報告）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        76
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">報告書：10月の売上報告</span>\n\n10月の売上報告書 — 10月の売上は、全体で2,500万円となり、前年同月と比べて15%増加した。地域別では、関東地区が1,500万円で最も多く、次いで関西地区が600万円、九州地区が400万円であった。11月は、関東地区の新製品キャンペーンにより、さらに10%の増加を見込んでいる。なお、12月は年末商戦のため、売上はさらに伸びる見込みです。</div>",
+      "passVi": "Báo cáo doanh số tháng 10 — Doanh số tháng 10 đạt tổng cộng 25 triệu yên, tăng 15% so với cùng kỳ năm trước. Theo vùng, vùng Kanto đạt 15 triệu yên, cao nhất, tiếp theo là vùng Kansai 6 triệu yên, vùng Kyushu 4 triệu yên. Tháng 11, nhờ chiến dịch sản phẩm mới ở vùng Kanto, dự kiến tăng thêm 10%. Tháng 12, nhờ mùa mua sắm cuối năm, doanh số dự kiến còn tăng thêm.",
+      "passEn": "October Sales Report — October sales totalled 25 million yen, up 15% compared with the same month last year. By region, the Kanto region was the highest at 15 million yen, followed by the Kansai region at 6 million yen and the Kyushu region at 4 million yen. In November, thanks to the new product campaign in the Kanto region, a further 10% increase is expected. In December, sales are expected to grow further thanks to the year-end shopping season.",
+      "passJa": "（要約）10月の売上は全体で2,500万円で、前年同月と比べて15%増加しました。地域別では関東地区が1,500万円で最も多く、関西地区が600万円、九州地区が400万円でした。11月はさらに10%の増加が見込まれています。12月は年末商戦のため、売上はさらに伸びる見込みです。"
+    },
+    {
+      "id": "R3g",
+      "part": 3,
+      "title": "セット R3g — 総合読解（社内メール：C社向け商品の納品遅れについて）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        77
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">社内メール：C社向け商品の納品遅れについて</span>\n\n件名：C社向け商品の納品遅れについて — 営業部の皆様へ。C社へ納品予定の商品200台のうち、150台は昨日出荷いたしましたが、残りの50台は、部品の入荷が遅れたため、来週月曜日の午前中に納品する予定です。C社には、すでに納期の変更をご連絡しております。ご迷惑をおかけし、申し訳ございません。出荷済みの150台は、明日中にC社へ到着する予定です。</div>",
+      "passVi": "Tiêu đề: Về việc giao hàng trễ cho công ty C — Gửi các anh chị phòng kinh doanh. Trong số 200 chiếc dự kiến giao cho công ty C, 150 chiếc đã xuất hàng hôm qua, nhưng 50 chiếc còn lại do linh kiện về trễ nên dự kiến sẽ giao vào sáng thứ Hai tuần sau. Chúng tôi đã thông báo cho công ty C về việc thay đổi ngày giao. Xin lỗi vì đã gây phiền hà. 150 chiếc đã xuất hàng dự kiến sẽ đến công ty C trong ngày mai.",
+      "passEn": "Subject: Delay in Delivery to Company C — To all members of the Sales Department. Of the 200 units scheduled for delivery to Company C, 150 units were shipped yesterday, but the remaining 50 units will be delivered on Monday morning next week because the parts arrived late. We have already informed Company C of the change in the delivery date. We apologise for the inconvenience. The 150 units already shipped are scheduled to arrive at Company C by tomorrow.",
+      "passJa": "（要約）C社へ納品予定の商品200台のうち、150台は昨日出荷しましたが、残りの50台は部品の入荷が遅れたため、来週月曜日の午前中に納品する予定です。C社にはすでに納期の変更を連絡しています。出荷済みの150台は、明日中にC社へ到着する予定です。"
+    },
+    {
+      "id": "R3h",
+      "part": 3,
+      "title": "セット R3h — 総合読解（手紙：工場見学のお礼）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        78
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">手紙：工場見学のお礼</span>\n\n拝啓 時下ますますご清栄のこととお喜び申し上げます。先日は、弊社の工場をご見学いただき、誠にありがとうございました。当日は、製造工程をご覧いただき、貴重なご意見をいただきましたこと、心より感謝申し上げます。今後とも、品質の向上に努めてまいりますので、引き続きよろしくお願い申し上げます。なお、来月には新製品のサンプルをお送りする予定です。敬具</div>",
+      "passVi": "Kính thưa quý công ty, chúc quý công ty ngày càng thịnh vượng. Chân thành cảm ơn quý vị đã đến thăm nhà máy của chúng tôi hôm trước. Hôm đó quý vị đã xem quy trình sản xuất và cho chúng tôi những ý kiến quý báu, chúng tôi xin chân thành cảm ơn. Từ nay chúng tôi sẽ tiếp tục nỗ lực nâng cao chất lượng, mong quý vị tiếp tục ủng hộ. Ngoài ra, tháng sau chúng tôi dự kiến sẽ gửi mẫu sản phẩm mới. Kính thư.",
+      "passEn": "Dear Sir/Madam, We hope your company is thriving. Thank you very much for visiting our factory the other day. We are sincerely grateful that you observed our manufacturing process and gave us your valuable opinions. We will continue to strive to improve quality, and we appreciate your continued support. We also plan to send you samples of our new product next month. Yours sincerely.",
+      "passJa": "（要約）先日は弊社の工場をご見学いただき、ありがとうございました。製造工程をご覧いただき、貴重なご意見をいただきました。来月には新製品のサンプルをお送りする予定です。"
+    },
+    {
+      "id": "R3i",
+      "part": 3,
+      "title": "セット R3i — 総合読解（手順書：出張費精算の手順）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        79
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">手順書：出張費精算の手順</span>\n\n出張費精算の手順 — 1. 出張から帰った後、3日以内に、領収書をすべて集めてください。2. 精算申請書に、交通費と宿泊費を記入してください。3. 申請書と領収書を、総務部へ提出してください。4. 精算金は、申請から1週間以内に、給与口座へ振り込まれます。なお、領収書がない費用は、精算できませんので、ご注意ください。</div>",
+      "passVi": "Quy trình thanh toán chi phí công tác — 1. Sau khi trở về từ chuyến công tác, trong vòng 3 ngày, hãy thu đủ tất cả hóa đơn. 2. Điền tiền đi lại và tiền khách sạn vào đơn xin thanh toán. 3. Nộp đơn và hóa đơn cho phòng tổng vụ. 4. Tiền thanh toán sẽ được chuyển vào tài khoản lương trong vòng 1 tuần kể từ ngày nộp đơn. Lưu ý, chi phí không có hóa đơn sẽ không được thanh toán.",
+      "passEn": "Procedure for Reimbursing Business Trip Expenses — 1. After returning from your business trip, collect all receipts within 3 days. 2. Enter your travel and accommodation expenses on the reimbursement application form. 3. Submit the form and receipts to the General Affairs department. 4. The reimbursement will be transferred to your salary account within one week of application. Please note that expenses without receipts cannot be reimbursed.",
+      "passJa": "（要約）出張から帰った後、3日以内に領収書を集め、精算申請書に交通費と宿泊費を記入し、総務部へ提出します。精算金は申請から1週間以内に給与口座へ振り込まれます。領収書がない費用は精算できません。"
+    },
+    {
+      "id": "R3j",
+      "part": 3,
+      "title": "セット R3j — 総合読解（メール：名古屋出張のご報告）",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "qs": [
+        80
+      ],
+      "label": "総合読解",
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">メール：名古屋出張のご報告</span>\n\n件名：名古屋出張のご報告 — 部長へ。12月2日（水）から3日（木）まで、名古屋へ出張いたしました。D社との商談では、新製品の見積もりを提示し、来週中に正式な発注をいただける見込みです。また、E社を訪問し、来年の取引条件について話し合いました。詳細は、明日の会議でご報告いたします。出張の交通費と宿泊費は、来週、精算申請書を提出いたします。</div>",
+      "passVi": "Tiêu đề: Báo cáo công tác Nagoya — Gửi trưởng phòng. Từ ngày 2 (thứ Tư) đến ngày 3 (thứ Năm) tháng 12, tôi đã đi công tác Nagoya. Trong buổi đàm phán với công ty D, tôi đã trình báo giá sản phẩm mới và dự kiến tuần sau sẽ nhận được đơn đặt hàng chính thức. Ngoài ra, tôi đã thăm công ty E và bàn về điều kiện giao dịch năm sau. Chi tiết sẽ báo cáo tại cuộc họp ngày mai. Tiền đi lại và khách sạn của chuyến công tác, tôi sẽ nộp đơn xin thanh toán vào tuần sau.",
+      "passEn": "Subject: Report on the Nagoya Business Trip — To the Department Manager. I travelled to Nagoya from Wednesday December 2nd to Thursday December 3rd. In negotiations with Company D, I presented the estimate for the new product, and we expect to receive a formal order within next week. I also visited Company E and discussed next year's business terms. I will report the details at tomorrow's meeting. I will submit the reimbursement application for the trip's travel and accommodation expenses next week.",
+      "passJa": "（要約）12月2日から3日まで名古屋へ出張しました。D社との商談では新製品の見積もりを提示し、来週中に正式な発注をいただける見込みです。E社を訪問し、来年の取引条件について話し合いました。詳細は明日の会議で報告します。出張の交通費と宿泊費は、来週、精算申請書を提出します。"
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "g": "L1a",
+      "q": "写真の内容と合っているものはどれですか。",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": "1",
+      "explain": "Trong ảnh, nữ nhân viên thu ngân đang quét mã vạch ở quầy tính tiền; không ai chuyển hàng trong kho, xếp kệ hay đón khách ở cửa.",
+      "explain_en": "In the photo, the female cashier is scanning a product barcode at the register; no one is carrying goods in a warehouse, stocking shelves, or greeting customers at the entrance.",
+      "explain_ja": "写真では、女性のレジ係がレジで商品のバーコードを読み取っています。倉庫で荷物を運ぶ人、棚に商品を並べる人、入口でお客様を迎える人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
+    },
+    {
+      "n": 2,
+      "g": "L1b",
+      "q": "写真の内容と合っているものはどれですか。",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": "4",
+      "explain": "Trong ảnh, nữ nhân viên ở quầy tiếp tân đang đưa thẻ tên cho khách tham dự hội thảo; không ai xếp ghế, thuyết trình trên sân khấu hay chụp ảnh sản phẩm trưng bày.",
+      "explain_en": "In the photo, the female receptionist is handing a name tag to a seminar participant at the reception desk; no one is arranging chairs, speaking on stage, or photographing exhibits.",
+      "explain_ja": "写真では、女性の受付係が受付で参加者に名札を渡しています。椅子を並べる人、壇上で講演する人、展示品の写真を撮る人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
+    },
+    {
+      "n": 3,
+      "g": "L1c",
+      "q": "写真の内容と合っているものはどれですか。",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": "1",
+      "explain": "Trong ảnh, người đàn ông đang đóng gói đồ đạc vào thùng carton khi chuyển văn phòng; không ai nói điện thoại ở văn phòng mới, phát tài liệu hay nhìn màn hình máy tính.",
+      "explain_en": "In the photo, the man is packing belongings into a cardboard box during an office move; no one is phoning in a new office, handing out materials, or looking at a computer screen.",
+      "explain_ja": "写真では、男性がオフィス移転のため段ボール箱に荷物を詰めています。新しいオフィスで電話をする人、資料を配る人、パソコンの画面を見る人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
+    },
+    {
+      "n": 4,
+      "g": "L1d",
+      "q": "写真の内容と合っているものはどれですか。",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": "3",
+      "explain": "Trong ảnh, nữ công nhân đang kiểm tra linh kiện bằng thước cặp trong nhà máy; không ai đếm hàng trong kho, thuyết trình trong cuộc họp hay chất hàng lên xe tải.",
+      "explain_en": "In the photo, the female worker is inspecting a part with calipers in a factory; no one is counting goods in a warehouse, presenting in a meeting, or loading a truck.",
+      "explain_ja": "写真では、女性の作業員が工場でノギスを使って部品の検査をしています。倉庫で商品を数える人、会議で発表する人、トラックに荷物を積む人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
+    },
+    {
+      "n": 5,
+      "g": "L1e",
+      "q": "写真の内容と合っているものはどれですか。",
+      "opts": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "ans": "2",
+      "explain": "Trong ảnh, người đàn ông đang mở thùng hàng bị móp để kiểm tra sản phẩm bên trong; không ai xếp kệ, trao hàng cho khách hay ký phiếu giao hàng.",
+      "explain_en": "In the photo, the man is opening a dented carton to check the goods inside; no one is stocking shelves, handing a product to a customer, or signing a delivery slip.",
+      "explain_ja": "写真では、男性が壊れた荷物を開けて中身を確認しています。棚に商品を並べる人、お客様に商品を渡す人、配達の伝票にサインをする人はいません。",
+      "spokenOptions": true,
+      "spokenStem": true
+    },
+    {
+      "n": 6,
+      "g": "L2a",
+      "q": "担当者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "課長はいません。",
+        "課長は忙しいです。",
+        "課長はただいま席を外しております。少々お待ちいただけますか。",
+        "課長に電話してください。"
+      ],
+      "ans": "3",
+      "explain": "Khi cấp trên vắng mặt, phải dùng kính ngữ 「席を外しております」 và hỏi khách có chờ được không; 1・2・4 đều thiếu kính ngữ hoặc đùn đẩy cho khách.",
+      "explain_en": "When a superior is out, use the honorific 「席を外しております」 and ask the caller to wait; 1, 2 and 4 lack keigo or push the caller away.",
+      "explain_ja": "上司が不在のときは、敬語の「席を外しております」を使い、お待ちいただけるか確認するのが適切です。1・2・4は敬語が不足しているか、相手に負担をかけます。",
+      "spokenOptions": true
+    },
+    {
+      "n": 7,
+      "g": "L2b",
+      "q": "訪問先の担当者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "遅れたので、もう帰ってください。",
+        "いえ、どうぞお気になさらずにお入りください。",
+        "時間を守ってください。",
+        "遅刻は困ります。"
+      ],
+      "ans": "2",
+      "explain": "Bên tiếp khách nên xoa dịu lời xin lỗi bằng 「お気になさらずに」 và mời vào; 1・3・4 đều trách móc hoặc đuổi khách, không phù hợp trong giao tiếp thương mại.",
+      "explain_en": "The host should ease the apology with 「お気になさらずに」 and invite the visitor in; 1, 3 and 4 all scold or dismiss the visitor, which is inappropriate in business.",
+      "explain_ja": "訪問先は「お気になさらずに」と謝罪を受け止め、入室を促すのが適切です。1・3・4は相手を責めたり追い返したりする言い方で、ビジネスには合いません。",
+      "spokenOptions": true
+    },
+    {
+      "n": 8,
+      "g": "L2c",
+      "q": "応募者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "結果はもう知っています。",
+        "面接は受けません。",
+        "金曜日は都合が悪いです。",
+        "承知いたしました。ご連絡をお待ちしております。"
+      ],
+      "ans": "4",
+      "explain": "Ứng viên xác nhận đã hiểu bằng kính ngữ 「承知いたしました」 và nói sẽ chờ liên hệ là phù hợp nhất; 1 phủ nhận, 2 từ chối phỏng vấn, 3 từ chối ngày liên hệ — đều không đúng tình huống.",
+      "explain_en": "The applicant should acknowledge with the keigo 「承知いたしました」 and say they will await the call; 1 denies the premise, 2 refuses the interview, and 3 rejects the contact day.",
+      "explain_ja": "応募者は敬語の「承知いたしました」で確認し、連絡を待つと伝えるのが最も適切です。1は前提を否定し、2は面接を断り、3は連絡日を断る言い方で、いずれも場面に合いません。",
+      "spokenOptions": true
+    },
+    {
+      "n": 9,
+      "g": "L2d",
+      "q": "取引先の担当者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "承知いたしました。来月（らいげつ）の10日までにお支払いください。",
+        "支払いはしません。",
+        "請求書（せいきゅうしょ）は送りません。",
+        "支払いはいつでも結構です。"
+      ],
+      "ans": "1",
+      "explain": "Bên đối tác chấp nhận gia hạn nhưng chốt lại hạn mới 「来月（らいげつ）の10日までに」 mới đúng; 2・3 từ chối hẳn, 4 chấp nhận mà không chốt hạn nên không chặt chẽ trong giao dịch.",
+      "explain_en": "The partner should accept the extension while restating the new deadline, 「来月（らいげつ）の10日までに」; 2 and 3 refuse outright, and 4 accepts without fixing a deadline, which is too loose for business.",
+      "explain_ja": "取引先は延期を受け入れつつ、新しい期限「来月（らいげつ）の10日までに」を確認するのが適切です。2・3は全面的な拒否、4は期限を決めない受け入れで、取引としては不十分です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 10,
+      "g": "L2e",
+      "q": "お客様の返事として最も適切なものはどれですか。",
+      "opts": [
+        "不具合はありませんでした。",
+        "商品は買いませんでした。",
+        "謝罪は受け付けません。",
+        "早急に交換していただけますか。"
+      ],
+      "ans": "4",
+      "explain": "Sau lời xin lỗi về hàng lỗi, khách yêu cầu đổi hàng gấp bằng kính ngữ 「交換していただけますか」 là phù hợp nhất; 1 phủ nhận sự cố, 2 lạc đề, 3 từ chối lời xin lỗi một cách gay gắt.",
+      "explain_en": "After an apology for a defective product, the customer should request a prompt exchange with the keigo 「交換していただけますか」; 1 denies the defect, 2 is off-topic, and 3 harshly rejects the apology.",
+      "explain_ja": "不具合への謝罪の後は、敬語の「交換していただけますか」で早急な交換を求めるのが最も適切です。1は不具合を否定し、2は話がずれ、3は謝罪をきっぱりと拒否しています。",
+      "spokenOptions": true
+    },
+    {
+      "n": 11,
+      "g": "L2f",
+      "q": "担当者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "現在、在庫は50個ございます。ご注文はいかがなさいますか。",
+        "在庫は知りません。",
+        "商品Bはありません。",
+        "在庫は確認しません。"
+      ],
+      "ans": "1",
+      "explain": "Người phụ trách báo số lượng tồn kho cụ thể bằng kính ngữ 「ございます」 và hỏi khách có đặt hàng không là phù hợp nhất; 2・3・4 đều từ chối trả lời hoặc từ chối kiểm tra.",
+      "explain_en": "The person in charge should state the exact stock (50 units) with the keigo 「ございます」 and ask about an order; 2, 3 and 4 all refuse to answer or to check.",
+      "explain_ja": "担当者は敬語の「ございます」で具体的な在庫数（50個）を伝え、注文の有無を確認するのが最も適切です。2・3・4は回答や確認を拒否しています。",
+      "spokenOptions": true
+    },
+    {
+      "n": 12,
+      "g": "L2g",
+      "q": "「腰を据える」の意味として正しいものはどれですか。",
+      "opts": [
+        "腰を痛める",
+        "すぐにやめる",
+        "落ち着いてじっくりと取り組む",
+        "腰を下ろして休む"
+      ],
+      "ans": "3",
+      "explain": "「腰を据える」 là thành ngữ chỉ sự bình tĩnh, kiên trì dồn sức vào một việc; 1・4 hiểu theo nghĩa đen của 腰, 2 ngược nghĩa hoàn toàn.",
+      "explain_en": "「腰を据える」 is an idiom meaning to settle down and tackle something calmly and thoroughly; 1 and 4 read 腰 literally, and 2 means the opposite.",
+      "explain_ja": "「腰を据える」は、落ち着いて一つのことにじっくり取り組むという慣用表現です。1・4は「腰」を文字どおりに捉えた誤り、2は意味が正反対です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 13,
+      "g": "L2h",
+      "q": "「耳を傾ける」の意味として正しいものはどれですか。",
+      "opts": [
+        "耳をふさぐ",
+        "話をさえぎる",
+        "注意してよく聞く",
+        "耳が痛くなる"
+      ],
+      "ans": "3",
+      "explain": "「耳を傾ける」 là thành ngữ chỉ việc chú ý lắng nghe kỹ ý kiến của người khác; 1・2 ngược nghĩa, 4 hiểu theo nghĩa đen của 耳.",
+      "explain_en": "「耳を傾ける」 is an idiom meaning to listen attentively to what someone says; 1 and 2 mean the opposite, and 4 reads 耳 literally.",
+      "explain_ja": "「耳を傾ける」は、相手の話に注意してよく聞くという慣用表現です。1・2は意味が正反対で、4は「耳」を文字どおりに捉えた誤りです。",
+      "spokenOptions": true
+    },
+    {
+      "n": 14,
+      "g": "L2i",
+      "q": "社員の返事として最も適切なものはどれですか。",
+      "opts": [
+        "ホテルは自分で探します。",
+        "出張には行きません。",
+        "ホテルはいりません。",
+        "ありがとうございます。助かります。"
+      ],
+      "ans": "4",
+      "explain": "Nhân viên cảm ơn vì đã đặt khách sạn giúp là phù hợp nhất; 1・2・3 đều từ chối sự giúp đỡ hoặc từ chối chuyến công tác.",
+      "explain_en": "The employee should thank the colleague for arranging the hotel; 1, 2 and 3 all refuse the help or the business trip itself.",
+      "explain_ja": "ホテルを手配してもらった社員は「ありがとうございます。助かります。」と感謝するのが最も適切です。1・2・3は手配や出張そのものを断っています。",
+      "spokenOptions": true
+    },
+    {
+      "n": 15,
+      "g": "L2j",
+      "q": "参加者の返事として最も適切なものはどれですか。",
+      "opts": [
+        "承知いたしました。午後4時ですね。",
+        "会議は中止してください。",
+        "明日は会議がありません。",
+        "午後3時に来てください。"
+      ],
+      "ans": "1",
+      "explain": "Người tham dự xác nhận bằng kính ngữ 「承知いたしました」 và nhắc lại giờ mới (午後4時） là phù hợp nhất; 2 đòi hủy họp, 3 phủ nhận cuộc họp, 4 giữ giờ cũ — đều sai tình huống.",
+      "explain_en": "The participant should acknowledge with the keigo 「承知いたしました」 and confirm the new time (4 p.m.); 2 demands cancellation, 3 denies the meeting, and 4 insists on the old time.",
+      "explain_ja": "参加者は敬語の「承知いたしました」で確認し、新しい時間（午後4時）を言い直すのが最も適切です。2は会議の中止を求め、3は会議を否定し、4は元の時間を主張しています。",
+      "spokenOptions": true
+    },
+    {
+      "n": 16,
+      "g": "L3a",
+      "q": "発表の資料の提出期限はいつですか。",
+      "opts": [
+        "来週（らいしゅう）の水曜日",
+        "今週の金曜日",
+        "来週（らいしゅう）の月曜日",
+        "来週（らいしゅう）の金曜日"
+      ],
+      "ans": "3",
+      "explain": "Họ nói資料は来週（らいしゅう）の月曜日までに提出してください; thứ Tư là ngày thuyết trình, không phải hạn nộp tài liệu — bẫy gắn sai ngày.",
+      "explain_en": "They say 資料は来週（らいしゅう）の月曜日までに提出してください (submit by Monday next week); Wednesday is the presentation day, not the deadline — a cross-binding trap.",
+      "explain_ja": "「資料は来週（らいしゅう）の月曜日までに提出してください」と言っています。水曜日は発表の日であって、提出期限ではありません。",
+      "spokenOptions": true
+    },
+    {
+      "n": 17,
+      "g": "L3b",
+      "q": "集合場所と時間はどこですか。",
+      "opts": [
+        "福岡駅の午前8時",
+        "東京駅の午後6時",
+        "博多駅の午前8時",
+        "東京駅の午前8時"
+      ],
+      "ans": "4",
+      "explain": "Họ nói月曜日の午前8時に、東京駅に集合してください; 午後6時 là giờ tàu về, 博多駅 là vị trí khách sạn, 福岡 là điểm đến — đều là bẫy gắn sai địa điểm/giờ.",
+      "explain_en": "They say 月曜日の午前8時に、東京駅に集合してください (meet at Tokyo Station at 8 a.m. Monday); 6 p.m. is the return train, Hakata Station is the hotel location, and Fukuoka is the destination — all cross-binding traps.",
+      "explain_ja": "「月曜日の午前8時に、東京駅に集合してください」と言っています。午後6時は帰りの新幹線、博多駅はホテルの場所、福岡は出張先で、いずれも集合場所・時間ではありません。",
+      "spokenOptions": true
+    },
+    {
+      "n": 18,
+      "g": "L3c",
+      "q": "最終的に合意した単価はいくらですか。",
+      "opts": [
+        "1,000円",
+        "1,100円",
+        "1,200円",
+        "1,500円"
+      ],
+      "ans": "2",
+      "explain": "Đơn giá ban đầu là 1,200円, bên mua đề nghị 1,000円 nhưng cuối cùng thỏa thuận là 1,100円 với điều kiện đặt 150個; 1,000円 là giá đề nghị chưa được chấp nhận, 1,200円 là giá ban đầu.",
+      "explain_en": "The initial unit price was 1,200 yen, the buyer asked for 1,000 yen, and they finally agreed on 1,100 yen for 150 units; 1,000 yen was only a request, and 1,200 yen was the original price.",
+      "explain_ja": "最初の単価は1,200円で、相手は1,000円を希望しましたが、150個の注文を条件に1,100円で合意しました。1,000円は希望価格、1,200円は最初の単価です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 19,
+      "g": "L3d",
+      "q": "説明会は何月何日に行われますか。",
+      "opts": [
+        "今月の末日",
+        "来月の10日",
+        "今月の5日",
+        "来月の5日"
+      ],
+      "ans": "4",
+      "explain": "Thông báo nói説明会は来月の5日; cuối tháng này là hạn đăng ký, ngày 10 tháng sau là buổi đào tạo thao tác — đều là bẫy gắn sai ngày.",
+      "explain_en": "The announcement says 説明会は来月の5日 (the briefing is on the 5th of next month); the end of this month is the registration deadline, and the 10th of next month is the hands-on training — both cross-binding traps.",
+      "explain_ja": "案内では「説明会は来月の5日」と言っています。今月末は申込（もうしこみ）の締め切り、来月10日は操作研修の日です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 20,
+      "g": "L3e",
+      "q": "新商品の初回生産数は何個ですか。",
+      "opts": [
+        "2,980個",
+        "3,000個",
+        "5,000個",
+        "20,000個"
+      ],
+      "ans": "3",
+      "explain": "Họ nói初回の生産数は5,000個です; 2,980 là giá bán (円), 20 là độ tuổi của đối tượng — bẫy gắn sai con số.",
+      "explain_en": "They say 初回の生産数は5,000個です (first production run is 5,000 units); 2,980 is the price in yen and 20 is the target age group — number cross-binding traps.",
+      "explain_ja": "「初回の生産数は5,000個です」と言っています。2,980は価格（円）、20はターゲットの年代です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 21,
+      "g": "L3f",
+      "q": "融資（ゆうし）の返済期間は何年ですか。",
+      "opts": [
+        "15年",
+        "10年",
+        "5年",
+        "1.5年"
+      ],
+      "ans": "2",
+      "explain": "Họ nói返済期間は10年を希望しています; 5,000万円 là số tiền vay, 15日 là ngày báo kết quả thẩm định, 1.5% là lãi suất — đều là bẫy gắn sai con số.",
+      "explain_en": "They say 返済期間は10年を希望しています (a 10-year repayment period is requested); 50 million yen is the loan amount, the 15th is the screening-result date, and 1.5% is the interest rate — all number traps.",
+      "explain_ja": "「返済期間は10年を希望しています」と言っています。5,000万円は申込額、15日は審査（しんさ）結果の連絡日、1.5%は金利です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 22,
+      "g": "L3g",
+      "q": "面接は何曜日に行われますか。",
+      "opts": [
+        "月曜日と火曜日",
+        "金曜日",
+        "月曜日と金曜日",
+        "火曜日と水曜日"
+      ],
+      "ans": "1",
+      "explain": "Họ nói面接は来週（らいしゅう）の月曜日と火曜日; thứ Sáu là ngày thông báo kết quả, không phải ngày phỏng vấn — bẫy gắn sai ngày.",
+      "explain_en": "They say 面接は来週（らいしゅう）の月曜日と火曜日 (interviews are Monday and Tuesday next week); Friday is the results-notification day, not an interview day.",
+      "explain_ja": "「面接は来週（らいしゅう）の月曜日と火曜日」と言っています。金曜日は結果の通知の日であって、面接の日ではありません。",
+      "spokenOptions": true
+    },
+    {
+      "n": 23,
+      "g": "L3h",
+      "q": "不良品は何個ありましたか。",
+      "opts": [
+        "1,000個",
+        "10個",
+        "15個",
+        "100個"
+      ],
+      "ans": "3",
+      "explain": "Họ nói不良品は15個でした; 1,000個 là tổng số sản phẩm đã kiểm tra, 1.5% là tỉ lệ lỗi — bẫy gắn sai con số.",
+      "explain_en": "They say 不良品は15個でした (15 defective units); 1,000 is the total inspected and 1.5% is the defect rate — number cross-binding traps.",
+      "explain_ja": "「不良品は15個でした」と言っています。1,000個は検査した製品の総数、1.5%は不良率（ふりょうりつ）です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 24,
+      "g": "L3i",
+      "q": "自社の発表はいつ行われますか。",
+      "opts": [
+        "12日の午前10時",
+        "13日の午後2時",
+        "14日の午後6時",
+        "12日の午後2時"
+      ],
+      "ans": "2",
+      "explain": "Họ nói自社の発表は13日の午後2時から行います; ngày 12 lúc 10 giờ là giờ mở cửa triển lãm, ngày 14 lúc 6 giờ là giờ bế mạc — bẫy gắn sai ngày/giờ.",
+      "explain_en": "They say 自社の発表は13日の午後2時から行います (our presentation is from 2 p.m. on the 13th); 10 a.m. on the 12th is the opening time and 6 p.m. on the 14th is the closing time — date/time traps.",
+      "explain_ja": "「自社の発表は13日の午後2時から行います」と言っています。12日の午前10時は展示会（てんじかい）の開場時間、14日の午後6時は閉場時間です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 25,
+      "g": "L3j",
+      "q": "更新後の月額料金はいくらですか。",
+      "opts": [
+        "10万円",
+        "11万円",
+        "25万円",
+        "12万円"
+      ],
+      "ans": "4",
+      "explain": "Họ nói月額料金は現在の10万円から12万円に変更になります; 10万円 là mức hiện tại, 25日 là hạn quyết định cuối cùng — bẫy gắn sai con số.",
+      "explain_en": "They say 月額料金は現在の10万円から12万円に変更になります (the monthly fee changes from 100,000 yen to 120,000 yen); 100,000 yen is the current fee and the 25th is the decision deadline — number traps.",
+      "explain_ja": "「月額料金は現在の10万円から12万円に変更になります」と言っています。10万円は現在の料金、25日は最終決定の期限です。",
+      "spokenOptions": true
+    },
+    {
+      "n": 26,
+      "g": "LR1-Q26",
+      "q": "新製品の発売日はいつに決まりましたか。",
+      "opts": [
+        "12月16日",
+        "12月18日",
+        "12月21日",
+        "まだ決まっていない"
+      ],
+      "ans": "3",
+      "explain": "Hội thoại chốt: 発売日を21日にしましょう — ngày ra mắt là ngày 21; ngày 16 là hạn gửi mẫu, ngày 18 là đề xuất ban đầu bị bác, \"chưa quyết định\" chỉ đúng với giá bán chứ không phải ngày ra mắt.",
+      "explain_en": "The meeting concludes: 発売日を21日にしましょう — the launch date is the 21st; the 16th is the sample deadline, the 18th was the initial proposal that was rejected, and \"not yet decided\" applies only to the price, not the launch date.",
+      "explain_ja": "会議の結論は発売日を21日にしましょうです。16日はサンプルの送付期限、18日は却下された最初の提案で、「まだ決まっていない」のは価格だけで、発売日ではありません。"
+    },
+    {
+      "n": 27,
+      "g": "LR1-Q27",
+      "q": "出張について正しいものはどれですか。",
+      "opts": [
+        "飛行機の時間が午前10時に変わった",
+        "出張の日程が変わった",
+        "ホテルの予約はまだしていない",
+        "経費精算書は出張の前に提出する"
+      ],
+      "ans": "1",
+      "explain": "Hội thoại nói: 午前8時の便から、午前10時の便に変わりました — chuyến bay đổi sang 10 giờ sáng; lịch trình công tác không đổi, khách sạn đã đặt rồi, đơn quyết toán nộp sau chuyến đi (trước 11/12) chứ không phải trước chuyến đi.",
+      "explain_en": "The dialogue says: 午前8時の便から、午前10時の便に変わりました — the flight changed to 10 a.m.; the trip schedule did not change, the hotel is already booked, and the expense form is submitted after the trip (by 12/11), not before it.",
+      "explain_ja": "会話では午前8時の便から、午前10時の便に変わりましたと言っています。出張の日程は変わらず、ホテルはもう予約済みで、経費精算書は出張の後（12月11日まで）に提出します。"
+    },
+    {
+      "n": 28,
+      "g": "LR1-Q28",
+      "q": "店は何をしますか。",
+      "opts": [
+        "プリンターを新しいものと交換する",
+        "来週（らいしゅう）の火曜日に修理に行き、代わりのプリンターを貸す",
+        "お客様に店までプリンターを持ってきてもらう",
+        "修理の費用をお客様に請求する"
+      ],
+      "ans": "2",
+      "explain": "Nhân viên nói: 来週の火曜日に伺います。修理が終わるまで、代わりのプリンターをお貸しします — thứ Ba tuần sau đến sửa và cho mượn máy thay thế; đổi máy mới, bắt khách mang máy đến cửa hàng hay tính phí sửa chữa đều không có trong hội thoại.",
+      "explain_en": "The staff member says: 来週の火曜日に伺います。修理が終わるまで、代わりのプリンターをお貸しします — we will visit next Tuesday and lend a replacement printer until the repair is done; exchanging for a new one, asking the customer to bring it in, or charging for the repair are not in the dialogue.",
+      "explain_ja": "店員は来週の火曜日に伺います。修理が終わるまで、代わりのプリンターをお貸ししますと言っています。新しいものと交換する、店まで持ってきてもらう、修理費を請求する、のどれも会話にはありません。"
+    },
+    {
+      "n": 29,
+      "g": "LR1-Q29",
+      "q": "復旧まで、注文はどうしますか。",
+      "opts": [
+        "注文を受け付けない",
+        "システムを使い続ける",
+        "お客様に明日来てもらう",
+        "手書きで受け付けて、あとでシステムに入力する"
+      ],
+      "ans": "4",
+      "explain": "Hội thoại hướng dẫn: 注文は手書きで受け付けて、午後4時以降にシステムに入力してください — nhận đơn bằng tay rồi nhập sau 4 giờ chiều; không nhận đơn, tiếp tục dùng hệ thống đang lỗi hay hẹn khách ngày mai đều ngược với hội thoại.",
+      "explain_en": "The dialogue instructs: 注文は手書きで受け付けて、午後4時以降にシステムに入力してください — take orders by hand and enter them into the system after 4 p.m.; refusing orders, continuing to use the broken system, or asking customers to come tomorrow all contradict the dialogue.",
+      "explain_ja": "会話では注文は手書きで受け付けて、午後4時以降にシステムに入力してくださいと指示しています。注文を受け付けない、システムを使い続ける、明日来てもらう、のどれも会話と逆です。"
+    },
+    {
+      "n": 30,
+      "g": "LR1-Q30",
+      "q": "面接について正しいものはどれですか。",
+      "opts": [
+        "面接は12月7日午前10時に本社で行われる",
+        "面接は12月4日のまま行われる",
+        "面接の場所が変わった",
+        "面接は午後10時から行われる"
+      ],
+      "ans": "1",
+      "explain": "Hội thoại nói: 12月4日の面接は12月7日に変更になりました。午前10時からです。場所は本社の3階の会議室です — phỏng vấn đổi sang 7/12, 10 giờ sáng, tại trụ sở chính; ngày 4 là lịch cũ, địa điểm không đổi, 10 giờ là buổi sáng chứ không phải buổi tối.",
+      "explain_en": "The dialogue says: 12月4日の面接は12月7日に変更になりました。午前10時からです。場所は本社の3階の会議室です — the interview moved to 12/7 at 10 a.m. at head office; the 4th is the old date, the venue did not change, and 10 o'clock is in the morning, not the evening.",
+      "explain_ja": "会話では12月4日の面接は12月7日に変更になりました。午前10時からです。場所は本社の3階の会議室ですと言っています。4日は変更前の日付、場所は変わらず、10時は午前であって午後ではありません。"
+    },
+    {
+      "n": 31,
+      "g": "LR2a",
+      "q": "変更後の合計はいくらですか。",
+      "opts": [
+        "750,000円",
+        "700,000円",
+        "650,000円",
+        "800,000円"
+      ],
+      "ans": "2",
+      "explain": "Audio sửa báo giá: 会場費は400,000円から350,000円に変更 — phí hội trường giảm 50.000 yên nên tổng mới là 350.000 + 150.000 + 200.000 = 700.000 yên; 750.000 là tổng cũ, 650.000 và 800.000 không khớp phép tính.",
+      "explain_en": "The audio revises the quotation: 会場費は400,000円から350,000円に変更 — the venue fee drops by 50,000 yen, so the new total is 350,000 + 150,000 + 200,000 = 700,000 yen; 750,000 is the old total, and 650,000 and 800,000 do not match the calculation.",
+      "explain_ja": "音声で見積書が修正されます。会場費は400,000円から350,000円に変更 — 会場費が50,000円下がり、合計は350,000円＋150,000円＋200,000円＝700,000円になります。750,000円は変更前の合計で、650,000円と800,000円は計算に合いません。"
+    },
+    {
+      "n": 32,
+      "g": "LR2b",
+      "q": "キャンペーンについて正しいものはどれですか。",
+      "opts": [
+        "割引は10%引きのままです",
+        "キャンペーンは1月まで続きます",
+        "対象商品はプリンターYです",
+        "割引が15%引きに変更されました"
+      ],
+      "ans": "4",
+      "explain": "Audio sửa quảng cáo: 割引は10%引きから15%引きに変更になりました — giảm giá đổi thành 15%; thời gian vẫn đến 31/12, sản phẩm áp dụng là máy in X chứ không phải Y.",
+      "explain_en": "The audio revises the ad: 割引は10%引きから15%引きに変更になりました — the discount changed to 15% off; the period still ends 12/31, and the product is Printer X, not Y.",
+      "explain_ja": "音声で広告が修正されます。割引は10%引きから15%引きに変更になりました。期間は12月31日までで、対象商品はプリンターXであってYではありません。"
+    },
+    {
+      "n": 33,
+      "g": "LR2c",
+      "q": "講演は何時に始まりますか。",
+      "opts": [
+        "10時",
+        "10時30分",
+        "11時",
+        "13時"
+      ],
+      "ans": "3",
+      "explain": "Audio sửa chương trình: 講演の開始が10時30分から11時に変更になりました — bài giảng bắt đầu lúc 11 giờ; 10 giờ là giờ khai mạc, 10 giờ 30 là giờ cũ, 13 giờ là giờ thảo luận nhóm.",
+      "explain_en": "The audio revises the program: 講演の開始が10時30分から11時に変更になりました — the lecture now starts at 11:00; 10:00 is the opening, 10:30 is the old time, and 13:00 is the panel discussion.",
+      "explain_ja": "音声でプログラムが修正されます。講演の開始が10時30分から11時に変更になりました。10時は開会、10時30分は変更前の時間、13時はパネルディスカッションです。"
+    },
+    {
+      "n": 34,
+      "g": "LR2d",
+      "q": "工場見学は何時に変更になりましたか。",
+      "opts": [
+        "午前11時",
+        "午前9時",
+        "午前10時",
+        "午後5時"
+      ],
+      "ans": "1",
+      "explain": "Audio sửa lịch trình: 工場見学は午前10時から午前11時に変更になりました — tham quan nhà máy đổi sang 11 giờ sáng; 9 giờ sáng là giờ tập trung ngày 14, 10 giờ là giờ cũ, 5 giờ chiều là giờ về Tokyo.",
+      "explain_en": "The audio revises the schedule: 工場見学は午前10時から午前11時に変更になりました — the factory tour moved to 11 a.m.; 9 a.m. is the 14th's meeting time, 10 a.m. is the old time, and 5 p.m. is the return to Tokyo.",
+      "explain_ja": "音声でスケジュールが修正されます。工場見学は午前10時から午前11時に変更になりました。午前9時は14日の集合時間、午前10時は変更前の時間、午後5時は帰京の時間です。"
+    },
+    {
+      "n": 35,
+      "g": "LR2e",
+      "q": "新オフィスはどこにありますか。",
+      "opts": [
+        "駅の正面",
+        "交差点を左に曲がったところ",
+        "コンビニの向かい",
+        "交差点を右に曲がり、コンビニのとなり"
+      ],
+      "ans": "4",
+      "explain": "Sơ đồ và audio đều nói: 交差点を右に曲がり、コンビニのとなりにある — rẽ phải ở ngã tư, nằm cạnh cửa hàng tiện lợi; rẽ trái là điều audio cố ý phủ định, đối diện cửa hàng tiện lợi và ngay trước ga đều không có trong sơ đồ.",
+      "explain_en": "Both the map and the audio say: 交差点を右に曲がり、コンビニのとなりにある — turn right at the intersection; it is next to the convenience store; turning left is explicitly denied in the audio, and across from the store or in front of the station are not on the map.",
+      "explain_ja": "地図と音声の両方で交差点を右に曲がり、コンビニのとなりにあると言っています。左に曲がるのは音声ではっきり否定され、コンビニの向かいや駅の正面は地図にありません。"
+    },
+    {
+      "n": 36,
+      "g": "LR2f",
+      "q": "チェアの変更後の価格はいくらですか。",
+      "opts": [
+        "25,000円",
+        "15,000円",
+        "18,000円",
+        "45,000円"
+      ],
+      "ans": "2",
+      "explain": "Audio sửa catalog: チェアの価格が18,000円から15,000円に変更になりました — giá ghế đổi thành 15.000 yên; 25.000 là giá bàn, 18.000 là giá cũ của ghế, 45.000 là giá máy in.",
+      "explain_en": "The audio revises the catalog: チェアの価格が18,000円から15,000円に変更になりました — the chair now costs 15,000 yen; 25,000 is the desk, 18,000 is the chair's old price, and 45,000 is the printer.",
+      "explain_ja": "音声でカタログが修正されます。チェアの価格が18,000円から15,000円に変更になりました。25,000円はデスク、18,000円はチェアの変更前の価格、45,000円はプリンターです。"
+    },
+    {
+      "n": 37,
+      "g": "LR2g",
+      "q": "修正後、最も多いのはいつですか。",
+      "opts": [
+        "4月",
+        "5月",
+        "6月",
+        "7月"
+      ],
+      "ans": "3",
+      "explain": "Audio sửa biểu đồ: 6月は120件から130件に修正されました。最も多いのは6月で、130件です — tháng 6 sau khi sửa là 130 lượt, nhiều nhất; tháng 4 (80), tháng 5 (100), tháng 7 (110) đều ít hơn.",
+      "explain_en": "The audio revises the graph: 6月は120件から130件に修正されました。最も多いのは6月で、130件です — June, corrected to 130 cases, is the highest; April (80), May (100) and July (110) are all lower.",
+      "explain_ja": "音声でグラフが修正されます。6月は120件から130件に修正されました。最も多いのは6月で、130件です。4月（80件）、5月（100件）、7月（110件）はいずれも少ないです。"
+    },
+    {
+      "n": 38,
+      "g": "LR2h",
+      "q": "値上げはいつからですか。",
+      "opts": [
+        "12月15日",
+        "12月1日",
+        "11月15日",
+        "1月1日"
+      ],
+      "ans": "1",
+      "explain": "Audio sửa email: 12月1日からではなく、12月15日からになります — tăng giá bắt đầu từ 15/12 chứ không phải 1/12; 1/12 là ngày cũ trong email, 15/11 và 1/1 không có trong hội thoại.",
+      "explain_en": "The audio revises the email: 12月1日からではなく、12月15日からになります — the increase starts 12/15, not 12/1; 12/1 is the old date in the email, and 11/15 and 1/1 do not appear in the dialogue.",
+      "explain_ja": "音声でメールが修正されます。12月1日からではなく、12月15日からになります。12月1日はメールに書かれた変更前の日付で、11月15日と1月1日は会話にありません。"
+    },
+    {
+      "n": 39,
+      "g": "LR2i",
+      "q": "申込締切はいつになりましたか。",
+      "opts": [
+        "11月25日",
+        "11月30日",
+        "12月1日",
+        "12月5日"
+      ],
+      "ans": "4",
+      "explain": "Audio sửa đơn đăng ký: 申込締切が11月30日から12月5日に延長になりました — hạn đăng ký gia hạn đến 5/12; 30/11 là hạn cũ, 25/11 và 1/12 không có trong hội thoại.",
+      "explain_en": "The audio revises the form: 申込締切が11月30日から12月5日に延長になりました — the deadline was extended to 12/5; 11/30 is the old deadline, and 11/25 and 12/1 do not appear in the dialogue.",
+      "explain_ja": "音声で申込書が修正されます。申込締切が11月30日から12月5日に延長になりました。11月30日は変更前の締切で、11月25日と12月1日は会話にありません。"
+    },
+    {
+      "n": 40,
+      "g": "LR2j",
+      "q": "支払期限はいつになりましたか。",
+      "opts": [
+        "11月20日",
+        "12月10日",
+        "11月30日",
+        "12月20日"
+      ],
+      "ans": "2",
+      "explain": "Audio sửa hóa đơn: 支払期限が11月30日から12月10日に変更になりました — hạn thanh toán đổi sang 10/12; 30/11 là hạn cũ, 20/11 và 20/12 không có trong hội thoại.",
+      "explain_en": "The audio revises the invoice: 支払期限が11月30日から12月10日に変更になりました — the due date moved to 12/10; 11/30 is the old date, and 11/20 and 12/20 do not appear in the dialogue.",
+      "explain_ja": "音声で請求書が修正されます。支払期限が11月30日から12月10日に変更になりました。11月30日は変更前の期限で、11月20日と12月20日は会話にありません。"
+    },
+    {
+      "n": 41,
+      "g": "LR3a",
+      "q": "満足と普通の合計は何名ですか。",
+      "opts": [
+        "400名",
+        "430名",
+        "450名",
+        "470名"
+      ],
+      "ans": "3",
+      "explain": "Phải tổng hợp cả hai nguồn: sau khi sửa, 満足 320名 + 普通 130名 = 450名 (khớp tổng 320 + 130 + 50 = 500); 430 là tổng cũ (300 + 130), 400 và 470 không khớp phép tính.",
+      "explain_en": "Both sources must be combined: after the revision, satisfied 320 + neutral 130 = 450 (and 320 + 130 + 50 = 500 matches the total); 430 is a mix of old and new figures (300 + 130), and 400 and 470 do not match the calculation.",
+      "explain_ja": "両方の資料を合わせて計算します。修正後は満足320名＋普通130名＝450名（320＋130＋50＝500で合計とも合います）。430名は古い数字と新しい数字の混ぜ合わせで、400名と470名は計算に合いません。"
+    },
+    {
+      "n": 42,
+      "g": "LR3b",
+      "q": "変更後の合計金額はいくらですか。",
+      "opts": [
+        "1,500,000円",
+        "1,200,000円",
+        "750,000円",
+        "900,000円"
+      ],
+      "ans": "1",
+      "explain": "Phải tổng hợp đơn đặt hàng + audio: số lượng mới 500個 × 単価 3,000円 = 1,500,000円 (chia 2 lần giao, mỗi lần 250個, khớp tổng 500); 1.200.000 là tổng cũ (400個), 750.000 là tiền một lần giao, 900.000 không khớp phép tính.",
+      "explain_en": "The order and the audio must be combined: new quantity 500 × unit price 3,000 yen = 1,500,000 yen (split into two shipments of 250, totalling 500); 1,200,000 is the old total (400 units), 750,000 is one shipment's worth, and 900,000 does not match the calculation.",
+      "explain_ja": "発注書と音声を合わせて計算します。変更後の数量500個×単価3,000円＝1,500,000円（2回に分け、各回250個で合計500個と合います）。1,200,000円は変更前の合計（400個）、750,000円は1回分の金額で、900,000円は計算に合いません。"
+    },
+    {
+      "n": 43,
+      "g": "LR3c",
+      "q": "不良品の数と出荷の条件を合わせると、正しいものはどれですか。",
+      "opts": [
+        "不良品は16個で、すぐに出荷する",
+        "不良品は20個で、再検査の結果が出てから出荷する",
+        "不良品は20個で、すぐに出荷する",
+        "不良品は16個で、再検査の結果が出てから出荷する"
+      ],
+      "ans": "2",
+      "explain": "Phải đối chiếu cả hai nguồn: audio sửa báo cáo — 不良品が16個から20個に修正されました (20 cái, tỉ lệ 2,5%); email quy định 出荷は再検査の結果が出てから — chỉ xuất hàng sau khi có kết quả kiểm tra lại; các lựa chọn khác dùng số cũ 16 cái hoặc cho xuất hàng ngay, đều sai.",
+      "explain_en": "Both sources must be cross-checked: the audio corrects the report — 不良品が16個から20個に修正されました (20 units, 2.5%); the email requires 出荷は再検査の結果が出てから — ship only after the re-inspection results; the other options use the old figure of 16 or ship immediately, both wrong.",
+      "explain_ja": "両方の資料を照らし合わせます。音声で不良品が16個から20個に修正されました（不良率2.5%）。メールでは出荷は再検査の結果が出てからと決められています。16個という古い数字や、すぐに出荷するという選択肢は間違いです。"
+    },
+    {
+      "n": 44,
+      "g": "LR3d",
+      "q": "変更後の面接について正しいものはどれですか。",
+      "opts": [
+        "田中さんの面接官は佐藤のままです",
+        "山田さんの面接は午後3時からで、田中さんの面接官は高橋になりました",
+        "山田さんの面接は午後2時のままです",
+        "田中さんの面接は午後3時に変更になりました"
+      ],
+      "ans": "2",
+      "explain": "Phải tổng hợp cả ba nguồn: ghi chú nhân sự đổi người phỏng vấn của Tanaka từ 佐藤 sang 高橋; audio đổi giờ phỏng vấn của Yamada từ 午後2時 sang 午後3時; giờ của Tanaka vẫn 午前10時; các lựa chọn khác giữ lại thông tin cũ.",
+      "explain_en": "All three sources must be combined: the HR memo changes Tanaka's interviewer from Sato to Takahashi; the audio moves Yamada's interview from 2 p.m. to 3 p.m.; Tanaka's time stays 10 a.m.; the other options keep the old information.",
+      "explain_ja": "3つの資料を合わせて判断します。人事部メモで田中さんの面接官が佐藤から高橋に変更され、音声で山田さんの面接が午後2時から午後3時に変更されました。田中さんの面接は午前10時のままです。ほかの選択肢は変更前の情報です。"
+    },
+    {
+      "n": 45,
+      "g": "LR3e",
+      "q": "イベントについて正しいものはどれですか。",
+      "opts": [
+        "参加費は5,000円のままです",
+        "申込者は30名のままです",
+        "参加費は4,000円で、申込者は35名になりました",
+        "申込締切は12月15日に延長されました"
+      ],
+      "ans": "3",
+      "explain": "Phải tổng hợp cả hai nguồn + audio: email đổi 参加費 sang 4,000円; audio tăng 申込者 lên 35名; 申込締切 vẫn 12月10日; các lựa chọn khác giữ phí cũ, số người cũ, hoặc hạn 15/12 không có trong tài liệu.",
+      "explain_en": "Both documents and the audio must be combined: the email changes the fee to 4,000 yen; the audio raises applicants to 35; the deadline stays 12/10; the other options keep the old fee, the old applicant count, or a 12/15 deadline that appears nowhere.",
+      "explain_ja": "両方の資料と音声を合わせます。メールで参加費が4,000円に変更され、音声で申込者が35名に増えました。申込締切は12月10日のままです。ほかの選択肢は古い参加費、古い申込者数、資料にない12月15日の締切です。"
+    },
+    {
+      "n": 46,
+      "g": "LR3f",
+      "q": "融資について正しいものはどれですか。",
+      "opts": [
+        "融資金額は1,000万円で、必要書類に見積書が追加されました",
+        "融資金額は800万円のままです",
+        "必要書類は決算書と事業計画書だけです",
+        "金利は年3.0%に変更されました"
+      ],
+      "ans": "1",
+      "explain": "Phải tổng hợp email + danh sách + audio: audio đổi 融資金額 sang 1,000万円 và thêm 見積書 vào 必要書類; 金利 vẫn 年2.0%, 申込締切 vẫn 12月20日; các lựa chọn khác giữ số tiền cũ, thiếu giấy tờ, hoặc lãi suất 3,0% không có trong tài liệu.",
+      "explain_en": "The email, the list and the audio must be combined: the audio raises the loan to 10,000,000 yen and adds a quotation to the required documents; the rate stays 2.0% and the deadline stays 12/20; the other options keep the old amount, omit documents, or cite a 3.0% rate that appears nowhere.",
+      "explain_ja": "メール、書類リスト、音声を合わせます。音声で融資金額が1,000万円に変更され、必要書類に見積書が追加されました。金利は年2.0%、申込締切は12月20日のままです。ほかの選択肢は古い金額、不足した書類、資料にない年3.0%の金利です。"
+    },
+    {
+      "n": 47,
+      "g": "LR3g",
+      "q": "メンテナンスについて正しいものはどれですか。",
+      "opts": [
+        "12月18日に行われます",
+        "システムは停止しません",
+        "データの保存は不要です",
+        "12月19日午前0時から午前4時まで行われ、停止前にデータを保存します"
+      ],
+      "ans": "4",
+      "explain": "Phải tổng hợp thông báo + hướng dẫn + audio: audio đổi ngày bảo trì sang 12月19日, giờ vẫn 午前0時〜午前4時; hướng dẫn yêu cầu 停止前にデータを保存してください; các lựa chọn khác giữ ngày cũ, phủ nhận việc dừng hệ thống, hoặc nói không cần lưu dữ liệu — đều ngược với tài liệu.",
+      "explain_en": "The notice, the procedure and the audio must be combined: the audio moves maintenance to 12/19, still 0:00–4:00 a.m.; the procedure requires 停止前にデータを保存してください — save data before the shutdown; the other options keep the old date, deny the shutdown, or say saving data is unnecessary — all contradict the documents.",
+      "explain_ja": "案内、手順書、音声を合わせます。音声でメンテナンスの日が12月19日に変更され、時間は午前0時から午前4時のままです。手順書では停止前にデータを保存してくださいと決められています。ほかの選択肢は古い日付、システムは停止しない、データの保存は不要、のどれも資料と逆です。"
+    },
+    {
+      "n": 48,
+      "g": "LR3h",
+      "q": "売上について正しいものはどれですか。",
+      "opts": [
+        "12月の売上は400万円で、目標を超えていません",
+        "12月の売上は420万円で、目標の380万円を超えました",
+        "11月の売上が最も多いです",
+        "12月の売上は380万円でした"
+      ],
+      "ans": "2",
+      "explain": "Phải tổng hợp bảng + báo cáo + audio: audio sửa 12月の売上 thành 420万円; 420万円 vượt 目標 380万円 và hơn 11月 (350万円) đúng 70万円; 400万円 là số cũ, 380万円 là mục tiêu chứ không phải doanh số, tháng 11 không phải cao nhất.",
+      "explain_en": "The table, the report and the audio must be combined: the audio corrects December sales to 4,200,000 yen, which beats the 3,800,000 yen target and is 700,000 yen above November (3,500,000 yen); 4,000,000 is the old figure, 3,800,000 is the target, not the sales, and November is not the highest.",
+      "explain_ja": "売上表、報告書、音声を合わせます。音声で12月の売上が420万円に修正され、目標の380万円を超え、11月（350万円）より70万円増えました。400万円は変更前の数字、380万円は目標であって売上ではなく、11月が最も多いわけではありません。"
+    },
+    {
+      "n": 49,
+      "g": "LR3i",
+      "q": "展示会について正しいものはどれですか。",
+      "opts": [
+        "会場は東京ビッグサイトのままです",
+        "入場料は1,000円です",
+        "会場は幕張メッセに変更され、申込締切は12月25日のままです",
+        "展示会は1月20日から始まります"
+      ],
+      "ans": "3",
+      "explain": "Phải tổng hợp thông báo + đơn đăng ký + audio: audio đổi 会場 sang 幕張メッセ; 申込締切 vẫn 12月25日, 会期 vẫn 1月15日〜17日; 入場料 là 無料 chứ không phải 1.000 yên; các lựa chọn khác giữ địa điểm cũ hoặc ngày khai mạc sai.",
+      "explain_en": "The notice, the form and the audio must be combined: the audio changes the venue to Makuhari Messe; the deadline stays 12/25 and the dates stay 1/15–17; admission is free, not 1,000 yen; the other options keep the old venue or give a wrong start date.",
+      "explain_ja": "案内、申込書、音声を合わせます。音声で会場が幕張メッセに変更され、申込締切は12月25日、会期は1月15日から17日のままです。入場料は無料であって1,000円ではありません。ほかの選択肢は古い会場や間違った開始日です。"
+    },
+    {
+      "n": 50,
+      "g": "LR3j",
+      "q": "新製品について正しいものはどれですか。",
+      "opts": [
+        "デザインを変更します",
+        "価格は5,000円のままです",
+        "価格が高いと答えた人は80名のままです",
+        "価格を4,500円に下げ、デザインはこのままにします"
+      ],
+      "ans": "4",
+      "explain": "Phải tổng hợp khảo sát + biên bản họp + audio: biên bản quyết định デザインはこのまま、価格を4,500円に下げる; audio sửa số người cho rằng giá cao thành 90名; các lựa chọn khác đổi thiết kế, giữ giá cũ, hoặc giữ số 80名 cũ.",
+      "explain_en": "The survey, the memo and the audio must be combined: the memo decides to keep the design as is and lower the price to 4,500 yen; the audio corrects \"price too high\" to 90 people; the other options change the design, keep the old price, or keep the old figure of 80.",
+      "explain_ja": "アンケート、会議メモ、音声を合わせます。会議メモでデザインはこのまま、価格を4,500円に下げると決められ、音声で価格が高いと答えた人が90名に修正されました。ほかの選択肢はデザインを変更する、価格を5,000円のままにする、80名のままにする、のどれも資料と合いません。"
+    },
+    {
+      "n": 51,
+      "g": "R1a",
+      "q": "来月から、備品の発注手続きが変わります。発注書は、経理部の承認を得てから、総務部へ（　）ください。",
+      "opts": [
+        "提出する",
+        "提出して",
+        "提出し",
+        "提出した"
+      ],
+      "ans": "2",
+      "explain": "Cần dạng て形 đi với 「ください」: 「提出してください」. 「提出する」là dạng thường, 「提出した」là quá khứ, 「提出し」là dạng nối câu — đều không tạo thành câu yêu cầu với 「ください」.",
+      "explain_en": "The て-form is required before \"ください\": \"提出してください\". \"提出する\" is the plain form, \"提出した\" is the past form, and \"提出し\" is a connective form — none of them forms a request with \"ください\".",
+      "explain_ja": "「ください」の前には動詞のテ形が必要です。「提出してください」が正しいです。「提出する」は普通体、「提出した」は過去形、「提出し」は連用形で、いずれも「ください」と結んで依頼の文にはなりません。"
+    },
+    {
+      "n": 52,
+      "g": "R1b",
+      "q": "プレゼン資料の内容は、お客様のご要望（　）調整しております。",
+      "opts": [
+        "に伴って",
+        "に際して",
+        "に応じて",
+        "にかぎって"
+      ],
+      "ans": "3",
+      "explain": "「ご要望に応じて」= tùy theo yêu cầu của khách hàng. 「に伴って」chỉ sự việc xảy ra đồng thời/kéo theo, 「に際して」chỉ dịp hoặc thời điểm, 「にかぎって」chỉ giới hạn — đều không hợp nghĩa \"tùy theo\" ở đây.",
+      "explain_en": "\"ご要望に応じて\" means \"in accordance with the customer's requests.\" \"に伴って\" means something happening together with something else, \"に際して\" refers to an occasion, and \"にかぎって\" expresses a limitation — none of them fits the meaning \"depending on\" here.",
+      "explain_ja": "「ご要望に応じて」は「お客様のご要望に合わせて」という意味です。「に伴って」は同時に起こること、「に際して」は機会や時点、「にかぎって」は限定を表し、ここでは「〜に応じて」の意味にはなりません。"
+    },
+    {
+      "n": 53,
+      "g": "R1c",
+      "q": "お客様のご要望にお応えするため、今回は特別に、返品を（　）ざるを得ませんでした。",
+      "opts": [
+        "受けた",
+        "受けて",
+        "受け",
+        "受ける"
+      ],
+      "ans": "3",
+      "explain": "Mẫu 「〜ざるを得ない」= không còn cách nào khác ngoài…; dạng đúng là động từ bỏ 「ない」của thể phủ định rồi thêm 「ざるを得ない」, tức 「受けざるを得ませんでした」. 「受ける」「受けて」「受けた」đều sai dạng.",
+      "explain_en": "The pattern \"〜ざるを得ない\" means \"have no choice but to…\"; the correct form is the verb stem (without ない) + \"ざるを得ない\", i.e. \"受けざるを得ませんでした\". \"受ける\", \"受けて\" and \"受けた\" are all the wrong forms.",
+      "explain_ja": "「〜ざるを得ない」は「〜するしかない」という意味で、動詞のナイ形から「ない」を取った形に続けます。「受けざるを得ませんでした」が正しいです。「受ける」「受けて」「受けた」は形が違います。"
+    },
+    {
+      "n": 54,
+      "g": "R1d",
+      "q": "契約の更新に（　）、新しい条件について、来週の打ち合わせでご相談させていただきたいと存じます。",
+      "opts": [
+        "あたり",
+        "あたって",
+        "あたる",
+        "あたった"
+      ],
+      "ans": "1",
+      "explain": "Cụm cố định 「契約の更新にあたり」= nhân dịp gia hạn hợp đồng. Các dạng 「あたって」「あたる」「あたった」không tạo thành cụm này.",
+      "explain_en": "\"契約の更新にあたり\" is a fixed expression meaning \"on the occasion of the contract renewal.\" \"あたって\", \"あたる\" and \"あたった\" do not form this expression.",
+      "explain_ja": "「契約の更新にあたり」は「契約を更新するに際して」という決まった言い方です。「あたって」「あたる」「あたった」ではこの表現になりません。"
+    },
+    {
+      "n": 55,
+      "g": "R1e",
+      "q": "出張の報告書は、内容を確認（　）、部長へ提出いたします。",
+      "opts": [
+        "する次第",
+        "して次第",
+        "した次第",
+        "し次第"
+      ],
+      "ans": "4",
+      "explain": "Mẫu 「〜し次第」= ngay khi… xong thì…; dạng đúng là động từ bỏ 「ます」rồi thêm 「次第」, tức 「確認し次第」. 「する次第」「して次第」「した次第」đều sai dạng.",
+      "explain_en": "The pattern \"〜し次第\" means \"as soon as…\"; the correct form is the verb stem (without ます) + \"次第\", i.e. \"確認し次第\". \"する次第\", \"して次第\" and \"した次第\" are all the wrong forms.",
+      "explain_ja": "「〜し次第」は「〜したらすぐに」という意味で、動詞のマス形から「ます」を取った形に「次第」を付けます。「確認し次第」が正しいです。「する次第」「して次第」「した次第」は形が違います。"
+    },
+    {
+      "n": 56,
+      "g": "R1f",
+      "q": "在庫が少なくなってきましたので、追加の発注の（　）を進めています。",
+      "opts": [
+        "手配",
+        "手配に",
+        "手配を",
+        "手配で"
+      ],
+      "ans": "3",
+      "explain": "Cụm 「手配を進める」= tiến hành sắp xếp/đặt hàng; 「手配」đi với trợ từ 「を」. 「手配に」「手配で」sai trợ từ, 「手配」đứng một mình không tạo thành cụm động từ với 「進める」.",
+      "explain_en": "The set phrase is \"手配を進める\" (to proceed with the arrangements); \"手配\" takes the particle \"を\". \"手配に\" and \"手配で\" use the wrong particles, and \"手配\" alone does not combine with \"進める\".",
+      "explain_ja": "「手配を進める」は決まった言い方で、「手配」には助詞「を」を使います。「手配に」「手配で」は助詞が違い、「手配」だけでは「進める」と結びつきません。"
+    },
+    {
+      "n": 57,
+      "g": "R1g",
+      "q": "面接の日程につきましては、決まり（　）、応募者の皆様にご連絡いたします。",
+      "opts": [
+        "場合",
+        "次第",
+        "とき",
+        "際に"
+      ],
+      "ans": "2",
+      "explain": "Mẫu 「決まり次第」= ngay khi quyết định xong thì…; danh từ + 「次第」. 「決まり場合」「決まりとき」「決まり際に」đều sai cách dùng.",
+      "explain_en": "\"決まり次第\" is the fixed pattern meaning \"as soon as it is decided\" (noun + \"次第\"). \"決まり場合\", \"決まりとき\" and \"決まり際に\" are all incorrect usages.",
+      "explain_ja": "「決まり次第」は「決まったらすぐに」という決まった言い方です。「決まり場合」「決まりとき」「決まり際に」は誤りです。"
+    },
+    {
+      "n": 58,
+      "g": "R1h",
+      "q": "会場のレイアウト変更のご要望には、今の段階では対応（　）ので、ご了承いただけますでしょうか。",
+      "opts": [
+        "しかねる",
+        "しかねて",
+        "しかねた",
+        "しかねます"
+      ],
+      "ans": "4",
+      "explain": "「対応しかねます」= không thể đáp ứng (cách từ chối lịch sự, dùng mẫu 「〜かねる」). 「しかねる」là dạng thường, không dùng trong thư trang trọng; 「しかねて」「しかねた」không đi với 「ので」ở đây.",
+      "explain_en": "\"対応しかねます\" means \"we are unable to comply\" — a polite refusal using the pattern \"〜かねる\". \"しかねる\" is the plain form, unsuitable for a formal letter; \"しかねて\" and \"しかねた\" do not combine with \"ので\" here.",
+      "explain_ja": "「対応しかねます」は「対応することができません」という丁寧な断りの言い方で、「〜かねる」を使います。「しかねる」は普通体で、正式な文書には向きません。「しかねて」「しかねた」はここでは「ので」と結びつきません。"
+    },
+    {
+      "n": 59,
+      "g": "R1i",
+      "q": "障害の影響で、本日中の注文処理を手作業で行わ（　）得ない状況です。",
+      "opts": [
+        "ざる",
+        "ざるを",
+        "ざるに",
+        "ざるで"
+      ],
+      "ans": "1",
+      "explain": "Mẫu 「〜ざるを得ない」đi với thể phủ định: 「行わざるを得ない」= không còn cách nào khác ngoài làm bằng tay. Sau 「ざる」không có trợ từ, nên 「ざるを」「ざるに」「ざるで」đều sai.",
+      "explain_en": "The pattern \"〜ざるを得ない\" follows the negative stem: \"行わざるを得ない\" means \"have no choice but to do it by hand.\" No particle follows \"ざる\", so \"ざるを\", \"ざるに\" and \"ざるで\" are all wrong.",
+      "explain_ja": "「〜ざるを得ない」は動詞のナイ形に続く表現で、「行わざるを得ない」は「手作業で行うしかない」という意味です。「ざる」の後に助詞は付かないので、「ざるを」「ざるに」「ざるで」は誤りです。"
+    },
+    {
+      "n": 60,
+      "g": "R1j",
+      "q": "ご不明な点がございましたら、営業部までお問い合わせください。担当者より（　）ご連絡いたします。",
+      "opts": [
+        "折り返し",
+        "折り返して",
+        "折り返す",
+        "折り返した"
+      ],
+      "ans": "1",
+      "explain": "「折り返しご連絡いたします」là cụm cố định = chúng tôi sẽ liên hệ lại. 「折り返して」「折り返す」「折り返した」không tạo thành cụm này.",
+      "explain_en": "\"折り返しご連絡いたします\" is a fixed expression meaning \"we will get back to you.\" \"折り返して\", \"折り返す\" and \"折り返した\" do not form this expression.",
+      "explain_ja": "「折り返しご連絡いたします」は「こちらから改めて連絡します」という決まった言い方です。「折り返して」「折り返す」「折り返した」ではこの表現になりません。"
+    },
+    {
+      "n": 61,
+      "g": "R2a",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "お伺いいたします",
+        "行きます",
+        "来ます",
+        "行ってきます"
+      ],
+      "ans": "1",
+      "explain": "Khi tự mình đến gặp khách, dùng khiêm nhường ngữ 「お伺いいたします」. 「行きます」là dạng thường, thiếu lịch sự; 「来ます」sai hướng — người nói là người đến, không phải người về; 「行ってきます」là cách nói thân mật, không dùng với khách.",
+      "explain_en": "When visiting a customer yourself, use the humble form \"お伺いいたします\". \"行きます\" is plain and insufficiently polite; \"来ます\" is the wrong direction — the speaker is the one going, not coming; \"行ってきます\" is a casual expression, unsuitable for a customer.",
+      "explain_ja": "お客様を訪問するときは、謙譲語の「お伺いいたします」を使います。「行きます」は普通体で丁寧さが足りません。「来ます」は方向が逆です。話し手が行くのであって、来るのではありません。「行ってきます」は親しい間柄の言い方で、お客様には使いません。"
+    },
+    {
+      "n": 62,
+      "g": "R2b",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "送ってください",
+        "お送りください",
+        "送って",
+        "送りなさい"
+      ],
+      "ans": "2",
+      "explain": "Nhờ đối tác gửi báo giá thì 「お送りください」là cách nói lịch sự nhất. 「送ってください」cũng đúng ngữ pháp nhưng kém trang trọng hơn; 「送って」là dạng thân mật; 「送りなさい」là mệnh lệnh — không dùng với đối tác.",
+      "explain_en": "When asking a business partner to send an estimate, \"お送りください\" is the most polite expression. \"送ってください\" is grammatically correct but less formal; \"送って\" is casual; \"送りなさい\" is an order — neither is suitable for a business partner.",
+      "explain_ja": "取引先に見積もりを送ってもらうときは、「お送りください」が最も丁寧です。「送ってください」も文法的には正しいですが、丁寧さでは劣ります。「送って」はくだけた言い方、「送りなさい」は命令口調で、取引先には使えません。"
+    },
+    {
+      "n": 63,
+      "g": "R2c",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "交換はできません",
+        "新しい商品と交換します",
+        "すぐに新しい商品と交換させていただきます",
+        "すぐに新しい商品と交換してください"
+      ],
+      "ans": "3",
+      "explain": "Sau lời xin lỗi về hàng lỗi, cách đáp đúng là đề xuất xử lý bằng khiêm nhường ngữ: 「すぐに新しい商品と交換させていただきます」. 「交換してください」là ra lệnh cho khách; 「交換します」thiếu mức lịch sự; 「交換はできません」từ chối xử lý.",
+      "explain_en": "After apologising for a faulty product, the right reply proposes a solution in humble language: \"すぐに新しい商品と交換させていただきます\". \"交換してください\" orders the customer; \"交換します\" is insufficiently polite; \"交換はできません\" refuses to help.",
+      "explain_ja": "商品の不具合を謝罪した後は、謙譲語で対応を提案します。「すぐに新しい商品と交換させていただきます」が正しいです。「交換してください」はお客様への命令、「交換します」は丁寧さが足りません。「交換はできません」は対応を断ることになります。"
+    },
+    {
+      "n": 64,
+      "g": "R2d",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "その時間でお願いします",
+        "その時間に行きます",
+        "その時間で結構です",
+        "その時間でお願いいたします"
+      ],
+      "ans": "4",
+      "explain": "Chấp nhận lịch phỏng vấn thì 「その時間でお願いいたします」là cách nói lịch sự nhất. 「お願いします」cũng đúng nhưng kém trang trọng hơn; 「その時間に行きます」là dạng thường; 「その時間で結構です」nghe như đang ban ơn, không phù hợp khi trả lời nhà tuyển dụng.",
+      "explain_en": "When accepting an interview time, \"その時間でお願いいたします\" is the most polite expression. \"お願いします\" is also correct but less formal; \"その時間に行きます\" is plain; \"その時間で結構です\" sounds as if the applicant is granting a favour, which is inappropriate towards the employer.",
+      "explain_ja": "面接の日程を受け入れるときは、「その時間でお願いいたします」が最も丁寧です。「お願いします」も正しいですが、丁寧さでは劣ります。「その時間に行きます」は普通体です。「その時間で結構です」は上から目線に聞こえ、採用担当者への返事としてふさわしくありません。"
+    },
+    {
+      "n": 65,
+      "g": "R2e",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "予約をお願いいたします",
+        "予約してください",
+        "予約してもらえますか",
+        "予約しなさい"
+      ],
+      "ans": "1",
+      "explain": "Nhờ bộ phận tổng vụ đặt khách sạn thì 「予約をお願いいたします」là cách nói mềm mại, lịch sự nhất. 「予約してください」là yêu cầu trực tiếp; 「予約してもらえますか」kém trang trọng; 「予約しなさい」là mệnh lệnh.",
+      "explain_en": "When asking the general affairs department to book a hotel, \"予約をお願いいたします\" is the softest, most polite expression. \"予約してください\" is a direct request; \"予約してもらえますか\" is less formal; \"予約しなさい\" is an order.",
+      "explain_ja": "総務部にホテルの予約を頼むときは、「予約をお願いいたします」が最も丁寧で柔らかい言い方です。「予約してください」は直接的な依頼、「予約してもらえますか」は丁寧さが足りません。「予約しなさい」は命令口調です。"
+    },
+    {
+      "n": 66,
+      "g": "R2f",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "納品してください",
+        "納品をお願いできますでしょうか",
+        "納品しろ",
+        "納品をもらえますか"
+      ],
+      "ans": "2",
+      "explain": "Nhờ nhà cung cấp giao hàng thì 「納品をお願いできますでしょうか」là cách hỏi mềm mại, lịch sự nhất. 「納品してください」là yêu cầu trực tiếp; 「納品しろ」là mệnh lệnh; 「納品をもらえますか」dùng 「もらう」với đối tác là thiếu lịch sự và sai sắc thái.",
+      "explain_en": "When asking a supplier to deliver goods, \"納品をお願いできますでしょうか\" is the softest, most polite way to ask. \"納品してください\" is a direct request; \"納品しろ\" is an order; \"納品をもらえますか\" uses \"もらう\" towards a business partner, which is impolite and the wrong nuance.",
+      "explain_ja": "仕入先に納品を頼むときは、「納品をお願いできますでしょうか」が最も丁寧で柔らかい言い方です。「納品してください」は直接的な依頼、「納品しろ」は命令口調です。「納品をもらえますか」は取引先に対して「もらう」を使うため、丁寧さが足りず、ニュアンスも合いません。"
+    },
+    {
+      "n": 67,
+      "g": "R2g",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "お値引きし",
+        "お値引きする",
+        "お値引きして",
+        "お値引きした"
+      ],
+      "ans": "3",
+      "explain": "Đề nghị giảm giá thì dùng mẫu 「お値引きしていただけないでしょうか」— khiêm nhường ngữ + câu hỏi phủ định mềm mại. 「お値引きし」「お値引きする」「お値引きした」đều không tạo thành mẫu này.",
+      "explain_en": "To ask for a discount, use \"お値引きしていただけないでしょうか\" — humble language in a soft negative question. \"お値引きし\", \"お値引きする\" and \"お値引きした\" do not form this pattern.",
+      "explain_ja": "値引きをお願いするときは、「お値引きしていただけないでしょうか」という謙譲語を使った柔らかい否定疑問文が適切です。「お値引きし」「お値引きする」「お値引きした」ではこの表現になりません。"
+    },
+    {
+      "n": 68,
+      "g": "R2h",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "確認してください",
+        "確認しろ",
+        "ご確認いただけますか",
+        "確認して"
+      ],
+      "ans": "3",
+      "explain": "Nhờ đồng nghiệp kiểm tra tài liệu thì 「ご確認いただけますか」là cách hỏi lịch sự, mềm mại. 「確認してください」là yêu cầu trực tiếp; 「確認しろ」là mệnh lệnh; 「確認して」là dạng thân mật, không phù hợp trong công việc.",
+      "explain_en": "When asking a colleague to check a document, \"ご確認いただけますか\" is the polite, soft way to ask. \"確認してください\" is a direct request; \"確認しろ\" is an order; \"確認して\" is casual and unsuitable at work.",
+      "explain_ja": "同僚に資料の確認を頼むときは、「ご確認いただけますか」が丁寧で柔らかい言い方です。「確認してください」は直接的な依頼、「確認しろ」は命令口調、「確認して」はくだけた言い方で、仕事の場には向きません。"
+    },
+    {
+      "n": 69,
+      "g": "R2i",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "案内状を送ります",
+        "ご案内状を後ほどお送りいたします",
+        "案内状を送ってください",
+        "案内状を送りなさい"
+      ],
+      "ans": "2",
+      "explain": "Hứa gửi thư mời cho khách thì 「ご案内状を後ほどお送りいたします」là cách nói lịch sự nhất. 「案内状を送ります」là dạng thường; 「案内状を送ってください」sai hướng — người nói mới là người gửi; 「送りなさい」là mệnh lệnh.",
+      "explain_en": "When promising to send an invitation to a customer, \"ご案内状を後ほどお送りいたします\" is the most polite expression. \"案内状を送ります\" is plain; \"案内状を送ってください\" is the wrong direction — the speaker is the one who sends it; \"送りなさい\" is an order.",
+      "explain_ja": "お客様に案内状を送ると約束するときは、「ご案内状を後ほどお送りいたします」が最も丁寧です。「案内状を送ります」は普通体です。「案内状を送ってください」は方向が逆で、送るのは話し手です。「送りなさい」は命令口調です。"
+    },
+    {
+      "n": 70,
+      "g": "R2j",
+      "q": "（　）に入る最も適切な表現はどれですか。",
+      "opts": [
+        "遅れます",
+        "遅れました",
+        "遅らせることになりました",
+        "遅れることになりました"
+      ],
+      "ans": "4",
+      "explain": "Báo lùi ngày giao thì 「納期が3日ほど遅れることになりました」là cách nói mềm mại, trang trọng. 「遅れます」quá trực tiếp; 「遅れました」là quá khứ — việc giao hàng chưa xảy ra; 「遅らせることになりました」nghe như cố ý trì hoãn.",
+      "explain_en": "To report a delivery delay, \"納期が3日ほど遅れることになりました\" is the soft, formal expression. \"遅れます\" is too blunt; \"遅れました\" is in the past tense, but the delivery has not happened yet; \"遅らせることになりました\" sounds as if the delay were intentional.",
+      "explain_ja": "納期の遅れを伝えるときは、「納期が3日ほど遅れることになりました」という柔らかく丁寧な言い方が適切です。「遅れます」は直接的すぎます。「遅れました」は過去形で、まだ納品されていないので合いません。「遅らせることになりました」は意図的に遅らせるように聞こえます。"
+    },
+    {
+      "n": 71,
+      "g": "R3a",
+      "q": "健康診断について正しいものはどれですか。",
+      "opts": [
+        "受診には問診票と健康保険証が必要である",
+        "4日は午前のみの受付である",
+        "実施場所は本社3階の会議室である",
+        "受付時間は午前9時から午後4時までである"
+      ],
+      "ans": "1",
+      "explain": "Bảng tin ghi: khám ngày 3 và 4/12 tại phòng quản lý sức khỏe tầng 1, nhận 8:30–17:00, mang theo 問診票 và 健康保険証; ngày 4 chỉ nhận buổi chiều. Lựa chọn 2 sai (ngày 4 chỉ buổi chiều, không phải buổi sáng), 3 sai (tầng 1, không phải tầng 3), 4 sai (8:30–17:00, không phải 9:00–16:00).",
+      "explain_en": "The notice states: the check is on December 3rd and 4th in the health management room on the 1st floor, reception is 8:30–17:00, and examinees must bring the questionnaire and health insurance card; the 4th is afternoon only. Option 2 is wrong (the 4th is afternoon only, not morning only), option 3 is wrong (1st floor, not 3rd floor), and option 4 is wrong (8:30–17:00, not 9:00–16:00).",
+      "explain_ja": "掲示には、健康診断は12月3日と4日、本社1階の健康管理室で実施され、受付時間は午前8時30分から午後5時まで、受診には問診票と健康保険証が必要、4日は午後のみの受付と書かれています。2は4日が午前のみという点で誤り、3は場所が本社3階の会議室という点で誤り、4は受付時間が午前9時から午後4時までという点で誤りです。"
+    },
+    {
+      "n": 72,
+      "g": "R3b",
+      "q": "営業時間について正しいものはどれですか。",
+      "opts": [
+        "変更後も午前9時から午後6時までである",
+        "変更後は午前9時30分から午後5時30分までである",
+        "土曜日も営業している",
+        "変更は今月1日からである"
+      ],
+      "ans": "2",
+      "explain": "Thông báo ghi: từ ngày 1 tháng sau, giờ làm việc đổi từ 9:00–18:00 thành 9:30–17:30; thứ Bảy, Chủ nhật nghỉ. Lựa chọn 1 là giờ cũ, 3 sai (thứ Bảy nghỉ), 4 sai (từ tháng sau, không phải tháng này).",
+      "explain_en": "The notice states: from the 1st of next month, business hours change from 9:00–18:00 to 9:30–17:30; Saturdays and Sundays are closed. Option 1 is the old hours, option 3 is wrong (Saturdays are closed), and option 4 is wrong (the change is from next month, not this month).",
+      "explain_ja": "お知らせには、来月1日から営業時間が午前9時から午後6時までから、午前9時30分から午後5時30分までに変わり、土曜日と日曜日は休業と書かれています。1は変更前の時間、3は土曜日も営業しているという点で誤り、4は変更が今月1日からという点で誤りです。"
+    },
+    {
+      "n": 73,
+      "g": "R3c",
+      "q": "新型スマートウォッチについて正しいものはどれですか。",
+      "opts": [
+        "価格は3万円である",
+        "電池の持ちは従来の半分になった",
+        "海外での販売はすでに始まっている",
+        "初年度の販売目標は5万台である"
+      ],
+      "ans": "4",
+      "explain": "Bài báo ghi: đồng hồ mới ra mắt ngày 15 tháng sau, giá 28.000 yên, pin dùng gấp 2 lần, mục tiêu năm đầu 50.000 chiếc, bán ở nước ngoài từ mùa xuân năm sau. Lựa chọn 1 sai (28.000 yên, không phải 30.000), 2 sai (pin gấp đôi, không phải một nửa), 3 sai (chưa bán ở nước ngoài).",
+      "explain_en": "The article states: the new watch launches on the 15th of next month, costs 28,000 yen, has twice the battery life, a first-year target of 50,000 units, and overseas sales starting next spring. Option 1 is wrong (28,000 yen, not 30,000), option 2 is wrong (battery life doubled, not halved), and option 3 is wrong (overseas sales have not started yet).",
+      "explain_ja": "記事には、新型スマートウォッチは来月15日に発売され、価格は2万8,000円、電池の持ちは従来の2倍、初年度の販売目標は5万台、海外での販売は来年春から始める予定と書かれています。1は価格が3万円という点で誤り、2は電池の持ちが半分になったという点で誤り、3は海外での販売がすでに始まっているという点で誤りです。"
+    },
+    {
+      "n": 74,
+      "g": "R3d",
+      "q": "規程について正しいものはどれですか。",
+      "opts": [
+        "パスワードは6か月ごとに変更する",
+        "パスワードは他人に教えてもよい",
+        "パスワードは8文字以上で、英字と数字を組み合わせて設定する",
+        "社外への情報の持ち出しは許可が不要である"
+      ],
+      "ans": "3",
+      "explain": "Quy định ghi: mật khẩu từ 8 ký tự trở lên, kết hợp chữ và số, đổi 3 tháng một lần, không được cho người khác biết hay dán lên bàn; mang thông tin ra ngoài cần phép của trưởng phòng. Lựa chọn 1 sai (3 tháng, không phải 6 tháng), 2 sai (cấm cho người khác biết), 4 sai (cần phép).",
+      "explain_en": "The regulations state: passwords must be at least 8 characters, combining letters and numbers, changed every 3 months, and must not be shared or posted on the desk; taking information out requires the manager's permission. Option 1 is wrong (every 3 months, not 6), option 2 is wrong (sharing is prohibited), and option 4 is wrong (permission is required).",
+      "explain_ja": "規程には、パスワードは8文字以上で英字と数字を組み合わせて設定し、3か月ごとに変更しなければならず、他人に教えたり机に貼ったりしてはいけないこと、社外への情報の持ち出しには部長の許可が必要なことが書かれています。1は6か月ごとという点で誤り、2は他人に教えてもよいという点で誤り、4は許可が不要という点で誤りです。"
+    },
+    {
+      "n": 75,
+      "g": "R3e",
+      "q": "議事録について正しいものはどれですか。",
+      "opts": [
+        "改善の担当は営業部である",
+        "修正後の試作品は来月15日に営業部へ送る",
+        "改善点は5つ見つかった",
+        "次回の会議は来月10日である"
+      ],
+      "ans": "2",
+      "explain": "Biên bản ghi: họp ngày 20 tháng này, thử nghiệm mẫu xong, tìm ra 3 điểm cần cải thiện, phòng phát triển sản phẩm phụ trách sửa xong trước ngày 10 tháng sau, gửi mẫu đã sửa cho phòng kinh doanh ngày 15 tháng sau, họp tiếp ngày 18 tháng sau. Lựa chọn 1 sai (phòng phát triển, không phải phòng kinh doanh), 3 sai (3 điểm, không phải 5), 4 sai (họp tiếp ngày 18, không phải ngày 10).",
+      "explain_en": "The minutes state: the meeting was on the 20th of this month, prototype testing is complete, three points for improvement were found, the Product Development department will finish revisions by the 10th of next month, the revised prototype goes to Sales on the 15th of next month, and the next meeting is on the 18th of next month. Option 1 is wrong (Product Development, not Sales, is in charge), option 3 is wrong (three points, not five), and option 4 is wrong (the next meeting is on the 18th, not the 10th).",
+      "explain_ja": "議事録には、今月20日に会議が行われ、試作品のテストが終わって改善点が3つ見つかり、改善の担当は商品開発部で来月10日までに修正を終え、修正後の試作品は来月15日に営業部へ送り、次回の会議は来月18日と書かれています。1は改善の担当が営業部という点で誤り、3は改善点が5つという点で誤り、4は次回の会議が来月10日という点で誤りです。"
+    },
+    {
+      "n": 76,
+      "g": "R3f",
+      "q": "売上について正しいものはどれですか。",
+      "opts": [
+        "最も売上が多かったのは関西地区である",
+        "10月の売上は前年同月より15%減少した",
+        "11月は5%の増加を見込む",
+        "九州地区の売上は400万円であった"
+      ],
+      "ans": "4",
+      "explain": "Báo cáo ghi: doanh số tháng 10 là 25 triệu yên, tăng 15% so với cùng kỳ năm trước; vùng Kanto 15 triệu yên cao nhất, Kansai 6 triệu, Kyushu 4 triệu; tháng 11 dự kiến tăng thêm 10%. Lựa chọn 1 sai (Kanto cao nhất, không phải Kansai), 2 sai (tăng 15%, không phải giảm), 3 sai (dự kiến tăng 10%, không phải 5%).",
+      "explain_en": "The report states: October sales were 25 million yen, up 15% year on year; the Kanto region was the highest at 15 million yen, Kansai at 6 million, Kyushu at 4 million; November is expected to grow by a further 10%. Option 1 is wrong (Kanto, not Kansai, was the highest), option 2 is wrong (sales increased by 15%, not decreased), and option 3 is wrong (a 10% increase is expected, not 5%).",
+      "explain_ja": "報告書には、10月の売上は全体で2,500万円で前年同月と比べて15%増加し、地域別では関東地区が1,500万円で最も多く、関西地区が600万円、九州地区が400万円で、11月はさらに10%の増加が見込まれると書かれています。1は最も多かったのが関西地区という点で誤り、2は15%減少したという点で誤り、3は5%の増加という点で誤りです。"
+    },
+    {
+      "n": 77,
+      "g": "R3g",
+      "q": "納品について正しいものはどれですか。",
+      "opts": [
+        "200台すべて出荷済みである",
+        "遅れの原因は天候である",
+        "残りの50台は来週月曜日の午前中に納品する予定である",
+        "C社にはまだ連絡していない"
+      ],
+      "ans": "3",
+      "explain": "Email ghi: trong 200 chiếc giao cho công ty C, 150 chiếc đã xuất hôm qua, 50 chiếc còn lại do linh kiện về trễ nên sẽ giao sáng thứ Hai tuần sau; đã báo cho công ty C về việc đổi ngày giao. Lựa chọn 1 sai (chưa xuất hết), 2 sai (nguyên nhân là linh kiện về trễ, không phải thời tiết), 4 sai (đã liên hệ).",
+      "explain_en": "The email states: of the 200 units for Company C, 150 were shipped yesterday, and the remaining 50 will be delivered on Monday morning next week because the parts arrived late; Company C has already been informed of the change. Option 1 is wrong (not all units have been shipped), option 2 is wrong (the cause was the late arrival of parts, not the weather), and option 4 is wrong (Company C has already been contacted).",
+      "explain_ja": "メールには、C社向けの商品200台のうち150台は昨日出荷したが、残りの50台は部品の入荷が遅れたため来週月曜日の午前中に納品する予定で、C社にはすでに納期の変更を連絡したと書かれています。1は200台すべて出荷済みという点で誤り、2は遅れの原因が天候という点で誤り、4はC社にまだ連絡していないという点で誤りです。"
+    },
+    {
+      "n": 78,
+      "g": "R3h",
+      "q": "手紙の内容について正しいものはどれですか。",
+      "opts": [
+        "来月、新製品のサンプルを送る予定である",
+        "工場を見学したのは手紙の差出人である",
+        "手紙は注文の催促である",
+        "見学の際に意見をもらっていない"
+      ],
+      "ans": "1",
+      "explain": "Thư cảm ơn vì khách đã đến thăm nhà máy, cảm ơn ý kiến quý báu, và cho biết tháng sau sẽ gửi mẫu sản phẩm mới. Lựa chọn 2 sai (người thăm nhà máy là khách, không phải người viết thư), 3 sai (thư cảm ơn, không phải thư thúc giục đặt hàng), 4 sai (thư nói đã nhận được ý kiến).",
+      "explain_en": "The letter thanks the customer for visiting the factory, thanks them for their valuable opinions, and says samples of the new product will be sent next month. Option 2 is wrong (the visitor was the customer, not the sender), option 3 is wrong (it is a thank-you letter, not an order reminder), and option 4 is wrong (the letter says opinions were received).",
+      "explain_ja": "手紙には、先日お客様に工場をご見学いただいたことへのお礼と、貴重なご意見をいただいたことへの感謝、来月に新製品のサンプルをお送りする予定が書かれています。2は工場を見学したのが差出人という点で誤り、3は注文の催促という点で誤り、4は意見をもらっていないという点で誤りです。"
+    },
+    {
+      "n": 79,
+      "g": "R3i",
+      "q": "手順について正しいものはどれですか。",
+      "opts": [
+        "領収書は出張から1週間以内に集める",
+        "精算金は申請から1週間以内に振り込まれる",
+        "領収書がなくても精算できる",
+        "申請書は営業部へ提出する"
+      ],
+      "ans": "2",
+      "explain": "Quy trình ghi: sau công tác, trong 3 ngày phải thu đủ hóa đơn; điền đơn xin thanh toán; nộp đơn và hóa đơn cho phòng tổng vụ; tiền thanh toán chuyển vào tài khoản lương trong 1 tuần kể từ ngày nộp đơn; chi phí không có hóa đơn không được thanh toán. Lựa chọn 1 sai (trong 3 ngày, không phải 1 tuần), 3 sai (không có hóa đơn thì không thanh toán được), 4 sai (nộp cho phòng tổng vụ, không phải phòng kinh doanh).",
+      "explain_en": "The procedure states: collect all receipts within 3 days of returning; fill in the application form; submit it to the General Affairs department; the reimbursement is transferred to the salary account within one week of application; expenses without receipts cannot be reimbursed. Option 1 is wrong (within 3 days, not one week), option 3 is wrong (expenses without receipts cannot be reimbursed), and option 4 is wrong (submit to General Affairs, not Sales).",
+      "explain_ja": "手順書には、出張から帰った後3日以内に領収書を集め、精算申請書に交通費と宿泊費を記入し、総務部へ提出し、精算金は申請から1週間以内に給与口座へ振り込まれ、領収書がない費用は精算できないと書かれています。1は領収書を1週間以内に集めるという点で誤り、3は領収書がなくても精算できるという点で誤り、4は申請書を営業部へ提出するという点で誤りです。"
+    },
+    {
+      "n": 80,
+      "g": "R3j",
+      "q": "出張の報告について正しいものはどれですか。",
+      "opts": [
+        "出張は12月5日から6日までであった",
+        "E社との商談はなかった",
+        "詳細はメールで報告済みである",
+        "D社から来週中に正式な発注をいただける見込みである"
+      ],
+      "ans": "4",
+      "explain": "Email báo cáo: công tác Nagoya ngày 2–3/12; với công ty D đã trình báo giá sản phẩm mới, dự kiến tuần sau sẽ nhận được đơn đặt hàng chính thức; đã thăm công ty E để bàn điều kiện giao dịch năm sau; chi tiết sẽ báo cáo tại cuộc họp ngày mai. Lựa chọn 1 sai (công tác ngày 2–3/12), 2 sai (đã gặp công ty E), 3 sai (chi tiết báo cáo ở cuộc họp ngày mai, chưa báo cáo qua email).",
+      "explain_en": "The email reports: a business trip to Nagoya on December 2nd–3rd; the estimate for the new product was presented to Company D, with a formal order expected within next week; Company E was visited to discuss next year's terms; details will be reported at tomorrow's meeting. Option 1 is wrong (the trip was December 2nd–3rd), option 2 is wrong (Company E was visited), and option 3 is wrong (details will be reported at tomorrow's meeting, not in this email).",
+      "explain_ja": "メールには、12月2日から3日まで名古屋へ出張し、D社との商談で新製品の見積もりを提示して来週中に正式な発注をいただける見込みで、E社を訪問して来年の取引条件について話し合い、詳細は明日の会議で報告すると書かれています。1は出張が12月5日から6日までという点で誤り、2はE社との商談がなかったという点で誤り、3は詳細をメールで報告済みという点で誤りです。"
+    }
+  ],
+  "practice": [
+    {
+      "section": "part1-1",
+      "label": "第1部 聴解 — 第1セクション 場面把握",
+      "beforeGroup": "L1a",
+      "title": "練習 — 場面把握",
+      "desc": "絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。",
+      "img": "assets/mock7-L1-ren-scene.jpg",
+      "mat": null,
+      "question": "写真の内容と合っているものはどれですか。",
+      "options": [
+        "女の人がパソコンでメールを書いています。",
+        "男の人が会議室で発表をしています。",
+        "女の人が電話で話をしながら、メモを取っています。",
+        "女の人がコピー機を使っています。"
+      ],
+      "answer": "3",
+      "answerText": "女の人が電話で話をしながら、メモを取っています。",
+      "explain": "Trong ảnh, người phụ nữ vừa nghe điện thoại vừa ghi chú vào sổ; không ai viết email, thuyết trình hay dùng máy photocopy.",
+      "explain_en": "In the photo, the woman is talking on the phone while taking notes; no one is writing an email, giving a presentation, or using a copier.",
+      "explain_ja": "写真では、女性が電話で話しながらメモを取っています。メールを書いている人、発表している人、コピー機を使っている人はいません。",
+      "lines": [
+        "れんしゅう。",
+        "いち、",
+        "女の人がパソコンでメールを書いています。",
+        "に、",
+        "男の人が会議室で発表をしています。",
+        "さん、",
+        "女の人が電話で話をしながら、メモを取っています。",
+        "し、",
+        "女の人がコピー機を使っています。",
+        "正解は３番です。"
+      ],
+      "vi": [
+        "Luyện tập.",
+        "1.",
+        "Người phụ nữ đang viết email trên máy tính.",
+        "2.",
+        "Người đàn ông đang thuyết trình trong phòng họp.",
+        "3.",
+        "Người phụ nữ vừa nói chuyện điện thoại vừa ghi chú.",
+        "4.",
+        "Người phụ nữ đang dùng máy photocopy.",
+        "正解は３番です。"
+      ],
+      "ja": [
+        "れんしゅう。",
+        "いち、",
+        "女の人がパソコンでメールを書いています。",
+        "に、",
+        "男の人が会議室で発表をしています。",
+        "さん、",
+        "女の人が電話で話をしながら、メモを取っています。",
+        "し、",
+        "女の人がコピー機を使っています。",
+        "正解は３番です。"
+      ],
+      "audio": "assets/mock7-L1-ren.mp3"
+    },
+    {
+      "section": "part1-2",
+      "label": "第1部 聴解 — 第2セクション 発言聴解",
+      "beforeGroup": "L2a",
+      "title": "練習 — 発言聴解",
+      "desc": "発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "img": "assets/mock7-L2-ren-scene.jpg",
+      "mat": null,
+      "question": "訪問者の返事として最も適切なものはどれですか。",
+      "options": [
+        "さようなら。",
+        "お邪魔します。よろしくお願いいたします。",
+        "もう帰ります。",
+        "お先に失礼します。"
+      ],
+      "answer": "2",
+      "answerText": "お邪魔します。よろしくお願いいたします。",
+      "explain": "Khách lần đầu đến thăm công ty thì chào 「お邪魔します。よろしくお願いいたします。」 mới đúng; 1・3・4 đều là câu chào khi ra về, không phù hợp lúc vừa đến.",
+      "explain_en": "A first-time visitor should say 「お邪魔します。よろしくお願いいたします。」; 1, 3 and 4 are all parting phrases, unsuitable on arrival.",
+      "explain_ja": "初めて会社を訪問する際は「お邪魔します。よろしくお願いいたします。」が適切です。1・3・4はいずれも帰る際の言葉で、到着時には合いません。",
+      "lines": [
+        "いらっしゃいませ。本日はお越しいただき、ありがとうございます。",
+        "訪問者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "さようなら。",
+        "に、",
+        "お邪魔します。よろしくお願いいたします。",
+        "さん、",
+        "もう帰ります。",
+        "し、",
+        "お先に失礼します。",
+        "正解は２番です。"
+      ],
+      "vi": [
+        "Xin chào quý khách. Hôm nay cảm ơn quý khách đã đến.",
+        "Đâu là câu trả lời phù hợp nhất của khách đến thăm?",
+        "1.",
+        "Tạm biệt.",
+        "2.",
+        "Xin phép làm phiền. Rất mong được giúp đỡ.",
+        "3.",
+        "Tôi về đây.",
+        "4.",
+        "Tôi xin phép về trước.",
+        "正解は２番です。"
+      ],
+      "ja": [
+        "いらっしゃいませ。本日はお越しいただき、ありがとうございます。",
+        "訪問者の返事として最も適切なものはどれですか。",
+        "いち、",
+        "さようなら。",
+        "に、",
+        "お邪魔します。よろしくお願いいたします。",
+        "さん、",
+        "もう帰ります。",
+        "し、",
+        "お先に失礼します。",
+        "正解は２番です。"
+      ],
+      "audio": "assets/mock7-L2-ren.mp3"
+    },
+    {
+      "section": "part1-3",
+      "label": "第1部 聴解 — 第3セクション 総合聴解",
+      "beforeGroup": "L3a",
+      "title": "練習 — 総合聴解",
+      "desc": "会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "img": "assets/mock7-L3-ren-scene.jpg",
+      "mat": null,
+      "question": "研修は何曜日に行われますか。",
+      "options": [
+        "月曜日",
+        "火曜日",
+        "水曜日",
+        "木曜日"
+      ],
+      "answer": "2",
+      "answerText": "火曜日",
+      "explain": "Thông báo nói rõ研修は来週（らいしゅう）の火曜日; các thứ còn lại không xuất hiện trong thông báo.",
+      "explain_en": "The announcement states the training is on 来週（らいしゅう）の火曜日 (Tuesday next week); the other weekdays do not appear.",
+      "explain_ja": "案内では「研修は来週（らいしゅう）の火曜日」と言っています。ほかの曜日は案内に出てきません。",
+      "lines": [
+        "来週（らいしゅう）の研修についてお知らせします。研修は来週（らいしゅう）の火曜日、午前9時から午後5時まで、本社3階の会議室で行います。持ち物は筆記用具と社員証です。昼食は各自でご用意ください。",
+        "研修は何曜日に行われますか。",
+        "いち、",
+        "月曜日",
+        "に、",
+        "火曜日",
+        "さん、",
+        "水曜日",
+        "し、",
+        "木曜日",
+        "正解は２番です。"
+      ],
+      "vi": [
+        "Tôi xin thông báo về buổi đào tạo nội bộ tuần sau. Buổi đào tạo sẽ diễn ra vào thứ Ba tuần sau, từ 9 giờ sáng đến 5 giờ chiều, tại phòng họp tầng 3 của trụ sở chính. Đồ mang theo là dụng cụ viết và thẻ nhân viên. Bữa trưa mỗi người tự chuẩn bị.",
+        "Buổi đào tạo diễn ra vào thứ mấy?",
+        "1.",
+        "Thứ Hai.",
+        "2.",
+        "Thứ Ba.",
+        "3.",
+        "Thứ Tư.",
+        "4.",
+        "Thứ Năm.",
+        "正解は２番です。"
+      ],
+      "ja": [
+        "来週（らいしゅう）の研修についてお知らせします。研修は来週（らいしゅう）の火曜日、午前9時から午後5時まで、本社3階の会議室で行います。持ち物は筆記用具と社員証です。昼食は各自でご用意ください。",
+        "研修は何曜日に行われますか。",
+        "いち、",
+        "月曜日",
+        "に、",
+        "火曜日",
+        "さん、",
+        "水曜日",
+        "し、",
+        "木曜日",
+        "正解は２番です。"
+      ],
+      "audio": "assets/mock7-L3-ren.mp3"
+    },
+    {
+      "section": "part2-1",
+      "label": "第2部 聴読解 — 第1セクション 状況把握",
+      "beforeGroup": "LR1-Q26",
+      "title": "練習 — 状況把握",
+      "desc": "音声を聞いてください。音声の内容に合わせて、質問に答えなさい。",
+      "img": "assets/mock7-LR1-renshu-scene.jpg",
+      "mat": null,
+      "question": "来週（らいしゅう）から、社員はどのように働きますか。",
+      "options": [
+        "毎日出社する",
+        "火曜日と木曜日は出社し、そのほかの日は在宅勤務する",
+        "毎日自宅で働く",
+        "週に2回だけ出社する"
+      ],
+      "answer": "2",
+      "answerText": "火曜日と木曜日は出社し、そのほかの日は在宅勤務する",
+      "explain": "Hội thoại nói rõ: 火曜日と木曜日は出社してください。そのほかの日は在宅勤務です — thứ Ba, thứ Năm đến công ty, các ngày còn lại làm việc tại nhà; đến công ty mỗi ngày, làm ở nhà mỗi ngày hay chỉ đến công ty 2 lần/tuần đều sai.",
+      "explain_en": "The dialogue states clearly: 火曜日と木曜日は出社してください。そのほかの日は在宅勤務です — come to the office on Tuesday and Thursday, work from home on the other days; coming in every day, working from home every day, or coming in only twice a week are all wrong.",
+      "explain_ja": "会話ではっきり言っています。火曜日と木曜日は出社してください。そのほかの日は在宅勤務です。毎日出社する、毎日自宅で働く、週に2回だけ出社する、のどれも会話と合いません。",
+      "lines": [
+        "来週（らいしゅう）から在宅勤務が始まります。週に2回まで、自宅で仕事ができます。",
+        "出社する日は決まっていますか。",
+        "はい、火曜日と木曜日は出社してください。そのほかの日は在宅勤務です。",
+        "わかりました。火曜日と木曜日は出社します。",
+        "来週（らいしゅう）から、社員はどのように働きますか。",
+        "正解は２番です。"
+      ],
+      "vi": [
+        "Từ tuần sau, chế độ làm việc tại nhà sẽ bắt đầu. Mỗi tuần tối đa 2 lần, có thể làm việc ở nhà.",
+        "Ngày đến công ty đã được quyết định chưa ạ?",
+        "Vâng, thứ Ba và thứ Năm xin hãy đến công ty. Các ngày còn lại là làm việc tại nhà.",
+        "Tôi hiểu rồi. Thứ Ba và thứ Năm tôi sẽ đến công ty.",
+        "来週（らいしゅう）から、社員はどのように働きますか。",
+        "正解は２番です。"
+      ],
+      "ja": [
+        "来週（らいしゅう）から在宅勤務が始まります。週に2回まで、自宅で仕事ができます。",
+        "出社する日は決まっていますか。",
+        "はい、火曜日と木曜日は出社してください。そのほかの日は在宅勤務です。",
+        "わかりました。火曜日と木曜日は出社します。",
+        "来週（らいしゅう）から、社員はどのように働きますか。",
+        "正解は２番です。"
+      ],
+      "audio": "assets/mock7-LR1-renshu.mp3"
+    },
+    {
+      "section": "part2-2",
+      "label": "第2部 聴読解 — 第2セクション 資料聴読解",
+      "beforeGroup": "LR2a",
+      "title": "練習 — 資料聴読解",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声の内容から、質問に答えなさい。",
+      "img": null,
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR2-renshu-doc.jpg\" alt=\"資料：棒グラフ：製品別売上\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "question": "最も売上が多いのはどれですか。",
+      "options": [
+        "製品B",
+        "製品C",
+        "製品A",
+        "3つとも同じ"
+      ],
+      "answer": "3",
+      "answerText": "製品A",
+      "explain": "Biểu đồ và audio đều nói 製品Aは500万円で最も多い — sản phẩm A 5 triệu yên là cao nhất; B 3 triệu, C 2 triệu đều thấp hơn, ba sản phẩm không bằng nhau.",
+      "explain_en": "Both the chart and the audio say 製品Aは500万円で最も多い — Product A at 5,000,000 yen is the highest; B at 3,000,000 and C at 2,000,000 are lower, and the three are not equal.",
+      "explain_ja": "グラフと音声の両方で製品Aは500万円で最も多いと言っています。製品Bは300万円、製品Cは200万円で少なく、3つとも同じではありません。",
+      "lines": [
+        "このグラフは、製品別の売上を示したものです。製品Aは500万円、製品Bは300万円、製品Cは200万円です。",
+        "最も売上が多いのはどれですか。",
+        "製品Aです。500万円で最も多いです。",
+        "最も売上が多いのはどれですか。",
+        "正解は３番です。"
+      ],
+      "vi": [
+        "Biểu đồ này thể hiện doanh số theo từng sản phẩm. Sản phẩm A là 5 triệu yên, sản phẩm B là 3 triệu yên, sản phẩm C là 2 triệu yên.",
+        "Sản phẩm nào có doanh số cao nhất ạ?",
+        "Là sản phẩm A. Với 5 triệu yên, nó cao nhất.",
+        "Sản phẩm nào có doanh số cao nhất ạ?",
+        "正解は３番です。"
+      ],
+      "ja": [
+        "このグラフは、製品別の売上を示したものです。製品Aは500万円、製品Bは300万円、製品Cは200万円です。",
+        "最も売上が多いのはどれですか。",
+        "製品Aです。500万円で最も多いです。",
+        "最も売上が多いのはどれですか。",
+        "正解は３番です。"
+      ],
+      "audio": "assets/mock7-LR2-renshu.mp3",
+      "docVi": "Biểu đồ cột: doanh số theo sản phẩm (đơn vị: 10.000 yên): sản phẩm A 5 triệu yên, B 3 triệu yên, C 2 triệu yên.",
+      "docEn": "Bar chart: sales by product (unit: 10,000 yen): Product A 5,000,000 yen, Product B 3,000,000 yen, Product C 2,000,000 yen.",
+      "docJa": "棒グラフ：製品別売上（単位：万円）：製品A 500万円、製品B 300万円、製品C 200万円。"
+    },
+    {
+      "section": "part2-3",
+      "label": "第2部 聴読解 — 第3セクション 総合聴読解",
+      "beforeGroup": "LR3a",
+      "title": "練習 — 総合聴読解",
+      "desc": "資料を見ながら音声を聞いてください。資料と音声を合わせて、質問に答えなさい。",
+      "img": null,
+      "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock7-LR3-renshu-doc.jpg\" alt=\"資料：商品アンケート＋メール\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
+      "question": "満足は何名になりましたか。",
+      "options": [
+        "220名",
+        "200名",
+        "240名",
+        "180名"
+      ],
+      "answer": "1",
+      "answerText": "220名",
+      "explain": "Email và audio đều nói 満足が200名から220名に増えました — số hài lòng tăng lên 220 người; 200 là số cũ trong khảo sát, 240 và 180 không có trong tài liệu hay hội thoại.",
+      "explain_en": "Both the email and the audio say 満足が200名から220名に増えました — satisfied rose to 220; 200 is the old survey figure, and 240 and 180 appear in neither the documents nor the dialogue.",
+      "explain_ja": "メールと音声の両方で満足が200名から220名に増えましたと言っています。200名はアンケートの変更前の数字で、240名と180名は資料にも会話にもありません。",
+      "lines": [
+        "アンケートの結果についてご連絡します。満足が200名から220名に増えました。",
+        "普通と不満はどうなりましたか。",
+        "普通は70名、不満は30名のままです。回答数は300名のままです。",
+        "満足は何名になりましたか。",
+        "正解は１番です。"
+      ],
+      "vi": [
+        "Tôi xin liên hệ về kết quả khảo sát. Số hài lòng đã tăng từ 200 lên 220 người.",
+        "Số bình thường và không hài lòng thì sao ạ?",
+        "Bình thường vẫn là 70 người, không hài lòng vẫn là 30 người. Tổng số người trả lời vẫn là 300 người.",
+        "満足は何名になりましたか。",
+        "正解は１番です。"
+      ],
+      "ja": [
+        "アンケートの結果についてご連絡します。満足が200名から220名に増えました。",
+        "普通と不満はどうなりましたか。",
+        "普通は70名、不満は30名のままです。回答数は300名のままです。",
+        "満足は何名になりましたか。",
+        "正解は１番です。"
+      ],
+      "audio": "assets/mock7-LR3-renshu.mp3",
+      "docVi": "(1) Kết quả khảo sát sản phẩm: số người trả lời 300, hài lòng 200, bình thường 70, không hài lòng 30. (2) Email (từ phòng phát triển sản phẩm): \"Về kết quả khảo sát sản phẩm\" — số hài lòng tăng từ 200 lên 220 người. Bình thường và không hài lòng không đổi.",
+      "docEn": "(1) Product survey results: 300 respondents, satisfied 200, neutral 70, dissatisfied 30. (2) Email (from product development): \"About the product survey results\" — satisfied rose from 200 to 220. Neutral and dissatisfied are unchanged.",
+      "docJa": "(1) 商品アンケートの結果：回答数300名、満足200名、普通70名、不満30名。(2) メール（商品開発部から）：件名「商品アンケートの結果について」— 満足が200名から220名に増えました。普通と不満は変わりません。"
+    },
+    {
+      "section": "part3-1",
+      "label": "第3部 読解 — 第1セクション 語彙・文法",
+      "beforeGroup": "R1a",
+      "title": "練習 — 語彙・文法",
+      "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+      "img": null,
+      "mat": null,
+      "question": "来週の会議の日程について、ご都合がよろしければ、総務部までご連絡（　）。",
+      "options": [
+        "ください",
+        "いたします",
+        "なさいます",
+        "されます"
+      ],
+      "answer": "1",
+      "answerText": "ください",
+      "explain": "「総務部までご連絡ください」là mẫu câu yêu cầu lịch sự cố định trong thư mời họp; 「いたします」là khiêm nhường ngữ cho hành động của chính người viết nên không dùng sau 「ご連絡」ở đây; 「なさいます」「されます」là tôn kính ngữ dành cho hành động của đối phương.",
+      "explain_en": "\"総務部までご連絡ください\" is the fixed polite request form used in meeting notices. \"いたします\" is humble language for the writer's own action, so it cannot follow \"ご連絡\" here; \"なさいます\" and \"されます\" are honorific forms for the other person's action.",
+      "explain_ja": "「総務部までご連絡ください」は会議の案内で使う定型の丁寧な依頼表現です。「いたします」は自分の行為に対する謙譲語なので、ここでは使えません。「なさいます」「されます」は相手の行為に対する尊敬語です。",
+      "lines": [
+        "来週の会議の日程について、ご都合がよろしければ、総務部までご連絡ください。"
+      ],
+      "vi": [
+        "来週の会議の日程について、ご都合がよろしければ、総務部までご連絡ください。"
+      ],
+      "ja": [
+        "来週の会議の日程について、ご都合がよろしければ、総務部までご連絡ください。"
+      ],
+      "audio": null
+    },
+    {
+      "section": "part3-2",
+      "label": "第3部 読解 — 第2セクション 表現読解",
+      "beforeGroup": "R2a",
+      "title": "練習 — 表現読解",
+      "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+      "img": null,
+      "mat": "<div class=\"read-passage jp\">A（社員）: 「お電話ありがとうございます。ABC商事の佐藤です。」\nB（お客様）: 「田中課長をお願いします。」\nA: 「申し訳ございません。田中はただいま外出しております。（　）」</div>",
+      "question": "（　）に入る最も適切な表現はどれですか。",
+      "options": [
+        "戻りましたら、こちらからご連絡させていただきます。",
+        "戻ったら、電話してください。",
+        "いつ戻るか分かりません。",
+        "田中は忙しいです。"
+      ],
+      "answer": "1",
+      "answerText": "戻りましたら、こちらからご連絡させていただきます。",
+      "explain": "Khi người cần gặp vắng mặt, cách nói lịch sự nhất là hứa liên hệ lại: 「戻りましたら、こちらからご連絡させていただきます」. 「戻ったら、電話してください」là ra lệnh cho khách; 「いつ戻るか分かりません」thiếu thiện chí; 「田中は忙しいです」không phải cách đáp trong tình huống này.",
+      "explain_en": "When the person is out, the most polite response is to promise to call back: \"戻りましたら、こちらからご連絡させていただきます\". \"戻ったら、電話してください\" orders the customer to call; \"いつ戻るか分かりません\" is unhelpful; \"田中は忙しいです\" is not an appropriate reply here.",
+      "explain_ja": "担当者が外出中のときは、「戻りましたら、こちらからご連絡させていただきます」と折り返し連絡を約束するのが最も丁寧です。「戻ったら、電話してください」はお客様への命令口調、「いつ戻るか分かりません」は不親切、「田中は忙しいです」はこの場面の返事になりません。",
+      "lines": [
+        "A（社員）: 「お電話ありがとうございます。ABC商事の佐藤です。」",
+        "B（お客様）: 「田中課長をお願いします。」",
+        "A: 「申し訳ございません。田中はただいま外出しております。戻りましたら、こちらからご連絡させていただきます。」"
+      ],
+      "vi": [
+        "A（社員）: 「お電話ありがとうございます。ABC商事の佐藤です。」",
+        "B（お客様）: 「田中課長をお願いします。」",
+        "A: 「申し訳ございません。田中はただいま外出しております。戻りましたら、こちらからご連絡させていただきます。」"
+      ],
+      "ja": [
+        "A（社員）: 「お電話ありがとうございます。ABC商事の佐藤です。」",
+        "B（お客様）: 「田中課長をお願いします。」",
+        "A: 「申し訳ございません。田中はただいま外出しております。戻りましたら、こちらからご連絡させていただきます。」"
+      ],
+      "audio": null
+    },
+    {
+      "section": "part3-3",
+      "label": "第3部 読解 — 第3セクション 総合読解",
+      "beforeGroup": "R3a",
+      "title": "練習 — 総合読解",
+      "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+      "img": null,
+      "mat": "<div class=\"read-passage jp\"><span class=\"subj\">掲示：新製品展示会のご案内</span>\n\n新製品展示会のご案内 — 来月10日（水）と11日（木）の2日間、東京ビッグサイトで新製品展示会を開催いたします。開場時間は午前10時から午後5時までです。入場は無料ですが、事前の申し込みが必要です。申し込みの締め切りは、今月25日です。皆様のご来場をお待ちしております。当日は、新製品の実演コーナーもございますので、ぜひお立ち寄りください。</div>",
+      "question": "展示会について正しいものはどれですか。",
+      "options": [
+        "入場料がかかる",
+        "申し込みは不要である",
+        "開催期間は2日間である",
+        "開場時間は午前9時からである"
+      ],
+      "answer": "3",
+      "answerText": "開催期間は2日間である",
+      "explain": "Văn bản ghi rõ triển lãm diễn ra 2 ngày (10日と11日), vào cửa miễn phí, cần đăng ký trước, mở cửa 10:00–17:00. Lựa chọn 1 sai (miễn phí), 2 sai (cần đăng ký), 4 sai (mở cửa từ 10 giờ, không phải 9 giờ).",
+      "explain_en": "The notice states that the exhibition runs for two days (the 10th and 11th), admission is free, advance registration is required, and opening hours are 10:00–17:00. Option 1 is wrong (admission is free), option 2 is wrong (registration is required), and option 4 is wrong (it opens at 10, not 9).",
+      "explain_ja": "掲示には、開催期間は10日と11日の2日間、入場は無料、事前の申し込みが必要、開場時間は午前10時から午後5時までと書かれています。1は入場料がかかるという点で誤り、2は申し込みが不要という点で誤り、4は開場時間が午前9時からという点で誤りです。",
+      "lines": [
+        "新製品展示会のご案内 — 来月10日（水）と11日（木）の2日間、東京ビッグサイトで新製品展示会を開催いたします。開場時間は午前10時から午後5時までです。入場は無料ですが、事前の申し込みが必要です。申し込みの締め切りは、今月25日です。皆様のご来場をお待ちしております。当日は、新製品の実演コーナーもございますので、ぜひお立ち寄りください。"
+      ],
+      "vi": [
+        "Thông báo triển lãm sản phẩm mới — Triển lãm sản phẩm mới sẽ được tổ chức tại Tokyo Big Sight trong 2 ngày, ngày 10 (thứ Tư) và ngày 11 (thứ Năm) tháng sau. Giờ mở cửa từ 10 giờ sáng đến 5 giờ chiều. Vào cửa miễn phí nhưng cần đăng ký trước. Hạn đăng ký là ngày 25 tháng này. Chúng tôi mong được đón tiếp quý vị. Hôm đó cũng có khu trình diễn sản phẩm mới, mời quý vị ghé qua xem."
+      ],
+      "ja": [
+        "（要約）新製品展示会は来月10日と11日の2日間、東京ビッグサイトで開催されます。開場時間は午前10時から午後5時までです。入場は無料ですが、事前の申し込みが必要で、締め切りは今月25日です。当日は新製品の実演コーナーもあります。"
+      ],
+      "audio": null,
+      "passVi": "Thông báo triển lãm sản phẩm mới — Triển lãm sản phẩm mới sẽ được tổ chức tại Tokyo Big Sight trong 2 ngày, ngày 10 (thứ Tư) và ngày 11 (thứ Năm) tháng sau. Giờ mở cửa từ 10 giờ sáng đến 5 giờ chiều. Vào cửa miễn phí nhưng cần đăng ký trước. Hạn đăng ký là ngày 25 tháng này. Chúng tôi mong được đón tiếp quý vị. Hôm đó cũng có khu trình diễn sản phẩm mới, mời quý vị ghé qua xem.",
+      "passEn": "Notice of the New Product Exhibition — The new product exhibition will be held at Tokyo Big Sight for two days, Wednesday the 10th and Thursday the 11th of next month. Opening hours are from 10 a.m. to 5 p.m. Admission is free, but advance registration is required. The registration deadline is the 25th of this month. We look forward to your visit. There will also be a live demonstration corner for the new products, so please stop by.",
+      "passJa": "（要約）新製品展示会は来月10日と11日の2日間、東京ビッグサイトで開催されます。開場時間は午前10時から午後5時までです。入場は無料ですが、事前の申し込みが必要で、締め切りは今月25日です。当日は新製品の実演コーナーもあります。"
+    }
+  ]
+}
