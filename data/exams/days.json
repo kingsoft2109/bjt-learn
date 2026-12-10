@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-10",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 37,
- "totalQuestions": 432,
+ "totalDays": 38,
+ "totalQuestions": 444,
  "days": [
   {
    "day": 1,
@@ -2003,6 +2003,55 @@
    "dataUrl": "data/exams/day37.json",
    "hasJs": false,
    "sizeBytes": 50205
+  },
+  {
+   "day": 38,
+   "id": "day38",
+   "tag": "ngay-38",
+   "type": "dokkai",
+   "typeLabel": {
+    "ja": "読解",
+    "vi": "Đọc hiểu",
+    "en": "Reading"
+   },
+   "title": "第38回 — 練習 読解",
+   "titleHtml": "第38回 — 練習 読解",
+   "subtitle": "4セット · 12問 · §1 語彙・文法（社内連絡・情報セキュリティ） · §2 表現読解（電話：慶弔休暇の申請） · §3 手順書（不良品が見つかったときの対応） + 製品説明文（新型タブレット） · 2026年12月10日（木）",
+   "timeSeconds": 1800,
+   "timeMinutes": 30,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 語彙・文法：社内連絡 — 情報セキュリティのルール変更",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 表現読解：電話 — 慶弔休暇の申請",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合読解：手順書 — 不良品が見つかったときの対応手順",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合読解：製品説明文 — 新型タブレット「ABCタブレット Pro」のご紹介",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [],
+    "images": []
+   },
+   "dataUrl": "data/exams/day38.json",
+   "hasJs": false,
+   "sizeBytes": 42597
   }
  ]
 }
