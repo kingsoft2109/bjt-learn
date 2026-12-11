@@ -267,6 +267,20 @@ table.log th{background:var(--chip);font-weight:700}
 .fc-back{background:var(--chip)}
 .fc-face .col{font-size:13.5px;line-height:1.55;color:var(--muted)}
 .fc-face .col b{color:var(--ink);font-weight:700}
+/* vocab toolbar: search / shuffle / known-progress (backport from ngu-phap.html) */
+.vocab-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 4px}
+.vocab-toolbar input[type=search]{flex:1 1 260px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;min-height:46px}
+.vocab-tool-btn{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:46px;font:inherit}
+.vocab-tool-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.vocab-progress{height:10px;background:var(--chip);border-radius:999px;overflow:hidden;flex:1 1 160px;min-width:120px}
+.vocab-progress>i{display:block;height:100%;background:#15803d;width:0;transition:width .3s}
+.vocab-progress-text{font-weight:700;font-size:14px;color:var(--muted)}
+.fc-wrap{display:flex;flex-direction:column}
+.fc-wrap .fc{flex:1}
+.fc-actions{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fc-actions button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 11px;font-weight:700;font-size:13px;cursor:pointer;font:inherit}
+.fc-actions button.known{background:rgba(21,128,61,.14);border-color:#15803d;color:#15803d}
+.vocab-empty{color:var(--muted);padding:28px;text-align:center}
 /* modal */
 .modal-overlay{display:none;position:fixed;inset:0;background:rgba(10,18,28,.55);z-index:200;align-items:center;justify-content:center;padding:16px}
 .modal-overlay.show{display:flex}
@@ -1293,11 +1307,19 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <div class="vid-head">
     <h1 data-i18n="vocabTitle">単語カード — BJT 884語リスト</h1>
     <p class="sub" data-i18n-html="vocabSub">すべて <strong>884語</strong> のBJT単語リストを、<strong>10語ずつ</strong> に分けました。自分のペースで学べます — 例えば1日10〜20語。下の行から<strong>単語番号の範囲（1–10、11–20 …）</strong>を選んでカードを見ましょう — カードをクリックするとめくれて、読み方、ベトナム語の意味、一緒に使う表現が見られます。</p>
+    <div class="vocab-toolbar">
+      <input type="search" id="vocabSearch" placeholder="🔍 単語・読み方・意味・表現を検索（例：補填、ほてん、bù lỗ）">
+      <button class="vocab-tool-btn" id="vocabShuffleBtn" type="button" data-i18n="vocabShuffle">🔀 シャッフル</button>
+      <button class="vocab-tool-btn" id="vocabOnlyUnknownBtn" type="button" data-i18n="vocabOnlyUnknown">未習得だけ表示</button>
+      <div class="vocab-progress" title="習得の進み具合"><i id="vocabProgressBar"></i></div>
+      <span class="vocab-progress-text" id="vocabProgressText"></span>
+    </div>
     <div class="vid-filters" id="vocabDays" role="group" aria-label="単語学習の日を選ぶ"></div>
   </div>
   <h2 class="section-title" id="vocabGroupTitle">1–10</h2>
   <p class="section-sub" id="vocabGroupSub"></p>
   <div class="fc-grid" id="vocabGrid"></div>
+  <p class="vocab-empty" id="vocabEmpty" hidden data-i18n="vocabEmpty">一致する単語がありません。別のキーワードで試してください。</p>
   <div class="vex-bar">
     <button class="btn btn-primary" id="vocabExBtn" type="button" data-i18n="vexStart">✎ このグループの穴埋め練習</button>
     <span class="vex-bar-note" data-i18n="vexBarNote">カードで覚えたら、穴埋め問題で確認しましょう。選ぶとその場で採点されます。</span>
@@ -5664,17 +5686,78 @@ if(vidTab) vidTab.addEventListener('click', function(){ try{ userPickedExam = tr
    chia tiếp 24 từ/nhóm, đánh dấu «sắp học». Mặc định mở Ngày 17 (ngày
    mới nhất đã học). Mỗi thẻ: [từ, cách đọc, nghĩa, cụm đi kèm]. */
 var vocabDayIdx = 0; /* 1–10 */
+/* ===== 4 tính năng backport từ ngu-phap.html (2026-12-11) =====
+   TTS ja-JP cho từ + collocation, tìm kiếm toàn bộ 884 từ, xáo trộn,
+   đánh dấu đã thuộc (localStorage bjt-vocab-known-v1) + lọc chưa thuộc. */
+var VOCAB_LS_KEY = 'bjt-vocab-known-v1';
+var vocabKnown = {};
+try{ vocabKnown = JSON.parse(localStorage.getItem(VOCAB_LS_KEY) || '{}'); }catch(e){ vocabKnown = {}; }
+var vocabOnlyUnknown = false, vocabShuffled = false;
+function vocabKey(gi, i){ return gi + '-' + i; }
+function vocabSaveKnown(){ try{ localStorage.setItem(VOCAB_LS_KEY, JSON.stringify(vocabKnown)); }catch(e){} }
+function vocabSpeak(text){
+  try{
+    var u = new SpeechSynthesisUtterance(text); u.lang = 'ja-JP'; u.rate = 0.92;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }catch(e){}
+}
+function vocabTotalKnown(){
+  var n = 0;
+  VOCAB_DAYS.forEach(function(g, gi){ g.cards.forEach(function(c, i){ if(vocabKnown[vocabKey(gi, i)]) n++; }); });
+  return n;
+}
+function renderVocabProgress(){
+  var total = 0;
+  VOCAB_DAYS.forEach(function(g){ total += g.cards.length; });
+  var k = vocabTotalKnown();
+  var bar = document.getElementById('vocabProgressBar');
+  var txt = document.getElementById('vocabProgressText');
+  if(bar) bar.style.width = total ? (k / total * 100) + '%' : '0%';
+  if(txt) txt.textContent = t('vocabKnownCount') + ': ' + k + ' / ' + total;
+}
+function vocabSearchQuery(){
+  var el = document.getElementById('vocabSearch');
+  return el ? el.value.trim().toLowerCase() : '';
+}
+function vocabCardMatches(c, q){
+  if(!q) return true;
+  return [c[0], c[1], c[2], c[3]].join(' ').toLowerCase().indexOf(q) > -1;
+}
+function currentVocabCards(){
+  var q = vocabSearchQuery();
+  var list = [];
+  if(q){
+    VOCAB_DAYS.forEach(function(g, gi){
+      g.cards.forEach(function(c, i){ if(vocabCardMatches(c, q)) list.push({c:c, gi:gi, i:i}); });
+    });
+  } else {
+    var g = VOCAB_DAYS[vocabDayIdx];
+    if(g) g.cards.forEach(function(c, i){ list.push({c:c, gi:vocabDayIdx, i:i}); });
+  }
+  if(vocabOnlyUnknown) list = list.filter(function(x){ return !vocabKnown[vocabKey(x.gi, x.i)]; });
+  if(vocabShuffled){
+    for(var i = list.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1)), tmp = list[i]; list[i] = list[j]; list[j] = tmp;
+    }
+  }
+  return list;
+}
 function renderVocabDays(){
   var host = document.getElementById('vocabDays');
   if(!host) return;
   host.innerHTML = '';
+  var searching = !!vocabSearchQuery();
   VOCAB_DAYS.forEach(function(g, i){
     var b = document.createElement('button');
     b.type = 'button';
-    b.className = 'vid-chip' + (i === vocabDayIdx ? ' active' : '');
+    b.className = 'vid-chip' + (i === vocabDayIdx && !searching ? ' active' : '');
     b.innerHTML = g.day + ' <span class="n">' + g.cards.length + ' 語</span>';
     b.setAttribute('aria-label', 'カードを見る：' + g.day + ' (' + g.cards.length + ' 語）');
-    b.addEventListener('click', function(){ vocabDayIdx = i; renderVocabDays(); renderVocabCards(); });
+    b.addEventListener('click', function(){
+      vocabDayIdx = i; vocabShuffled = false;
+      var se = document.getElementById('vocabSearch'); if(se) se.value = '';
+      renderVocabDays(); renderVocabCards();
+    });
     host.appendChild(b);
   });
 }
@@ -5683,23 +5766,87 @@ function renderVocabCards(){
   var grid = document.getElementById('vocabGrid');
   var title = document.getElementById('vocabGroupTitle');
   var sub = document.getElementById('vocabGroupSub');
-  if(!g || !grid) return;
-  if(title) title.textContent = g.day + ' — ' + g.cards.length + ' 枚';
-  if(sub) sub.textContent = (g.note ? g.note + ' · ' : '') + 'カードをクリックしてめくり、読み方 + 意味 + 一緒に使う表現を見ましょう。';
+  var empty = document.getElementById('vocabEmpty');
+  if(!grid) return;
+  var q = vocabSearchQuery();
+  var list = currentVocabCards();
+  if(title){
+    title.textContent = q
+      ? t('vocabSearchResult') + ' — ' + list.length + ' 枚'
+      : (g ? g.day + ' — ' + list.length + ' 枚' : '');
+  }
+  if(sub){
+    sub.textContent = q
+      ? t('vocabSearchSub')
+      : ((g && g.note ? g.note + ' · ' : '') + 'カードをクリックしてめくり、読み方 + 意味 + 一緒に使う表現を見ましょう。');
+  }
+  if(empty) empty.hidden = list.length > 0;
   grid.innerHTML = '';
-  g.cards.forEach(function(c, i){
+  list.forEach(function(x, idx){
+    var c = x.c, k = vocabKey(x.gi, x.i);
+    var wrap = document.createElement('div');
+    wrap.className = 'fc-wrap';
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 'fc';
     b.setAttribute('aria-label', '単語カード ' + c[0]);
     b.innerHTML = '<span class="fc-inner">'
-      + '<span class="fc-face fc-front"><span class="tag">カード ' + (i+1) + ' / ' + g.cards.length + '</span><span class="word jp">' + c[0] + '</span><span class="hint">クリックでめくる</span></span>'
+      + '<span class="fc-face fc-front"><span class="tag">カード ' + (idx+1) + ' / ' + list.length + '</span><span class="word jp">' + c[0] + '</span><span class="hint">クリックでめくる</span></span>'
       + '<span class="fc-face fc-back"><span class="tag jp">' + c[1] + '</span><span class="mean">' + c[2] + '</span><span class="col">一緒に使う表現：<b class="jp">「' + c[3] + '」</b></span></span>'
       + '</span>';
     b.addEventListener('click', function(){ b.classList.toggle('flipped'); });
-    grid.appendChild(b);
+    var actions = document.createElement('div');
+    actions.className = 'fc-actions';
+    var spW = document.createElement('button');
+    spW.type = 'button'; spW.textContent = t('vocabListenWord');
+    spW.addEventListener('click', function(){ vocabSpeak(c[0]); });
+    var spC = document.createElement('button');
+    spC.type = 'button'; spC.textContent = t('vocabListenCol');
+    spC.addEventListener('click', function(){ vocabSpeak(c[3]); });
+    var kn = document.createElement('button');
+    kn.type = 'button';
+    kn.textContent = vocabKnown[k] ? t('vocabIsKnown') : t('vocabMarkKnown');
+    if(vocabKnown[k]) kn.className = 'known';
+    kn.addEventListener('click', function(){
+      vocabKnown[k] = !vocabKnown[k];
+      vocabSaveKnown(); renderVocabProgress();
+      if(vocabOnlyUnknown){ renderVocabCards(); }
+      else{
+        kn.textContent = vocabKnown[k] ? t('vocabIsKnown') : t('vocabMarkKnown');
+        kn.className = vocabKnown[k] ? 'known' : '';
+      }
+    });
+    actions.appendChild(spW); actions.appendChild(spC); actions.appendChild(kn);
+    wrap.appendChild(b); wrap.appendChild(actions);
+    grid.appendChild(wrap);
   });
+  renderVocabProgress();
 }
+(function initVocabToolbar(){
+  var searchEl = document.getElementById('vocabSearch');
+  var shuffleBtn = document.getElementById('vocabShuffleBtn');
+  var onlyBtn = document.getElementById('vocabOnlyUnknownBtn');
+  function applyLabels(){
+    if(searchEl) searchEl.placeholder = t('vocabSearchPh');
+    if(shuffleBtn) shuffleBtn.textContent = t('vocabShuffle');
+    if(onlyBtn){
+      onlyBtn.textContent = vocabOnlyUnknown ? t('vocabShowAll') : t('vocabOnlyUnknown');
+      onlyBtn.classList.toggle('active', vocabOnlyUnknown);
+    }
+  }
+  if(searchEl) searchEl.addEventListener('input', function(){ renderVocabDays(); renderVocabCards(); });
+  if(shuffleBtn) shuffleBtn.addEventListener('click', function(){ vocabShuffled = true; renderVocabCards(); });
+  if(onlyBtn) onlyBtn.addEventListener('click', function(){
+    vocabOnlyUnknown = !vocabOnlyUnknown; applyLabels(); renderVocabCards();
+  });
+  applyLabels();
+  /* Re-label + re-render cards when the UI language changes. */
+  if(window.setUILang && !window.__vocabLangHook){
+    var _vocabSetLang = window.setUILang;
+    window.setUILang = function(v){ _vocabSetLang(v); applyLabels(); renderVocabCards(); };
+    window.__vocabLangHook = true;
+  }
+})();
 renderVocabDays();
 renderVocabCards();
 /* ===== 単語 穴埋め練習 — vocab fill-in exercises =====
