@@ -245,7 +245,7 @@
      mirrors pickExpl: selected -> English -> Vietnamese (never empty). */
   window.pickTr = function(obj){
     if(!obj) return null;
-    if(lang === 'ja') return obj.ja || obj.en || obj.vi || null;
+    if(lang === 'ja') return null; /* Dang 11/12/2026: giao diện tiếng Nhật thì không hiện bản dịch transcript */
     if(lang === 'en') return obj.en || obj.vi || null;
     return obj.vi || obj.en || null;
   };
@@ -253,7 +253,7 @@
      <base>Vi/<base>En/<base>Ja fields (e.g. transcriptVi on the demo exam). */
   window.pickTrField = function(obj, base){
     if(!obj) return null;
-    if(lang === 'ja') return obj[base + 'Ja'] || obj[base + 'En'] || obj[base + 'Vi'] || null;
+    if(lang === 'ja') return null; /* Dang 11/12/2026: giao diện tiếng Nhật thì không hiện bản dịch transcript */
     if(lang === 'en') return obj[base + 'En'] || obj[base + 'Vi'] || null;
     return obj[base + 'Vi'] || obj[base + 'En'] || null;
   };
@@ -271,7 +271,8 @@
       var e = trRegistry[+nodes[i].getAttribute('data-tr-idx')];
       if(!e) continue;
       var lines = e.base ? window.pickTrField(e.obj, e.base) : window.pickTr(e.obj);
-      if(!lines) continue;
+      if(!lines || !lines.length){ nodes[i].style.display = 'none'; continue; }
+      nodes[i].style.display = '';
       nodes[i].innerHTML = '<strong>' + e.label + ':</strong>\n' + lines.join('\n');
     }
   }
