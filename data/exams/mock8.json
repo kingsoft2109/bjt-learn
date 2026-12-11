@@ -770,6 +770,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3a-scene.jpg\" alt=\"場面の絵：ホテル宴会場の予約変更の電話\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "ホテルに電話して、宴会場の予約変更について話しています。",
     "変更後の宴会は、何名で、どの部屋で行われますか。",
     "お電話ありがとうございます。ホテル宴会予約担当でございます。",
     "あの、来月12日の懇親会の予約なんですが、人数を変更したくて。",
@@ -793,6 +794,7 @@
     "50名で、桜の間"
    ],
    "vi": [
+    "Một người gọi điện tới khách sạn để thay đổi đặt phòng tiệc.",
     "Sau khi thay đổi, buổi tiệc sẽ có bao nhiêu người và tổ chức ở phòng nào?",
     "Cảm ơn quý khách đã gọi điện. Đây là bộ phận đặt tiệc của khách sạn ạ.",
     "À, về đặt chỗ buổi tiệc giao lưu ngày 12 tháng sau, tôi muốn thay đổi số người.",
@@ -816,6 +818,7 @@
     "50 người, phòng Sakura."
    ],
    "ja": [
+    "ホテルに電話して、宴会場の予約変更について話しています。",
     "変更後の宴会は、何名で、どの部屋で行われますか。",
     "お電話ありがとうございます。ホテル宴会予約担当でございます。",
     "あの、来月12日の懇親会の予約なんですが、人数を変更したくて。",
@@ -851,6 +854,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3b-scene.jpg\" alt=\"場面の絵：工場安全パトロールの指摘\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "工場で、安全パトロールの指摘について話しています。",
     "まだ実施されていない改善はどれですか。",
     "先週の安全パトロールで指摘した4点について、進み具合を確認させてください。",
     "はい。まず、通路の白線の引き直しは、昨日終わりました。",
@@ -873,6 +877,7 @@
     "消火器の点検シールの貼り替え"
    ],
    "vi": [
+    "Tại nhà máy, hai người trao đổi về các điểm nhắc nhở khi tuần tra an toàn.",
     "Việc cải thiện nào vẫn chưa được thực hiện?",
     "Cho tôi xác nhận tiến độ của 4 điểm đã chỉ ra trong đợt tuần tra an toàn tuần trước.",
     "Vâng. Trước hết, việc kẻ lại vạch trắng ở lối đi đã xong hôm qua.",
@@ -895,6 +900,7 @@
     "Dán lại tem kiểm tra của bình chữa cháy."
    ],
    "ja": [
+    "工場で、安全パトロールの指摘について話しています。",
     "まだ実施されていない改善はどれですか。",
     "先週の安全パトロールで指摘した4点について、進み具合を確認させてください。",
     "はい。まず、通路の白線の引き直しは、昨日終わりました。",
@@ -929,6 +935,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3c-scene.jpg\" alt=\"場面の絵：新規取引先との取引条件の交渉\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "新規取引先と、取引条件について交渉しています。",
     "合意した取引条件はどれですか。",
     "新規取引の条件について、ご相談させてください。取引限度額は500万円でお願いできますか。",
     "ありがとうございます。ただ、初回のお取引ですので、まずは300万円からお願いできないでしょうか。",
@@ -951,6 +958,7 @@
     "限度額500万円、月末締め翌々月末払い"
    ],
    "vi": [
+    "Hai bên đang đàm phán điều kiện giao dịch với đối tác mới.",
     "Điều kiện giao dịch đã thống nhất là gì?",
     "Cho phép tôi trao đổi về điều kiện giao dịch mới. Hạn mức giao dịch 5 triệu yên có được không ạ?",
     "Cảm ơn quý công ty. Tuy nhiên đây là lần giao dịch đầu tiên nên trước hết xin bắt đầu từ 3 triệu yên có được không ạ?",
@@ -973,6 +981,7 @@
     "Hạn mức 5 triệu yên, chốt cuối tháng, trả cuối tháng sau nữa."
    ],
    "ja": [
+    "新規取引先と、取引条件について交渉しています。",
     "合意した取引条件はどれですか。",
     "新規取引の条件について、ご相談させてください。取引限度額は500万円でお願いできますか。",
     "ありがとうございます。ただ、初回のお取引ですので、まずは300万円からお願いできないでしょうか。",
@@ -1007,6 +1016,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3d-scene.jpg\" alt=\"場面の絵：内定者への入社手続きの案内\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "内定者に、入社手続きについて案内しています。",
     "誓約書の提出期限はいつですか。",
     "入社手続きの書類について、ご案内いたします。入社式は4月1日です。",
     "はい、よろしくお願いいたします。書類の期限を教えてください。",
@@ -1029,6 +1039,7 @@
     "3月20日"
    ],
    "vi": [
+    "Nhân viên đang hướng dẫn thủ tục nhập công ty cho người đã nhận việc.",
     "Hạn nộp bản cam kết là khi nào?",
     "Tôi xin hướng dẫn về giấy tờ thủ tục vào công ty. Lễ vào công ty là ngày 1 tháng 4.",
     "Vâng, mong được giúp đỡ ạ. Xin cho tôi biết hạn của các giấy tờ.",
@@ -1051,6 +1062,7 @@
     "Ngày 20 tháng 3."
    ],
    "ja": [
+    "内定者に、入社手続きについて案内しています。",
     "誓約書の提出期限はいつですか。",
     "入社手続きの書類について、ご案内いたします。入社式は4月1日です。",
     "はい、よろしくお願いいたします。書類の期限を教えてください。",
@@ -1085,6 +1097,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3e-scene.jpg\" alt=\"場面の絵：商品改良の優先順位を決める会議\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "商品改良の優先順位を決める会議で、話しています。",
     "最初に取り組む改良はどれですか。",
     "顧客アンケートの結果が出ました。不満で一番多かったのは価格で、42パーセントでした。",
     "価格の引き下げは、すぐにできるんですか。",
@@ -1107,6 +1120,7 @@
     "バッテリーの持続時間の延長"
    ],
    "vi": [
+    "Trong cuộc họp quyết định thứ tự ưu tiên cải tiến sản phẩm.",
     "Việc cải tiến sẽ làm đầu tiên là gì?",
     "Kết quả khảo sát khách hàng đã có. Điều không hài lòng nhiều nhất là giá cả, chiếm 42 phần trăm.",
     "Giảm giá có làm ngay được không?",
@@ -1129,6 +1143,7 @@
     "Kéo dài thời gian sử dụng pin."
    ],
    "ja": [
+    "商品改良の優先順位を決める会議で、話しています。",
     "最初に取り組む改良はどれですか。",
     "顧客アンケートの結果が出ました。不満で一番多かったのは価格で、42パーセントでした。",
     "価格の引き下げは、すぐにできるんですか。",
@@ -1163,6 +1178,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3f-scene.jpg\" alt=\"場面の絵：移転先オフィスの内見\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "移転先のオフィスを見ながら、二人が話しています。",
     "移転先として選んだ物件について正しいものはどれですか。",
     "ここが候補のA物件ですね。駅から歩いて5分というのは、やはり便利です。",
     "ええ。面積は180平方メートルで、今のオフィスより少し狭いですね。",
@@ -1185,6 +1201,7 @@
     "駅から徒歩12分で、面積は180平方メートルである"
    ],
    "vi": [
+    "Hai người vừa xem văn phòng sắp chuyển tới vừa trao đổi.",
     "Điều nào đúng về bất động sản đã chọn làm nơi chuyển văn phòng đến?",
     "Đây là bất động sản ứng viên A nhỉ. Cách ga 5 phút đi bộ thì đúng là tiện lợi.",
     "Vâng. Diện tích 180 mét vuông, hơi hẹp hơn văn phòng hiện tại nhỉ.",
@@ -1207,6 +1224,7 @@
     "Cách ga 12 phút đi bộ, diện tích 180 mét vuông."
    ],
    "ja": [
+    "移転先のオフィスを見ながら、二人が話しています。",
     "移転先として選んだ物件について正しいものはどれですか。",
     "ここが候補のA物件ですね。駅から歩いて5分というのは、やはり便利です。",
     "ええ。面積は180平方メートルで、今のオフィスより少し狭いですね。",
@@ -1241,6 +1259,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3g-scene.jpg\" alt=\"場面の絵：配送先住所の変更と再配達\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "配送会社に電話して、配送先住所の変更について話しています。",
     "配送会社がまずすることは何ですか。",
     "荷物の配送先を変更したいんですが、引っ越しをしたばかりでして。",
     "かしこまりました。お名前と、新しいご住所を教えてください。",
@@ -1263,6 +1282,7 @@
     "担当ドライバーに連絡して配達を止める"
    ],
    "vi": [
+    "Một người gọi cho công ty giao hàng để đổi địa chỉ nhận hàng.",
     "Công ty giao hàng sẽ làm gì đầu tiên?",
     "Tôi muốn thay đổi địa chỉ giao hàng của kiện hàng, vì tôi vừa mới chuyển nhà.",
     "Tôi hiểu rồi ạ. Xin cho biết tên và địa chỉ mới của quý khách.",
@@ -1285,6 +1305,7 @@
     "Liên hệ tài xế phụ trách để dừng việc giao hàng."
    ],
    "ja": [
+    "配送会社に電話して、配送先住所の変更について話しています。",
     "配送会社がまずすることは何ですか。",
     "荷物の配送先を変更したいんですが、引っ越しをしたばかりでして。",
     "かしこまりました。お名前と、新しいご住所を教えてください。",
@@ -1319,6 +1340,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3h-scene.jpg\" alt=\"場面の絵：定期預金の満期後の運用相談\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "銀行で、定期預金の預け替えについて相談しています。",
     "預け替えを決めた定期預金はどれですか。",
     "定期預金が満期を迎えますので、預け替えのご相談ですね。",
     "はい。金利を教えていただけますか。",
@@ -1341,6 +1363,7 @@
     "3年もの、年1.0パーセント"
    ],
    "vi": [
+    "Một người đang tư vấn tại ngân hàng về việc gửi lại tiền gửi có kỳ hạn.",
     "Khoản tiền gửi có kỳ hạn đã quyết định gửi lại là khoản nào?",
     "Tiền gửi có kỳ hạn sắp đáo hạn nên quý khách muốn trao đổi về việc gửi lại đúng không ạ.",
     "Vâng. Anh cho tôi biết lãi suất được không ạ?",
@@ -1363,6 +1386,7 @@
     "Kỳ hạn 3 năm, lãi suất 1,0 phần trăm một năm."
    ],
    "ja": [
+    "銀行で、定期預金の預け替えについて相談しています。",
     "預け替えを決めた定期預金はどれですか。",
     "定期預金が満期を迎えますので、預け替えのご相談ですね。",
     "はい。金利を教えていただけますか。",
@@ -1397,6 +1421,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3i-scene.jpg\" alt=\"場面の絵：社内ポータル障害の復旧見通し\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "社内ポータルの障害について、二人が話しています。",
     "復旧の見通しについて正しいものはどれですか。",
     "社内ポータルの障害について、現在の状況を教えてください。",
     "はい。今朝からログインできない状態が続いていますが、原因はデータベースサーバーの故障と分かりました。",
@@ -1419,6 +1444,7 @@
     "すでに完全に復旧している"
    ],
    "vi": [
+    "Hai người đang trao đổi về sự cố cổng thông tin nội bộ.",
     "Điều nào đúng về triển vọng khôi phục?",
     "Về sự cố cổng thông tin nội bộ, cho tôi biết tình hình hiện tại.",
     "Vâng. Từ sáng nay tình trạng không đăng nhập được vẫn tiếp diễn, nhưng nguyên nhân đã rõ là hỏng máy chủ cơ sở dữ liệu ạ.",
@@ -1441,6 +1467,7 @@
     "Đã khôi phục hoàn toàn rồi."
    ],
    "ja": [
+    "社内ポータルの障害について、二人が話しています。",
     "復旧の見通しについて正しいものはどれですか。",
     "社内ポータルの障害について、現在の状況を教えてください。",
     "はい。今朝からログインできない状態が続いていますが、原因はデータベースサーバーの故障と分かりました。",
@@ -1475,6 +1502,7 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-L3j-scene.jpg\" alt=\"場面の絵：出荷前検査で不良が見つかったロット\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "出荷前検査の結果について、二人が話しています。",
     "このロットについて、どのように判断しましたか。",
     "出荷前の抜取検査の結果が出ました。1000個のロットから50個を調べたところ、不良が3個見つかりました。",
     "3個ですか。基準では、不良は1個まででしたね。",
@@ -1497,6 +1525,7 @@
     "ロット全体を廃棄する"
    ],
    "vi": [
+    "Hai người đang trao đổi về kết quả kiểm tra trước khi xuất hàng.",
     "Về lô hàng này, họ đã quyết định như thế nào?",
     "Kết quả kiểm tra lấy mẫu trước khi xuất hàng đã có. Kiểm tra 50 cái trong lô 1000 cái thì phát hiện 3 cái lỗi.",
     "3 cái ạ. Theo tiêu chuẩn thì lỗi tối đa là 1 cái nhỉ.",
@@ -1519,6 +1548,7 @@
     "Hủy bỏ toàn bộ lô hàng."
    ],
    "ja": [
+    "出荷前検査の結果について、二人が話しています。",
     "このロットについて、どのように判断しましたか。",
     "出荷前の抜取検査の結果が出ました。1000個のロットから50個を調べたところ、不良が3個見つかりました。",
     "3個ですか。基準では、不良は1個まででしたね。",
@@ -1553,31 +1583,34 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-LR1-Q26-scene.jpg\" alt=\"場面の絵：留守番電話：納期前倒しの依頼\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "取引先から、留守番電話にメッセージが入っています。",
+    "まず確認すべきことは何ですか。",
     "お世話になっております。青葉商事の鈴木です。",
     "納期の件でご連絡いたしました。20日に納品予定の部品なんですが、15日に前倒ししていただけないでしょうか。",
     "弊社の生産ラインの都合で、どうしても早く必要になりまして。",
     "在庫の状況によっては難しいこともあるかと思いますが、ご確認いただけますと助かります。",
     "明日の午前中までに、可否をご連絡いただけますでしょうか。",
-    "お手数をおかけしますが、よろしくお願いいたします。",
-    "まず確認すべきことは何ですか。"
+    "お手数をおかけしますが、よろしくお願いいたします。"
    ],
    "vi": [
+    "Đối tác để lại lời nhắn trong hộp thư thoại.",
+    "Điều cần xác nhận trước tiên là gì?",
     "Tôi là Suzuki của Aoba Shoji, cảm ơn quý công ty đã luôn giúp đỡ.",
     "Tôi liên hệ về việc thời hạn giao hàng. Linh kiện dự định giao ngày 20, quý công ty có thể giao sớm lên ngày 15 được không ạ?",
     "Do dây chuyền sản xuất của công ty chúng tôi, chúng tôi nhất thiết cần sớm hơn.",
     "Tôi nghĩ tùy tình trạng tồn kho có thể sẽ khó, nhưng nếu quý công ty xác nhận giúp được thì rất cảm ơn.",
     "Trước trưa mai, quý công ty liên hệ cho biết được hay không giúp tôi được không ạ?",
-    "Xin lỗi vì làm phiền, mong quý công ty giúp đỡ ạ.",
-    "Việc cần xác nhận trước tiên là gì?"
+    "Xin lỗi vì làm phiền, mong quý công ty giúp đỡ ạ."
    ],
    "ja": [
+    "取引先から、留守番電話にメッセージが入っています。",
+    "まず確認すべきことは何ですか。",
     "お世話になっております。青葉商事の鈴木です。",
     "納期の件でご連絡いたしました。20日に納品予定の部品なんですが、15日に前倒ししていただけないでしょうか。",
     "弊社の生産ラインの都合で、どうしても早く必要になりまして。",
     "在庫の状況によっては難しいこともあるかと思いますが、ご確認いただけますと助かります。",
     "明日の午前中までに、可否をご連絡いただけますでしょうか。",
-    "お手数をおかけしますが、よろしくお願いいたします。",
-    "まず確認すべきことは何ですか。"
+    "お手数をおかけしますが、よろしくお願いいたします。"
    ],
    "label": "状況把握"
   },
@@ -1592,31 +1625,34 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-LR1-Q27-scene.jpg\" alt=\"場面の絵：社内放送：防災訓練とエレベーター停止\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "社内放送で、防災訓練についてお知らせしています。",
+    "訓練中、社員はどうすべきですか。",
     "社内放送でお知らせいたします。本日午後2時から、防災訓練を行います。",
     "訓練中、エレベーターは午後2時から2時30分まで停止いたします。",
     "社員の皆様は、階段を使って、駐車場の避難場所へ移動してください。",
     "荷物は持たずに、落ち着いて行動してください。",
     "避難場所では、部署ごとに点呼を行います。",
-    "訓練は午後2時30分に終了する予定です。ご協力をお願いいたします。",
-    "訓練中、社員はどうすべきですか。"
+    "訓練は午後2時30分に終了する予定です。ご協力をお願いいたします。"
    ],
    "vi": [
+    "Loa nội bộ thông báo về buổi diễn tập phòng chống thiên tai.",
+    "Trong lúc diễn tập, nhân viên nên làm gì?",
     "Xin thông báo qua loa nội bộ. Từ 2 giờ chiều hôm nay sẽ tiến hành diễn tập phòng chống thiên tai.",
     "Trong lúc diễn tập, thang máy sẽ dừng từ 2 giờ đến 2 giờ 30 chiều.",
     "Toàn thể nhân viên xin dùng cầu thang bộ di chuyển đến nơi sơ tán ở bãi đỗ xe.",
     "Xin đừng mang theo hành lý và hãy hành động bình tĩnh.",
     "Tại nơi sơ tán sẽ điểm danh theo từng bộ phận.",
-    "Diễn tập dự định kết thúc lúc 2 giờ 30 chiều. Mong mọi người hợp tác.",
-    "Trong lúc diễn tập, nhân viên phải làm gì?"
+    "Diễn tập dự định kết thúc lúc 2 giờ 30 chiều. Mong mọi người hợp tác."
    ],
    "ja": [
+    "社内放送で、防災訓練についてお知らせしています。",
+    "訓練中、社員はどうすべきですか。",
     "社内放送でお知らせいたします。本日午後2時から、防災訓練を行います。",
     "訓練中、エレベーターは午後2時から2時30分まで停止いたします。",
     "社員の皆様は、階段を使って、駐車場の避難場所へ移動してください。",
     "荷物は持たずに、落ち着いて行動してください。",
     "避難場所では、部署ごとに点呼を行います。",
-    "訓練は午後2時30分に終了する予定です。ご協力をお願いいたします。",
-    "訓練中、社員はどうすべきですか。"
+    "訓練は午後2時30分に終了する予定です。ご協力をお願いいたします。"
    ],
    "label": "状況把握"
   },
@@ -1631,34 +1667,37 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-LR1-Q28-scene.jpg\" alt=\"場面の絵：上司の指示：会議資料の差し替え\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "上司が部下に、会議資料について指示しています。",
+    "まだやっていないことはどれですか。",
     "明日の会議資料、数字が変わったので差し替えをお願いします。",
     "はい。会議室の変更と、参加者への連絡は済んでいます。",
     "議題に予算の件を追加する話はどうなりましたか。",
     "議題への追加も終わっています。修正版のデータも受け取りました。",
     "印刷はもうしましたか。",
     "いいえ、最終の数字の確認がまだなので、印刷はしていません。",
-    "分かりました。確認が終わってから印刷してください。",
-    "まだやっていないことはどれですか。"
+    "分かりました。確認が終わってから印刷してください。"
    ],
    "vi": [
+    "Cấp trên chỉ thị cho cấp dưới về tài liệu cuộc họp.",
+    "Điều nào chưa được làm?",
     "Tài liệu cuộc họp ngày mai, số liệu đã thay đổi nên nhờ em thay thế giúp.",
     "Vâng ạ. Việc đổi phòng họp và liên hệ với người tham dự đã xong rồi ạ.",
     "Việc thêm vấn đề ngân sách vào chương trình họp thế nào rồi?",
     "Thêm vào chương trình cũng xong rồi ạ. Dữ liệu bản sửa em cũng đã nhận rồi.",
     "Đã in chưa?",
     "Chưa ạ, vì việc xác nhận số liệu cuối cùng vẫn chưa xong nên em chưa in.",
-    "Tôi hiểu rồi. Xác nhận xong rồi hãy in nhé.",
-    "Việc nào vẫn chưa làm?"
+    "Tôi hiểu rồi. Xác nhận xong rồi hãy in nhé."
    ],
    "ja": [
+    "上司が部下に、会議資料について指示しています。",
+    "まだやっていないことはどれですか。",
     "明日の会議資料、数字が変わったので差し替えをお願いします。",
     "はい。会議室の変更と、参加者への連絡は済んでいます。",
     "議題に予算の件を追加する話はどうなりましたか。",
     "議題への追加も終わっています。修正版のデータも受け取りました。",
     "印刷はもうしましたか。",
     "いいえ、最終の数字の確認がまだなので、印刷はしていません。",
-    "分かりました。確認が終わってから印刷してください。",
-    "まだやっていないことはどれですか。"
+    "分かりました。確認が終わってから印刷してください。"
    ],
    "label": "状況把握"
   },
@@ -1673,34 +1712,37 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-LR1-Q29-scene.jpg\" alt=\"場面の絵：訪問先で担当者が不在\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "訪問者が、取引先の受付で担当者を待っています。",
+    "訪問者はこの後どうすることにしましたか。",
     "午後3時に営業部の山田様とお約束をいただいております。",
     "申し訳ございません。山田は急な会議が入りまして、午後4時まで戻れません。",
     "そうですか。私は午後3時40分に別の会社へ行かなければならないんです。",
     "お待ちいただくのは難しいですね。会議室でお待ちになることもできますが。",
     "ありがとうございます。今日は資料を受付に預けさせてください。",
     "かしこまりました。山田に必ずお渡しします。",
-    "明日、改めてお電話して、ご説明の日時を決めさせていただきます。",
-    "訪問者はこの後どうすることにしましたか。"
+    "明日、改めてお電話して、ご説明の日時を決めさせていただきます。"
    ],
    "vi": [
+    "Khách đến thăm đang chờ người phụ trách tại quầy lễ tân của đối tác.",
+    "Khách đến thăm đã quyết định làm gì sau đó?",
     "Tôi có hẹn với anh Yamada của phòng kinh doanh lúc 3 giờ chiều.",
     "Xin lỗi quý khách ạ. Anh Yamada có cuộc họp đột xuất nên đến 4 giờ chiều mới quay lại được.",
     "Vậy ạ. Tôi phải đến một công ty khác lúc 3 giờ 40 chiều.",
     "Chờ đợi thì khó nhỉ. Quý khách cũng có thể chờ ở phòng họp ạ.",
     "Cảm ơn cô. Hôm nay xin cho tôi gửi tài liệu ở quầy lễ tân.",
     "Tôi hiểu rồi ạ. Tôi nhất định sẽ đưa cho anh Yamada.",
-    "Ngày mai tôi sẽ gọi điện lại để quyết định ngày giờ thuyết trình.",
-    "Khách đến thăm đã quyết định làm gì sau đó?"
+    "Ngày mai tôi sẽ gọi điện lại để quyết định ngày giờ thuyết trình."
    ],
    "ja": [
+    "訪問者が、取引先の受付で担当者を待っています。",
+    "訪問者はこの後どうすることにしましたか。",
     "午後3時に営業部の山田様とお約束をいただいております。",
     "申し訳ございません。山田は急な会議が入りまして、午後4時まで戻れません。",
     "そうですか。私は午後3時40分に別の会社へ行かなければならないんです。",
     "お待ちいただくのは難しいですね。会議室でお待ちになることもできますが。",
     "ありがとうございます。今日は資料を受付に預けさせてください。",
     "かしこまりました。山田に必ずお渡しします。",
-    "明日、改めてお電話して、ご説明の日時を決めさせていただきます。",
-    "訪問者はこの後どうすることにしましたか。"
+    "明日、改めてお電話して、ご説明の日時を決めさせていただきます。"
    ],
    "label": "状況把握"
   },
@@ -1715,6 +1757,8 @@
    ],
    "mat": "<div style=\"margin:18px 22px 2px;text-align:center\"><img src=\"assets/mock8-LR1-Q30-scene.jpg\" alt=\"場面の絵：領収書がない返金の相談\" style=\"max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px\"></div>",
    "lines": [
+    "お客さまが、商品の返金について店員に相談しています。",
+    "店員がまずすべきことは何ですか。",
     "先週買った電気ケトルが、すぐに壊れてしまったんです。返金してもらえますか。",
     "申し訳ございません。領収書はお持ちでしょうか。",
     "それが、なくしてしまいまして。クレジットカードで払いました。",
@@ -1722,10 +1766,11 @@
     "本当ですか。購入日は先週の土曜日です。",
     "ありがとうございます。まず購入履歴を確認してから、返金の手続きをご案内いたします。",
     "分かりました。すぐに現金で返してもらえるわけではないんですね。",
-    "はい、確認と店長の承認が必要ですので、少々お時間をください。",
-    "店員がまずすべきことは何ですか。"
+    "はい、確認と店長の承認が必要ですので、少々お時間をください。"
    ],
    "vi": [
+    "Khách hàng trao đổi với nhân viên cửa hàng về việc hoàn tiền sản phẩm.",
+    "Nhân viên cửa hàng nên làm gì trước tiên?",
     "Ấm điện tôi mua tuần trước đã hỏng ngay. Tôi có được hoàn tiền không?",
     "Xin lỗi quý khách ạ. Quý khách có mang theo biên lai không ạ?",
     "Cái đó tôi làm mất rồi. Tôi đã thanh toán bằng thẻ tín dụng.",
@@ -1733,10 +1778,11 @@
     "Thật ạ? Ngày mua là thứ Bảy tuần trước.",
     "Cảm ơn quý khách. Trước hết chúng tôi sẽ xác nhận lịch sử mua hàng, rồi hướng dẫn thủ tục hoàn tiền.",
     "Tôi hiểu rồi. Không phải là được trả tiền mặt ngay nhỉ.",
-    "Vâng, cần xác nhận và sự phê duyệt của cửa hàng trưởng nên xin quý khách chờ một chút ạ.",
-    "Nhân viên cửa hàng phải làm gì trước tiên?"
+    "Vâng, cần xác nhận và sự phê duyệt của cửa hàng trưởng nên xin quý khách chờ một chút ạ."
    ],
    "ja": [
+    "お客さまが、商品の返金について店員に相談しています。",
+    "店員がまずすべきことは何ですか。",
     "先週買った電気ケトルが、すぐに壊れてしまったんです。返金してもらえますか。",
     "申し訳ございません。領収書はお持ちでしょうか。",
     "それが、なくしてしまいまして。クレジットカードで払いました。",
@@ -1744,8 +1790,7 @@
     "本当ですか。購入日は先週の土曜日です。",
     "ありがとうございます。まず購入履歴を確認してから、返金の手続きをご案内いたします。",
     "分かりました。すぐに現金で返してもらえるわけではないんですね。",
-    "はい、確認と店長の承認が必要ですので、少々お時間をください。",
-    "店員がまずすべきことは何ですか。"
+    "はい、確認と店長の承認が必要ですので、少々お時間をください。"
    ],
    "label": "状況把握"
   },
@@ -4316,6 +4361,8 @@
    "explain_en": "The announcement says the pass case is kept by General Affairs and asks the owner 「総務部までお越しください」 by 5 p.m. today. Option 4 is attractive because meeting room B on the 3rd floor is where it was found, but that is not where it can be picked up.",
    "explain_ja": "放送では、パスケースは総務部で預かっており、本日午後5時までに「総務部までお越しください」と案内されています。4の3階の会議室Bは見つかった場所であって、受け取る場所ではありません。",
    "lines": [
+    "落とし物についてのお知らせを聞いてください。",
+    "落とし物はどこで受け取ることができますか。",
     "社内放送でお知らせします。3階の会議室Bで、社員証の入った黒いパスケースが見つかりました。",
     "お心当たりの方は、総務部までお越しください。本日午後5時までお預かりしています。",
     "なお、1階の受付ではお渡しできませんので、ご注意ください。",
@@ -4331,6 +4378,8 @@
     "正解は３番です。"
    ],
    "vi": [
+    "Hãy nghe thông báo về đồ thất lạc.",
+    "Đồ thất lạc có thể nhận ở đâu?",
     "Xin thông báo qua loa nội bộ. Tại phòng họp B tầng 3 đã tìm thấy một ví đựng thẻ màu đen có thẻ nhân viên bên trong.",
     "Ai có liên quan xin đến phòng tổng vụ. Chúng tôi giữ giúp đến 5 giờ chiều hôm nay.",
     "Lưu ý, tại quầy lễ tân tầng 1 chúng tôi không thể trao trả, xin chú ý ạ.",
@@ -4346,6 +4395,8 @@
     "Đáp án đúng là số 3."
    ],
    "ja": [
+    "落とし物についてのお知らせを聞いてください。",
+    "落とし物はどこで受け取ることができますか。",
     "社内放送でお知らせします。3階の会議室Bで、社員証の入った黒いパスケースが見つかりました。",
     "お心当たりの方は、総務部までお越しください。本日午後5時までお預かりしています。",
     "なお、1階の受付ではお渡しできませんので、ご注意ください。",
@@ -4383,30 +4434,33 @@
    "explain_en": "The boss instructs 「数字を最終確認してから、課長に送ってください」, and the subordinate repeats exactly that first task. Option 1 is attractive because printing is routine before a meeting, but printing is forbidden until the section chief approves, and approval has not come yet.",
    "explain_ja": "上司は「数字を最終確認してから、課長に送ってください」と伝言し、部下もまずその作業をすると確認しています。1の印刷は会議前の通常の作業ですが、課長の承認が出るまではしないよう指示されており、承認はまだです。",
    "lines": [
+    "会議の資料についての伝言を聞いてください。",
+    "部下がまずすることは何ですか。",
     "明日の会議の資料について、伝言です。数字を最終確認してから、課長に送ってください。",
     "はい。印刷もしておきましょうか。",
     "印刷は、課長の承認が出るまでしないでください。承認はまだなんです。",
     "分かりました。まず数字を確認して、課長にお送りします。",
     "お願いします。取引先への連絡は、私がしておきます。",
-    "部下がまずすることは何ですか。",
     "正解は２番です。"
    ],
    "vi": [
+    "Hãy nghe lời nhắn về tài liệu cuộc họp.",
+    "Cấp dưới sẽ làm gì trước tiên?",
     "Về tài liệu cuộc họp ngày mai, đây là lời nhắn. Xác nhận số liệu lần cuối rồi gửi cho trưởng phòng nhé.",
     "Vâng ạ. Em in luôn có được không ạ?",
     "In thì đừng làm cho đến khi có phê duyệt của trưởng phòng. Phê duyệt vẫn chưa có.",
     "Em hiểu rồi ạ. Trước hết em xác nhận số liệu rồi gửi cho trưởng phòng.",
     "Nhờ em nhé. Liên hệ với đối tác thì tôi sẽ làm.",
-    "Cấp dưới sẽ làm gì trước tiên?",
     "Đáp án đúng là số 2."
    ],
    "ja": [
+    "会議の資料についての伝言を聞いてください。",
+    "部下がまずすることは何ですか。",
     "明日の会議の資料について、伝言です。数字を最終確認してから、課長に送ってください。",
     "はい。印刷もしておきましょうか。",
     "印刷は、課長の承認が出るまでしないでください。承認はまだなんです。",
     "分かりました。まず数字を確認して、課長にお送りします。",
     "お願いします。取引先への連絡は、私がしておきます。",
-    "部下がまずすることは何ですか。",
     "正解は２番です。"
    ],
    "audio": "assets/mock8-LR1-renshu.mp3"
