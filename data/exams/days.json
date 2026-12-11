@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
- "totalDays": 38,
- "totalQuestions": 444,
+ "totalDays": 39,
+ "totalQuestions": 456,
  "days": [
   {
    "day": 1,
@@ -2052,6 +2052,75 @@
    "dataUrl": "data/exams/day38.json",
    "hasJs": false,
    "sizeBytes": 42597
+  },
+  {
+   "day": 39,
+   "id": "day39",
+   "tag": "ngay-39",
+   "type": "choukai",
+   "typeLabel": {
+    "ja": "聴解",
+    "vi": "Nghe hiểu",
+    "en": "Listening"
+   },
+   "title": "第39回 — 練習 聴解",
+   "titleHtml": "第39回 — 練習 <span class=\"jp\">聴解</span>",
+   "subtitle": "4セット · 12問 · <span class=\"jp\">場面把握</span>（店舗・接客） · <span class=\"jp\">発言聴解</span>（顧客訪問） · <span class=\"jp\">総合聴解</span>（在庫・発注 + 契約更新） · 2026年12月11日（金）",
+   "timeSeconds": 2400,
+   "timeMinutes": 40,
+   "questionCount": 12,
+   "segmentCount": 4,
+   "segLabel": "セット",
+   "segments": [
+    {
+     "index": 1,
+     "title": "セット1 — 場面把握（店舗・接客）",
+     "mp3": null
+    },
+    {
+     "index": 2,
+     "title": "セット2 — 発言聴解（顧客訪問）",
+     "mp3": null
+    },
+    {
+     "index": 3,
+     "title": "セット3 — 総合聴解（在庫・発注）",
+     "mp3": null
+    },
+    {
+     "index": 4,
+     "title": "セット4 — 総合聴解（契約更新）",
+     "mp3": null
+    }
+   ],
+   "ansFormat": "number",
+   "media": {
+    "audio": [
+     "assets/day39-L1-q1.mp3",
+     "assets/day39-L1-q2.mp3",
+     "assets/day39-L1-q3.mp3",
+     "assets/day39-L2-q4.mp3",
+     "assets/day39-L2-q5.mp3",
+     "assets/day39-L2-q6.mp3",
+     "assets/day39-L3-q7.mp3",
+     "assets/day39-L3-q8.mp3",
+     "assets/day39-L3-q9.mp3",
+     "assets/day39-L4-q10.mp3",
+     "assets/day39-L4-q11.mp3",
+     "assets/day39-L4-q12.mp3"
+    ],
+    "images": [
+     "assets/day39-L1a-scene.jpg",
+     "assets/day39-L1b-scene.jpg",
+     "assets/day39-L1c-scene.jpg",
+     "assets/day39-seg2-q4.jpg",
+     "assets/day39-seg2-q5.jpg",
+     "assets/day39-seg2-q6.jpg"
+    ]
+   },
+   "dataUrl": "data/exams/day39.json",
+   "hasJs": false,
+   "sizeBytes": 68756
   }
  ]
 }
