@@ -10,8 +10,8 @@
      permanently disabled for the session once any exam/library/card view
      is opened (ads must never appear on exam or navigation screens). -->
 <link rel="icon" href="data:,">
-<title>BJT模擬試験 — 無料の模擬テスト7セット | BJT対策</title>
-<meta name="description" content="BJT（ビジネス日本語能力テスト）の無料模擬試験7セット。本番形式の3部構成、1問ずつ表示のCBT画面、音声・画像付き。解答後は日本語・ベトナム語・英語の解説で復習できます。">
+<title>BJT模擬試験 — 無料の模擬テスト8セット | BJT対策</title>
+<meta name="description" content="BJT（ビジネス日本語能力テスト）の無料模擬試験8セット。本番形式の3部構成、1問ずつ表示のCBT画面、音声・画像付き。解答後は日本語・ベトナム語・英語の解説で復習できます。">
 <meta name="keywords" content="BJT, BJT対策, BJT問題, Business Japanese, 聴解, 読解, 聴読解, ビジネス日本語, JLPT, BJT online">
 <link rel="canonical" href="https://kingsoft2109.github.io/bjt-learn/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -507,10 +507,10 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 </style>
 <style>
 /* Single-question display sizing for full mocks 1-5 (pilot 2026-11-26) */
-#examMock1 .q-text,#examMock2 .q-text,#examMock3 .q-text,#examMock4 .q-text,#examMock5 .q-text,#examMock7 .q-text,#examMock8 .q-text{font-size:21px;line-height:1.75}
-#examMock1 .d1opt,#examMock2 .d1opt,#examMock3 .d1opt,#examMock4 .d1opt,#examMock5 .d1opt,#examMock7 .d1opt,#examMock8 .d1opt{font-size:17px;padding:16px 18px}
-#examMock1 .seg-group,#examMock2 .seg-group,#examMock3 .seg-group,#examMock4 .seg-group,#examMock5 .seg-group,#examMock7 .seg-group,#examMock8 .seg-group{max-width:1020px;margin-left:auto;margin-right:auto}
-#examMock1 .qcard img,#examMock2 .qcard img,#examMock3 .qcard img,#examMock4 .qcard img,#examMock5 .qcard img,#examMock7 .qcard img,#examMock8 .qcard img{max-height:54vh}
+#examMock1 .q-text,#examMock2 .q-text,#examMock3 .q-text,#examMock4 .q-text,#examMock5 .q-text,#examMock7 .q-text,#examMock8 .q-text,#examMock9 .q-text{font-size:21px;line-height:1.75}
+#examMock1 .d1opt,#examMock2 .d1opt,#examMock3 .d1opt,#examMock4 .d1opt,#examMock5 .d1opt,#examMock7 .d1opt,#examMock8 .d1opt,#examMock9 .d1opt{font-size:17px;padding:16px 18px}
+#examMock1 .seg-group,#examMock2 .seg-group,#examMock3 .seg-group,#examMock4 .seg-group,#examMock5 .seg-group,#examMock7 .seg-group,#examMock8 .seg-group,#examMock9 .seg-group{max-width:1020px;margin-left:auto;margin-right:auto}
+#examMock1 .qcard img,#examMock2 .qcard img,#examMock3 .qcard img,#examMock4 .qcard img,#examMock5 .qcard img,#examMock7 .qcard img,#examMock8 .qcard img,#examMock9 .qcard img{max-height:54vh}
 </style>
 <script src="js/i18n.js"></script>
 </head>
@@ -537,6 +537,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
       <option value="mock6">模擬試験 BJT 06 — 35問 · 総合</option>
       <option value="mock7">模擬試験 BJT 07 — 80問 · 3部</option>
       <option value="mock8">模擬試験 BJT 08 — 80問 · 3部</option>
+      <option value="mock9">模擬試験 BJT 09 — 80問 · 3部</option>
     </select>
   </div>
   <div class="tabs" role="tablist" aria-label="問題を選ぶ">
@@ -547,6 +548,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     <button class="tab" id="tabMock5" onclick="switchExam('mock5')">模擬試験 BJT 05 — 80問 · 3部</button>
     <button class="tab" id="tabMock7" onclick="switchExam('mock7')">模擬試験 BJT 07 — 80問 · 3部</button>
     <button class="tab" id="tabMock8" onclick="switchExam('mock8')">模擬試験 BJT 08 — 80問 · 3部</button>
+    <button class="tab" id="tabMock9" onclick="switchExam('mock9')">模擬試験 BJT 09 — 80問 · 3部</button>
     <button class="tab" id="tabDemo" style="display:none" aria-hidden="true"></button>
   </div>
 </div>
@@ -1474,6 +1476,136 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     </div>
   </div>
 </main>
+<main class="wrap hidden" id="examMock9">
+  <div class="cbt-head">
+    <div>
+      <h1>模擬試験 BJT 09 — 80問 · 総合</h1>
+      <div class="sub">実際の試験とまったく同じ形式：80問 · 3部連続 · 合計約105分</div>
+      <div class="mode-row" id="mk9AudioModeRow">
+        <span class="lbl" data-i18n="mode">モード：</span>
+        <button class="mode-btn active" id="mk9ModeReal" onclick="setModeMk9('real')" data-i18n="modeReal">本番 — 音声は1回だけ再生</button>
+        <button class="mode-btn" id="mk9ModePrac" onclick="setModeMk9('practice')" data-i18n="modePractice">練習 — 聞き直し可能</button>
+      </div>
+    </div>
+    <div class="cbt-timer">
+      <div class="t" id="mk9Timer">45:00</div>
+      <div class="lbl" data-i18n="partTime">現在の部の時間</div>
+    </div>
+  </div>
+
+  <div class="mk-stepper" id="mk9Stepper" aria-label="3部の進捗">
+    <div class="mk-step" id="mk9Step1"><b class="jp">第1部 — 聴解</b>25問 · 45分<span class="st" id="mk9StepSt1" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk9Step2"><b class="jp">第2部 — 聴読解</b>25問 · 30分<span class="st" id="mk9StepSt2" data-i18n="notStarted">未開始</span></div>
+    <div class="mk-step" id="mk9Step3"><b class="jp">第3部 — 読解</b>30問 · 30分<span class="st" id="mk9StepSt3" data-i18n="notStarted">未開始</span></div>
+  </div>
+
+  <section class="start-panel" id="mk9Start">
+    <h2>模擬試験の説明 — 始める前にルールをよく読んでください</h2>
+    <div class="start-grid">
+      <div>
+        <ul>
+          <li>全体は <strong>80問</strong> chia <strong>3部</strong> 実際の試験の順序どおりに連続して行い、合計時間は約 <strong>105分</strong>.</li>
+          <li><strong>部のロック規則（本番同様）：</strong> 各部には専用のタイマーがあります。 <strong>時間切れ</strong> になるか、 <strong>部を提出</strong>ボタンを押すと、その部は <strong>すぐにロック</strong> され、自動的に次の部へ進みます — <strong>前の部には戻れません</strong>、答えを見直す場合も含みます。</li>
+          <li>各部では、同じセット（同じ音声／資料）の問題は <strong>1画面にまとめて</strong>表示されます。 <strong>問題一覧</strong> の列で問題へジャンプし、ボタン <strong>← 前の問題／次の問題 →</strong> または <kbd>←</kbd> <kbd>→</kbd> キーで移動し、 <kbd>A</kbd>–<kbd>D</kbd> キーで答えを選びます。各問題で選べる答えは正確に <strong>1つ</strong> だけです。自信のない問題は押してください： <strong>⚑ フラグ</strong>.</li>
+          <li>音声は録音済みのMP3ファイルです。 <strong>話者の名前は読み上げません</strong>。 <strong>本番</strong>モードでは、各音声は <strong>1回だけ</strong>再生されます。 <strong>練習</strong> モードでは聞き直しできます。</li>
+          <li><strong>答え、解説、トランスクリプトは、第3部を提出した後にのみ表示されます。</strong> 結果には、部ごとのスコア、全体のスコア（/80）、 <strong>推定</strong> 換算の800点満点のスコアと参考レベルが表示されます。</li>
+        </ul>
+        <div class="mk-partcards">
+          <div class="mk-partcard"><b class="jp">第1部 — 聴解</b><p>25問 · 45分<br>場面把握 · 発言聴解 · 総合聴解</p></div>
+          <div class="mk-partcard"><b class="jp">第2部 — 聴読解</b><p>25問 · 30分<br>音声を聞きながらメモ、見積書、スケジュール、価格表、メールを読む</p></div>
+          <div class="mk-partcard"><b class="jp">第3部 — 読解</b><p>30問 · 30分<br>語彙・文法 · 表現読解 · 掲示・新聞記事・議事録を読む</p></div>
+        </div>
+        <div id="mk9SessRow" class="hidden" style="display:none;margin-top:16px">
+          <div class="mode-row" style="margin-top:0">
+            <span class="lbl" data-i18n="v2SessLabel">受験形式：</span>
+            <button class="mode-btn" id="mk9SessTest" type="button" data-i18n="v2SessTest">模擬試験 — 本番形式（順番どおり・移動不可）</button>
+            <button class="mode-btn" id="mk9SessPrac" type="button" data-i18n="v2SessPrac">練習 — 自由に移動・聞き直し可能</button>
+          </div>
+          <p class="note" id="mk9SessNote" style="margin-top:8px"></p>
+          <div id="mk9ResumeRow" class="hidden" style="display:none;margin-top:10px">
+            <p style="margin:0">
+              <button class="btn btn-primary" id="mk9ResumeBtn" type="button" data-i18n="v2ResumeBtn">▶ 途中から再開する</button>
+              <button class="btn btn-ghost" id="mk9DiscardBtn" type="button" data-i18n="v2Discard">破棄して最初から</button>
+            </p>
+            <p class="note" id="mk9ResumeInfo" style="margin-top:6px"></p>
+          </div>
+          <div id="mk9History"></div>
+        </div>
+        <p style="margin-top:14px"><button class="btn btn-primary" id="mk9StartBtn" type="button" style="font-size:16px" onclick="startMock9()">第1部を開始 — 聴解</button></p>
+        <p class="start-status" id="mk9StartStatus" role="status" aria-live="polite"></p>
+        <p class="note js-warn" id="mk9JsWarn">ページを読み込み中… もし <strong>開始</strong> ボタンが反応しない場合は、数秒待ってページの読み込みを終わらせるか、このページを Chrome / Safari ブラウザで開いてもう一度押してください。</p>
+      </div>
+      <div>
+        <div class="candidate" aria-label="模擬試験 BJT 09の情報">
+          <div><span data-i18n="subject">科目</span><b class="jp">BJT — 模擬試験 09</b></div>
+          <div><span data-i18n="qCount">問題数</span><b>80問 · 3部</b></div>
+          <div><span data-i18n="timeLabel">時間</span><b>約105分（45 + 30 + 30）</b></div>
+          <div><span data-i18n="structure">構成</span><b class="jp">聴解 25 · 聴読解 25 · 読解 30</b></div>
+          <div><span data-i18n="rules">ルール</span><b>時間切れ／部提出 → 部をロックし、戻れません</b></div>
+        </div>
+        <div class="note" style="margin-top:14px"><strong>注意：</strong> 開始前に静かな時間を約105分確保してください。途中で別の問題のタブに切り替えても、現在の部のタイマーは動き続けます。</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mk-partbanner hidden" id="mk9PartBanner" role="status"></div>
+
+  <section id="mk9Exam" class="hidden">
+    <div class="cbt-layout">
+      <aside class="palette" aria-label="現在の部の問題一覧">
+        <h3 id="mk9PalTitle">問題一覧 — 第1部</h3>
+        <div class="count" id="mk9PalCount">回答済み 0 / 25</div>
+        <div class="pal-grid" id="mk9PalGrid"></div>
+        <div class="legend">
+          <span><i style="background:var(--card)"></i><span data-i18n="unanswered">未回答</span></span>
+          <span><i style="background:var(--ok);border-color:var(--ok)"></i><span data-i18n="answeredMark">選択済み</span></span>
+          <span><i style="background:var(--card);outline:3px solid var(--accent);outline-offset:-1px"></i><span data-i18n="showing">表示中</span></span>
+          <span data-i18n="flaggedMark">⚑ フラグ済み</span>
+        </div>
+        <button class="btn btn-primary submit-wide" id="mk9SubmitBtnSide" type="button" onclick="mk9AskSubmitPart()" data-i18n="submitPart">この部を提出</button>
+        <div class="kbd-hint">ショートカット： <kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> 答えを選択 · <kbd>←</kbd> <kbd>→</kbd> 問題を移動（現在の部内）</div>
+      </aside>
+      <div class="cbt-main">
+        <div id="mk9Groups" aria-label="現在の部のセットと問題"></div>
+        <div class="cbt-footnav">
+          <button class="nav-btn" id="mk9PrevBtn" type="button" onclick="mk9PrevQ()" data-i18n="prevQ">← 前の問題</button>
+          <span class="foot-status" id="mk9FootStatus">問題 1 / 80</span>
+          <button class="nav-btn primary" id="mk9NextBtn" type="button" onclick="mk9NextQ()" data-i18n="nextQ">次の問題 →</button>
+        </div>
+      </div>
+    </div>
+    <div class="d1-submitbar">
+      <p id="mk9SubmitHint">この部の回答済み 0 / 25問。</p>
+      <button class="btn btn-primary" id="mk9SubmitBtnBottom" type="button" style="font-size:16px;padding:14px 34px" onclick="mk9AskSubmitPart()" data-i18n="submitPart">この部を提出</button>
+    </div>
+  </section>
+
+  <section class="result-panel" id="mk9Result">
+    <div class="big" id="mk9ScoreBig">0 / 80</div>
+    <h2 id="mk9ScoreTitle">模擬試験 BJT 09の結果</h2>
+    <div class="mk-scoregrid" id="mk9ScoreGrid"></div>
+    <p id="mk9ScoreDetail"></p>
+    <div id="mk9AnswerGrid"></div>
+    <div id="mk9FmtBreakdown"></div>
+    <p id="mk9Decision" style="font-weight:700;margin-top:12px"></p>
+    <p style="font-size:14px" data-i18n="resultNoteMk">答え、ベトナム語の解説、トランスクリプト、各文の翻訳はすぐ下にあります。</p>
+    <button class="btn" style="background:#fff;color:#14365e;margin-top:10px" onclick="mk9Reset()">↺ 模擬試験 09をもう一度</button>
+  </section>
+  <div id="mk9Review"></div>
+
+  <p class="footer-note">模擬試験 BJT 09 — 実際の試験の形式どおりの80問版（3部連続、時間切れで部をロック）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。/800のスコアは正答率による推定換算であり、試験の公式な採点方法ではありません。</p>
+
+  <div class="modal-overlay" id="mk9Break" role="dialog" aria-modal="true">
+    <div class="modal">
+      <h3 data-i18n="v2BreakTitle">休憩 — 次のセクションの準備</h3>
+      <p data-i18n="v2BreakText">1分間の休憩です。タイマーは止まっています。準備ができたら「セクションを開始」を押してください。</p>
+      <div id="mk9BreakCount" style="font-size:34px;font-weight:800;text-align:center;margin:10px 0">01:00</div>
+      <div class="row">
+        <button class="btn btn-primary" id="mk9BreakStart" type="button" data-i18n="v2BreakStart">セクションを開始</button>
+      </div>
+    </div>
+  </div>
+</main>
 <main class="wrap wrap-narrow hidden" id="examDemo">
   <div class="hero">
     <h1>模擬試験 BJT — 3問、全3部</h1>
@@ -1676,6 +1808,16 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
     </div>
   </div>
 </div>
+<div class="modal-overlay" id="mk9Modal" role="dialog" aria-modal="true" aria-labelledby="mk9ModalTitle">
+  <div class="modal">
+    <h3 id="mk9ModalTitle" data-i18n="submitSectionQ">この部を提出しますか？</h3>
+    <p id="mk9ModalText" data-i18n="submitSectionNote">この部を提出すると部がロックされ、次の部へ進みます — 戻ることはできません。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="mk9ModalCancel" type="button" onclick="mk9CloseModal()" data-i18n="keepSolving">続けて解く</button>
+      <button class="btn btn-primary" id="mk9ModalConfirm" type="button" onclick="mk9ConfirmSubmitPart()" data-i18n="submitSectionBtn">部を提出する</button>
+    </div>
+  </div>
+</div>
 
 <script>
 /* ============ TAB SWITCH + URL TAG (deep link) ============
@@ -1686,7 +1828,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
      #ngay-4      (hash — kept for in-app use)
    A valid tag in the URL wins over the default (newest exam, Ngày 22);
    switching exams on the page updates the hash to match. */
-var EXAM_TAGS = { day30:'ngay-30', day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',mock7:'de-thi-thu-7',mock8:'de-thi-thu-8',videos:'thu-vien-video', vocab:'the-tu-vung' };
+var EXAM_TAGS = { day30:'ngay-30', day29:'ngay-29', day28:'ngay-28', day27:'ngay-27', day26:'ngay-26', day25:'ngay-25', day24:'ngay-24', day23:'ngay-23', day22:'ngay-22', day21:'ngay-21', day20:'ngay-20', day19:'ngay-19', day18:'ngay-18', day17:'ngay-17', day1:'ngay-1', day2:'ngay-2', day3:'ngay-3', day4:'ngay-4', day5:'ngay-5', day6:'ngay-6', day7:'ngay-7', day8:'ngay-8', day9:'ngay-9', day10:'ngay-10', day11:'ngay-11', day12:'ngay-12', day13:'ngay-13', day14:'ngay-14', day15:'ngay-15', day16:'ngay-16', mock1:'de-thi-thu', mock2:'de-thi-thu-2', mock3:'de-thi-thu-3', mock4:'de-thi-thu-4', mock5:'de-thi-thu-5', demo:'de-mau', mock6:'de-thi-thu-6',mock7:'de-thi-thu-7',mock8:'de-thi-thu-8',mock9:'de-thi-thu-9',videos:'thu-vien-video', vocab:'the-tu-vung' };
 var TAG_EXAMS = {};
 Object.keys(EXAM_TAGS).forEach(function(k){ TAG_EXAMS[EXAM_TAGS[k]] = k; });
 /* The published page is displayed inside the Muse shell, and the #tag
@@ -1804,6 +1946,7 @@ function anyExamStarted(){
   try{ if(window.mk5Started) return true; }catch(e){}
   try{ if(window.mk7Started) return true; }catch(e){}
   try{ if(window.mk8Started) return true; }catch(e){}
+  try{ if(window.mk9Started) return true; }catch(e){}
   try{ if(window.demoTimerStarted) return true; }catch(e){}
   return false;
 }
@@ -1865,9 +2008,9 @@ function showHome(){
       if(eng[id].hasAudio){ try{ eng[id].stopAudio(); }catch(e){} }
     }
   }
-  var mains = ['examMock1','examMock2','examMock3','examMock4','examMock5','examMock7','examMock8','examDemo','videoLibrary','vocabCards'];
+  var mains = ['examMock1','examMock2','examMock3','examMock4','examMock5','examMock7','examMock8','examMock9','examDemo','videoLibrary','vocabCards'];
   for(var m = 0; m < mains.length; m++){ var mel = document.getElementById(mains[m]); if(mel) mel.classList.add('hidden'); }
-  var tabs = ['tabMock1','tabMock2','tabMock3','tabMock4','tabMock5','tabMock7','tabMock8','tabDemo','tabVideos','tabVocab'];
+  var tabs = ['tabMock1','tabMock2','tabMock3','tabMock4','tabMock5','tabMock7','tabMock8','tabMock9','tabDemo','tabVideos','tabVocab'];
   for(var t = 0; t < tabs.length; t++){ var tel = document.getElementById(tabs[t]); if(tel) tel.classList.remove('active'); }
   try{ pauseLibraryVideos(); }catch(e){}
   try{ mkStopAudio(); }catch(e){}
@@ -1877,6 +2020,7 @@ function showHome(){
   try{ mk5StopAudio(); }catch(e){}
   try{ mk7StopAudio(); }catch(e){}
   try{ mk8StopAudio(); }catch(e){}
+  try{ mk9StopAudio(); }catch(e){}
   try{ bjtAdsOnHomeView(); }catch(e){}
   window.scrollTo({top:0, behavior:'smooth'});
 }
@@ -1921,6 +2065,8 @@ function switchExam(which){
   if(exM7) exM7.classList.toggle('hidden', which !== 'mock7');
   var exM8 = document.getElementById('examMock8');
   if(exM8) exM8.classList.toggle('hidden', which !== 'mock8');
+  var exM9 = document.getElementById('examMock9');
+  if(exM9) exM9.classList.toggle('hidden', which !== 'mock9');
   document.getElementById('examDemo').classList.toggle('hidden', which !== 'demo');
   var exV = document.getElementById('videoLibrary');
   if(exV) exV.classList.toggle('hidden', which !== 'videos');
@@ -1940,6 +2086,8 @@ function switchExam(which){
   if(tbM7) tbM7.classList.toggle('active', which === 'mock7');
   var tbM8 = document.getElementById('tabMock8');
   if(tbM8) tbM8.classList.toggle('active', which === 'mock8');
+  var tbM9 = document.getElementById('tabMock9');
+  if(tbM9) tbM9.classList.toggle('active', which === 'mock9');
   document.getElementById('tabDemo').classList.toggle('active', which === 'demo');
   var tbV = document.getElementById('tabVideos');
   if(tbV) tbV.classList.toggle('active', which === 'videos');
@@ -1954,6 +2102,7 @@ function switchExam(which){
   if(which !== 'mock5'){ try{ mk5StopAudio(); }catch(e){} }
   if(which !== 'mock7'){ try{ mk7StopAudio(); }catch(e){} }
   if(which !== 'mock8'){ try{ mk8StopAudio(); }catch(e){} }
+  if(which !== 'mock9'){ try{ mk9StopAudio(); }catch(e){} }
   try{ bjtWarmExam(which); }catch(e){}
   window.scrollTo({top:0, behavior:'smooth'});
 }
@@ -2084,6 +2233,10 @@ function bjtWarmExam(which){
     try{ if(typeof mk8Groups !== 'undefined' && mk8Groups) mk8Groups.forEach(function(g){ if(g && g.audio) bjtWarmAudio(g.audio); }); }catch(e){}
     return;
   }
+  if(which === 'mock9'){
+    try{ if(typeof mk9Groups !== 'undefined' && mk9Groups) mk9Groups.forEach(function(g){ if(g && g.audio) bjtWarmAudio(g.audio); }); }catch(e){}
+    return;
+  }
   if(which === 'demo'){
     ['assets/listening1.mp3', 'assets/listening2.mp3'].forEach(function(u){
       bjtFetchBlob(u, function(bu){
@@ -2201,6 +2354,7 @@ window.mk4Parts = []; window.mk4Groups = []; window.mk4Questions = []; window.mk
 window.mk5Parts = []; window.mk5Groups = []; window.mk5Questions = []; window.mk5Practice = [];
 window.mk7Parts = []; window.mk7Groups = []; window.mk7Questions = []; window.mk7Practice = [];
 window.mk8Parts = []; window.mk8Groups = []; window.mk8Questions = []; window.mk8Practice = [];
+window.mk9Parts = []; window.mk9Groups = []; window.mk9Questions = []; window.mk9Practice = [];
 window.VIDEO_LIBRARY = null;
 window.VOCAB_DAYS = [];
 /* Deep-link capture (2026-12-02 fix): resolve the URL tag NOW, at parse
@@ -2212,7 +2366,7 @@ window.BJT_DEEP_LINK = null;
 try{ window.BJT_DEEP_LINK = examFromHash(); }catch(e){}
 (function(){
   var DAY_FILES = ["day1","day2","day3","day4","day5","day6","day7","day8","day9","day10","day11","day12","day13","day14","day15","day16","day17","day18","day19","day20","day21","day22","day23","day24","day25","day26","day27","day28","day29","day30"];
-  var MOCK_FILES = ["mock1","mock2","mock3","mock4","mock5","mock7","mock8"];
+  var MOCK_FILES = ["mock1","mock2","mock3","mock4","mock5","mock7","mock8","mock9"];
   function loadJSON(url){
     return fetch(url).then(function(r){
       if(!r.ok) throw new Error('HTTP ' + r.status + ' - ' + url);
@@ -2247,7 +2401,7 @@ try{ window.BJT_DEEP_LINK = examFromHash(); }catch(e){}
     Promise.all(jobs).then(function(){
       /* mock group lookups are built at parse time from (then-empty)
          arrays, so rebuild them now that the data has arrived. */
-      [['mkGroups', 'mkGroupById'], ['mk2Groups', 'mk2GroupById'], ['mk3Groups', 'mk3GroupById'], ['mk4Groups', 'mk4GroupById'], ['mk5Groups', 'mk5GroupById'], ['mk7Groups', 'mk7GroupById'], ['mk8Groups', 'mk8GroupById']].forEach(function(pair){
+      [['mkGroups', 'mkGroupById'], ['mk2Groups', 'mk2GroupById'], ['mk3Groups', 'mk3GroupById'], ['mk4Groups', 'mk4GroupById'], ['mk5Groups', 'mk5GroupById'], ['mk7Groups', 'mk7GroupById'], ['mk8Groups', 'mk8GroupById'], ['mk9Groups', 'mk9GroupById']].forEach(function(pair){
         var arr = window[pair[0]], map = window[pair[1]];
         if(arr && map){ arr.forEach(function(g){ map[g.id] = g; }); }
       });
@@ -3622,7 +3776,7 @@ window.resetDay21 = resetDay21;
 window.cbtPrev21 = cbtPrev21;
 window.cbtNext21 = cbtNext21;
 (function wireTabs(){
-  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabDay30:'day30', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabMock7:'mock7', tabMock8:'mock8', tabDemo:'demo' };
+  var map = { tabDay1:'day1', tabDay2:'day2', tabDay3:'day3', tabDay4:'day4', tabDay5:'day5', tabDay6:'day6', tabDay7:'day7', tabDay8:'day8', tabDay9:'day9', tabDay10:'day10', tabDay11:'day11', tabDay12:'day12', tabDay13:'day13', tabDay14:'day14', tabDay15:'day15', tabDay16:'day16', tabDay17:'day17', tabDay18:'day18', tabDay19:'day19', tabDay20:'day20', tabDay21:'day21', tabDay22:'day22', tabDay23:'day23', tabDay24:'day24', tabDay25:'day25', tabDay29:'day29', tabDay28:'day28', tabDay27:'day27', tabDay26:'day26', tabDay30:'day30', tabMock1:'mock1', tabMock2:'mock2', tabMock3:'mock3', tabMock4:'mock4', tabMock5:'mock5', tabMock7:'mock7', tabMock8:'mock8', tabMock9:'mock9', tabDemo:'demo' };
   Object.keys(map).forEach(function(id){
     var el = document.getElementById(id);
     if(el) el.addEventListener('click', function(){ userPickedExam = true; switchExam(map[id]); });
@@ -8144,6 +8298,1055 @@ var mk8V2BootTimer = setInterval(function(){
   }
 }, 300);
 </script>
+<script>
+var mk9GroupById = {};
+mk9Groups.forEach(function(g){ mk9GroupById[g.id] = g; });
+var mk9Sel = {}, mk9Flag = {}, mk9Plays = {};
+var mk9Part = 0, mk9Started = false, mk9Finished = false, mk9Mode = 'real';
+var mk9Current = 1, mk9Remain = 0, mk9TimerId = null;
+var mk9PartScore = {1:null, 2:null, 3:null};
+var mk9Player = null, mk9Speaking = false, mk9AudioId = null, mk9Watchdog = null;
+function mk9GLabel(gid){ var g = mk9GroupById[gid]; return (g && g.label)? g.label: gid;}
+/* ===== v2 real-exam session (Mock 09 — same layer as the Mock 01 pilot) =====
+Active only when mock9.json carries "sessionMode": "v2" (exposed by the
+data loader as window.mk9SessionMode). Two session formats are offered on
+the start panel: 'Thi thử' (mk9Test=true — sequential real-exam flow) and
+'Luyện tập' (mk9Test=false — the pre-v2 behaviour, completely unchanged).
+Everything below is inert unless mk9V2 && mk9Test. */
+var mk9V2 = false;
+var mk9Test = false;
+var mk9Stage = 'q'; /* 'prac' = section practice step · 'q' = scored question */
+var mk9TestSec = 0; /* current section index within the current part */
+var mk9V2AwaitGid = null; /* group whose audio end should auto-advance */
+var MK9_V2_PROG_KEY = 'bjtMock9V2Progress';
+var MK9_V2_HIST_KEY = 'bjtMock9V2History';
+function mk9TestSections(partNum){
+var secs = [], cur = null;
+mk9Groups.forEach(function(g){
+if(g.part!== partNum) return;
+var pidx = -1;
+(mk9Practice || []).forEach(function(p, i){ if(p.beforeGroup === g.id) pidx = i;});
+if(pidx >= 0 ||!cur){
+cur = { pracIdx: pidx, groups: [], from: g.qs[0], to: g.qs[g.qs.length-1]};
+secs.push(cur);
+}
+cur.groups.push(g.id);
+cur.to = g.qs[g.qs.length-1];
+});
+return secs;
+}
+function mk9CurSection(){
+var secs = mk9TestSections(mk9Part);
+if(!secs.length) return null;
+return secs[Math.min(mk9TestSec, secs.length-1)];
+}
+function mk9V2Save(){
+if(!mk9Test ||!mk9Started || mk9Finished) return;
+try{
+localStorage.setItem(MK9_V2_PROG_KEY, JSON.stringify({
+part: mk9Part, current: mk9Current, stage: mk9Stage, sec: mk9TestSec,
+sel: mk9Sel, flag: mk9Flag, plays: mk9Plays, partScore: mk9PartScore, remain: mk9Remain
+}));
+}catch(e){}
+}
+function mk9V2LoadSave(){
+try{
+var raw = localStorage.getItem(MK9_V2_PROG_KEY);
+if(!raw) return null;
+var s = JSON.parse(raw);
+if(!s ||!s.part ||!mk9Parts[s.part-1]) return null;
+return s;
+}catch(e){ return null;}
+}
+function mk9V2ClearProgress(){
+try{ localStorage.removeItem(MK9_V2_PROG_KEY);}catch(e){}
+}
+function mk9V2GetHistory(){
+try{
+var raw = localStorage.getItem(MK9_V2_HIST_KEY);
+var h = raw? JSON.parse(raw): [];
+return (h && h.length)? h: [];
+}catch(e){ return [];}
+}
+/* Mock 05 convention: estimated score = accuracy x 800; J level from the
+accuracy bands >=66% = J1, 54-65% = J2, 45-53% = J3. */
+function mk9V2Estimate(correct){
+var pct = correct / 80 * 100;
+var score = Math.round(pct / 100 * 800);
+var level = pct>=66? 'J1': pct>=54? 'J2': pct>=45? 'J3': 'J3未満';
+return { score: score, level: level, pct: pct};
+}
+function mk9SetSession(test){
+if(mk9Started &&!mk9Finished) return;
+mk9Test =!!test;
+var bT = document.getElementById('mk9SessTest'), bP = document.getElementById('mk9SessPrac');
+if(bT) bT.classList.toggle('active', mk9Test);
+if(bP) bP.classList.toggle('active',!mk9Test);
+var note = document.getElementById('mk9SessNote');
+if(note) note.textContent = mk9Test? t('v2SessTestNote'): t('v2SessPracNote');
+var row = document.getElementById('mk9AudioModeRow');
+if(row){
+row.style.opacity = mk9Test? '0.45': '';
+row.style.pointerEvents = mk9Test? 'none': '';
+}
+}
+function mk9V2RenderHistory(){
+var box = document.getElementById('mk9History');
+if(!box) return;
+var hist = mk9V2GetHistory();
+if(!hist.length){ box.innerHTML = ''; return;}
+var html = '<h3 style="margin:18px 0 8px;font-size:16px">' + t('v2HistoryTitle') + '</h3>';
+hist.slice().reverse().slice(0, 10).forEach(function(h){
+var d = new Date(h.ts);
+var when = d.getFullYear() + '/' + (d.getMonth()+1) + '/' + d.getDate() + ' ' + ('0'+d.getHours()).slice(-2) + ':' + ('0'+d.getMinutes()).slice(-2);
+html += '<div style="border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 8px;font-size:14px">'
++ '<strong>' + when + '</strong> — ' + h.correct + ' / 80 · ≈ ' + h.est + ' / 800 · ' + h.level
++ '<br><span style="color:var(--muted)">' + mk9Parts[0].name + ' ' + h.parts[0] + '/' + (mk9Parts[0].to-mk9Parts[0].from+1)
++ ' · ' + mk9Parts[1].name + ' ' + h.parts[1] + '/' + (mk9Parts[1].to-mk9Parts[1].from+1)
++ ' · ' + mk9Parts[2].name + ' ' + h.parts[2] + '/' + (mk9Parts[2].to-mk9Parts[2].from+1) + '</span></div>';
+});
+box.innerHTML = html;
+}
+function mk9V2RefreshResumeRow(){
+var row = document.getElementById('mk9ResumeRow');
+if(!row) return;
+var s = mk9V2LoadSave();
+if(s &&!mk9Started){
+row.classList.remove('hidden'); row.style.display = '';
+var info = document.getElementById('mk9ResumeInfo');
+if(info) info.textContent = t('v2ResumeInfo').replace('{p}', s.part).replace('{q}', s.current);
+} else {
+row.classList.add('hidden'); row.style.display = 'none';
+}
+}
+function mk9V2InitPanel(){
+var row = document.getElementById('mk9SessRow');
+if(row){ row.classList.remove('hidden'); row.style.display = '';}
+mk9SetSession(true);
+mk9V2RenderHistory();
+mk9V2RefreshResumeRow();
+}
+function mk9TestStartFresh(){
+mk9V2ClearProgress();
+mk9Sel = {}; mk9Flag = {}; mk9Plays = {};
+mk9PartScore = {1:null, 2:null, 3:null};
+mk9Mode = 'real';
+var rb = document.getElementById('mk9ModeReal'), pb = document.getElementById('mk9ModePrac');
+if(rb) rb.classList.add('active');
+if(pb) pb.classList.remove('active');
+mk9Started = true;
+var sp = document.getElementById('mk9Start');
+if(sp){ sp.classList.add('hidden'); sp.style.display = 'none';}
+mk9BeginTestPart(1, false, null);
+}
+function mk9ResumeV2(){
+var s = mk9V2LoadSave();
+if(!s) return;
+mk9SetSession(true);
+mk9Sel = s.sel || {}; mk9Flag = s.flag || {}; mk9Plays = s.plays || {};
+mk9PartScore = s.partScore || {1:null, 2:null, 3:null};
+mk9Mode = 'real';
+mk9Started = true;
+var sp = document.getElementById('mk9Start');
+if(sp){ sp.classList.add('hidden'); sp.style.display = 'none';}
+mk9BeginTestPart(s.part, true, s);
+}
+function mk9DiscardV2(){
+mk9V2ClearProgress();
+mk9V2RefreshResumeRow();
+}
+function mk9BeginTestPart(p, resumed, saved){
+mk9Part = p;
+var part = mk9Parts[p-1];
+var secs = mk9TestSections(p);
+if(resumed && saved){
+mk9Current = saved.current; mk9Remain = saved.remain; mk9TestSec = saved.sec || 0; mk9Stage = saved.stage || 'q';
+} else {
+mk9Current = part.from; mk9Remain = part.time; mk9TestSec = 0;
+mk9Stage = (secs.length && secs[0].pracIdx >= 0)? 'prac': 'q';
+}
+var tEl = document.getElementById('mk9Timer');
+tEl.textContent = fmtT(mk9Remain); tEl.classList.toggle('warn', mk9Remain<=60);
+var banner = document.getElementById('mk9PartBanner');
+if(banner){
+if(p>1){
+var prev = mk9Parts[p-2], pTotal = prev.to - prev.from + 1;
+banner.textContent = prev.name + ' はロックされました（正解 ' + mk9PartScore[p-1] + ' / ' + pTotal + '）。現在実施中：' + part.name + '（本番形式）。';
+} else {
+banner.textContent = '現在実施中：' + part.name + ' — 本番形式：順番に進み、戻ることはできません。';
+}
+banner.classList.remove('hidden');
+}
+var ex = document.getElementById('mk9Exam');
+ex.classList.remove('hidden'); ex.style.display = '';
+document.getElementById('mk9PalTitle').textContent = '問題一覧 — 第' + p + '部 (' + part.jp + ')';
+mk9BuildGroups();
+mk9RenderPalette();
+mk9UpdateHint();
+mk9RenderStepper();
+mk9TestMark();
+mk9TestStartPartTimer();
+safeScrollToEl(document.getElementById('mk9Exam'));
+if(mk9Stage === 'q') mk9TestAutoplay();
+mk9V2Save();
+}
+function mk9TestStartPartTimer(){
+clearInterval(mk9TimerId);
+mk9TimerId = setInterval(function(){
+if(mk9Remain<=0){ clearInterval(mk9TimerId); var tt = document.getElementById('mk9Timer'); tt.textContent = '00:00'; mk9LockPart(true); return;}
+mk9Remain--;
+var el = document.getElementById('mk9Timer');
+el.textContent = fmtT(mk9Remain);
+if(mk9Remain<=60) el.classList.add('warn');
+if(mk9Remain % 5 === 0) mk9V2Save();
+}, 1000);
+}
+function mk9TestMark(){
+var wrap = document.getElementById('mk9Groups');
+if(!wrap) return;
+var curItem = mk9Questions[mk9Current-1];
+var curGid = curItem? curItem.g: null;
+var sec = mk9CurSection();
+for(var i=0;i<wrap.children.length;i++){
+var ch = wrap.children[i];
+if(!ch.classList) continue;
+if(ch.classList.contains('practice-card')){
+ch.style.display = (mk9Stage==='prac' && sec && parseInt(ch.getAttribute('data-pidx'),10)===sec.pracIdx)? '': 'none';
+} else if(ch.classList.contains('seg-group')){
+ch.style.display = (mk9Stage==='q' && ch.id === 'mk9SegGroup' + curGid)? '': 'none';
+}
+}
+var cards = wrap.querySelectorAll('.qcard');
+for(var ci=0;ci<cards.length;ci++){
+cards[ci].style.display = (mk9Stage==='q' && cards[ci].id === 'mk9qcard-' + mk9Current)? '': 'none';
+cards[ci].classList.toggle('current', mk9Stage==='q' && cards[ci].id === 'mk9qcard-' + mk9Current);
+}
+var prev = document.getElementById('mk9PrevBtn'), next = document.getElementById('mk9NextBtn');
+if(prev) prev.disabled =!(mk9Part===3 && mk9Stage==='q' && sec && mk9Current > sec.from);
+if(next) next.disabled = false;
+var fs = document.getElementById('mk9FootStatus');
+if(fs){
+var part = mk9Parts[mk9Part-1];
+var done = 0;
+for(var m=part.from;m<=part.to;m++){ if(mk9Sel[m]) done++;}
+fs.textContent = (mk9Stage==='prac'? '練習（採点対象外）': '表示中：問題 ' + mk9Current + ' / 80') + ' · 第' + mk9Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+}
+}
+function mk9TestEnterSection(){
+var sec = mk9CurSection();
+if(!sec) return;
+if(sec.pracIdx >= 0){ mk9Stage = 'prac';}
+else { mk9Stage = 'q'; mk9Current = sec.from;}
+mk9RenderPalette();
+mk9TestMark();
+if(mk9Stage === 'q') mk9TestAutoplay();
+mk9V2Save();
+}
+function mk9TestAdvance(){
+if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+mk9StopAudio();
+mk9V2AwaitGid = null;
+var secs = mk9TestSections(mk9Part);
+var sec = secs[mk9TestSec];
+if(!sec) return;
+if(mk9Stage === 'prac'){
+mk9Stage = 'q';
+mk9Current = sec.from;
+mk9RenderPalette(); mk9TestMark(); mk9TestAutoplay(); mk9V2Save();
+return;
+}
+if(mk9Current < sec.to){
+mk9Current++;
+mk9RenderPalette(); mk9TestMark(); mk9TestAutoplay(); mk9V2Save();
+return;
+}
+if(mk9TestSec < secs.length - 1){
+if(mk9Part <= 2){
+mk9TestBreak(function(){ mk9TestSec++; mk9TestEnterSection();});
+} else {
+mk9TestSec++; mk9TestEnterSection();
+}
+mk9V2Save();
+return;
+}
+mk9AskSubmitPart();
+}
+function mk9TestBack(){
+if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+if(mk9Part!== 3 || mk9Stage!== 'q') return;
+var sec = mk9CurSection();
+if(sec && mk9Current > sec.from){
+mk9Current--;
+mk9RenderPalette(); mk9TestMark(); mk9V2Save();
+}
+}
+var mk9BreakTimer = null, mk9BreakRemain = 0, mk9BreakCb = null;
+function mk9TestBreak(cb){
+mk9BreakCb = cb;
+mk9BreakRemain = 60;
+clearInterval(mk9TimerId);
+mk9StopAudio();
+var ov = document.getElementById('mk9Break');
+if(!ov){ var c0 = mk9BreakCb; mk9BreakCb = null; mk9TestStartPartTimer(); if(c0) c0(); return;}
+var cc = document.getElementById('mk9BreakCount');
+if(cc) cc.textContent = '01:00';
+ov.classList.add('show'); ov.style.display = 'flex';
+clearInterval(mk9BreakTimer);
+mk9BreakTimer = setInterval(function(){
+mk9BreakRemain--;
+if(mk9BreakRemain<=0){ mk9TestBreakEnd(); return;}
+var c2 = document.getElementById('mk9BreakCount');
+if(c2) c2.textContent = fmtT(mk9BreakRemain);
+}, 1000);
+}
+function mk9TestBreakEnd(){
+clearInterval(mk9BreakTimer);
+var ov = document.getElementById('mk9Break');
+if(ov){ ov.classList.remove('show'); ov.style.display = '';}
+var cb = mk9BreakCb; mk9BreakCb = null;
+mk9TestStartPartTimer();
+if(cb) cb();
+}
+function mk9TestAutoplay(){
+if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+if(mk9Part > 2 || mk9Stage!== 'q') return;
+var item = mk9Questions[mk9Current-1];
+if(!item) return;
+var g = mk9GroupById[item.g];
+if(!g ||!g.audio) return;
+if((mk9Plays[g.id]||0) >= 1 || mk9Speaking) return;
+mk9V2AwaitGid = g.id;
+mk9Play(g.id, true);
+}
+function mk9TestAudioEnded(gid){
+if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+if(mk9Stage!== 'q') return;
+var item = mk9Questions[mk9Current-1];
+if(!item || item.g!== gid) return;
+var g = mk9GroupById[gid];
+if(!g) return;
+if(mk9Current >= g.qs[g.qs.length-1]) mk9TestAdvance();
+}
+function mk9V2RenderAnswerGrid(){
+var box = document.getElementById('mk9AnswerGrid');
+if(!box) return;
+var html = '<h3 style="margin:20px 0 10px;font-size:17px">' + t('v2AnswerGrid') + '</h3><div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center">';
+mk9Questions.forEach(function(item){
+var bg =!mk9Sel[item.n]? '#8a97a5': (mk9Sel[item.n]===item.ans? 'var(--ok)': 'var(--bad)');
+html += '<button type="button" data-q="' + item.n + '" style="width:40px;height:40px;border:none;border-radius:8px;background:' + bg + ';color:#fff;font-weight:700;cursor:pointer;font-size:15px">' + item.n + '</button>';
+});
+html += '</div>';
+box.innerHTML = html;
+var btns = box.querySelectorAll('button');
+for(var i=0;i<btns.length;i++){
+(function(b){
+b.addEventListener('click', function(){
+var c = document.getElementById('mk9ReviewCard' + b.getAttribute('data-q'));
+if(c) c.scrollIntoView({behavior:'smooth', block:'center'});
+});
+})(btns[i]);
+}
+}
+function mk9V2RenderFmt(){
+var box = document.getElementById('mk9FmtBreakdown');
+if(!box) return;
+var agg = {}, order = [];
+mk9Questions.forEach(function(item){
+var lb = mk9GLabel(item.g);
+if(!agg[lb]){ agg[lb] = {c:0, t:0}; order.push(lb);}
+agg[lb].t++;
+if(mk9Sel[item.n]===item.ans) agg[lb].c++;
+});
+var html = '<h3 style="margin:20px 0 10px;font-size:17px">' + t('v2FmtTitle') + '</h3><div class="mk-scoregrid">';
+order.forEach(function(lb){
+html += '<div class="mk-scorecell"><div class="v">' + agg[lb].c + ' / ' + agg[lb].t + '</div><div class="k jp">' + lb + '</div></div>';
+});
+html += '</div>';
+box.innerHTML = html;
+}
+function mk9V2FinishExtras(grand, totals){
+var est = mk9V2Estimate(grand);
+var grid = document.getElementById('mk9ScoreGrid');
+if(grid && grid.children.length >= 4){
+grid.children[3].innerHTML = '<div class="v">≈ ' + est.score + ' / 800</div><div class="k">' + t('v2EstScore') + ' · ' + t('v2EstLevel') + '：' + est.level + '（' + Math.round(est.pct) + '%）</div>';
+}
+document.getElementById('mk9ScoreTitle').textContent = '模擬試験 BJT 09の結果 — ' + t('v2EstLevel') + '：' + est.level + '（' + t('v2EstimateWord') + '）';
+var det = document.getElementById('mk9ScoreDetail');
+if(det) det.textContent += ' ' + t('v2EstDisclaimer');
+/* Registration decision (benchmark 2026-12-12): >=60/80 with no part
+below 60% -> register for the real exam right away; 52-59 -> register
+and drill the weakest part; <52 -> consider postponing. */
+var dc = document.getElementById('mk9Decision');
+if(dc){
+var p1 = Math.round(totals[0]/25*100), p2 = Math.round(totals[1]/25*100), p3 = Math.round(totals[2]/30*100);
+var worst = Math.min(p1, p2, p3);
+dc.textContent = (grand>=60 && worst>=60)
+? '80問中60問以上、かつ各部60%以上を達成しました — 本試験（12月21日〜25日）にすぐに申し込みましょう。'
+: (grand>=52
+? '52〜59問：本試験に申し込んで、最も弱い部（第1部 ' + p1 + '%・第2部 ' + p2 + '%・第3部 ' + p3 + '%）を重点的に練習しましょう。'
+: '52問未満：延期も検討し、最も弱い部（第1部 ' + p1 + '%・第2部 ' + p2 + '%・第3部 ' + p3 + '%）から復習しましょう。');
+}
+mk9V2RenderAnswerGrid();
+mk9V2RenderFmt();
+try{
+var hist = mk9V2GetHistory();
+hist.push({ ts: Date.now(), correct: grand, est: est.score, level: est.level, parts: [totals[0], totals[1], totals[2]]});
+localStorage.setItem(MK9_V2_HIST_KEY, JSON.stringify(hist.slice(-30)));
+}catch(e){}
+mk9V2ClearProgress();
+}
+function mk9PartOf(n){ for(var i=0;i<mk9Parts.length;i++){ if(n>=mk9Parts[i].from && n<=mk9Parts[i].to) return mk9Parts[i]; } return mk9Parts[0]; }
+function mk9PartScoreCalc(p){
+  var part = mk9Parts[p-1], c = 0;
+  for(var n=part.from;n<=part.to;n++){ if(mk9Sel[n]===mk9Questions[n-1].ans) c++; }
+  return c;
+}
+function setModeMk9(m){
+  if(mk9Started && !mk9Finished) return;
+  mk9Mode = m;
+  document.getElementById('mk9ModeReal').classList.toggle('active', m==='real');
+  document.getElementById('mk9ModePrac').classList.toggle('active', m==='practice');
+}
+function mk9RenderStepper(){
+  for(var p=1;p<=3;p++){
+    var step = document.getElementById('mk9Step'+p), st = document.getElementById('mk9StepSt'+p);
+    if(!step || !st) continue;
+    step.classList.toggle('done', mk9PartScore[p]!==null);
+    step.classList.toggle('now', mk9Part===p && mk9PartScore[p]===null);
+    var part = mk9Parts[p-1], total = part.to - part.from + 1;
+    st.textContent = mk9PartScore[p]!==null
+      ? ('✓ ロック済み — 正解 ' + mk9PartScore[p] + ' / ' + total)
+      : (mk9Part===p ? '実施中…' : '未開始');
+  }
+}
+function startMock9(){
+  if(mk9Started) return;
+  if(mk9V2 && mk9Test){ mk9TestStartFresh(); return; }
+  var status = document.getElementById('mk9StartStatus');
+  if(status) status.textContent = '第1部を開いています…';
+  mk9Started = true;
+  var sp = document.getElementById('mk9Start');
+  if(sp){ sp.classList.add('hidden'); sp.style.display = 'none'; }
+  mk9BeginPart(1, false);
+  if(status) status.textContent = '';
+}
+function mk9BeginPart(p, auto){
+  mk9Part = p;
+  var part = mk9Parts[p-1];
+  mk9Current = part.from;
+  mk9Remain = part.time;
+  var t = document.getElementById('mk9Timer');
+  t.textContent = fmtT(mk9Remain); t.classList.remove('warn');
+  var banner = document.getElementById('mk9PartBanner');
+  if(banner){
+    if(p>1){
+      var prev = mk9Parts[p-2], pTotal = prev.to - prev.from + 1;
+      banner.textContent = (auto ? '⏱ 時間切れ ' : '提出済み ') + prev.name + ' — この部はロックされました（正解 ' + mk9PartScore[p-1] + ' / ' + pTotal + '）、戻ることはできません。現在実施中：' + part.name + '.';
+      banner.classList.remove('hidden');
+    } else {
+      banner.textContent = '現在実施中：' + part.name + ' — タイマー ' + fmtT(part.time) + ' が動いています。時間が終わるか部を提出すると、この部はロックされ、次の部へ進みます。';
+      banner.classList.remove('hidden');
+    }
+  }
+  var ex = document.getElementById('mk9Exam');
+  ex.classList.remove('hidden'); ex.style.display = '';
+  document.getElementById('mk9PalTitle').textContent = '問題一覧 — 第' + p + '部 (' + part.jp + ')';
+  mk9BuildGroups();
+  mk9RenderPalette();
+  mk9UpdateHint();
+  mk9RenderStepper();
+  clearInterval(mk9TimerId);
+  mk9TimerId = setInterval(function(){
+    if(mk9Remain<=0){ clearInterval(mk9TimerId); var tt = document.getElementById('mk9Timer'); tt.textContent = '00:00'; mk9LockPart(true); return; }
+    mk9Remain--;
+    var el = document.getElementById('mk9Timer');
+    el.textContent = fmtT(mk9Remain);
+    if(mk9Remain<=60) el.classList.add('warn');
+  }, 1000);
+  safeScrollToEl(document.getElementById('mk9Exam'));
+}
+
+var mk9PracPlayer = null;
+function mk9StopPracticeAudio(){
+  if(mk9PracPlayer){ var old = mk9PracPlayer; mk9PracPlayer = null; try{ old.pause(); old.removeAttribute('src'); old.load(); }catch(e){} }
+}
+function mk9BuildPracticeCard(p){
+  var card = document.createElement('div');
+  card.className = 'seg-group practice-card';
+  card.style.cssText = 'border:2px dashed var(--navy, #2b4c7e);border-radius:12px;padding:2px 0 10px;margin:0 0 18px';
+  var banner = document.createElement('div'); banner.className = 'seg-banner';
+  var st = document.createElement('div'); st.className = 'seg-title jp';
+  st.innerHTML = '<span style="display:inline-block;background:#b8860b;color:#fff;border-radius:6px;padding:1px 10px;margin-right:8px;font-size:13px">練習</span>';
+  var stx = document.createElement('span'); stx.textContent = p.title; st.appendChild(stx);
+  var sd = document.createElement('div'); sd.className = 'seg-desc';
+  sd.textContent = (p.label ? p.label + ' · ' : '') + (p.desc || '') + '（この練習問題は採点されません）';
+  banner.appendChild(st); banner.appendChild(sd);
+  if(p.audio){
+    var arow = document.createElement('div'); arow.className = 'audio-row';
+    var pb = document.createElement('button'); pb.type = 'button'; pb.className = 'play-btn';
+    pb.innerHTML = '<span class="tri">▶</span><span>音声 練習</span>';
+    var state = document.createElement('span'); state.className = 'play-state';
+    state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
+    (function(stateEl){
+      pb.addEventListener('click', function(){
+        mk9StopPracticeAudio();
+        var a = new Audio(); mk9PracPlayer = a;
+        stateEl.textContent = '再生中：練習の音声…';
+        a.onended = function(){ if(mk9PracPlayer===a){ mk9PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
+        bjtStartAudio(a, p.audio, {
+          isCurrent: function(){ return mk9PracPlayer===a; },
+          onBlocked: function(){ if(mk9PracPlayer===a){ mk9PracPlayer = null; stateEl.textContent = 'ブラウザが再生をブロックしました — もう一度押してください。'; } }
+        });
+      });
+    })(state);
+    arow.appendChild(pb); arow.appendChild(state);
+    banner.appendChild(arow);
+  }
+  card.appendChild(banner);
+  if(p.img){
+    var iw = document.createElement('div');
+    iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
+    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
+    iw.appendChild(im); card.appendChild(iw);
+  }
+  if(p.mat){
+    var mw = document.createElement('div'); mw.innerHTML = p.mat;
+    while(mw.firstChild) card.appendChild(mw.firstChild);
+  }
+  var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  body.appendChild(qt);
+  var opts = document.createElement('div'); opts.className = 'options';
+  var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
+  p.options.forEach(function(opt, idx){
+    var b = document.createElement('button'); b.className = 'd1opt'; b.type = 'button';
+    b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
+    b.querySelector('.jp').textContent = p.spokenOptions ? '' : opt;
+    (function(bb, ii){
+      bb.addEventListener('click', function(){
+        if(revealed) return;
+        sel = letters[ii];
+        btns.forEach(function(x, xi){ x.classList.toggle('selected', xi===ii); });
+      });
+    })(b, idx);
+    btns.push(b); opts.appendChild(b);
+  });
+  body.appendChild(opts);
+  var crow = document.createElement('div'); crow.style.cssText = 'margin-top:12px';
+  var cb = document.createElement('button'); cb.type = 'button'; cb.className = 'play-btn';
+  cb.innerHTML = '<span>答えを確認</span>';
+  var res = document.createElement('div'); res.className = 'hidden'; res.style.cssText = 'margin-top:10px';
+  cb.addEventListener('click', function(){
+    if(!sel){ res.classList.remove('hidden'); res.innerHTML = '<p style="margin:0">まず、1〜4の中から1つ選んでください。</p>'; return; }
+    revealed = true;
+    btns.forEach(function(x, xi){ if(letters[xi] === p.answer){ x.style.outline = '2px solid #2e7d32'; } });
+    var ok = (sel === p.answer);
+    res.innerHTML = '<p style="margin:0 0 6px"><strong>' + (ok ? t('verdictOkFull') : t('verdictBadFull')) + t('correctAnswerIsThe') + p.answer + '：</strong><span class="jp"></span></p>';
+    res.querySelector('.jp').textContent = p.answerText || p.options[parseInt(p.answer, 10) - 1] || '';
+    if(p.explain){ var ex = document.createElement('p'); ex.style.cssText = 'margin:0 0 6px'; ex.textContent = pickExpl(p); ex.setAttribute('data-expl-idx', regExpl(p)); res.appendChild(ex); }
+    if(p.lines && p.lines.length){
+      var tr = document.createElement('div'); tr.className = 'transcript jp';
+      tr.innerHTML = '<strong>トランスクリプト（練習）：</strong>\n' + p.lines.map(function(s){ return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }).join('\n');
+      res.appendChild(tr);
+    }
+    if(p.vi && p.vi.length){
+      var vt = document.createElement('div'); vt.innerHTML = viTrHtml(p, t('vietTranslation'));
+      while(vt.firstChild) res.appendChild(vt.firstChild);
+    }
+    res.classList.remove('hidden');
+  });
+  crow.appendChild(cb); crow.appendChild(res);
+  body.appendChild(crow);
+  card.appendChild(body);
+  return card;
+}
+function mk9BuildGroups(){
+  var wrap = document.getElementById('mk9Groups');
+  if(!wrap) return;
+  wrap.innerHTML = '';
+  mk9Groups.forEach(function(g){
+    if(g.part !== mk9Part) return;
+    (mk9Practice || []).forEach(function(p, pidx){ if(p.beforeGroup === g.id){ var pc = mk9BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); pc.setAttribute('data-pidx', pidx); pc.id = 'mk9PracCard' + pidx; wrap.appendChild(pc); } });
+    var group = document.createElement('div');
+    group.className = 'seg-group'; group.id = 'mk9SegGroup' + g.id;
+    var banner = document.createElement('div'); banner.className = 'seg-banner';
+    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var sd = document.createElement('div'); sd.className = 'seg-desc';
+    sd.textContent = g.desc + (g.audio ? (mk9Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    banner.appendChild(st); banner.appendChild(sd);
+    if(g.audio){
+      var arow = document.createElement('div'); arow.className = 'audio-row';
+      var pb = document.createElement('button');
+      pb.type = 'button'; pb.className = 'play-btn'; pb.id = 'mk9PlayBtn' + g.id;
+      pb.innerHTML = '<span class="tri">▶</span><span>音声 セット ' + g.id + '</span>';
+      (function(gid){ pb.addEventListener('click', function(){ mk9Play(gid); }); })(g.id);
+      var ps = document.createElement('span'); ps.className = 'play-state'; ps.id = 'mk9PlayState' + g.id;
+      arow.appendChild(pb); arow.appendChild(ps);
+      banner.appendChild(arow);
+    }
+    group.appendChild(banner);
+    if(g.mat){
+      var matWrap = document.createElement('div');
+      matWrap.innerHTML = g.mat;
+      while(matWrap.firstChild) group.appendChild(matWrap.firstChild);
+    }
+    g.qs.forEach(function(n){
+      var item = mk9Questions[n-1];
+      var card = document.createElement('div');
+      card.className = 'qcard'; card.id = 'mk9qcard-' + n;
+      var meta = document.createElement('div'); meta.className = 'q-meta';
+      var qn = document.createElement('span'); qn.className = 'q-num';
+      qn.textContent = '問題 ' + n + ' / 80 · セット ' + g.id;
+      var fb = document.createElement('button');
+      fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mk9flagBtn' + n;
+      (function(nn){ fb.addEventListener('click', function(){ mk9ToggleFlag(nn); }); })(n);
+      meta.appendChild(qn); meta.appendChild(fb);
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var opts = document.createElement('div');
+      opts.className = 'options'; opts.id = 'mk9qOptions' + n;
+      opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
+      card.appendChild(meta);
+      if(item.img){
+        var qimg = document.createElement('div');
+        qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
+        var qim = document.createElement('img');
+        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
+        qimg.appendChild(qim); card.appendChild(qimg);
+      }
+      card.appendChild(qt); card.appendChild(opts);
+      (function(nn){ card.addEventListener('click', function(){ mk9SetActive(nn, false); }); })(n);
+      group.appendChild(card);
+    });
+    wrap.appendChild(group);
+  });
+  var part = mk9Parts[mk9Part-1];
+  for(var n=part.from;n<=part.to;n++) mk9UpdateQuestion(n);
+  mk9MarkActive();
+  mk9RefreshPlayUI();
+}
+function mk9MarkActive(){
+  if(mk9Test){ mk9TestMark(); return; }
+  var part = mk9Parts[mk9Part-1];
+  for(var n=part.from;n<=part.to;n++){
+    var c = document.getElementById('mk9qcard-' + n);
+    if(c) c.classList.toggle('current', n === mk9Current);
+  }
+  // Single-question display (2026-11-26, same pilot as Mock 6): only the
+  // current question's card and its group are shown; a section's practice
+  // card stays visible while the current question is in its first group.
+  var curItem = mk9Questions[mk9Current-1];
+  var curGid = curItem ? curItem.g : null;
+  var wrap = document.getElementById('mk9Groups');
+  if(wrap){
+    var cards = wrap.querySelectorAll('.qcard');
+    for(var ci=0;ci<cards.length;ci++){
+      cards[ci].style.display = (cards[ci].id === 'mk9qcard-' + mk9Current) ? '' : 'none';
+    }
+    for(var i=0;i<wrap.children.length;i++){
+      var ch = wrap.children[i];
+      if(!ch.classList) continue;
+      if(ch.classList.contains('practice-card')){
+        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+      } else if(ch.classList.contains('seg-group')){
+        ch.style.display = (ch.id === 'mk9SegGroup' + curGid) ? '' : 'none';
+      }
+    }
+  }
+}
+function mk9SetActive(n, scroll){
+  if(mk9Test){
+    if(mk9Part <= 2) return;
+    if(mk9Stage !== 'q') return;
+    var tsec = mk9CurSection();
+    if(!tsec || n < tsec.from || n > tsec.to) return;
+  }
+  mk9Current = n;
+  mk9MarkActive();
+  mk9RenderPalette();
+  if(scroll){
+    var el = document.getElementById('mk9qcard-' + n);
+    if(el) safeScrollToEl(el);
+  }
+}
+function mk9UpdateQuestion(n){
+  var item = mk9Questions[n-1];
+  var fb = document.getElementById('mk9flagBtn' + n);
+  if(fb){
+    fb.classList.toggle('on', !!mk9Flag[n]);
+    fb.textContent = mk9Flag[n] ? t('flagQOn') : t('flagQ');
+  }
+  var box = document.getElementById('mk9qOptions' + n);
+  if(!box) return;
+  box.innerHTML = '';
+  var letters = ['1','2','3','4'];
+  item.opts.forEach(function(opt, idx){
+    var b = document.createElement('button');
+    b.className = 'd1opt'; b.type = 'button';
+    if(mk9Sel[n] === letters[idx]) b.classList.add('selected');
+    b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
+    b.querySelector('.jp').textContent = item.spokenOptions ? '' : opt;
+    (function(nn, v){ b.addEventListener('click', function(){ mk9Pick(nn, v); }); })(n, letters[idx]);
+    box.appendChild(b);
+  });
+}
+function mk9RenderPalette(){
+  var g = document.getElementById('mk9PalGrid'); if(!g) return;
+  var part = mk9Parts[mk9Part-1];
+  g.innerHTML = '';
+  for(var n=part.from;n<=part.to;n++){
+    var item = mk9Questions[n-1];
+    var b = document.createElement('button');
+    b.className = 'pal-btn'; b.setAttribute('aria-label','問題 ' + n);
+    b.innerHTML = '<span class="pnum">' + n + '</span><span class="plabel"></span><span class="pstat"></span>';
+    b.querySelector('.plabel').textContent = 'セット ' + item.g + ' · ' + part.jp;
+    var st = b.querySelector('.pstat');
+    if(mk9Sel[n]) b.classList.add('answered');
+    if(mk9Sel[n]) st.textContent = '✓';
+    if(mk9Flag[n]) st.textContent = '⚑' + (st.textContent ? ' ✓' : '');
+    if(n===mk9Current) b.classList.add('current');
+    (function(nn){ b.addEventListener('click', function(){ mk9SetActive(nn, true); }); })(n);
+    if(mk9Test){
+      if(mk9Part<=2) b.disabled = true;
+      else { var msec = mk9CurSection(); if(mk9Stage!=='q' || !msec || n<msec.from || n>msec.to) b.disabled = true; }
+    }
+    g.appendChild(b);
+  }
+  var done = 0;
+  for(var m=part.from;m<=part.to;m++){ if(mk9Sel[m]) done++; }
+  document.getElementById('mk9PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk9Part + '部)';
+  var fs = document.getElementById('mk9FootStatus');
+  if(fs) fs.textContent = '表示中：問題 ' + mk9Current + ' / 80 · 第' + mk9Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  var prev = document.getElementById('mk9PrevBtn'), next = document.getElementById('mk9NextBtn');
+  if(prev) prev.disabled = (mk9Current <= part.from);
+  if(next) next.disabled = (mk9Current >= part.to);
+  if(mk9Test){
+    var msec2 = mk9CurSection();
+    if(prev) prev.disabled = !(mk9Part===3 && mk9Stage==='q' && msec2 && mk9Current > msec2.from);
+    if(next) next.disabled = false;
+  }
+}
+function mk9UpdateHint(){
+  var part = mk9Parts[mk9Part-1];
+  var done = 0, total = part.to - part.from + 1;
+  for(var m=part.from;m<=part.to;m++){ if(mk9Sel[m]) done++; }
+  var el = document.getElementById('mk9SubmitHint');
+  if(el) el.textContent = done === total
+    ? 'すべて回答しました ' + done + ' / ' + total + ' 問（この部）— 「部を提出」を押してこの部をロックし、次へ進みましょう。'
+    : '回答済み ' + done + ' / ' + total + ' 問（この部）— あと ' + (total - done) + ' 問が未選択です。部の提出はできます（空欄は不正解になります）。この部はロックされます。';
+  var lbl = mk9Part===3 ? '第3部を提出 — 結果を見る' : ('第' + mk9Part + '部を提出 — 次の部へ：第' + (mk9Part+1) + '部');
+  var s1 = document.getElementById('mk9SubmitBtnSide'), s2 = document.getElementById('mk9SubmitBtnBottom');
+  if(s1) s1.textContent = lbl;
+  if(s2) s2.textContent = lbl;
+}
+function mk9Pick(n, v){
+  if(mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  var part = mk9Parts[mk9Part-1];
+  if(n < part.from || n > part.to) return;
+  if(mk9Test){
+    if(mk9Stage !== 'q') return;
+    if(mk9Part <= 2 && n !== mk9Current) return;
+    if(mk9Part === 3){ var psec = mk9CurSection(); if(!psec || n < psec.from || n > psec.to) return; }
+  }
+  mk9Sel[n] = v;
+  mk9Current = n;
+  mk9UpdateQuestion(n);
+  mk9MarkActive();
+  mk9RenderPalette();
+  mk9UpdateHint();
+  mk9V2Save();
+}
+function mk9ToggleFlag(n){
+  if(mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  mk9Flag[n] = !mk9Flag[n];
+  mk9Current = n;
+  mk9UpdateQuestion(n);
+  mk9MarkActive();
+  mk9RenderPalette();
+}
+function mk9PrevQ(){ if(mk9Test){ mk9TestBack(); return; } var part = mk9Parts[mk9Part-1]; if(mk9Current > part.from) mk9SetActive(mk9Current-1, true); }
+function mk9NextQ(){ if(mk9Test){ mk9TestAdvance(); return; } var part = mk9Parts[mk9Part-1]; if(mk9Current < part.to) mk9SetActive(mk9Current+1, true); }
+/* Playback mirrors Day 4: fresh Audio per press, play counted only once
+   audio actually starts, watchdog unwedges a stuck button. */
+function mk9RefreshPlayUI(){
+  mk9Groups.forEach(function(g){ if(g.audio && g.part===mk9Part) mk9RefreshOnePlayUI(g.id); });
+}
+function mk9RefreshOnePlayUI(gid){
+  var btn = document.getElementById('mk9PlayBtn' + gid), st = document.getElementById('mk9PlayState' + gid);
+  if(!btn || !st) return;
+  if(mk9Test){
+    btn.disabled = true;
+    st.textContent = (mk9Speaking && mk9AudioId===gid) ? ('再生中：音声 ' + mk9GLabel(gid) + '… よく聞いて、問題に答えましょう。') : t('v2AutoNote');
+    return;
+  }
+  var plays = mk9Plays[gid] || 0;
+  if(mk9Speaking && mk9AudioId===gid){ btn.disabled = true; st.textContent = '再生中：音声 セット ' + gid + '… よく聞いて、このセットの問題に答えましょう。'; return; }
+  if(mk9Mode==='real' && plays>=1){ btn.disabled = true; st.textContent = '音声 セット ' + gid + ' は1/1回再生済みです（本番モード）。'; return; }
+  btn.disabled = false;
+  if(mk9Speaking){ st.textContent = '再生中：音声 セット ' + mk9AudioId + ' — このボタンを押すとその音声を停止して、音声 セット ' + gid + '.'; return; }
+  st.textContent = plays>0 ? ('再生済み ' + plays + ' 回' + (mk9Mode==='practice' ? ' — 聞き直しできます。' : '')) : '未再生 — 押して音声 セット ' + gid + '.';
+}
+function mk9SetPlayState(gid, msg){
+  var st = document.getElementById('mk9PlayState' + gid);
+  if(st) st.textContent = msg;
+}
+function mk9StopAudio(){
+  if(mk9Watchdog){ clearTimeout(mk9Watchdog); mk9Watchdog = null; }
+  if(mk9Player){
+    var old = mk9Player; mk9Player = null;
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  mk9Speaking = false;
+}
+function mk9Play(gid, auto){
+  if(mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  if(mk9Test && !auto) return;
+  if(mk9Speaking && mk9AudioId===gid) return;
+  if(mk9Mode==='real' && (mk9Plays[gid]||0)>=1) return;
+  mk9StopAudio();
+  var a = new Audio();
+  mk9Player = a;
+  mk9AudioId = gid;
+  mk9Speaking = true; mk9RefreshPlayUI();
+  var counted = false;
+  a.onplaying = function(){
+    if(mk9Player!==a) return;
+    if(mk9Watchdog){ clearTimeout(mk9Watchdog); mk9Watchdog = null; }
+    if(!counted){ counted = true; mk9Plays[gid] = (mk9Plays[gid]||0) + 1; }
+  };
+  a.onended = function(){
+    if(mk9Player!==a) return;
+    mk9Player = null; mk9Speaking = false;
+    mk9RefreshPlayUI();
+    if(mk9V2AwaitGid===gid){ mk9V2AwaitGid = null; mk9TestAudioEnded(gid); }
+  };
+  a.onerror = function(){
+    if(mk9Player!==a || counted) return;
+    if(mk9Watchdog){ clearTimeout(mk9Watchdog); mk9Watchdog = null; }
+    mk9Player = null; mk9Speaking = false;
+    mk9RefreshPlayUI();
+    mk9SetPlayState(gid, '音声ファイルを読み込めませんでした：セット ' + gid + ' — ネットワーク接続を確認して、もう一度再生してください。');
+  };
+  var wdWaits = 0;
+  function armStartWatchdog(){
+    mk9Watchdog = setTimeout(function(){
+      mk9Watchdog = null;
+      if(mk9Player!==a || !mk9Speaking || counted) return;
+      wdWaits++;
+      var loading = false;
+      try{ loading = (a.readyState > 0) || (a.networkState === 2) || (a.buffered && a.buffered.length > 0); }catch(e){}
+      if(loading && wdWaits < 5){
+        mk9SetPlayState(gid, '読み込み中：音声 セット ' + gid + '… ネットワークが少し遅いです。もう少しお待ちください — もう一度押さないでください。');
+        armStartWatchdog();
+        return;
+      }
+      if(!loading && wdWaits === 1 && typeof bjtAutoRetryOnce === 'function' && bjtAutoRetryOnce('mk9-' + gid)){
+        mk9StopAudio();
+        mk9Play(gid);
+        mk9SetPlayState(gid, '最初の再生が止まりました — 自動でもう一度再生を試みています：音声 セット ' + gid + '…');
+        return;
+      }
+      mk9StopAudio();
+      mk9RefreshPlayUI();
+      mk9SetPlayState(gid, '音声 セット ' + gid + ' はまだ再生できません（ネットワークが遅いか、ブラウザが止まっています）— もう一度再生ボタンを押してください：音声 セット ' + gid + '.');
+    }, 8000);
+  }
+  bjtStartAudio(a, mk9GroupById[gid].audio, {
+    isCurrent: function(){ return mk9Player===a; },
+    arm: armStartWatchdog,
+    onLoading: function(){ mk9SetPlayState(gid, '読み込み中：音声 セット ' + gid + ' を端末にダウンロード中… ダウンロードが終わるとページが自動で再生します。もう一度押さないでください。'); },
+    onBlocked: function(){
+      if(mk9Player!==a || counted) return;
+      if(mk9Watchdog){ clearTimeout(mk9Watchdog); mk9Watchdog = null; }
+      mk9Player = null; mk9Speaking = false;
+      mk9RefreshPlayUI();
+      mk9SetPlayState(gid, 'ブラウザが音声の再生をブロックしました — もう一度再生ボタンを押してください：音声 セット ' + gid + '.');
+    }
+  });
+}
+document.addEventListener('keydown', function(e){
+  if(currentExam!=='mock9' || !mk9Started || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  var modal = document.getElementById('mk9Modal');
+  if(modal && (modal.classList.contains('show') || modal.style.display==='flex')) return;
+  var k = e.key.toLowerCase();
+  /* A-D keys select answers 1-4 (mk1-mk5 pass 'A'-'D', which never matches ans '1'-'4'). */
+  if(['a','b','c','d'].indexOf(k)>=0){ mk9Pick(mk9Current, String(['a','b','c','d'].indexOf(k)+1)); }
+  else if(e.key==='ArrowRight'){ mk9NextQ(); }
+  else if(e.key==='ArrowLeft'){ mk9PrevQ(); }
+});
+var mk9ModalPart = 0;
+function mk9AskSubmitPart(){
+  if(!mk9Started || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  mk9ModalPart = mk9Part;
+  var part = mk9Parts[mk9Part-1];
+  var done = 0, missing = [];
+  for(var n=part.from;n<=part.to;n++){ if(mk9Sel[n]) done++; else missing.push(n); }
+  var total = part.to - part.from + 1;
+  var tail = mk9Part===3
+    ? 'これは最後の部です — 提出すると、全体の結果、答え、解説、トランスクリプト、ベトナム語訳が表示されます。'
+    : '提出すると、この部はロックされ、次へ進みます：' + mk9Parts[mk9Part].name + ' — 戻ることはできません。';
+  document.getElementById('mk9ModalTitle').textContent = '提出：' + part.name + '?';
+  document.getElementById('mk9ModalText').textContent = (done===total
+    ? 'すべて回答しました：' + done + '/' + total + ' 問（この部）。'
+    : '回答済みはまだ ' + done + '/' + total + ' 問だけです。未回答の問題：' + missing.join(', ') + '（空欄は不正解になります）。') + tail;
+  var cf = document.getElementById('mk9ModalConfirm');
+  if(cf) cf.textContent = mk9Part===3 ? '第3部を提出 — 結果を見る' : '第' + mk9Part + '部を提出 — ロックして次へ';
+  var modal = document.getElementById('mk9Modal');
+  modal.classList.add('show');
+  modal.style.display = 'flex';
+  if(cf){ try{ cf.focus(); }catch(e){} }
+}
+function mk9CloseModal(){
+  var modal = document.getElementById('mk9Modal');
+  modal.classList.remove('show');
+  modal.style.display = '';
+}
+function mk9ConfirmSubmitPart(){
+  /* The confirm button carries both an inline onclick and a direct
+     addEventListener binding (same pattern as the day exams), so one click
+     can reach this handler twice. The first call locks the part and moves
+     on; the duplicate must not lock the NEXT part too — it is recognised
+     because mk9Part no longer matches the part the modal was opened for. */
+  if(mk9ModalPart && mk9Part !== mk9ModalPart){ mk9CloseModal(); return; }
+  mk9CloseModal(); mk9LockPart(false);
+}
+function mk9LockPart(auto){
+  if(mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  clearInterval(mk9TimerId);
+  mk9StopAudio();
+  mk9V2AwaitGid = null;
+  mk9PartScore[mk9Part] = mk9PartScoreCalc(mk9Part);
+  mk9RenderStepper();
+  if(mk9Part < 3){
+    if(mk9Test) mk9BeginTestPart(mk9Part + 1, false, null); else mk9BeginPart(mk9Part + 1, auto);
+  } else {
+    mk9Finish(auto);
+  }
+}
+function mk9Finish(auto){
+  mk9Finished = true;
+  document.getElementById('mk9Exam').classList.add('hidden');
+  var banner = document.getElementById('mk9PartBanner');
+  if(banner) banner.classList.add('hidden');
+  var totals = [0,0,0], grand = 0;
+  for(var p=1;p<=3;p++){ totals[p-1] = mk9PartScore[p] || 0; grand += totals[p-1]; }
+  var pct = Math.round(grand / 80 * 100);
+  var est = grand * 10;
+  var level = pct>=66 ? '≈ J1レベル（530点以上）' : pct>=54 ? '≈ J2レベル' : pct>=45 ? '≈ J3レベル' : 'J3レベル未満 — 練習を続けましょう';
+  var box = document.getElementById('mk9Result');
+  box.classList.add('show');
+  document.getElementById('mk9ScoreBig').textContent = grand + ' / 80';
+  document.getElementById('mk9ScoreTitle').textContent =
+    pct>=66 ? '模擬試験 BJT 09の結果 — J1レベルに到達（推定）' :
+    pct>=54 ? '模擬試験 BJT 09の結果 — J2レベル（推定）' :
+    pct>=45 ? '模擬試験 BJT 09の結果 — J3レベル（推定）' :
+               '模擬試験 BJT 09の結果 — もう少し練習が必要です';
+  var cells = '';
+  for(var q=1;q<=3;q++){
+    var pp = mk9Parts[q-1], tt = pp.to - pp.from + 1;
+    cells += '<div class="mk-scorecell"><div class="v">' + totals[q-1] + ' / ' + tt + '</div><div class="k">' + pp.name + ' · ' + Math.round(totals[q-1]/tt*100) + '%</div></div>';
+  }
+  cells += '<div class="mk-scorecell"><div class="v">≈ ' + est + ' / 800</div><div class="k">正答率による推定換算（' + pct + '%) · 参考レベル：' + level + '</div></div>';
+  document.getElementById('mk9ScoreGrid').innerHTML = cells;
+  document.getElementById('mk9ScoreDetail').textContent = (auto ? '⏱ 第3部の時間切れ — 自動で提出されました。' : '')
+    + t('scoreLine') + grand + '/80 (' + pct + t('estNote1');
+  var rv = document.getElementById('mk9Review'); rv.innerHTML = '';
+  var shownTr = {};
+  var lastPart = 0;
+  mk9Questions.forEach(function(item){
+    var part = mk9PartOf(item.n);
+    if(part.num !== lastPart){
+      lastPart = part.num;
+      var h = document.createElement('h3');
+      h.className = 'section-title';
+      h.textContent = part.name + ' — 正解 ' + (mk9PartScore[part.num]||0) + ' / ' + (part.to - part.from + 1);
+      rv.appendChild(h);
+    }
+    var card = document.createElement('div'); card.className = 'review-card'; card.id = 'mk9ReviewCard' + item.n;
+    var isOk = mk9Sel[item.n] === item.ans;
+    var html = '<div class="q-num">問題 ' + item.n + ' · セット ' + item.g + '</div>';
+    html += '<p class="q-text jp" style="font-size:17px;margin:6px 0 10px">' + item.q + '</p>';
+    html += '<p style="margin:0 0 6px">' + t('yourAnswer') + '<strong>' + (mk9Sel[item.n] ? mk9Sel[item.n] + ' — ' : t('notSelected')) + '</strong>' + (mk9Sel[item.n] ? '<span class="jp">' + item.opts['1234'.indexOf(mk9Sel[item.n])] + '</span>' : '') + '</p>';
+    html += '<p style="margin:0 0 6px">正しい答え：<strong>' + item.ans + ' — </strong><span class="jp">' + item.opts['1234'.indexOf(item.ans)] + '</span></p>';
+    html += '<div class="verdict" style="font-weight:800;color:' + (isOk ? 'var(--ok)' : 'var(--bad)') + '">' + (isOk ? t('verdictOk') : '✗ Sai') + '</div>';
+    html += '<p style="margin:8px 0 0" data-expl-idx="' + regExpl(item) + '">' + pickExpl(item) + '</p>';
+    var grp = mk9GroupById[item.g];
+    if(grp && grp.lines && !shownTr[item.g]){
+      shownTr[item.g] = true;
+      var tr = grp.lines.join('\n');
+      html += reviewAudioHtml(grp.audio, t('replaySet') + item.g);
+      html += '<div class="transcript jp"><strong>トランスクリプト：セット ' + item.g + ':</strong>\n' + tr + '</div>';
+      html += viTrHtml(grp, t('translationSet') + item.g);
+    }
+    card.innerHTML = html;
+    rv.appendChild(card);
+  });
+  if(mk9Test) mk9V2FinishExtras(grand, totals);
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+function mk9Reset(){
+  mk9Sel = {}; mk9Flag = {}; mk9Plays = {};
+  mk9Part = 0; mk9Started = false; mk9Finished = false; mk9Current = 1; mk9Speaking = false; mk9ModalPart = 0;
+  mk9Test = false; mk9Stage = 'q'; mk9TestSec = 0; mk9V2AwaitGid = null;
+  mk9PartScore = {1:null, 2:null, 3:null};
+  clearInterval(mk9TimerId);
+  mk9StopAudio();
+  var t = document.getElementById('mk9Timer'); t.textContent = '45:00'; t.classList.remove('warn');
+  document.getElementById('mk9Result').classList.remove('show');
+  document.getElementById('mk9Review').innerHTML = '';
+  var ex = document.getElementById('mk9Exam'); ex.classList.add('hidden'); ex.style.display = '';
+  var gr = document.getElementById('mk9Groups'); if(gr) gr.innerHTML = '';
+  var bn = document.getElementById('mk9PartBanner'); if(bn){ bn.classList.add('hidden'); bn.textContent = ''; }
+  var sp = document.getElementById('mk9Start'); sp.classList.remove('hidden'); sp.style.display = '';
+  var st = document.getElementById('mk9StartStatus'); if(st) st.textContent = '';
+  mk9RenderStepper();
+  if(mk9V2){
+    var ag = document.getElementById('mk9AnswerGrid'); if(ag) ag.innerHTML = '';
+    var fm = document.getElementById('mk9FmtBreakdown'); if(fm) fm.innerHTML = '';
+    var dc = document.getElementById('mk9Decision'); if(dc) dc.textContent = '';
+    mk9V2ClearProgress();
+    mk9V2RenderHistory();
+    mk9V2RefreshResumeRow();
+  }
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+(function(){
+  var b = document.getElementById('mk9StartBtn');
+  if(b) b.addEventListener('click', function(){ startMock9(); });
+  var sb = document.getElementById('mk9SubmitBtnSide');
+  if(sb) sb.addEventListener('click', function(){ mk9AskSubmitPart(); });
+  var bb = document.getElementById('mk9SubmitBtnBottom');
+  if(bb) bb.addEventListener('click', function(){ mk9AskSubmitPart(); });
+  var mc = document.getElementById('mk9ModalConfirm');
+  if(mc) mc.addEventListener('click', function(){ mk9ConfirmSubmitPart(); });
+  var mx = document.getElementById('mk9ModalCancel');
+  if(mx) mx.addEventListener('click', function(){ mk9CloseModal(); });
+  var jw = document.getElementById('mk9JsWarn');
+  if(jw) jw.style.display = 'none';
+  var st2 = document.getElementById('mk9SessTest');
+  if(st2) st2.addEventListener('click', function(){ mk9SetSession(true); });
+  var sp2 = document.getElementById('mk9SessPrac');
+  if(sp2) sp2.addEventListener('click', function(){ mk9SetSession(false); });
+  var rb2 = document.getElementById('mk9ResumeBtn');
+  if(rb2) rb2.addEventListener('click', function(){ mk9ResumeV2(); });
+  var db2 = document.getElementById('mk9DiscardBtn');
+  if(db2) db2.addEventListener('click', function(){ mk9DiscardV2(); });
+  var bs2 = document.getElementById('mk9BreakStart');
+  if(bs2) bs2.addEventListener('click', function(){ mk9TestBreakEnd(); });
+})();
+/* v2 boot: once the mock9 JSON has loaded, reveal the session-format
+   chooser when the data carries "sessionMode": "v2". */
+var mk9V2BootTries = 0;
+var mk9V2BootTimer = setInterval(function(){
+  mk9V2BootTries++;
+  if(mk9V2BootTries > 80){ clearInterval(mk9V2BootTimer); return; }
+  if(typeof mk9SessionMode !== 'undefined' && mk9Questions.length){
+    clearInterval(mk9V2BootTimer);
+    if(mk9SessionMode === 'v2'){ mk9V2 = true; mk9V2InitPanel(); }
+  }
+}, 300);
+</script>
 
 
 
@@ -8710,7 +9913,7 @@ if(vocabTab) vocabTab.addEventListener('click', function(){ try{ userPickedExam 
    section (top-bar buttons, URL tags) routes to that section's own
    page, so every existing deep link keeps working. */
 (function(){
-  var ALLOWED = {mock1:1,mock2:1,mock3:1,mock4:1,mock5:1,mock6:1,mock7:1,mock8:1};
+  var ALLOWED = {mock1:1,mock2:1,mock3:1,mock4:1,mock5:1,mock6:1,mock7:1,mock8:1,mock9:1};
   var DEFAULT_EXAM = 'mock1';
   function routeFor(id){
     if(/^day\d+$/.test(id)) return 'gym.html#' + (EXAM_TAGS[id] || '');
