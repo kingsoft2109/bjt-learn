@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "slug": "shachou-no-houfu",
+   "date": "2026-12-11",
+   "duration_sec": 73.7,
+   "category": "iken-kokan",
+   "situation": {
+    "en": "The president's New Year resolution: an interview for the company newsletter's New Year issue",
+    "jp": "社長の抱負 ― 社内報の新年号インタビュー",
+    "vi": "Tâm nguyện năm mới của giám đốc: phỏng vấn cho số báo nội bộ đầu năm"
+   },
+   "dialogue": [
+    {
+     "speaker": "kisha",
+     "jp": "早速ですが、社長の今年の抱負をお聞かせいただけますか。",
+     "vi": "Xin phép vào thẳng vấn đề, giám đốc có thể chia sẻ tâm nguyện của mình trong năm nay được không ạ?",
+     "en": "To get straight to it, could you share your resolution for this year, President?"
+    },
+    {
+     "speaker": "shachou",
+     "jp": "現在の5カ年計画で掲げている顧客満足度の向上や、環境整備への取り組みのテーマは継続してやっていきますが、",
+     "vi": "Chúng tôi sẽ tiếp tục các chủ đề đã nêu trong kế hoạch 5 năm hiện tại — nâng cao mức độ hài lòng của khách hàng và cải thiện môi trường làm việc — nhưng",
+     "en": "We will continue the themes in our current five-year plan — improving customer satisfaction and workplace environment — but"
+    },
+    {
+     "speaker": "shachou",
+     "jp": "今年は、新たに従業員の意識改革にスポットを当ててみたいと思っています。",
+     "vi": "năm nay tôi muốn tập trung vào việc đổi mới ý thức của nhân viên.",
+     "en": "this year, I would like to put the spotlight on reforming our employees' mindset."
+    },
+    {
+     "speaker": "shachou",
+     "jp": "確かに、当社は、優秀な人材で定評があるんですが、でも、その持っている能力が十分発揮できているとは言えません。",
+     "vi": "Quả thật công ty chúng ta được đánh giá cao nhờ đội ngũ nhân tài xuất sắc, nhưng tôi không thể nói rằng năng lực của họ đang được phát huy đầy đủ.",
+     "en": "Admittedly, our company is well regarded for its excellent people, but I can't say their abilities are being fully utilized."
+    },
+    {
+     "speaker": "kisha",
+     "jp": "どこが問題なんでしょうか。",
+     "vi": "Vấn đề nằm ở đâu ạ?",
+     "en": "Where do you think the problem lies?"
+    },
+    {
+     "speaker": "shachou",
+     "jp": "つまり、事なかれ主義なんですね。",
+     "vi": "Nói tóm lại, đó là chủ nghĩa dĩ hòa vi quý, tránh gây sóng gió.",
+     "en": "In short, it's a don't-rock-the-boat mentality."
+    },
+    {
+     "speaker": "shachou",
+     "jp": "寄らば大樹の陰ということわざがありますが、そんな安定志向の人が増えているのは残念です。",
+     "vi": "Có câu 'nương bóng cây lớn', nhưng thật đáng tiếc là ngày càng nhiều người chỉ hướng tới sự ổn định.",
+     "en": "There's a saying about sheltering in the shade of a great tree, but it's a shame that more and more people are so stability-oriented."
+    },
+    {
+     "speaker": "kisha",
+     "jp": "では、何を変えていけばいいと思われますか。",
+     "vi": "Vậy theo giám đốc, chúng ta nên thay đổi điều gì ạ?",
+     "en": "Then what do you think we should change?"
+    },
+    {
+     "speaker": "shachou",
+     "jp": "結局、従業員一人ひとりの意識の持ち方でしょうね。",
+     "vi": "Rốt cuộc, vẫn là cách mỗi nhân viên giữ gìn ý thức của mình.",
+     "en": "Ultimately, it comes down to how each and every employee holds themselves."
+    },
+    {
+     "speaker": "shachou",
+     "jp": "わたしとしては、失敗を恐れないで、物事に挑戦していくような、そんな企業風土に変えていきたいと思っています。",
+     "vi": "Về phần mình, tôi muốn biến công ty thành một môi trường mà mọi người không sợ thất bại, dám đương đầu thử thách.",
+     "en": "As for me, I want to change this into a corporate culture where people take on challenges without fearing failure."
+    }
+   ],
+   "vocabulary": [
+    {
+     "en": "resolution, aspiration",
+     "jp": "抱負",
+     "reading": "ほうふ",
+     "vi": "tâm nguyện, quyết tâm"
+    },
+    {
+     "en": "five-year plan",
+     "jp": "5カ年計画",
+     "reading": "ごかねんけいかく",
+     "vi": "kế hoạch 5 năm"
+    },
+    {
+     "en": "customer satisfaction",
+     "jp": "顧客満足度",
+     "reading": "こきゃくまんぞくど",
+     "vi": "mức độ hài lòng của khách hàng"
+    },
+    {
+     "en": "mindset reform",
+     "jp": "意識改革",
+     "reading": "いしきかいかく",
+     "vi": "đổi mới ý thức"
+    },
+    {
+     "en": "good reputation",
+     "jp": "定評",
+     "reading": "ていひょう",
+     "vi": "đánh giá cao, tiếng tốt"
+    },
+    {
+     "en": "don't-rock-the-boat mentality",
+     "jp": "事なかれ主義",
+     "reading": "ことなかれしゅぎ",
+     "vi": "chủ nghĩa dĩ hòa vi quý"
+    },
+    {
+     "en": "stability-oriented",
+     "jp": "安定志向",
+     "reading": "あんていしこう",
+     "vi": "hướng tới sự ổn định"
+    },
+    {
+     "en": "corporate culture",
+     "jp": "企業風土",
+     "reading": "きぎょうふうど",
+     "vi": "văn hóa doanh nghiệp"
+    },
+    {
+     "en": "challenge",
+     "jp": "挑戦",
+     "reading": "ちょうせん",
+     "vi": "thử thách, đương đầu"
+    }
+   ]
+  },
+  {
    "slug": "sasoi-wo-kotowaru-supotsu-taikai",
    "date": "2026-12-09",
    "duration_sec": 66.8,
