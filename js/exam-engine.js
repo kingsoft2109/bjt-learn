@@ -193,7 +193,7 @@ ExamEngine.prototype.buildGroups = function(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = '場面の絵';
+        qim.src = bjtMediaUrl(item.img); qim.alt = '場面の絵';
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -244,7 +244,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     var qimg = document.createElement('div');
     qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
     var qim = document.createElement('img');
-    qim.src = item.img; qim.alt = '場面の絵';
+    qim.src = bjtMediaUrl(item.img); qim.alt = '場面の絵';
     qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     qimg.appendChild(qim); card.appendChild(qimg);
   }

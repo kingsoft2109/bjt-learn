@@ -512,6 +512,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 #examMock1 .seg-group,#examMock2 .seg-group,#examMock3 .seg-group,#examMock4 .seg-group,#examMock5 .seg-group{max-width:1020px;margin-left:auto;margin-right:auto}
 #examMock1 .qcard img,#examMock2 .qcard img,#examMock3 .qcard img,#examMock4 .qcard img,#examMock5 .qcard img{max-height:54vh}
 </style>
+<script src="js/media.js"></script>
 <script src="js/i18n.js"></script>
 </head>
 <body>
@@ -1267,7 +1268,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <div class="card" data-q="1">
     <div class="q-label">問題1 · 聴解</div>
     <p class="audio-hint">▶ 押して聞く — 復習のときのように聞き直しできます。本番では1回だけです。</p>
-    <audio controls preload="metadata" src="assets/listening1.mp3"></audio>
+    <audio controls preload="metadata" data-media-src="assets/listening1.mp3"></audio>
     <p class="q-text jp" style="font-size:18px">会議はいつに変更になりましたか。</p>
     <div class="options" role="radiogroup" aria-label="問題1">
       <button class="opt" data-q="1" data-v="1"><span class="letter">1</span><span class="jp">金曜日</span></button>
@@ -1282,7 +1283,7 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
   <div class="card" data-q="2">
     <div class="q-label">問題2 · 聴読解</div>
     <p class="audio-hint">▶ 下のグラフを見ながら聞いてください。</p>
-    <audio controls preload="metadata" src="assets/listening2.mp3"></audio>
+    <audio controls preload="metadata" data-media-src="assets/listening2.mp3"></audio>
     <div class="chart-wrap" aria-label="製品Aと製品Bの4月から9月までの売上グラフ">
       <svg viewBox="0 0 640 300" role="img" aria-label="Line chart: Product A and B sales April to September">
         <g stroke="var(--line)" stroke-width="1">
@@ -1769,6 +1770,7 @@ function bjtPumpWarm(){
   }
 }
 function bjtFetchBlob(url, onReady, priority){
+  url = bjtMediaUrl(url);
   if(!url){ if(onReady) onReady(null); return; }
   if(bjtBlobUrls[url]){ if(onReady) onReady(bjtBlobUrls[url]); return; }
   if(typeof fetch === 'undefined' || typeof URL === 'undefined' || !URL.createObjectURL){ if(onReady) onReady(null); return; }
@@ -1822,13 +1824,14 @@ function bjtWarmExam(which){
         if(!bu) return;
         var els = document.querySelectorAll('#examDemo audio');
         for(var i=0;i<els.length;i++){
-          if(els[i].getAttribute('src') === u && els[i].paused && !els[i].currentTime){ els[i].src = bu; try{ els[i].load(); }catch(e){} }
+          if(els[i].getAttribute('src') === bjtMediaUrl(u) && els[i].paused && !els[i].currentTime){ els[i].src = bu; try{ els[i].load(); }catch(e){} }
         }
       });
     });
   }
 }
 function bjtStartAudio(a, url, opts){
+  url = bjtMediaUrl(url);
   var done = false;
   function go(src){
     if(done) return; done = true;
@@ -1899,7 +1902,7 @@ function viTrFieldHtml(obj, base, label){
    lại; src rỗng (phần đọc không có audio) thì không chèn gì. */
 function reviewAudioHtml(src, label){
   if(!src) return '';
-  return '<div class="review-listen"><p class="rl-label">▶ ' + label + ' — 答えを見ながら聞き直す：</p><audio class="review-audio" controls preload="metadata" src="' + ((typeof bjtBlobUrls !== 'undefined' && bjtBlobUrls[src]) || src) + '"></audio></div>';
+  return '<div class="review-listen"><p class="rl-label">▶ ' + label + ' — 答えを見ながら聞き直す：</p><audio class="review-audio" controls preload="metadata" src="' + ((typeof bjtBlobUrls !== 'undefined' && bjtBlobUrls[bjtMediaUrl(src)]) || bjtMediaUrl(src)) + '"></audio></div>';
 }
 /* chỉ một file nghe lại phát tại một thời điểm trong phần xem lại */
 document.addEventListener('play', function(e){
@@ -2153,7 +2156,7 @@ function mkBuildPracticeCard(p){
   if(p.img){
     var iw = document.createElement('div');
     iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
-    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    var im = document.createElement('img'); im.src = bjtMediaUrl(p.img); im.alt = t('practiceImage');
     im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     iw.appendChild(im); card.appendChild(iw);
   }
@@ -2258,7 +2261,7 @@ function mkBuildGroups(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.src = bjtMediaUrl(item.img); qim.alt = t('sceneImage');
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -3070,7 +3073,7 @@ function mk2BuildPracticeCard(p){
   if(p.img){
     var iw = document.createElement('div');
     iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
-    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    var im = document.createElement('img'); im.src = bjtMediaUrl(p.img); im.alt = t('practiceImage');
     im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     iw.appendChild(im); card.appendChild(iw);
   }
@@ -3175,7 +3178,7 @@ function mk2BuildGroups(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.src = bjtMediaUrl(item.img); qim.alt = t('sceneImage');
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -3667,7 +3670,7 @@ function mk3BuildPracticeCard(p){
   if(p.img){
     var iw = document.createElement('div');
     iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
-    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    var im = document.createElement('img'); im.src = bjtMediaUrl(p.img); im.alt = t('practiceImage');
     im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     iw.appendChild(im); card.appendChild(iw);
   }
@@ -3772,7 +3775,7 @@ function mk3BuildGroups(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.src = bjtMediaUrl(item.img); qim.alt = t('sceneImage');
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -4264,7 +4267,7 @@ function mk4BuildPracticeCard(p){
   if(p.img){
     var iw = document.createElement('div');
     iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
-    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    var im = document.createElement('img'); im.src = bjtMediaUrl(p.img); im.alt = t('practiceImage');
     im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     iw.appendChild(im); card.appendChild(iw);
   }
@@ -4369,7 +4372,7 @@ function mk4BuildGroups(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.src = bjtMediaUrl(item.img); qim.alt = t('sceneImage');
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -4861,7 +4864,7 @@ function mk5BuildPracticeCard(p){
   if(p.img){
     var iw = document.createElement('div');
     iw.style.cssText = 'margin:18px 22px 2px;text-align:center';
-    var im = document.createElement('img'); im.src = p.img; im.alt = t('practiceImage');
+    var im = document.createElement('img'); im.src = bjtMediaUrl(p.img); im.alt = t('practiceImage');
     im.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     iw.appendChild(im); card.appendChild(iw);
   }
@@ -4966,7 +4969,7 @@ function mk5BuildGroups(){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
         var qim = document.createElement('img');
-        qim.src = item.img; qim.alt = t('sceneImage');
+        qim.src = bjtMediaUrl(item.img); qim.alt = t('sceneImage');
         qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
         qimg.appendChild(qim); card.appendChild(qimg);
       }
@@ -5529,7 +5532,7 @@ function renderVideoLibrary(){
       + '<div class="vid-grid">';
     byCat[c.id].forEach(function(v){
       var dlg = v.dialogue || [], voc = v.vocabulary || [];
-      var vfile = v.file ? vidEsc(v.file) : 'assets/video-' + vidEsc(v.slug) + '.mp4';
+      var vfile = bjtMediaUrl(v.file ? vidEsc(v.file) : 'assets/video-' + vidEsc(v.slug) + '.mp4');
       var icoZoom = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
       var icoClose = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="M6 6l12 12"/></svg>';
       html += '<article class="vid-card">'
