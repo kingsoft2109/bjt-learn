@@ -2288,7 +2288,13 @@ function bjtAutoRetryOnce(key){
 function viTrHtml(obj, label){
   if(!obj) return '';
   var lines = (typeof pickTr === 'function') ? pickTr(obj) : obj.vi;
-  if(!lines || !lines.length) return '';
+  if(!lines || !lines.length){
+    /* Dang 11/12/2026: giao diện tiếng Nhật không hiện bản dịch transcript;
+       vẫn đăng ký node ẩn để chuyển sang vi/en sau khi nộp thì hiện lại. */
+    if(!(obj.vi || obj.en || obj.ja)) return '';
+    var hidx = (typeof regTr === 'function') ? regTr({obj: obj, base: null, label: label}) : -1;
+    return hidx >= 0 ? '<div class="transcript transcript-vi" data-tr-idx="' + hidx + '" style="display:none"></div>' : '';
+  }
   var idx = (typeof regTr === 'function') ? regTr({obj: obj, base: null, label: label}) : -1;
   return '<div class="transcript transcript-vi"' + (idx >= 0 ? ' data-tr-idx="' + idx + '"' : '') + '><strong>' + label + ':</strong>\n' + lines.join('\n') + '</div>';
 }
@@ -2297,7 +2303,11 @@ function viTrHtml(obj, label){
 function viTrFieldHtml(obj, base, label){
   if(!obj) return '';
   var lines = (typeof pickTrField === 'function') ? pickTrField(obj, base) : obj[base + 'Vi'];
-  if(!lines || !lines.length) return '';
+  if(!lines || !lines.length){
+    if(!(obj[base + 'Vi'] || obj[base + 'En'] || obj[base + 'Ja'])) return '';
+    var hidx = (typeof regTr === 'function') ? regTr({obj: obj, base: base, label: label}) : -1;
+    return hidx >= 0 ? '<div class="transcript transcript-vi" data-tr-idx="' + hidx + '" style="display:none"></div>' : '';
+  }
   var idx = (typeof regTr === 'function') ? regTr({obj: obj, base: base, label: label}) : -1;
   return '<div class="transcript transcript-vi"' + (idx >= 0 ? ' data-tr-idx="' + idx + '"' : '') + '><strong>' + label + ':</strong>\n' + lines.join('\n') + '</div>';
 }
