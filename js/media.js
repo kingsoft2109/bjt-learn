@@ -19,6 +19,13 @@
     if(path.indexOf('assets/') === 0) return window.BJT_MEDIA_BASE + path;
     return path;
   };
+  /* Chuỗi HTML trong JSON (trường mat) chứa <img src="assets/...">:
+     viết lại tiền tố trước khi chèn innerHTML. */
+  window.bjtMediaHtml = function(html){
+    if(!html || typeof html !== 'string') return html;
+    return html.replace(/(src|href)=(["'])assets\//g,
+      '$1=$2' + window.BJT_MEDIA_BASE + 'assets/');
+  };
   try{
     fetch('data/config.json').then(function(r){
       if(!r.ok) throw new Error('HTTP ' + r.status);
