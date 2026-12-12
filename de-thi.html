@@ -2558,8 +2558,8 @@ function mkSetSession(test){
   if(note) note.textContent = mkTest ? t('v2SessTestNote') : t('v2SessPracNote');
   var row = document.getElementById('mkAudioModeRow');
   if(row){
-    row.style.opacity = mkTest ? '0.45' : '';
-    row.style.pointerEvents = mkTest ? 'none' : '';
+    row.style.opacity = '';
+    row.style.pointerEvents = '';
   }
 }
 function mkV2RenderHistory(){
@@ -2659,7 +2659,7 @@ function mkBeginTestPart(p, resumed, saved){
   mkTestMark();
   mkTestStartPartTimer();
   safeScrollToEl(document.getElementById('mkExam'));
-  if(mkStage === 'q') mkTestAutoplay();
+  if(mkStage === 'q') mkTestAutoplay(); else mkTestAutoplayPrac();
   mkV2Save();
 }
 function mkTestStartPartTimer(){
@@ -2711,7 +2711,7 @@ function mkTestEnterSection(){
   else { mkStage = 'q'; mkCurrent = sec.from; }
   mkRenderPalette();
   mkTestMark();
-  if(mkStage === 'q') mkTestAutoplay();
+  if(mkStage === 'q') mkTestAutoplay(); else mkTestAutoplayPrac();
   mkV2Save();
 }
 function mkTestAdvance(){
@@ -2778,6 +2778,16 @@ function mkTestBreakEnd(){
   var cb = mkBreakCb; mkBreakCb = null;
   mkTestStartPartTimer();
   if(cb) cb();
+}
+function mkTestAutoplayPrac(){
+  if(!mkTest || mkFinished || mkPartScore[mkPart]!==null) return;
+  if(mkPart > 2 || mkStage !== 'prac') return;
+  var sec = mkCurSection();
+  if(!sec || sec.pracIdx < 0) return;
+  var card = document.getElementById('mkPracCard' + sec.pracIdx);
+  if(!card) return;
+  var pb = card.querySelector('.play-btn');
+  if(pb) pb.click();
 }
 function mkTestAutoplay(){
   if(!mkTest || mkFinished || mkPartScore[mkPart]!==null) return;
@@ -2862,6 +2872,10 @@ function mkPartScoreCalc(p){
 }
 function setModeMk(m){
   if(mkStarted && !mkFinished) return;
+  if(mkV2 && !mkStarted){
+    if(m === 'practice' && mkTest){ mkSetSession(false); return; }
+    if(m === 'real' && !mkTest){ mkSetSession(true); return; }
+  }
   mkMode = m;
   document.getElementById('mkModeReal').classList.toggle('active', m==='real');
   document.getElementById('mkModePrac').classList.toggle('active', m==='practice');
@@ -6323,8 +6337,8 @@ var note = document.getElementById('mk7SessNote');
 if(note) note.textContent = mk7Test? t('v2SessTestNote'): t('v2SessPracNote');
 var row = document.getElementById('mk7AudioModeRow');
 if(row){
-row.style.opacity = mk7Test? '0.45': '';
-row.style.pointerEvents = mk7Test? 'none': '';
+row.style.opacity = '';
+row.style.pointerEvents = '';
 }
 }
 function mk7V2RenderHistory(){
@@ -6424,7 +6438,7 @@ mk7RenderStepper();
 mk7TestMark();
 mk7TestStartPartTimer();
 safeScrollToEl(document.getElementById('mk7Exam'));
-if(mk7Stage === 'q') mk7TestAutoplay();
+if(mk7Stage === 'q') mk7TestAutoplay(); else mk7TestAutoplayPrac();
 mk7V2Save();
 }
 function mk7TestStartPartTimer(){
@@ -6476,7 +6490,7 @@ if(sec.pracIdx >= 0){ mk7Stage = 'prac';}
 else { mk7Stage = 'q'; mk7Current = sec.from;}
 mk7RenderPalette();
 mk7TestMark();
-if(mk7Stage === 'q') mk7TestAutoplay();
+if(mk7Stage === 'q') mk7TestAutoplay(); else mk7TestAutoplayPrac();
 mk7V2Save();
 }
 function mk7TestAdvance(){
@@ -6543,6 +6557,16 @@ if(ov){ ov.classList.remove('show'); ov.style.display = '';}
 var cb = mk7BreakCb; mk7BreakCb = null;
 mk7TestStartPartTimer();
 if(cb) cb();
+}
+function mk7TestAutoplayPrac(){
+  if(!mk7Test || mk7Finished || mk7PartScore[mk7Part]!==null) return;
+  if(mk7Part > 2 || mk7Stage !== 'prac') return;
+  var sec = mk7CurSection();
+  if(!sec || sec.pracIdx < 0) return;
+  var card = document.getElementById('mk7PracCard' + sec.pracIdx);
+  if(!card) return;
+  var pb = card.querySelector('.play-btn');
+  if(pb) pb.click();
 }
 function mk7TestAutoplay(){
 if(!mk7Test || mk7Finished || mk7PartScore[mk7Part]!==null) return;
@@ -6640,6 +6664,10 @@ function mk7PartScoreCalc(p){
 }
 function setModeMk7(m){
   if(mk7Started && !mk7Finished) return;
+  if(mk7V2 && !mk7Started){
+    if(m === 'practice' && mk7Test){ mk7SetSession(false); return; }
+    if(m === 'real' && !mk7Test){ mk7SetSession(true); return; }
+  }
   mk7Mode = m;
   document.getElementById('mk7ModeReal').classList.toggle('active', m==='real');
   document.getElementById('mk7ModePrac').classList.toggle('active', m==='practice');
@@ -7393,8 +7421,8 @@ var note = document.getElementById('mk8SessNote');
 if(note) note.textContent = mk8Test? t('v2SessTestNote'): t('v2SessPracNote');
 var row = document.getElementById('mk8AudioModeRow');
 if(row){
-row.style.opacity = mk8Test? '0.45': '';
-row.style.pointerEvents = mk8Test? 'none': '';
+row.style.opacity = '';
+row.style.pointerEvents = '';
 }
 }
 function mk8V2RenderHistory(){
@@ -7494,7 +7522,7 @@ mk8RenderStepper();
 mk8TestMark();
 mk8TestStartPartTimer();
 safeScrollToEl(document.getElementById('mk8Exam'));
-if(mk8Stage === 'q') mk8TestAutoplay();
+if(mk8Stage === 'q') mk8TestAutoplay(); else mk8TestAutoplayPrac();
 mk8V2Save();
 }
 function mk8TestStartPartTimer(){
@@ -7546,7 +7574,7 @@ if(sec.pracIdx >= 0){ mk8Stage = 'prac';}
 else { mk8Stage = 'q'; mk8Current = sec.from;}
 mk8RenderPalette();
 mk8TestMark();
-if(mk8Stage === 'q') mk8TestAutoplay();
+if(mk8Stage === 'q') mk8TestAutoplay(); else mk8TestAutoplayPrac();
 mk8V2Save();
 }
 function mk8TestAdvance(){
@@ -7613,6 +7641,16 @@ if(ov){ ov.classList.remove('show'); ov.style.display = '';}
 var cb = mk8BreakCb; mk8BreakCb = null;
 mk8TestStartPartTimer();
 if(cb) cb();
+}
+function mk8TestAutoplayPrac(){
+  if(!mk8Test || mk8Finished || mk8PartScore[mk8Part]!==null) return;
+  if(mk8Part > 2 || mk8Stage !== 'prac') return;
+  var sec = mk8CurSection();
+  if(!sec || sec.pracIdx < 0) return;
+  var card = document.getElementById('mk8PracCard' + sec.pracIdx);
+  if(!card) return;
+  var pb = card.querySelector('.play-btn');
+  if(pb) pb.click();
 }
 function mk8TestAutoplay(){
 if(!mk8Test || mk8Finished || mk8PartScore[mk8Part]!==null) return;
@@ -7710,6 +7748,10 @@ function mk8PartScoreCalc(p){
 }
 function setModeMk8(m){
   if(mk8Started && !mk8Finished) return;
+  if(mk8V2 && !mk8Started){
+    if(m === 'practice' && mk8Test){ mk8SetSession(false); return; }
+    if(m === 'real' && !mk8Test){ mk8SetSession(true); return; }
+  }
   mk8Mode = m;
   document.getElementById('mk8ModeReal').classList.toggle('active', m==='real');
   document.getElementById('mk8ModePrac').classList.toggle('active', m==='practice');
@@ -8463,8 +8505,8 @@ var note = document.getElementById('mk9SessNote');
 if(note) note.textContent = mk9Test? t('v2SessTestNote'): t('v2SessPracNote');
 var row = document.getElementById('mk9AudioModeRow');
 if(row){
-row.style.opacity = mk9Test? '0.45': '';
-row.style.pointerEvents = mk9Test? 'none': '';
+row.style.opacity = '';
+row.style.pointerEvents = '';
 }
 }
 function mk9V2RenderHistory(){
@@ -8564,7 +8606,7 @@ mk9RenderStepper();
 mk9TestMark();
 mk9TestStartPartTimer();
 safeScrollToEl(document.getElementById('mk9Exam'));
-if(mk9Stage === 'q') mk9TestAutoplay();
+if(mk9Stage === 'q') mk9TestAutoplay(); else mk9TestAutoplayPrac();
 mk9V2Save();
 }
 function mk9TestStartPartTimer(){
@@ -8616,7 +8658,7 @@ if(sec.pracIdx >= 0){ mk9Stage = 'prac';}
 else { mk9Stage = 'q'; mk9Current = sec.from;}
 mk9RenderPalette();
 mk9TestMark();
-if(mk9Stage === 'q') mk9TestAutoplay();
+if(mk9Stage === 'q') mk9TestAutoplay(); else mk9TestAutoplayPrac();
 mk9V2Save();
 }
 function mk9TestAdvance(){
@@ -8683,6 +8725,16 @@ if(ov){ ov.classList.remove('show'); ov.style.display = '';}
 var cb = mk9BreakCb; mk9BreakCb = null;
 mk9TestStartPartTimer();
 if(cb) cb();
+}
+function mk9TestAutoplayPrac(){
+  if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
+  if(mk9Part > 2 || mk9Stage !== 'prac') return;
+  var sec = mk9CurSection();
+  if(!sec || sec.pracIdx < 0) return;
+  var card = document.getElementById('mk9PracCard' + sec.pracIdx);
+  if(!card) return;
+  var pb = card.querySelector('.play-btn');
+  if(pb) pb.click();
 }
 function mk9TestAutoplay(){
 if(!mk9Test || mk9Finished || mk9PartScore[mk9Part]!==null) return;
@@ -8780,6 +8832,10 @@ function mk9PartScoreCalc(p){
 }
 function setModeMk9(m){
   if(mk9Started && !mk9Finished) return;
+  if(mk9V2 && !mk9Started){
+    if(m === 'practice' && mk9Test){ mk9SetSession(false); return; }
+    if(m === 'real' && !mk9Test){ mk9SetSession(true); return; }
+  }
   mk9Mode = m;
   document.getElementById('mk9ModeReal').classList.toggle('active', m==='real');
   document.getElementById('mk9ModePrac').classList.toggle('active', m==='practice');
