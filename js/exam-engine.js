@@ -27,7 +27,9 @@ function ExamEngine(cfg){
   this.started = false;
   this.submitted = false;
   this.mode = 'real';
-  this.singleQ = (cfg.singleQ === true);
+  // Daily Days use the same one-question-at-a-time display as the mocks
+  // (Dang, 13 Dec 2026); mock6 already opted in via cfg.singleQ.
+  this.singleQ = (cfg.singleQ === true) || /^day\d+$/.test(cfg.id);
   // Optional 練習 (unscored practice) items, one per section — only exams whose
   // data carries cfg.practice (e.g. mock6). Daily Days have none: no effect.
   this.practice = (cfg.practice && cfg.practice.length) ? cfg.practice : null;
@@ -826,13 +828,11 @@ ExamEngine.prototype.generateHTML = function(){
   var suffix = this.idSuffix();
 
   var html = '';
-  if(cfg.singleQ){
+  if(this.singleQ){
     html += '<style>'
       + '#examDay' + dayNum + ' .qcard{max-width:1020px;margin-left:auto;margin-right:auto}'
       + '#examDay' + dayNum + ' .seg-banner{max-width:1020px;margin-left:auto;margin-right:auto}'
-      + '#examDay' + dayNum + ' .q-text{font-size:21px;line-height:1.75}'
-      + '#examDay' + dayNum + ' .d1opt{font-size:17px;padding:16px 18px}'
-      + '#examDay' + dayNum + ' .qcard img{max-height:54vh;width:auto;max-width:100%}'
+      + '#examDay' + dayNum + ' .qcard img{max-height:45vh;max-height:45dvh;width:auto;max-width:100%}'
       + '</style>';
   }
   html += '<main class="wrap hidden" id="examDay' + dayNum + '">';
