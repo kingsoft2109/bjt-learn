@@ -40,6 +40,9 @@ function ExamEngine(cfg){
   }
   this.remain = cfg.timeSeconds;
   this.timerId = null;
+  this.isDay = /^day\d+$/.test(cfg.id);
+  this.autoTimer = null;
+  this.countTimer = null;
 
   this.hasAudio = (cfg.type === 'choukai' || cfg.type === 'choudokkai' || cfg.type === 'mixed');
   if(this.hasAudio){
@@ -54,7 +57,37 @@ function ExamEngine(cfg){
   }
 }
 
+// Official section instructions, same wording as the mocks (mock7 groups /
+// de-thi Part 2 banner). Daily Days must not leak the situation or answers
+// in segment titles/descs (Dang, 13 Dec 2026: daily format = mock format).
+var OFFICIAL_DESC = {
+  '場面把握': '絵を見て、4つの文を聞いてください。絵と合っている文を1つ選びなさい。',
+  '発言聴解': '発言を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。',
+  '総合聴解': '会話を聞いて、質問に答えてください。いちばんよい答えを1つ選びなさい。',
+  '状況把握': 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。',
+  '資料聴読解': 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。',
+  '総合聴読解': 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。',
+  '語彙・文法': '文の（　）に入るいちばんよい言葉を1つ選びなさい。',
+  '表現読解': '文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。',
+  '総合読解': '文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。'
+};
+ExamEngine.prototype.segFormat = function(seg){
+  var t = (seg && seg.title) || '';
+  var keys = ['場面把握','発言聴解','総合聴解','状況把握','資料聴読解','総合聴読解','語彙・文法','表現読解','総合読解'];
+  for(var i=0;i<keys.length;i++){ if(t.indexOf(keys[i])>=0) return keys[i]; }
+  if(this.cfg.type === 'choukai') return '総合聴解';
+  if(this.cfg.type === 'choudokkai'){
+    if(seg && seg.visual) return '資料聴読解';
+    if(/表|グラフ|メール|カタログ|見積|広告|スケジュール|議事録|メモ|申込|料金|注文|日程/.test(t)) return '資料聴読解';
+    return '状況把握';
+  }
+  if(/穴埋め|文法|語彙/.test(t)) return '語彙・文法';
+  if(/表現|敬語/.test(t)) return '表現読解';
+  return '総合読解';
+};
+
 ExamEngine.prototype.setMode = function(m){
+  this.cancelAuto();
   if(this.hasAudio) this.stopAudio();
   if(this.started && !this.submitted) return;
   this.mode = m;
@@ -100,6 +133,7 @@ ExamEngine.prototype.start = function(){
       if(self.remain<=60) t.classList.add('warn');
     },1000);
     safeScrollToEl(el(this.p+'Exam'));
+    this.scheduleAuto();
     if(status) status.textContent = '';
     setTimeout(function(){
       var ex = el(self.p+'Exam');
@@ -129,12 +163,21 @@ ExamEngine.prototype.buildGroups = function(){
     group.className = 'seg-group'; group.id = self.p + 'SegGroup' + segNum;
 
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = seg.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    if(self.hasAudio){
-      sd.textContent = seg.desc + (self.mode==='real' ? t('modeRealNote') : t('modePracNote'));
+    if(self.isDay){
+      // Mock format: banner is section name + official instruction only.
+      // Stored Day titles/descs leak the situation, numbers and hints.
+      var fmt = self.segFormat(seg);
+      st.textContent = 'セット' + segNum + ' — ' + fmt;
+      sd.textContent = OFFICIAL_DESC[fmt] + (self.hasAudio ? (self.mode==='real' ? t('modeRealNote') : t('modePracNote')) : '');
     } else {
-      sd.textContent = seg.desc;
+      st.textContent = seg.title;
+      if(self.hasAudio){
+        sd.textContent = seg.desc + (self.mode==='real' ? t('modeRealNote') : t('modePracNote'));
+      } else {
+        sd.textContent = seg.desc;
+      }
     }
     banner.appendChild(st); banner.appendChild(sd);
 
@@ -186,7 +229,12 @@ ExamEngine.prototype.buildGroups = function(){
       (function(n){ fb.addEventListener('click', function(){ self.toggleFlag(n); }); })(item.n);
       meta.appendChild(qn); meta.appendChild(fb);
 
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp';
+      // Listening+reading Days follow Part 2 of the real exam: the question
+      // is heard, never printed (mock de-thi hides it for part===2).
+      var hideStem = item.spokenStem || (self.isDay && cfg.type === 'choudokkai');
+      if(hideStem){ qt.textContent = '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。'; }
+      else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = self.p + 'qOptions' + item.n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','問題の答え ' + item.n);
@@ -376,11 +424,57 @@ ExamEngine.prototype.markActiveCard = function(){
   }
 };
 
+ExamEngine.prototype.cancelAuto = function(){
+  if(this.autoTimer){ clearTimeout(this.autoTimer); this.autoTimer = null; }
+  if(this.countTimer){ clearInterval(this.countTimer); this.countTimer = null; }
+  var chip = el(this.p + 'CountChip');
+  if(chip) chip.style.display = 'none';
+};
+
+// Mock test-mode flow for Days whose questions carry their own audio:
+// 3s silence, auto-play once, per-question countdown, auto-advance.
+ExamEngine.prototype.scheduleAuto = function(){
+  this.cancelAuto();
+  if(!this.isDay || !this.hasAudio || this.mode !== 'real' || !this.started || this.submitted) return;
+  var item = this.cfg.questions[this.current-1];
+  if(!item || !item.audio || (this.qPlays[item.n]||0) >= 1) return;
+  var self = this, left = 3;
+  var chip = el(this.p + 'CountChip');
+  function show(msg, warn){
+    if(!chip) return;
+    chip.style.display = '';
+    chip.textContent = msg;
+    chip.style.background = warn ? '#c0392b' : 'rgba(20,54,94,.92)';
+  }
+  show('まもなく音声が始まります（あと ' + left + ' 秒）', false);
+  this.countTimer = setInterval(function(){
+    left--;
+    if(left > 0) show('まもなく音声が始まります（あと ' + left + ' 秒）', false);
+  }, 1000);
+  this.autoTimer = setTimeout(function(){
+    self.autoTimer = null;
+    if(self.countTimer){ clearInterval(self.countTimer); self.countTimer = null; }
+    if(self.current !== item.n || self.submitted) return;
+    self.playQuestion(item.n, function(){
+      if(self.current === item.n && item.n < self.qCount) self.gotoQ(item.n + 1);
+      else self.cancelAuto();
+    });
+    self.countTimer = setInterval(function(){
+      var a = self.player;
+      if(!a || !isFinite(a.duration)){ return; }
+      var remain = Math.max(0, Math.ceil(a.duration - a.currentTime));
+      show('次の問題まで あと ' + remain + ' 秒', remain <= 5);
+    }, 250);
+  }, 3000);
+};
+
 ExamEngine.prototype.setActiveQ = function(n, scroll){
   if(n !== this.current && this.hasAudio) this.stopAudio();
+  if(n !== this.current) this.cancelAuto();
   this.current = n;
   this.markActiveCard();
   this.renderPalette();
+  if(this.started && !this.submitted) this.scheduleAuto();
   if(scroll){
     var e = el(this.p + 'qcard-' + n);
     if(e) safeScrollToEl(e);
@@ -487,6 +581,7 @@ ExamEngine.prototype.confirmSubmit = function(){
 ExamEngine.prototype.grade = function(auto){
   if(this.submitted) return;
   this.submitted = true;
+  this.cancelAuto();
   clearInterval(this.timerId);
   if(this.hasAudio) this.stopAudio();
 
@@ -610,7 +705,7 @@ ExamEngine.prototype.grade = function(auto){
 ExamEngine.prototype.reset = function(){
   this.sel = {}; this.flag = {};
   this.current = 1; this.submitted = false; this.started = false;
-  this.remain = this.cfg.timeSeconds; clearInterval(this.timerId);
+  this.remain = this.cfg.timeSeconds; clearInterval(this.timerId); this.cancelAuto();
   if(this.hasAudio){
     this.plays = {};
     this.segNums.forEach(function(s){ this.plays[s] = 0; }.bind(this));
@@ -737,7 +832,7 @@ ExamEngine.prototype.playSegment = function(seg){
   });
 };
 
-ExamEngine.prototype.playQuestion = function(n){
+ExamEngine.prototype.playQuestion = function(n, onEnded){
   var item = this.cfg.questions[n-1];
   if(!item || !item.audio) return;
   if(this.speaking && this.audioQ===n) return;
@@ -750,6 +845,7 @@ ExamEngine.prototype.playQuestion = function(n){
     retryKey: this.id + '-q' + n,
     loadingLabel: '問題 ' + n + ' の音声',
     count: function(){ self.qPlays[n] = (self.qPlays[n]||0)+1; },
+    onEnded: onEnded,
     setState: function(m){ self.setQPlayState(n, m); }
   });
 };
@@ -773,6 +869,7 @@ ExamEngine.prototype._play = function(o){
     self.player = null; self.speaking = false;
     self.audioQ = 0;
     self.refreshPlayUI();
+    if(o.onEnded) o.onEnded();
   };
   a.onerror = function(){
     if(self.player!==a || counted) return;
@@ -839,7 +936,7 @@ ExamEngine.prototype.generateHTML = function(){
 
   html += '<div class="cbt-head"><div>';
   html += '<h1>' + cfg.title + '</h1>';
-  html += '<div class="sub">' + cfg.subtitle + '</div>';
+  html += '<div class="sub">' + (this.isDay ? (cfg.type==='dokkai' ? '読解' : cfg.type==='choudokkai' ? '聴読解' : '聴解') + ' · ' + this.qCount + '問' : cfg.subtitle) + '</div>';
   html += '<div class="mode-row"><span class="lbl" data-i18n="mode">モード：</span>';
   if(this.hasAudio){
     html += '<button class="mode-btn active" data-i18n="modeReal" id="modeReal' + suffix + '">本番 — 音声は1回だけ再生</button>';
@@ -881,7 +978,7 @@ ExamEngine.prototype.generateHTML = function(){
   html += '<span><i style="background:var(--card);outline:3px solid var(--accent);outline-offset:-1px"></i><span data-i18n="showing">表示中</span></span>';
   html += '<span data-i18n="flaggedMark">⚑ フラグ済み</span></div>';
   html += '<button class="btn btn-primary submit-wide" id="' + p + 'SubmitBtnSide" type="button" data-i18n="submit">提出</button>';
-  html += '<div class="kbd-hint" data-i18n-html="kbdHint">ショートカット：<kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> で答えを選択 · <kbd>←</kbd> <kbd>→</kbd> で問題を移動</div>';
+  html += '<div class="kbd-hint" data-i18n-html="kbdHint">ショートカット：<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> で答えを選択 · <kbd>←</kbd> <kbd>→</kbd> で問題を移動</div>';
   html += '</aside>';
   html += '<div class="cbt-main"><div id="' + p + 'Groups"></div>';
   html += '<div class="cbt-footnav">';
@@ -889,6 +986,7 @@ ExamEngine.prototype.generateHTML = function(){
   html += '<span class="foot-status" id="' + p + 'FootStatus">問題 1 / ' + this.qCount + '</span>';
   html += '<button class="nav-btn primary" id="' + p + 'NextBtn" type="button" data-i18n="nextQ">次の問題 →</button>';
   html += '</div></div></div>';
+  html += '<div id="' + p + 'CountChip" style="display:none;position:fixed;right:16px;bottom:16px;z-index:60;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.25)"></div>';
   html += '<div class="d1-submitbar">';
   html += '<p id="' + p + 'SubmitHint">回答済み 0 / ' + this.qCount + ' — 回答が終わったら「提出」を押して採点しましょう。</p>';
   html += '<button class="btn btn-primary" id="' + p + 'SubmitBtnBottom" type="button" style="font-size:16px;padding:14px 34px" data-i18n="submit">提出</button>';
@@ -958,7 +1056,8 @@ ExamEngine.prototype.bindEvents = function(){
     var modal = el(self.p + 'Modal');
     if(modal && (modal.classList.contains('show') || modal.style.display==='flex')) return;
     var k = e.key.toLowerCase();
-    if(['a','b','c','d'].indexOf(k)>=0){ self.pick(self.current, k.toUpperCase()); }
+    if(['1','2','3','4'].indexOf(k)>=0){ self.pick(self.current, k); }
+    else if(['a','b','c','d'].indexOf(k)>=0){ self.pick(self.current, String('abcd'.indexOf(k)+1)); }
     else if(e.key==='ArrowRight'){ self.gotoQ(self.current+1); }
     else if(e.key==='ArrowLeft'){ self.gotoQ(self.current-1); }
   });
