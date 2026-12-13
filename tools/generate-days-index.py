@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EXAMS = ROOT / "data" / "exams"
 OUT = EXAMS / "days.json"
-GENERATED_AT = "2026-12-05"  # bump when regenerating
+GENERATED_AT = "2026-12-13"  # bump when regenerating
 
 TYPE_LABELS = {
     "choukai":    {"ja": "聴解",   "vi": "Nghe hiểu",        "en": "Listening"},
@@ -89,6 +89,11 @@ def main():
                 audio.append(q["audio"])
             if q.get("img"):
                 images.append(q["img"])
+        for p in cfg.get("practice") or []:
+            if p.get("audio"):
+                audio.append(p["audio"])
+            if p.get("img"):
+                images.append(p["img"])
         audio = sorted(set(audio)); images = sorted(set(images))
         total_questions += len(questions)
 
