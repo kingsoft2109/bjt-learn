@@ -53,6 +53,7 @@ function ExamEngine(cfg){
 }
 
 ExamEngine.prototype.setMode = function(m){
+  if(this.hasAudio) this.stopAudio();
   if(this.started && !this.submitted) return;
   this.mode = m;
   var realBtn = el('modeReal' + this.idSuffix());
@@ -374,6 +375,7 @@ ExamEngine.prototype.markActiveCard = function(){
 };
 
 ExamEngine.prototype.setActiveQ = function(n, scroll){
+  if(n !== this.current && this.hasAudio) this.stopAudio();
   this.current = n;
   this.markActiveCard();
   this.renderPalette();
@@ -712,7 +714,7 @@ ExamEngine.prototype.stopAudio = function(){
   if(this.playWatchdog){ clearTimeout(this.playWatchdog); this.playWatchdog = null; }
   if(this.player){
     var old = this.player; this.player = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
   }
   this.speaking = false;
 };
