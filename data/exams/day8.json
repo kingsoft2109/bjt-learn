@@ -141,7 +141,7 @@
         "54部",
         "9部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người vs số bản in",
       "explain": "18名 × 1人2部 = 36部；18部 là số người, không phải số bản in.",
       "explain_en": "18名 × 1人2部 = 36部; 18部 is the number of people, not the number of copies to print.",
@@ -157,7 +157,7 @@
         "確認が終わるまで印刷を控える",
         "部長が印刷する"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「確認が終わるまで印刷を控える」— chưa xác nhận xong thì chưa in",
       "explain": "最終確認をまだいただいていないので、確認が終わるまでは印刷を控える；確認が終わり次第印刷する.",
       "explain_en": "最終確認をまだいただいていないので、確認が終わるまでは印刷を控える；確認が終わり次第印刷する。 — We have not yet received the final confirmation, so refrain from printing until confirmation is complete; print as soon as it is complete.",
@@ -173,7 +173,7 @@
         "2名",
         "12名"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Gắn đúng số với đúng đối tượng",
       "explain": "参加者は18名；36 là số bản in, 2 là số bản mỗi người.",
       "explain_en": "There are 18名 participants; 36 is the number of printed copies, 2 is the number of copies per person.",
@@ -189,7 +189,7 @@
         "11月10日火曜日の午後2時",
         "11月11日水曜日の午前10時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Lịch cũ vs lịch mới đã thay đổi",
       "explain": "Lịch mới là 11月11日水曜日午後2時；11月10日午前10時 là lịch cũ.",
       "explain_en": "The new schedule is 11月11日, Wednesday, at 2 p.m.; 11月10日 at 10 a.m. is the old schedule.",
@@ -205,7 +205,7 @@
         "今日中に課長の確認を受けてから先方へ送る",
         "明日送る"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Gửi hôm nay nhưng phải qua xác nhận trước",
       "explain": "資料は今日中に送るが、送る前に課長に確認する.",
       "explain_en": "資料は今日中に送るが、送る前に課長に確認する。 — The materials will be sent within today, but before sending them, check with the section chief.",
@@ -221,7 +221,7 @@
         "経理部",
         "総務部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nghe đúng tên công ty gọi đến",
       "explain": "A社からお電話があった.",
       "explain_en": "A社からお電話があった。 — There was a phone call from A社.",
@@ -237,7 +237,7 @@
         "26件",
         "14件"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Đã xong vs còn lại vs tổng số",
       "explain": "全20件のうち完了14件；6 là số còn lại, 20 là tổng số.",
       "explain_en": "全20件のうち完了14件; 6 is the remaining number, 20 is the total.",
@@ -253,7 +253,7 @@
         "11月11日水曜日",
         "今週月曜日"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Hạn hoàn thành phần còn lại",
       "explain": "残り6件は11月13日金曜日までに完了する予定.",
       "explain_en": "残り6件は11月13日金曜日までに完了する予定。 — The remaining 6件 are scheduled to be completed by Friday, 11月13日.",
@@ -269,7 +269,7 @@
         "承認は不要だ",
         "承認が得られ次第、発注する"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "「まだ承認を得ていない」— chưa được duyệt",
       "explain": "追加の予算はまだ承認を得ていないので、承認が得られ次第発注する.",
       "explain_en": "追加の予算はまだ承認を得ていないので、承認が得られ次第発注する。 — The additional budget has not yet received approval, so the order will be placed as soon as approval is obtained.",
@@ -285,7 +285,7 @@
         "5階の会議室A",
         "3階の会議室C"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép chéo tầng và tên phòng",
       "explain": "会議室が3階の会議室Aから5階の会議室Cに変更；phải lấy cả tầng lẫn tên phòng mới, không ghép chéo.",
       "explain_en": "会議室が3階の会議室Aから5階の会議室Cに変更; you must take both the new floor and the new room name together, without mixing them up.",
@@ -301,7 +301,7 @@
         "午前10時のまま",
         "まだ決まっていない"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Giờ bắt đầu vs hạn gửi tài liệu",
       "explain": "開始時間は午前10時のまま；午前9時 là hạn gửi tài liệu, không phải giờ bắt đầu.",
       "explain_en": "開始時間は午前10時のまま; 午前9時 is the deadline for sending the materials, not the start time.",
@@ -317,7 +317,7 @@
         "明日午前9時までにメールで送ってほしい",
         "明日午前10時までに持参してほしい"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Hạn gửi tài liệu vs giờ họp",
       "explain": "資料は明日午前9時までにメールで送る；午前10時 là giờ họp.",
       "explain_en": "資料は明日午前9時までにメールで送る; 午前10時 is the meeting time.",
