@@ -104,7 +104,7 @@
         "あたって",
         "あたりに"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với に theo nghĩa này",
       "explain": "「〜にあたって」= nhân dịp, khi tiến hành việc gì (移転にあたって); 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với に theo nghĩa này; 「あたっては」 mang nghĩa điều kiện \"khi nói đến…\" (sai ngữ cảnh); 「あたりに」 không phải dạng đúng.",
       "explain_en": "「〜にあたって」 = on the occasion of / when carrying something out (移転にあたって); 「あたり」 means \"per/approximately\" (1人あたり) and does not go with に in this meaning; 「あたっては」 carries a conditional meaning, \"when it comes to…\" (wrong context); 「あたりに」 is not the correct form.",
@@ -120,7 +120,7 @@
         "ぜひ",
         "どうか"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng",
       "explain": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng; 「どうぞ」 dùng với lời nhờ cụ thể (どうぞお越しください), 「ぜひ」 diễn tả mong muốn mạnh chứ không phải cụm xin thông cảm trang trọng, 「どうか」 không đi với お願い申し上げます theo dạng này.",
       "explain_en": "「何とぞご理解のほどお願い申し上げます」 is a fixed phrase in formal documents; 「どうぞ」 is used with a specific request (どうぞお越しください), 「ぜひ」 expresses a strong wish rather than the formal phrase asking for understanding, and 「どうか」 does not go with お願い申し上げます in this form.",
@@ -136,7 +136,7 @@
         "お知らせになっ",
         "お知らせ"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "「お知らせいたします」 là khiêm nhường ngữ chuẩn; 「お〜になる」 là tôn kính ngữ, sai hướng",
       "explain": "「お知らせいたします」 là dạng khiêm nhường ngữ chuẩn; A 「お知らせして…いたします」 sai ngữ pháp; B 「知らせ」 là thể thường, sai văn phong trang trọng; C 「お知らせになっ」 là dạng tôn kính ngữ dở dang, sai hướng.",
       "explain_en": "「お知らせいたします」 is the standard humble form; A 「お知らせして…いたします」 is ungrammatical; B 「知らせ」 is the plain form and is wrong in formal style; C 「お知らせになっ」 is an incomplete honorific form and has the wrong direction.",
@@ -152,7 +152,7 @@
         "1,360万円",
         "1,320万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng 3 chi nhánh tháng 10 (520+410+360); 1,360 là dự báo tháng 11, 1,220 là doanh số tháng 9 suy ra",
       "explain": "520+410+360=1,290万円; 1,220万円 là doanh số tháng 9 suy ra (1,290−70), 1,360万円 là dự báo tháng 11, 1,320万円 là cộng nhầm tháng (550+410+360 — lấy số tháng 11 của東京).",
       "explain_en": "520+410+360=1,290万円; 1,220万円 is September sales, derived as (1,290−70), 1,360万円 is the November forecast, and 1,320万円 is a total with the wrong month added (550+410+360 — taking 東京's November figure).",
@@ -168,7 +168,7 @@
         "140万円増える",
         "変わらない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "1,360−1,290=70万円の増加; 140 là cộng gấp đôi mức tăng (70+70) — bẫy nhân đôi",
       "explain": "1,360−1,290=70万円の増加; 140万円 là cộng gấp đôi mức tăng (70+70), bẫy nhân đôi.",
       "explain_en": "1,360−1,290=70万円の増加; 140万円 is the increase doubled (70+70) — a doubling trap.",
@@ -184,7 +184,7 @@
         "11月の見込みに含めていない（まだ社内承認を得ていないため）",
         "10月の売上に含めている"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
       "explain": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — bẫy \"chưa duyệt = không tính vào dự báo\".",
       "explain_en": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — the trap \"not yet approved = not included in the forecast\".",
@@ -200,7 +200,7 @@
         "利用件数は月420件",
         "利用者の満足度は低い"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い",
       "explain": "窓口は来期も継続する; 420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い.",
       "explain_en": "窓口は来期も継続する; 420件 is the total for 3 months (an average of 140件/month), not 420件/month; 満足度は高い.",
@@ -216,7 +216,7 @@
         "24時間受付する",
         "午前9時から午後7時まで"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "来期からは午前9時から午後7時まで延長; 午後5時まで là giờ hiện tại, thứ Bảy vẫn không tiếp nhận",
       "explain": "来期からは午前9時から午後7時までに延長; 午後5時まで là giờ hiện tại, 土曜日の受付は来期も行わない.",
       "explain_en": "来期からは午前9時から午後7時までに延長; 午後5時まで is the current closing time, and 土曜日の受付は来期も行わない.",
@@ -232,7 +232,7 @@
         "満足度が低いから",
         "土曜日の受付を始めるため"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Lý do nêu thẳng trong bài: nhiều ý kiến muốn tư vấn buổi tối — không suy diễn từ件数 hay満足度",
       "explain": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — phải giữ đúng lý do được nêu (nhu cầu buổi tối), không suy diễn từ件数 hay満足度.",
       "explain_en": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — you must keep the exact reason given (demand in the evening), and not infer it from 件数 or 満足度.",
@@ -248,7 +248,7 @@
         "週2日まで（ただし繁忙期は週1日まで）",
         "制限はない"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Nguyên tắc 週2日まで + ngoại lệ ただし繁忙期は週1日まで — phải giữ cả hai vế, không tuyệt đối hóa vế nào",
       "explain": "テレワークは週2日まで、ただし繁忙期は週1日まで — phải giữ cả hai vế (nguyên tắc + ngoại lệ), không tuyệt đối hóa vế nào; 週1日 chỉ là ngoại lệ繁忙期.",
       "explain_en": "テレワークは週2日まで、ただし繁忙期は週1日まで — you must keep both parts (the principle + the exception) and not make either part absolute; 週1日 is only the 繁忙期 exception.",
@@ -264,7 +264,7 @@
         "申請は不要",
         "申請が遅れても利用できる"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hạn đăng ký là 前日の午後5時まで; 申請が遅れた場合は利用できない",
       "explain": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
       "explain_en": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
@@ -280,7 +280,7 @@
         "連絡は不要",
         "社内チャットで行い、電話は緊急の場合に限る"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Kênh liên lạc chính là 社内チャット; 電話は緊急の場合に限る",
       "explain": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
       "explain_en": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
