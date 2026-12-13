@@ -102,7 +102,7 @@
         "1,240万円",
         "1,260万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng 3 chi nhánh tháng 11 (460+390+330); 1,100 là tháng 10 suy ra, 1,240 là dự báo tháng 12",
       "explain": "460 + 390 + 330 = 1,180万円. 1,100万円 là doanh số tháng 10 suy ra từ mức tăng (1,180 − 80); 1,240万円 là dự báo tháng 12, không phải thực tế tháng 11.",
       "explain_en": "460 + 390 + 330 = 1,180万円. 1,100万円 is October sales, derived from the increase (1,180 − 80); 1,240万円 is the December forecast, not the actual November result.",
@@ -118,7 +118,7 @@
         "60万円減る",
         "変わらない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "So dự báo tháng 12 với thực tế tháng 11; 80万円 là mức tăng của tháng 11 so với tháng 10",
       "explain": "1,240 − 1,180 = 60万円の増加. 80万円 là mức tăng của tháng 11 so với tháng 10, không phải của tháng 12 so với tháng 11.",
       "explain_en": "1,240 − 1,180 = 60万円の増加. 80万円 is the increase of November compared with October, not of December compared with November.",
@@ -134,7 +134,7 @@
         "すでに社内承認を得ている",
         "11月の売上に含めている"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ社内承認を得ていないため、見込みには含めていない」",
       "explain": "仙台の新規出店計画はまだ社内承認を得ていないため、12月の見込みには含めていない — chưa được duyệt nội bộ thì chưa tính vào dự báo.",
       "explain_en": "仙台の新規出店計画はまだ社内承認を得ていないため、12月の見込みには含めていない — if it has not yet been approved internally, it is not included in the forecast.",
@@ -150,7 +150,7 @@
         "11月5日木曜日",
         "12月22日火曜日"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "12月8日 là hạn chót duyệt bao bì (1 tuần trước), 11月5日 là ngày họp",
       "explain": "発売日は12月15日火曜日. 12月8日 là mốc 1週間前 — hạn chót để bao bì được duyệt; 11月5日 là ngày họp; 12月22日 là ngày ra mắt nếu bị hoãn 1 tuần.",
       "explain_en": "発売日は12月15日火曜日. 12月8日 is the mark 1週間前 — the deadline for the packaging to be approved; 11月5日 is the meeting date; 12月22日 is the launch date if it is postponed by 1 week.",
@@ -166,7 +166,7 @@
         "3,890円",
         "4,980円"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "税込み hay 税抜き — văn bản ghi rõ 税込み",
       "explain": "販売価格は税込み3,980円 — giá bán đã gồm thuế.",
       "explain_en": "販売価格は税込み3,980円 — the selling price already includes tax.",
@@ -182,7 +182,7 @@
         "デザインは変更しないことになった",
         "発売日は変更しないことになった"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ最終承認を得ていない」+ hoãn có điều kiện — giữ cả hai vế",
       "explain": "デザインはまだ最終承認を得ていない；条件付き延期 — phải giữ cả hai vế (chưa duyệt + điều kiện: đến 1 tuần trước ngày ra mắt chưa duyệt thì hoãn 1 tuần).",
       "explain_en": "デザインはまだ最終承認を得ていない；条件付き延期 — you must keep both parts (not yet approved + the condition: if it is not approved by 1 week before the launch date, it is postponed by 1 week).",
@@ -198,7 +198,7 @@
         "実費",
         "20,000円"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "実費 là cách tính của 交通費, không phải trần 宿泊費",
       "explain": "宿泊費は1泊あたり12,000円を上限. 実費 là cách thanh toán của 交通費.",
       "explain_en": "宿泊費は1泊あたり12,000円を上限. 実費 is how 交通費 is paid.",
@@ -214,7 +214,7 @@
         "利用できない",
         "役員の許可があれば利用できる"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Điều kiện 役員 thuộc về 宿泊費, không phải taxi",
       "explain": "タクシーの利用は終電を逃した場合に限る. 「役員に同行する場合」 là ngoại lệ của 宿泊費 (được thanh toán vượt trần), không liên quan đến taxi.",
       "explain_en": "タクシーの利用は終電を逃した場合に限る. 「役員に同行する場合」 is an exception for 宿泊費 (reimbursement above the cap is allowed); it is not related to taxis.",
@@ -230,7 +230,7 @@
         "上限を超えて精算できる",
         "申請は不要になる"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nộp muộn chỉ đổi kỳ thanh toán, không mất quyền 精算",
       "explain": "申請が遅れた場合は翌月の精算になる — chỉ đổi kỳ 精算, không mất quyền 精算. 「上限を超えて精算できる」 thuộc về trường hợp đi cùng 役員 của 宿泊費.",
       "explain_en": "申請が遅れた場合は翌月の精算になる — only the 精算 period changes; the right to 精算 is not lost. 「上限を超えて精算できる」 belongs to the case of accompanying a 役員 under 宿泊費.",
@@ -246,7 +246,7 @@
         "2,500円",
         "1,900円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Giá mới 2,100 vs giá cũ 2,000",
       "explain": "価格は1個あたり2,000円から2,100円に5％値上げ. 2,000円 là giá cũ (áp dụng cho đơn đặt đến 30/11).",
       "explain_en": "価格は1個あたり2,000円から2,100円に5％値上げ. 2,000円 is the old price (applicable to orders placed by 30/11).",
@@ -262,7 +262,7 @@
         "1,250,000円",
         "950,000円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nhân theo giá mới 2,100, không phải giá cũ 2,000",
       "explain": "500 × 2,100 = 1,050,000円. 1,000,000円 là tổng theo giá cũ (500 × 2,000).",
       "explain_en": "500 × 2,100 = 1,050,000円. 1,000,000円 is the total at the old price (500 × 2,000).",
@@ -278,7 +278,7 @@
         "12月1日まで",
         "まだ決まっていない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "11月30日 là hạn đặt hàng theo giá cũ; 12月1日 là ngày quy cách mới có hiệu lực",
       "explain": "仕様変更の可否について11月20日までにご返信 — hạn trả lời là 20/11. 11月30日 là hạn cuối đặt hàng theo giá cũ.",
       "explain_en": "仕様変更の可否について11月20日までにご返信 — the reply deadline is 20/11. 11月30日 is the last day to order at the old price.",
