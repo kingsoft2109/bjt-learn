@@ -523,6 +523,112 @@ document.addEventListener('click', function(e){
   im.classList.toggle('bjt-img-zoomed');
 });
 </script>
+
+<style>
+/* ===== One-frame exam layout (Dang 2026-12-13) =====
+   Goal: scene/document image + options 1-4 visible in the first frame
+   when a question appears, no scrolling. Chrome around the question is
+   compressed instead of shrinking the image further: the 3-part stepper
+   hides while an exam section is open, the exam header and top bar slim
+   down, the section instruction collapses to one line (click to expand),
+   and on narrow screens the 問題一覧 palette becomes a slim horizontal
+   strip instead of stacking above the question. */
+body.exam-running .mk-stepper{display:none}
+body.exam-running .topbar{min-height:44px}
+body.exam-running .exam-picker select{min-height:38px;padding-top:6px;padding-bottom:6px}
+body.exam-running .wrap{padding-top:10px}
+body.exam-running .cbt-head{padding:7px 16px;gap:4px 14px}
+body.exam-running .cbt-head h1{font-size:16.5px}
+body.exam-running .cbt-head .sub{display:none}
+body.exam-running .cbt-timer .t{font-size:21px;min-width:96px;padding:5px 12px}
+body.exam-running .cbt-timer .lbl{display:none}
+body.exam-running .mode-row{margin-top:4px;gap:6px}
+body.exam-running .mode-btn{min-height:32px;padding:4px 12px;font-size:13px}
+body.exam-running .cbt-layout{margin-top:10px;gap:14px}
+body.exam-running .mk-partbanner{margin-top:10px;padding:8px 14px}
+/* section banner: title + one-line instruction + slim audio row */
+.seg-group .seg-banner{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;padding:8px 16px}
+.seg-group .seg-banner .seg-title{font-size:14.5px;flex:0 1 auto}
+.seg-group .seg-banner .seg-desc{flex:1 1 180px;min-width:0;margin:0;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.seg-group .seg-banner .seg-desc.desc-open{white-space:normal;overflow:visible}
+.seg-group .seg-banner .audio-row{flex:1 1 100%;margin-top:4px;gap:10px}
+.seg-group .seg-banner .play-btn{min-height:38px;padding:7px 16px;font-size:14px}
+.seg-group{padding-bottom:8px}
+.seg-group>.price-box,.seg-group>.read-passage{margin:10px 16px 2px}
+.seg-group div:has(>img){margin:8px 16px 0 !important}
+.seg-group .qcard{margin:6px 16px 0;padding:8px 2px 2px}
+.q-meta .flag-btn{min-height:30px;padding:3px 10px;font-size:12.5px}
+.q-text{margin:6px 0 8px}
+.options{gap:7px}
+.d1opt,.opt{padding:10px 14px !important;min-height:46px}
+.d1opt .letter,.opt .letter{flex-basis:28px;width:28px;height:28px}
+.cbt-footnav{margin-top:8px;padding:8px 12px}
+.nav-btn{min-height:40px;padding:8px 14px}
+/* wide screens: options in two columns halves their height */
+@media(min-width:1100px){
+  .seg-group .options{grid-template-columns:1fr 1fr}
+}
+/* palette: slimmer sidebar on desktop */
+.palette{padding:12px}
+.pal-btn{min-height:36px;padding:5px 8px}
+.palette .submit-wide{margin-top:10px}
+.legend{margin-top:8px}
+.kbd-hint{margin-top:8px}
+/* narrow screens: palette becomes one slim strip above the question */
+@media(max-width:920px){
+  body.exam-running .cbt-layout{gap:8px;margin-top:8px}
+  .palette{padding:6px 10px;display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap}
+  .palette h3{margin:0;font-size:12px}
+  .palette .count{margin:0;font-size:12.5px}
+  .pal-grid{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:5px;flex:1 1 100%;order:3;padding-bottom:2px}
+  .pal-btn{width:auto;flex:0 0 auto;min-height:34px;padding:3px 7px;gap:5px}
+  .pal-btn .plabel{display:none}
+  .pal-btn .pnum{flex-basis:24px;width:24px;height:24px}
+  .legend,.kbd-hint{display:none}
+  .palette .submit-wide{width:auto;margin:0 0 0 auto;padding:6px 12px;min-height:36px;font-size:13px}
+  .seg-group .qcard{margin-left:12px;margin-right:12px}
+  .seg-group>.price-box,.seg-group>.read-passage{margin:8px 12px 2px}
+  .seg-group div:has(>img){margin:6px 12px 0 !important}
+}
+
+/* phones: squeeze chrome harder so image + options still fit one frame */
+@media(max-width:920px){
+  body.exam-running .topbar{min-height:36px;padding:4px 10px}
+  body.exam-running .exam-picker{display:none}
+  body.exam-running .cbt-head{padding:6px 10px}
+  body.exam-running .cbt-head h1{display:none}
+  body.exam-running .cbt-timer .t{font-size:18px;min-width:80px;padding:4px 10px}
+  .palette{flex-wrap:nowrap}
+  .palette h3{display:none}
+  .pal-grid{order:0;flex:1 1 auto;min-width:0}
+  .seg-group .seg-banner .audio-row{flex:0 0 auto;margin-top:0}
+  .d1opt,.opt{padding:8px 12px !important;min-height:42px}
+}
+@media(max-height:760px){
+  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:36vh !important;max-height:36dvh !important}
+}
+@media(max-width:920px) and (max-height:700px){
+  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:29vh !important;max-height:29dvh !important}
+}
+</style>
+<script>
+/* One-frame layout helpers: mark <body> while an exam section is open so
+   the chrome compresses, and let the one-line section instruction expand
+   on click. */
+document.addEventListener('DOMContentLoaded', function(){
+  function syncExamRunning(){
+    document.body.classList.toggle('exam-running',
+      !!document.querySelector('section[id$="Exam"]:not(.hidden)'));
+  }
+  syncExamRunning();
+  new MutationObserver(syncExamRunning).observe(document.body,
+    {attributes:true, attributeFilter:['class'], subtree:true});
+  document.addEventListener('click', function(e){
+    var d = e.target && e.target.closest ? e.target.closest('.seg-desc') : null;
+    if(d) d.classList.toggle('desc-open');
+  });
+});
+</script>
 <script src="js/media.js"></script>
 <script src="js/i18n.js"></script>
 </head>
