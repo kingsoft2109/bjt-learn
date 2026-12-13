@@ -510,9 +510,9 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 #examMock1 .q-text,#examMock2 .q-text,#examMock3 .q-text,#examMock4 .q-text,#examMock5 .q-text,#examMock7 .q-text,#examMock8 .q-text,#examMock9 .q-text{font-size:21px;line-height:1.75}
 #examMock1 .d1opt,#examMock2 .d1opt,#examMock3 .d1opt,#examMock4 .d1opt,#examMock5 .d1opt,#examMock7 .d1opt,#examMock8 .d1opt,#examMock9 .d1opt{font-size:17px;padding:16px 18px}
 #examMock1 .seg-group,#examMock2 .seg-group,#examMock3 .seg-group,#examMock4 .seg-group,#examMock5 .seg-group,#examMock7 .seg-group,#examMock8 .seg-group,#examMock9 .seg-group{max-width:1020px;margin-left:auto;margin-right:auto}
-#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examMock7 .seg-group img,#examMock7 .qcard img,#examMock8 .seg-group img,#examMock8 .qcard img,#examMock9 .seg-group img,#examMock9 .qcard img{max-height:40vh;max-height:40dvh;width:auto;max-width:100%;object-fit:contain;cursor:zoom-in}
+#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examMock7 .seg-group img,#examMock7 .qcard img,#examMock8 .seg-group img,#examMock8 .qcard img,#examMock9 .seg-group img,#examMock9 .qcard img{max-height:45vh;max-height:45dvh;width:auto;max-width:100%;object-fit:contain;cursor:zoom-in}
 img.bjt-img-zoomed{max-height:92vh!important;max-height:92dvh!important;cursor:zoom-out}
-@media (max-width:640px){#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examMock7 .seg-group img,#examMock7 .qcard img,#examMock8 .seg-group img,#examMock8 .qcard img,#examMock9 .seg-group img,#examMock9 .qcard img{max-height:34vh;max-height:34dvh}}
+@media (max-width:640px){#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examMock7 .seg-group img,#examMock7 .qcard img,#examMock8 .seg-group img,#examMock8 .qcard img,#examMock9 .seg-group img,#examMock9 .qcard img{max-height:39vh;max-height:39dvh}}
 </style>
 <script>
 /* Click a scene/document image to zoom it, click again to shrink. */
@@ -605,10 +605,30 @@ body.exam-running .mk-partbanner{margin-top:10px;padding:8px 14px}
   .d1opt,.opt{padding:8px 12px !important;min-height:42px}
 }
 @media(max-height:760px){
-  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:36vh !important;max-height:36dvh !important}
+  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:40vh !important;max-height:40dvh !important}
 }
 @media(max-width:920px) and (max-height:700px){
-  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:29vh !important;max-height:29dvh !important}
+  .seg-group img:not(.bjt-img-zoomed),.qcard img:not(.bjt-img-zoomed){max-height:33vh !important;max-height:33dvh !important}
+}
+
+/* ===== Compact palette + larger document image (13 Dec 2026) =====
+   The 問題一覧 sidebar was a 264px column of full-width labelled rows
+   (25 rows in Part 2), squeezing the question column and shrinking
+   document images until data text was unreadable. It is now a narrow
+   number-chip grid; the freed width goes to the image, whose height
+   cap rises so figures stay legible while image + options 1-4 still
+   fit one frame. Click-to-zoom is unchanged. */
+@media(min-width:921px){
+  .cbt-layout{grid-template-columns:196px minmax(0,1fr);gap:14px}
+  .palette{padding:10px}
+  .palette h3{font-size:12.5px;margin-bottom:2px}
+  .palette .count{font-size:13px;margin-bottom:8px}
+  .pal-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+  .pal-btn{min-height:34px;padding:3px 2px;justify-content:center;gap:2px}
+  .pal-btn .plabel{display:none}
+  .pal-btn .pnum{flex-basis:24px;width:24px;height:24px;font-size:12.5px}
+  .pal-btn .pstat{font-size:11px}
+  body.exam-running .legend,body.exam-running .kbd-hint{display:none}
 }
 </style>
 <script>
