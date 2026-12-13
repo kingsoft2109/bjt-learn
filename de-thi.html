@@ -2908,6 +2908,8 @@ function mkBeginPart(p, auto){
   mkPart = p;
   var part = mkParts[p-1];
   mkCurrent = part.from;
+  mkPracShowIdx = null;
+  if(!mkTest){ var _ps=mkPracSections(); if(_ps.length && _ps[0].pracIdx>=0) mkPracShowIdx=_ps[0].pracIdx; }
   mkRemain = part.time;
   var t = document.getElementById('mkTimer');
   t.textContent = mkTest ? fmtT(mkRemain) : '∞'; t.classList.remove('warn');
@@ -2969,7 +2971,7 @@ function mkBuildPracticeCard(p){
         mkStopPracticeAudio();
         var a = new Audio(); mkPracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
-        a.onended = function(){ if(mkPracPlayer===a){ mkPracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
+        a.onended = function(){ if(mkPracPlayer===a){ mkPracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; if(mkTest && mkStage==='prac'){ setTimeout(function(){ if(mkTest && mkStage==='prac') mkTestAdvance(); }, 600); } } };
         bjtStartAudio(a, p.audio, {
           isCurrent: function(){ return mkPracPlayer===a; },
           onBlocked: function(){ if(mkPracPlayer===a){ mkPracPlayer = null; stateEl.textContent = 'ブラウザが再生をブロックしました — もう一度押してください。'; } }
@@ -3103,6 +3105,9 @@ function mkBuildGroups(){
   mkMarkActive();
   mkRefreshPlayUI();
 }
+var mkPracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mkPracSections(){ var secs=[],cur=null; mkGroups.forEach(function(g){ if(g.part!==mkPart) return; var pidx=-1; (mkPractice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mkShowPrac(idx){ mkPracShowIdx=idx; mkMarkActive(); mkRenderPalette(); var el=document.getElementById('mkPracCard'+idx); if(el) safeScrollToEl(el); }
 function mkMarkActive(){
   if(mkTest){ mkTestMark(); return; }
   var part = mkParts[mkPart-1];
@@ -3119,15 +3124,15 @@ function mkMarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mkqcard-' + mkCurrent) ? '' : 'none';
+      cards[ci].style.display = (mkPracShowIdx === null && cards[ci].id === 'mkqcard-' + mkCurrent) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mkPracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mkPracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mkSegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mkPracShowIdx === null && ch.id === 'mkSegGroup' + curGid) ? '' : 'none';
       }
     }
   }
@@ -3139,6 +3144,7 @@ function mkSetActive(n, scroll){
     var tsec = mkCurSection();
     if(!tsec || n < tsec.from || n > tsec.to) return;
   }
+  mkPracShowIdx = null;
   mkCurrent = n;
   mkMarkActive();
   mkRenderPalette();
@@ -3194,9 +3200,9 @@ function mkRenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mkSel[m]) done++; }
   document.getElementById('mkPalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mkPart + '部)';
   var fs = document.getElementById('mkFootStatus');
-  if(fs) fs.textContent = '表示中：問題 ' + mkCurrent + ' / 40 · 第' + mkPart + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mkPracShowIdx !== null ? ('練習（採点対象外） · 第' + mkPart + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '表示中：問題 ' + mkCurrent + ' / 40 · 第' + mkPart + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mkPrevBtn'), next = document.getElementById('mkNextBtn');
-  if(prev) prev.disabled = (mkCurrent <= part.from && (mkTest || mkPart <= 1));
+  if(prev) prev.disabled = (mkPracShowIdx !== null && mkPart <= 1 && mkCurrent <= part.from) || (mkPracShowIdx === null && mkCurrent <= part.from && (mkTest || (mkPart <= 1 && !mkPracSections().some(function(s){ return s.from===mkCurrent && s.pracIdx>=0; }))));
   if(next) next.disabled = (mkCurrent >= part.to && (mkTest || mkPart >= 3));
   if(mkTest){
     var msec2 = mkCurSection();
@@ -3246,8 +3252,8 @@ function mkToggleFlag(n){
   mkMarkActive();
   mkRenderPalette();
 }
-function mkPrevQ(){ if(mkTest){ mkTestBack(); return; } var part = mkParts[mkPart-1]; if(mkCurrent > part.from) mkSetActive(mkCurrent-1, true); else if(mkPart > 1){ mkBeginPart(mkPart - 1, false); mkSetActive(mkParts[mkPart-1].to, true); } }
-function mkNextQ(){ if(mkTest){ mkTestAdvance(); return; } var part = mkParts[mkPart-1]; if(mkCurrent < part.to) mkSetActive(mkCurrent+1, true); else if(mkPart < 3){ mkBeginPart(mkPart + 1, false); } }
+function mkPrevQ(){ if(mkTest){ mkTestBack(); return; } if(mkPracShowIdx !== null){ var secs=mkPracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mkPracShowIdx){ if(i>0){ mkSetActive(secs[i-1].to, true); } else if(mkPart>1){ mkBeginPart(mkPart-1, false); mkSetActive(mkParts[mkPart-1].to, true); } return; } } mkPracShowIdx=null; mkMarkActive(); mkRenderPalette(); return; } var secs2=mkPracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mkCurrent && secs2[j].pracIdx>=0){ mkShowPrac(secs2[j].pracIdx); return; } } var part=mkParts[mkPart-1]; if(mkCurrent > part.from) mkSetActive(mkCurrent-1, true); else if(mkPart > 1){ mkBeginPart(mkPart - 1, false); mkSetActive(mkParts[mkPart-1].to, true); } }
+function mkNextQ(){ if(mkTest){ mkTestAdvance(); return; } if(mkPracShowIdx !== null){ var secs=mkPracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mkPracShowIdx){ mkSetActive(secs[i].from, true); return; } } mkPracShowIdx=null; mkMarkActive(); mkRenderPalette(); return; } var secs2=mkPracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mkCurrent+1 && secs2[j].pracIdx>=0){ mkCurrent=secs2[j].from; mkShowPrac(secs2[j].pracIdx); return; } } var part=mkParts[mkPart-1]; if(mkCurrent < part.to) mkSetActive(mkCurrent+1, true); else if(mkPart < 3){ mkBeginPart(mkPart + 1, false); } }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mkRefreshPlayUI(){
@@ -3906,6 +3912,8 @@ function mk2BeginPart(p, auto){
   mk2Part = p;
   var part = mk2Parts[p-1];
   mk2Current = part.from;
+  mk2PracShowIdx = null;
+  { var _ps=mk2PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk2PracShowIdx=_ps[0].pracIdx; }
   mk2Remain = part.time;
   var t = document.getElementById('mk2Timer');
   t.textContent = fmtT(mk2Remain); t.classList.remove('warn');
@@ -4039,7 +4047,7 @@ function mk2BuildGroups(){
   wrap.innerHTML = '';
   mk2Groups.forEach(function(g){
     if(g.part !== mk2Part) return;
-    (mk2Practice || []).forEach(function(p){ if(p.beforeGroup === g.id){ var pc = mk2BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); wrap.appendChild(pc); } });
+    (mk2Practice || []).forEach(function(p, pidx){ if(p.beforeGroup === g.id){ var pc = mk2BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); pc.setAttribute('data-pidx', pidx); pc.id = 'mk2PracCard' + pidx; wrap.appendChild(pc); } });
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk2SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
@@ -4098,6 +4106,9 @@ function mk2BuildGroups(){
   mk2MarkActive();
   mk2RefreshPlayUI();
 }
+var mk2PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk2PracSections(){ var secs=[],cur=null; mk2Groups.forEach(function(g){ if(g.part!==mk2Part) return; var pidx=-1; (mk2Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk2ShowPrac(idx){ mk2PracShowIdx=idx; mk2MarkActive(); mk2RenderPalette(); var el=document.getElementById('mk2PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk2MarkActive(){
   var part = mk2Parts[mk2Part-1];
   for(var n=part.from;n<=part.to;n++){
@@ -4113,20 +4124,21 @@ function mk2MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mkqcard-' + mk2Current) ? '' : 'none';
+      cards[ci].style.display = (mk2PracShowIdx === null && cards[ci].id === 'mkqcard-' + mk2Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk2PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk2PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk2SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk2PracShowIdx === null && ch.id === 'mk2SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
 }
 function mk2SetActive(n, scroll){
+  mk2PracShowIdx = null;
   mk2Current = n;
   mk2MarkActive();
   mk2RenderPalette();
@@ -4178,9 +4190,9 @@ function mk2RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk2Sel[m]) done++; }
   document.getElementById('mk2PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk2Part + '部)';
   var fs = document.getElementById('mk2FootStatus');
-  if(fs) fs.textContent = '表示中：問題 ' + mk2Current + ' / 80 · 第' + mk2Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk2PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk2Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '表示中：問題 ' + mk2Current + ' / 80 · 第' + mk2Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk2PrevBtn'), next = document.getElementById('mk2NextBtn');
-  if(prev) prev.disabled = (mk2Current <= part.from);
+  if(prev) prev.disabled = (mk2PracShowIdx !== null && mk2Current <= part.from) || (mk2PracShowIdx === null && mk2Current <= part.from && !mk2PracSections().some(function(s){ return s.from===mk2Current && s.pracIdx>=0; }));
   if(next) next.disabled = (mk2Current >= part.to);
 }
 function mk2UpdateHint(){
@@ -4215,8 +4227,8 @@ function mk2ToggleFlag(n){
   mk2MarkActive();
   mk2RenderPalette();
 }
-function mk2PrevQ(){ var part = mk2Parts[mk2Part-1]; if(mk2Current > part.from) mk2SetActive(mk2Current-1, true); }
-function mk2NextQ(){ var part = mk2Parts[mk2Part-1]; if(mk2Current < part.to) mk2SetActive(mk2Current+1, true); }
+function mk2PrevQ(){ if(mk2PracShowIdx !== null){ var secs=mk2PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk2PracShowIdx){ if(i>0){ mk2SetActive(secs[i-1].to, true); } return; } } mk2PracShowIdx=null; mk2MarkActive(); mk2RenderPalette(); return; } var secs2=mk2PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk2Current && secs2[j].pracIdx>=0){ mk2ShowPrac(secs2[j].pracIdx); return; } } var part=mk2Parts[mk2Part-1]; if(mk2Current > part.from) mk2SetActive(mk2Current-1, true); }
+function mk2NextQ(){ if(mk2PracShowIdx !== null){ var secs=mk2PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk2PracShowIdx){ mk2SetActive(secs[i].from, true); return; } } mk2PracShowIdx=null; mk2MarkActive(); mk2RenderPalette(); return; } var secs2=mk2PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk2Current+1 && secs2[j].pracIdx>=0){ mk2Current=secs2[j].from; mk2ShowPrac(secs2[j].pracIdx); return; } } var part=mk2Parts[mk2Part-1]; if(mk2Current < part.to) mk2SetActive(mk2Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk2RefreshPlayUI(){
@@ -4503,6 +4515,8 @@ function mk3BeginPart(p, auto){
   mk3Part = p;
   var part = mk3Parts[p-1];
   mk3Current = part.from;
+  mk3PracShowIdx = null;
+  { var _ps=mk3PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk3PracShowIdx=_ps[0].pracIdx; }
   mk3Remain = part.time;
   var t = document.getElementById('mk3Timer');
   t.textContent = fmtT(mk3Remain); t.classList.remove('warn');
@@ -4636,7 +4650,7 @@ function mk3BuildGroups(){
   wrap.innerHTML = '';
   mk3Groups.forEach(function(g){
     if(g.part !== mk3Part) return;
-    (mk3Practice || []).forEach(function(p){ if(p.beforeGroup === g.id){ var pc = mk3BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); wrap.appendChild(pc); } });
+    (mk3Practice || []).forEach(function(p, pidx){ if(p.beforeGroup === g.id){ var pc = mk3BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); pc.setAttribute('data-pidx', pidx); pc.id = 'mk3PracCard' + pidx; wrap.appendChild(pc); } });
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk3SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
@@ -4695,6 +4709,9 @@ function mk3BuildGroups(){
   mk3MarkActive();
   mk3RefreshPlayUI();
 }
+var mk3PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk3PracSections(){ var secs=[],cur=null; mk3Groups.forEach(function(g){ if(g.part!==mk3Part) return; var pidx=-1; (mk3Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk3ShowPrac(idx){ mk3PracShowIdx=idx; mk3MarkActive(); mk3RenderPalette(); var el=document.getElementById('mk3PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk3MarkActive(){
   var part = mk3Parts[mk3Part-1];
   for(var n=part.from;n<=part.to;n++){
@@ -4710,20 +4727,21 @@ function mk3MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mkqcard-' + mk3Current) ? '' : 'none';
+      cards[ci].style.display = (mk3PracShowIdx === null && cards[ci].id === 'mkqcard-' + mk3Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk3PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk3PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk3SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk3PracShowIdx === null && ch.id === 'mk3SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
 }
 function mk3SetActive(n, scroll){
+  mk3PracShowIdx = null;
   mk3Current = n;
   mk3MarkActive();
   mk3RenderPalette();
@@ -4775,9 +4793,9 @@ function mk3RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk3Sel[m]) done++; }
   document.getElementById('mk3PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk3Part + '部）';
   var fs = document.getElementById('mk3FootStatus');
-  if(fs) fs.textContent = '第' + mk3Current + '問を表示中 / 80 · 第' + mk3Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk3PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk3Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '第' + mk3Current + '問を表示中 / 80 · 第' + mk3Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk3PrevBtn'), next = document.getElementById('mk3NextBtn');
-  if(prev) prev.disabled = (mk3Current <= part.from);
+  if(prev) prev.disabled = (mk3PracShowIdx !== null && mk3Current <= part.from) || (mk3PracShowIdx === null && mk3Current <= part.from && !mk3PracSections().some(function(s){ return s.from===mk3Current && s.pracIdx>=0; }));
   if(next) next.disabled = (mk3Current >= part.to);
 }
 function mk3UpdateHint(){
@@ -4812,8 +4830,8 @@ function mk3ToggleFlag(n){
   mk3MarkActive();
   mk3RenderPalette();
 }
-function mk3PrevQ(){ var part = mk3Parts[mk3Part-1]; if(mk3Current > part.from) mk3SetActive(mk3Current-1, true); }
-function mk3NextQ(){ var part = mk3Parts[mk3Part-1]; if(mk3Current < part.to) mk3SetActive(mk3Current+1, true); }
+function mk3PrevQ(){ if(mk3PracShowIdx !== null){ var secs=mk3PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk3PracShowIdx){ if(i>0){ mk3SetActive(secs[i-1].to, true); } return; } } mk3PracShowIdx=null; mk3MarkActive(); mk3RenderPalette(); return; } var secs2=mk3PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk3Current && secs2[j].pracIdx>=0){ mk3ShowPrac(secs2[j].pracIdx); return; } } var part=mk3Parts[mk3Part-1]; if(mk3Current > part.from) mk3SetActive(mk3Current-1, true); }
+function mk3NextQ(){ if(mk3PracShowIdx !== null){ var secs=mk3PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk3PracShowIdx){ mk3SetActive(secs[i].from, true); return; } } mk3PracShowIdx=null; mk3MarkActive(); mk3RenderPalette(); return; } var secs2=mk3PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk3Current+1 && secs2[j].pracIdx>=0){ mk3Current=secs2[j].from; mk3ShowPrac(secs2[j].pracIdx); return; } } var part=mk3Parts[mk3Part-1]; if(mk3Current < part.to) mk3SetActive(mk3Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk3RefreshPlayUI(){
@@ -5100,6 +5118,8 @@ function mk4BeginPart(p, auto){
   mk4Part = p;
   var part = mk4Parts[p-1];
   mk4Current = part.from;
+  mk4PracShowIdx = null;
+  { var _ps=mk4PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk4PracShowIdx=_ps[0].pracIdx; }
   mk4Remain = part.time;
   var t = document.getElementById('mk4Timer');
   t.textContent = fmtT(mk4Remain); t.classList.remove('warn');
@@ -5233,7 +5253,7 @@ function mk4BuildGroups(){
   wrap.innerHTML = '';
   mk4Groups.forEach(function(g){
     if(g.part !== mk4Part) return;
-    (mk4Practice || []).forEach(function(p){ if(p.beforeGroup === g.id){ var pc = mk4BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); wrap.appendChild(pc); } });
+    (mk4Practice || []).forEach(function(p, pidx){ if(p.beforeGroup === g.id){ var pc = mk4BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); pc.setAttribute('data-pidx', pidx); pc.id = 'mk4PracCard' + pidx; wrap.appendChild(pc); } });
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk4SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
@@ -5292,6 +5312,9 @@ function mk4BuildGroups(){
   mk4MarkActive();
   mk4RefreshPlayUI();
 }
+var mk4PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk4PracSections(){ var secs=[],cur=null; mk4Groups.forEach(function(g){ if(g.part!==mk4Part) return; var pidx=-1; (mk4Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk4ShowPrac(idx){ mk4PracShowIdx=idx; mk4MarkActive(); mk4RenderPalette(); var el=document.getElementById('mk4PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk4MarkActive(){
   var part = mk4Parts[mk4Part-1];
   for(var n=part.from;n<=part.to;n++){
@@ -5307,20 +5330,21 @@ function mk4MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mkqcard-' + mk4Current) ? '' : 'none';
+      cards[ci].style.display = (mk4PracShowIdx === null && cards[ci].id === 'mkqcard-' + mk4Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk4PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk4PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk4SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk4PracShowIdx === null && ch.id === 'mk4SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
 }
 function mk4SetActive(n, scroll){
+  mk4PracShowIdx = null;
   mk4Current = n;
   mk4MarkActive();
   mk4RenderPalette();
@@ -5372,9 +5396,9 @@ function mk4RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk4Sel[m]) done++; }
   document.getElementById('mk4PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk4Part + '部）';
   var fs = document.getElementById('mk4FootStatus');
-  if(fs) fs.textContent = '第' + mk4Current + '問を表示中 / 80 · 第' + mk4Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk4PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk4Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '第' + mk4Current + '問を表示中 / 80 · 第' + mk4Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk4PrevBtn'), next = document.getElementById('mk4NextBtn');
-  if(prev) prev.disabled = (mk4Current <= part.from);
+  if(prev) prev.disabled = (mk4PracShowIdx !== null && mk4Current <= part.from) || (mk4PracShowIdx === null && mk4Current <= part.from && !mk4PracSections().some(function(s){ return s.from===mk4Current && s.pracIdx>=0; }));
   if(next) next.disabled = (mk4Current >= part.to);
 }
 function mk4UpdateHint(){
@@ -5409,8 +5433,8 @@ function mk4ToggleFlag(n){
   mk4MarkActive();
   mk4RenderPalette();
 }
-function mk4PrevQ(){ var part = mk4Parts[mk4Part-1]; if(mk4Current > part.from) mk4SetActive(mk4Current-1, true); }
-function mk4NextQ(){ var part = mk4Parts[mk4Part-1]; if(mk4Current < part.to) mk4SetActive(mk4Current+1, true); }
+function mk4PrevQ(){ if(mk4PracShowIdx !== null){ var secs=mk4PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk4PracShowIdx){ if(i>0){ mk4SetActive(secs[i-1].to, true); } return; } } mk4PracShowIdx=null; mk4MarkActive(); mk4RenderPalette(); return; } var secs2=mk4PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk4Current && secs2[j].pracIdx>=0){ mk4ShowPrac(secs2[j].pracIdx); return; } } var part=mk4Parts[mk4Part-1]; if(mk4Current > part.from) mk4SetActive(mk4Current-1, true); }
+function mk4NextQ(){ if(mk4PracShowIdx !== null){ var secs=mk4PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk4PracShowIdx){ mk4SetActive(secs[i].from, true); return; } } mk4PracShowIdx=null; mk4MarkActive(); mk4RenderPalette(); return; } var secs2=mk4PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk4Current+1 && secs2[j].pracIdx>=0){ mk4Current=secs2[j].from; mk4ShowPrac(secs2[j].pracIdx); return; } } var part=mk4Parts[mk4Part-1]; if(mk4Current < part.to) mk4SetActive(mk4Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk4RefreshPlayUI(){
@@ -5697,6 +5721,8 @@ function mk5BeginPart(p, auto){
   mk5Part = p;
   var part = mk5Parts[p-1];
   mk5Current = part.from;
+  mk5PracShowIdx = null;
+  { var _ps=mk5PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk5PracShowIdx=_ps[0].pracIdx; }
   mk5Remain = part.time;
   var t = document.getElementById('mk5Timer');
   t.textContent = fmtT(mk5Remain); t.classList.remove('warn');
@@ -5830,7 +5856,7 @@ function mk5BuildGroups(){
   wrap.innerHTML = '';
   mk5Groups.forEach(function(g){
     if(g.part !== mk5Part) return;
-    (mk5Practice || []).forEach(function(p){ if(p.beforeGroup === g.id){ var pc = mk5BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); wrap.appendChild(pc); } });
+    (mk5Practice || []).forEach(function(p, pidx){ if(p.beforeGroup === g.id){ var pc = mk5BuildPracticeCard(p); pc.setAttribute('data-pfor', g.id); pc.setAttribute('data-pidx', pidx); pc.id = 'mk5PracCard' + pidx; wrap.appendChild(pc); } });
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk5SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
@@ -5889,6 +5915,9 @@ function mk5BuildGroups(){
   mk5MarkActive();
   mk5RefreshPlayUI();
 }
+var mk5PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk5PracSections(){ var secs=[],cur=null; mk5Groups.forEach(function(g){ if(g.part!==mk5Part) return; var pidx=-1; (mk5Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk5ShowPrac(idx){ mk5PracShowIdx=idx; mk5MarkActive(); mk5RenderPalette(); var el=document.getElementById('mk5PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk5MarkActive(){
   var part = mk5Parts[mk5Part-1];
   for(var n=part.from;n<=part.to;n++){
@@ -5904,20 +5933,21 @@ function mk5MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mkqcard-' + mk5Current) ? '' : 'none';
+      cards[ci].style.display = (mk5PracShowIdx === null && cards[ci].id === 'mkqcard-' + mk5Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk5PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk5PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk5SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk5PracShowIdx === null && ch.id === 'mk5SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
 }
 function mk5SetActive(n, scroll){
+  mk5PracShowIdx = null;
   mk5Current = n;
   mk5MarkActive();
   mk5RenderPalette();
@@ -5969,9 +5999,9 @@ function mk5RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk5Sel[m]) done++; }
   document.getElementById('mk5PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk5Part + '部）';
   var fs = document.getElementById('mk5FootStatus');
-  if(fs) fs.textContent = '第' + mk5Current + '問を表示中 / 80 · 第' + mk5Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk5PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk5Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '第' + mk5Current + '問を表示中 / 80 · 第' + mk5Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk5PrevBtn'), next = document.getElementById('mk5NextBtn');
-  if(prev) prev.disabled = (mk5Current <= part.from);
+  if(prev) prev.disabled = (mk5PracShowIdx !== null && mk5Current <= part.from) || (mk5PracShowIdx === null && mk5Current <= part.from && !mk5PracSections().some(function(s){ return s.from===mk5Current && s.pracIdx>=0; }));
   if(next) next.disabled = (mk5Current >= part.to);
 }
 function mk5UpdateHint(){
@@ -6006,8 +6036,8 @@ function mk5ToggleFlag(n){
   mk5MarkActive();
   mk5RenderPalette();
 }
-function mk5PrevQ(){ var part = mk5Parts[mk5Part-1]; if(mk5Current > part.from) mk5SetActive(mk5Current-1, true); }
-function mk5NextQ(){ var part = mk5Parts[mk5Part-1]; if(mk5Current < part.to) mk5SetActive(mk5Current+1, true); }
+function mk5PrevQ(){ if(mk5PracShowIdx !== null){ var secs=mk5PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk5PracShowIdx){ if(i>0){ mk5SetActive(secs[i-1].to, true); } return; } } mk5PracShowIdx=null; mk5MarkActive(); mk5RenderPalette(); return; } var secs2=mk5PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk5Current && secs2[j].pracIdx>=0){ mk5ShowPrac(secs2[j].pracIdx); return; } } var part=mk5Parts[mk5Part-1]; if(mk5Current > part.from) mk5SetActive(mk5Current-1, true); }
+function mk5NextQ(){ if(mk5PracShowIdx !== null){ var secs=mk5PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk5PracShowIdx){ mk5SetActive(secs[i].from, true); return; } } mk5PracShowIdx=null; mk5MarkActive(); mk5RenderPalette(); return; } var secs2=mk5PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk5Current+1 && secs2[j].pracIdx>=0){ mk5Current=secs2[j].from; mk5ShowPrac(secs2[j].pracIdx); return; } } var part=mk5Parts[mk5Part-1]; if(mk5Current < part.to) mk5SetActive(mk5Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk5RefreshPlayUI(){
@@ -6700,6 +6730,8 @@ function mk7BeginPart(p, auto){
   mk7Part = p;
   var part = mk7Parts[p-1];
   mk7Current = part.from;
+  mk7PracShowIdx = null;
+  if(!mk7Test){ var _ps=mk7PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk7PracShowIdx=_ps[0].pracIdx; }
   mk7Remain = part.time;
   var t = document.getElementById('mk7Timer');
   t.textContent = mk7Test ? fmtT(mk7Remain) : '∞'; t.classList.remove('warn');
@@ -6761,7 +6793,7 @@ function mk7BuildPracticeCard(p){
         mk7StopPracticeAudio();
         var a = new Audio(); mk7PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
-        a.onended = function(){ if(mk7PracPlayer===a){ mk7PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
+        a.onended = function(){ if(mk7PracPlayer===a){ mk7PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; if(mk7Test && mk7Stage==='prac'){ setTimeout(function(){ if(mk7Test && mk7Stage==='prac') mk7TestAdvance(); }, 600); } } };
         bjtStartAudio(a, p.audio, {
           isCurrent: function(){ return mk7PracPlayer===a; },
           onBlocked: function(){ if(mk7PracPlayer===a){ mk7PracPlayer = null; stateEl.textContent = 'ブラウザが再生をブロックしました — もう一度押してください。'; } }
@@ -6895,6 +6927,9 @@ function mk7BuildGroups(){
   mk7MarkActive();
   mk7RefreshPlayUI();
 }
+var mk7PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk7PracSections(){ var secs=[],cur=null; mk7Groups.forEach(function(g){ if(g.part!==mk7Part) return; var pidx=-1; (mk7Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk7ShowPrac(idx){ mk7PracShowIdx=idx; mk7MarkActive(); mk7RenderPalette(); var el=document.getElementById('mk7PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk7MarkActive(){
   if(mk7Test){ mk7TestMark(); return; }
   var part = mk7Parts[mk7Part-1];
@@ -6911,15 +6946,15 @@ function mk7MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mk7qcard-' + mk7Current) ? '' : 'none';
+      cards[ci].style.display = (mk7PracShowIdx === null && cards[ci].id === 'mk7qcard-' + mk7Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk7PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk7PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk7SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk7PracShowIdx === null && ch.id === 'mk7SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
@@ -6931,6 +6966,7 @@ function mk7SetActive(n, scroll){
     var tsec = mk7CurSection();
     if(!tsec || n < tsec.from || n > tsec.to) return;
   }
+  mk7PracShowIdx = null;
   mk7Current = n;
   mk7MarkActive();
   mk7RenderPalette();
@@ -6986,9 +7022,9 @@ function mk7RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk7Sel[m]) done++; }
   document.getElementById('mk7PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk7Part + '部)';
   var fs = document.getElementById('mk7FootStatus');
-  if(fs) fs.textContent = '表示中：問題 ' + mk7Current + ' / 80 · 第' + mk7Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk7PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk7Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '表示中：問題 ' + mk7Current + ' / 80 · 第' + mk7Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk7PrevBtn'), next = document.getElementById('mk7NextBtn');
-  if(prev) prev.disabled = (mk7Current <= part.from && (mk7Test || mk7Part <= 1));
+  if(prev) prev.disabled = (mk7PracShowIdx !== null && mk7Part <= 1 && mk7Current <= part.from) || (mk7PracShowIdx === null && mk7Current <= part.from && (mk7Test || (mk7Part <= 1 && !mk7PracSections().some(function(s){ return s.from===mk7Current && s.pracIdx>=0; }))));
   if(next) next.disabled = (mk7Current >= part.to && (mk7Test || mk7Part >= 3));
   if(mk7Test){
     var msec2 = mk7CurSection();
@@ -7038,8 +7074,8 @@ function mk7ToggleFlag(n){
   mk7MarkActive();
   mk7RenderPalette();
 }
-function mk7PrevQ(){ if(mk7Test){ mk7TestBack(); return; } var part = mk7Parts[mk7Part-1]; if(mk7Current > part.from) mk7SetActive(mk7Current-1, true); else if(mk7Part > 1){ mk7BeginPart(mk7Part - 1, false); mk7SetActive(mk7Parts[mk7Part-1].to, true); } }
-function mk7NextQ(){ if(mk7Test){ mk7TestAdvance(); return; } var part = mk7Parts[mk7Part-1]; if(mk7Current < part.to) mk7SetActive(mk7Current+1, true); else if(mk7Part < 3){ mk7BeginPart(mk7Part + 1, false); } }
+function mk7PrevQ(){ if(mk7Test){ mk7TestBack(); return; } if(mk7PracShowIdx !== null){ var secs=mk7PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk7PracShowIdx){ if(i>0){ mk7SetActive(secs[i-1].to, true); } else if(mk7Part>1){ mk7BeginPart(mk7Part-1, false); mk7SetActive(mk7Parts[mk7Part-1].to, true); } return; } } mk7PracShowIdx=null; mk7MarkActive(); mk7RenderPalette(); return; } var secs2=mk7PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk7Current && secs2[j].pracIdx>=0){ mk7ShowPrac(secs2[j].pracIdx); return; } } var part=mk7Parts[mk7Part-1]; if(mk7Current > part.from) mk7SetActive(mk7Current-1, true); else if(mk7Part > 1){ mk7BeginPart(mk7Part - 1, false); mk7SetActive(mk7Parts[mk7Part-1].to, true); } }
+function mk7NextQ(){ if(mk7Test){ mk7TestAdvance(); return; } if(mk7PracShowIdx !== null){ var secs=mk7PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk7PracShowIdx){ mk7SetActive(secs[i].from, true); return; } } mk7PracShowIdx=null; mk7MarkActive(); mk7RenderPalette(); return; } var secs2=mk7PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk7Current+1 && secs2[j].pracIdx>=0){ mk7Current=secs2[j].from; mk7ShowPrac(secs2[j].pracIdx); return; } } var part=mk7Parts[mk7Part-1]; if(mk7Current < part.to) mk7SetActive(mk7Current+1, true); else if(mk7Part < 3){ mk7BeginPart(mk7Part + 1, false); } }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk7RefreshPlayUI(){
@@ -7784,6 +7820,8 @@ function mk8BeginPart(p, auto){
   mk8Part = p;
   var part = mk8Parts[p-1];
   mk8Current = part.from;
+  mk8PracShowIdx = null;
+  if(!mk8Test){ var _ps=mk8PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk8PracShowIdx=_ps[0].pracIdx; }
   mk8Remain = part.time;
   var t = document.getElementById('mk8Timer');
   t.textContent = mk8Test ? fmtT(mk8Remain) : '∞'; t.classList.remove('warn');
@@ -7845,7 +7883,7 @@ function mk8BuildPracticeCard(p){
         mk8StopPracticeAudio();
         var a = new Audio(); mk8PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
-        a.onended = function(){ if(mk8PracPlayer===a){ mk8PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
+        a.onended = function(){ if(mk8PracPlayer===a){ mk8PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; if(mk8Test && mk8Stage==='prac'){ setTimeout(function(){ if(mk8Test && mk8Stage==='prac') mk8TestAdvance(); }, 600); } } };
         bjtStartAudio(a, p.audio, {
           isCurrent: function(){ return mk8PracPlayer===a; },
           onBlocked: function(){ if(mk8PracPlayer===a){ mk8PracPlayer = null; stateEl.textContent = 'ブラウザが再生をブロックしました — もう一度押してください。'; } }
@@ -7979,6 +8017,9 @@ function mk8BuildGroups(){
   mk8MarkActive();
   mk8RefreshPlayUI();
 }
+var mk8PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk8PracSections(){ var secs=[],cur=null; mk8Groups.forEach(function(g){ if(g.part!==mk8Part) return; var pidx=-1; (mk8Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk8ShowPrac(idx){ mk8PracShowIdx=idx; mk8MarkActive(); mk8RenderPalette(); var el=document.getElementById('mk8PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk8MarkActive(){
   if(mk8Test){ mk8TestMark(); return; }
   var part = mk8Parts[mk8Part-1];
@@ -7995,15 +8036,15 @@ function mk8MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mk8qcard-' + mk8Current) ? '' : 'none';
+      cards[ci].style.display = (mk8PracShowIdx === null && cards[ci].id === 'mk8qcard-' + mk8Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk8PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk8PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk8SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk8PracShowIdx === null && ch.id === 'mk8SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
@@ -8015,6 +8056,7 @@ function mk8SetActive(n, scroll){
     var tsec = mk8CurSection();
     if(!tsec || n < tsec.from || n > tsec.to) return;
   }
+  mk8PracShowIdx = null;
   mk8Current = n;
   mk8MarkActive();
   mk8RenderPalette();
@@ -8070,9 +8112,9 @@ function mk8RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk8Sel[m]) done++; }
   document.getElementById('mk8PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk8Part + '部)';
   var fs = document.getElementById('mk8FootStatus');
-  if(fs) fs.textContent = '表示中：問題 ' + mk8Current + ' / 80 · 第' + mk8Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk8PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk8Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '表示中：問題 ' + mk8Current + ' / 80 · 第' + mk8Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk8PrevBtn'), next = document.getElementById('mk8NextBtn');
-  if(prev) prev.disabled = (mk8Current <= part.from && (mk8Test || mk8Part <= 1));
+  if(prev) prev.disabled = (mk8PracShowIdx !== null && mk8Part <= 1 && mk8Current <= part.from) || (mk8PracShowIdx === null && mk8Current <= part.from && (mk8Test || (mk8Part <= 1 && !mk8PracSections().some(function(s){ return s.from===mk8Current && s.pracIdx>=0; }))));
   if(next) next.disabled = (mk8Current >= part.to && (mk8Test || mk8Part >= 3));
   if(mk8Test){
     var msec2 = mk8CurSection();
@@ -8122,8 +8164,8 @@ function mk8ToggleFlag(n){
   mk8MarkActive();
   mk8RenderPalette();
 }
-function mk8PrevQ(){ if(mk8Test){ mk8TestBack(); return; } var part = mk8Parts[mk8Part-1]; if(mk8Current > part.from) mk8SetActive(mk8Current-1, true); else if(mk8Part > 1){ mk8BeginPart(mk8Part - 1, false); mk8SetActive(mk8Parts[mk8Part-1].to, true); } }
-function mk8NextQ(){ if(mk8Test){ mk8TestAdvance(); return; } var part = mk8Parts[mk8Part-1]; if(mk8Current < part.to) mk8SetActive(mk8Current+1, true); else if(mk8Part < 3){ mk8BeginPart(mk8Part + 1, false); } }
+function mk8PrevQ(){ if(mk8Test){ mk8TestBack(); return; } if(mk8PracShowIdx !== null){ var secs=mk8PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk8PracShowIdx){ if(i>0){ mk8SetActive(secs[i-1].to, true); } else if(mk8Part>1){ mk8BeginPart(mk8Part-1, false); mk8SetActive(mk8Parts[mk8Part-1].to, true); } return; } } mk8PracShowIdx=null; mk8MarkActive(); mk8RenderPalette(); return; } var secs2=mk8PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk8Current && secs2[j].pracIdx>=0){ mk8ShowPrac(secs2[j].pracIdx); return; } } var part=mk8Parts[mk8Part-1]; if(mk8Current > part.from) mk8SetActive(mk8Current-1, true); else if(mk8Part > 1){ mk8BeginPart(mk8Part - 1, false); mk8SetActive(mk8Parts[mk8Part-1].to, true); } }
+function mk8NextQ(){ if(mk8Test){ mk8TestAdvance(); return; } if(mk8PracShowIdx !== null){ var secs=mk8PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk8PracShowIdx){ mk8SetActive(secs[i].from, true); return; } } mk8PracShowIdx=null; mk8MarkActive(); mk8RenderPalette(); return; } var secs2=mk8PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk8Current+1 && secs2[j].pracIdx>=0){ mk8Current=secs2[j].from; mk8ShowPrac(secs2[j].pracIdx); return; } } var part=mk8Parts[mk8Part-1]; if(mk8Current < part.to) mk8SetActive(mk8Current+1, true); else if(mk8Part < 3){ mk8BeginPart(mk8Part + 1, false); } }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk8RefreshPlayUI(){
@@ -8868,6 +8910,8 @@ function mk9BeginPart(p, auto){
   mk9Part = p;
   var part = mk9Parts[p-1];
   mk9Current = part.from;
+  mk9PracShowIdx = null;
+  if(!mk9Test){ var _ps=mk9PracSections(); if(_ps.length && _ps[0].pracIdx>=0) mk9PracShowIdx=_ps[0].pracIdx; }
   mk9Remain = part.time;
   var t = document.getElementById('mk9Timer');
   t.textContent = mk9Test ? fmtT(mk9Remain) : '∞'; t.classList.remove('warn');
@@ -8929,7 +8973,7 @@ function mk9BuildPracticeCard(p){
         mk9StopPracticeAudio();
         var a = new Audio(); mk9PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
-        a.onended = function(){ if(mk9PracPlayer===a){ mk9PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
+        a.onended = function(){ if(mk9PracPlayer===a){ mk9PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; if(mk9Test && mk9Stage==='prac'){ setTimeout(function(){ if(mk9Test && mk9Stage==='prac') mk9TestAdvance(); }, 600); } } };
         bjtStartAudio(a, p.audio, {
           isCurrent: function(){ return mk9PracPlayer===a; },
           onBlocked: function(){ if(mk9PracPlayer===a){ mk9PracPlayer = null; stateEl.textContent = 'ブラウザが再生をブロックしました — もう一度押してください。'; } }
@@ -9063,6 +9107,9 @@ function mk9BuildGroups(){
   mk9MarkActive();
   mk9RefreshPlayUI();
 }
+var mk9PracShowIdx = null; /* practice-mode: practice question on its own screen */
+function mk9PracSections(){ var secs=[],cur=null; mk9Groups.forEach(function(g){ if(g.part!==mk9Part) return; var pidx=-1; (mk9Practice||[]).forEach(function(p,i){ if(p.beforeGroup===g.id) pidx=i; }); if(pidx>=0||!cur){ cur={pracIdx:pidx,from:g.qs[0],to:g.qs[g.qs.length-1]}; secs.push(cur); } cur.to=g.qs[g.qs.length-1]; }); return secs; }
+function mk9ShowPrac(idx){ mk9PracShowIdx=idx; mk9MarkActive(); mk9RenderPalette(); var el=document.getElementById('mk9PracCard'+idx); if(el) safeScrollToEl(el); }
 function mk9MarkActive(){
   if(mk9Test){ mk9TestMark(); return; }
   var part = mk9Parts[mk9Part-1];
@@ -9079,15 +9126,15 @@ function mk9MarkActive(){
   if(wrap){
     var cards = wrap.querySelectorAll('.qcard');
     for(var ci=0;ci<cards.length;ci++){
-      cards[ci].style.display = (cards[ci].id === 'mk9qcard-' + mk9Current) ? '' : 'none';
+      cards[ci].style.display = (mk9PracShowIdx === null && cards[ci].id === 'mk9qcard-' + mk9Current) ? '' : 'none';
     }
     for(var i=0;i<wrap.children.length;i++){
       var ch = wrap.children[i];
       if(!ch.classList) continue;
       if(ch.classList.contains('practice-card')){
-        ch.style.display = (ch.getAttribute('data-pfor') === curGid) ? '' : 'none';
+        ch.style.display = (mk9PracShowIdx !== null && parseInt(ch.getAttribute('data-pidx'),10) === mk9PracShowIdx) ? '' : 'none';
       } else if(ch.classList.contains('seg-group')){
-        ch.style.display = (ch.id === 'mk9SegGroup' + curGid) ? '' : 'none';
+        ch.style.display = (mk9PracShowIdx === null && ch.id === 'mk9SegGroup' + curGid) ? '' : 'none';
       }
     }
   }
@@ -9099,6 +9146,7 @@ function mk9SetActive(n, scroll){
     var tsec = mk9CurSection();
     if(!tsec || n < tsec.from || n > tsec.to) return;
   }
+  mk9PracShowIdx = null;
   mk9Current = n;
   mk9MarkActive();
   mk9RenderPalette();
@@ -9154,9 +9202,9 @@ function mk9RenderPalette(){
   for(var m=part.from;m<=part.to;m++){ if(mk9Sel[m]) done++; }
   document.getElementById('mk9PalCount').textContent = '回答済み ' + done + ' / ' + (part.to - part.from + 1) + '（第' + mk9Part + '部)';
   var fs = document.getElementById('mk9FootStatus');
-  if(fs) fs.textContent = '表示中：問題 ' + mk9Current + ' / 80 · 第' + mk9Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
+  if(fs) fs.textContent = mk9PracShowIdx !== null ? ('練習（採点対象外） · 第' + mk9Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1)) : '表示中：問題 ' + mk9Current + ' / 80 · 第' + mk9Part + '部：回答済み ' + done + ' / ' + (part.to - part.from + 1);
   var prev = document.getElementById('mk9PrevBtn'), next = document.getElementById('mk9NextBtn');
-  if(prev) prev.disabled = (mk9Current <= part.from && (mk9Test || mk9Part <= 1));
+  if(prev) prev.disabled = (mk9PracShowIdx !== null && mk9Part <= 1 && mk9Current <= part.from) || (mk9PracShowIdx === null && mk9Current <= part.from && (mk9Test || (mk9Part <= 1 && !mk9PracSections().some(function(s){ return s.from===mk9Current && s.pracIdx>=0; }))));
   if(next) next.disabled = (mk9Current >= part.to && (mk9Test || mk9Part >= 3));
   if(mk9Test){
     var msec2 = mk9CurSection();
@@ -9206,8 +9254,8 @@ function mk9ToggleFlag(n){
   mk9MarkActive();
   mk9RenderPalette();
 }
-function mk9PrevQ(){ if(mk9Test){ mk9TestBack(); return; } var part = mk9Parts[mk9Part-1]; if(mk9Current > part.from) mk9SetActive(mk9Current-1, true); else if(mk9Part > 1){ mk9BeginPart(mk9Part - 1, false); mk9SetActive(mk9Parts[mk9Part-1].to, true); } }
-function mk9NextQ(){ if(mk9Test){ mk9TestAdvance(); return; } var part = mk9Parts[mk9Part-1]; if(mk9Current < part.to) mk9SetActive(mk9Current+1, true); else if(mk9Part < 3){ mk9BeginPart(mk9Part + 1, false); } }
+function mk9PrevQ(){ if(mk9Test){ mk9TestBack(); return; } if(mk9PracShowIdx !== null){ var secs=mk9PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk9PracShowIdx){ if(i>0){ mk9SetActive(secs[i-1].to, true); } else if(mk9Part>1){ mk9BeginPart(mk9Part-1, false); mk9SetActive(mk9Parts[mk9Part-1].to, true); } return; } } mk9PracShowIdx=null; mk9MarkActive(); mk9RenderPalette(); return; } var secs2=mk9PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk9Current && secs2[j].pracIdx>=0){ mk9ShowPrac(secs2[j].pracIdx); return; } } var part=mk9Parts[mk9Part-1]; if(mk9Current > part.from) mk9SetActive(mk9Current-1, true); else if(mk9Part > 1){ mk9BeginPart(mk9Part - 1, false); mk9SetActive(mk9Parts[mk9Part-1].to, true); } }
+function mk9NextQ(){ if(mk9Test){ mk9TestAdvance(); return; } if(mk9PracShowIdx !== null){ var secs=mk9PracSections(); for(var i=0;i<secs.length;i++){ if(secs[i].pracIdx===mk9PracShowIdx){ mk9SetActive(secs[i].from, true); return; } } mk9PracShowIdx=null; mk9MarkActive(); mk9RenderPalette(); return; } var secs2=mk9PracSections(); for(var j=0;j<secs2.length;j++){ if(secs2[j].from===mk9Current+1 && secs2[j].pracIdx>=0){ mk9Current=secs2[j].from; mk9ShowPrac(secs2[j].pracIdx); return; } } var part=mk9Parts[mk9Part-1]; if(mk9Current < part.to) mk9SetActive(mk9Current+1, true); else if(mk9Part < 3){ mk9BeginPart(mk9Part + 1, false); } }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk9RefreshPlayUI(){
