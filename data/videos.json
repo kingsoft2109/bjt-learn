@@ -69,6 +69,135 @@
  ],
  "videos": [
   {
+   "slug": "keppin-to-daitaihin-no-teian",
+   "date": "2026-12-13",
+   "duration_sec": 67.2,
+   "category": "sekkyaku-outai",
+   "situation": {
+    "en": "Reporting a stock shortage and proposing a substitute product",
+    "jp": "欠品のお知らせと代替品の提案 ― 納期遅れを詫びて代替品を勧める",
+    "vi": "Thông báo hết hàng và đề xuất hàng thay thế"
+   },
+   "dialogue": [
+    {
+     "speaker": "tanaka",
+     "jp": "鈴木部長、本日はお時間をいただき、ありがとうございます。",
+     "vi": "Chị Suzuki, cảm ơn chị đã dành thời gian hôm nay ạ.",
+     "en": "Ms. Suzuki, thank you for your time today."
+    },
+    {
+     "speaker": "suzuki",
+     "jp": "ええ、注文した部品の納期について、確認したいんです。",
+     "vi": "Ừ, tôi muốn xác nhận về thời hạn giao linh kiện đã đặt.",
+     "en": "Yes, I'd like to confirm the delivery date for the parts we ordered."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "申し訳ありません。在庫が不足し、納期が遅れる見込みです。",
+     "vi": "Em rất xin lỗi. Tồn kho không đủ nên dự kiến thời hạn giao sẽ bị chậm ạ.",
+     "en": "I'm very sorry. Our stock is short, so delivery is expected to be delayed."
+    },
+    {
+     "speaker": "suzuki",
+     "jp": "えっ、それは困ります。生産ラインが止まってしまいますよ。",
+     "vi": "Hả, như vậy thì khó cho chúng tôi lắm. Dây chuyền sản xuất sẽ phải dừng mất.",
+     "en": "What? That would be a problem. Our production line would stop."
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "代替品でしたら、来週の月曜日に必要な数量をお届けできます。",
+     "vi": "Nếu là hàng thay thế thì thứ Hai tuần tới em có thể giao đủ số lượng cần thiết ạ.",
+     "en": "With a substitute product, we can deliver the quantity you need next Monday."
+    },
+    {
+     "speaker": "suzuki",
+     "jp": "代替品ですか。性能や耐久性に、問題はないんでしょうか。",
+     "vi": "Hàng thay thế à? Hiệu năng và độ bền có vấn đề gì không?",
+     "en": "A substitute? Are there any issues with its performance or durability?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "はい、仕様はほぼ同じで、検査も合格しています。",
+     "vi": "Dạ, thông số gần như giống hệt và cũng đã qua kiểm tra đạt chuẩn ạ.",
+     "en": "The specifications are almost identical, and it has passed inspection."
+    },
+    {
+     "speaker": "suzuki",
+     "jp": "そうですか。では、お見積書を今日のうちに送ってもらえますか。",
+     "vi": "Vậy à. Thế chị gửi cho tôi bản báo giá trong hôm nay được không?",
+     "en": "I see. Then could you send me the quotation by the end of today?"
+    },
+    {
+     "speaker": "tanaka",
+     "jp": "かしこまりました。単価は従来どおりでご用意いたします。",
+     "vi": "Dạ vâng. Đơn giá em sẽ giữ nguyên như trước ạ.",
+     "en": "Certainly. We'll keep the unit price the same as before."
+    },
+    {
+     "speaker": "suzuki",
+     "jp": "助かります。正式な回答は、明日午前中にお願いします。",
+     "vi": "Cảm ơn chị, vậy thì đỡ quá. Câu trả lời chính thức xin gửi trước trưa mai nhé.",
+     "en": "That helps. Please send the official reply by tomorrow morning."
+    }
+   ],
+   "vocabulary": [
+    {
+     "en": "stock, inventory",
+     "jp": "在庫",
+     "reading": "ざいこ",
+     "vi": "tồn kho"
+    },
+    {
+     "en": "delivery date",
+     "jp": "納期",
+     "reading": "のうき",
+     "vi": "thời hạn giao hàng"
+    },
+    {
+     "en": "prospect, expectation",
+     "jp": "見込み",
+     "reading": "みこみ",
+     "vi": "dự kiến, triển vọng"
+    },
+    {
+     "en": "substitute product",
+     "jp": "代替品",
+     "reading": "だいたいひん",
+     "vi": "hàng thay thế"
+    },
+    {
+     "en": "performance",
+     "jp": "性能",
+     "reading": "せいのう",
+     "vi": "hiệu năng"
+    },
+    {
+     "en": "specifications",
+     "jp": "仕様",
+     "reading": "しよう",
+     "vi": "thông số kỹ thuật"
+    },
+    {
+     "en": "inspection",
+     "jp": "検査",
+     "reading": "けんさ",
+     "vi": "kiểm tra, kiểm định"
+    },
+    {
+     "en": "quotation",
+     "jp": "見積書",
+     "reading": "みつもりしょ",
+     "vi": "bản báo giá"
+    },
+    {
+     "en": "unit price",
+     "jp": "単価",
+     "reading": "たんか",
+     "vi": "đơn giá"
+    }
+   ]
+  },
+  {
    "slug": "shachou-no-houfu",
    "date": "2026-12-11",
    "duration_sec": 73.7,
