@@ -153,7 +153,7 @@
         "180個",
         "480個"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Đã nhập vs còn lại vs tổng số",
       "explain": "全300個のうち入荷済み180個；120個 là số còn lại, 300個 là tổng số.",
       "explain_en": "全300個のうち入荷済み180個; 120個 is the number remaining, and 300個 is the total number.",
@@ -169,7 +169,7 @@
         "11月25日水曜日",
         "まだ決まっていない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hạn nhập phần còn lại",
       "explain": "残り120個は11月26日木曜日までに入荷する予定.",
       "explain_en": "残り120個は11月26日木曜日までに入荷する予定.",
@@ -185,7 +185,7 @@
         "まだ結んでいないので、金額が決まり次第結ぶ",
         "契約書はいらない"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ結んでいない」— 契約書 chưa ký",
       "explain": "契約書はまだ結んでいませんので、金額が決まり次第、契約を結びます — bẫy まだ〜ていない: nghe thấy まだ〜ていない thì ghi ngay \"CHƯA + hệ quả\".",
       "explain_en": "契約書はまだ結んでいませんので、金額が決まり次第、契約を結びます — the まだ〜ていない trap: as soon as you hear まだ〜ていない, note down \"NOT YET + the consequence\" right away.",
@@ -201,7 +201,7 @@
         "11月19日木曜日の午後3時",
         "11月17日火曜日の午後3時"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Lịch cũ vs lịch mới + hai sự kiện cùng ngày",
       "explain": "商談 đổi từ 11月17日火曜日午前10時 sang 11月19日木曜日午後3時；午前11時 cùng ngày là社内研修, không phải商談.",
       "explain_en": "商談 changed from 11月17日火曜日午前10時 to 11月19日木曜日午後3時; 午前11時 on the same day is the 社内研修, not the 商談.",
@@ -217,7 +217,7 @@
         "まだ承認を得ていないので当日は概要のみの説明になる",
         "研修は中止になった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ承認を得ていない」— chưa được duyệt thì chỉ giải thích 概要",
       "explain": "資料はまだ承認を得ていないので当日は概要のみ；資料 sẽ gửi sau khi承認が下りてから.",
       "explain_en": "資料はまだ承認を得ていないので当日は概要のみ; 資料 will be sent after 承認が下りてから.",
@@ -233,7 +233,7 @@
         "11月17日火曜日の午前10時",
         "11月19日木曜日の午後1時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép chéo giờ của hai sự kiện cùng ngày",
       "explain": "研修 giữ nguyên 11月19日木曜日午前11時；午後3時 cùng ngày là商談 đã dời tới. Ghi cặp \"sự kiện → giờ/ngày\" ra nháp ngay khi nghe （商談19日15時・研修19日11時), không giữ trong đầu.",
       "explain_en": "研修 remains unchanged at 11月19日木曜日午前11時; 午後3時 on the same day is the 商談 that was moved there. Write the \"event → time/date\" pairs down on your scratch paper as soon as you hear them （商談19日15時・研修19日11時), instead of keeping them in your head.",
@@ -249,7 +249,7 @@
         "2部",
         "75部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người × số bản mỗi người",
       "explain": "25名 × 1人2部 = 50部；25部 là số người, 2部 là số bản mỗi người.",
       "explain_en": "25名 × 1人2部 = 50部; 25部 is the number of people, and 2部 is the number of copies per person.",
@@ -265,7 +265,7 @@
         "12月2日水曜日、本社3階会議室A",
         "12月1日火曜日、本社5階会議室A"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép đúng ngày + địa điểm của会議",
       "explain": "会議は12月1日火曜日、本社3階会議室A；会議室B・12月2日・本社5階 không được nhắc tới.",
       "explain_en": "会議は12月1日火曜日、本社3階会議室A; 会議室B・12月2日・本社5階 are not mentioned.",
@@ -281,7 +281,7 @@
         "まだ取引先に送っていないので、参加者が決まり次第、送る",
         "会場が決まってから送るかどうか決める"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ送っていない」— 案内 chưa gửi",
       "explain": "案内はまだ取引先に送っていないので、参加者が決まり次第送る — bẫy \"chưa làm\" gắn với điều kiện tiếp theo.",
       "explain_en": "案内はまだ取引先に送っていないので、参加者が決まり次第送る — the \"not done yet\" trap combined with the next condition.",
@@ -297,7 +297,7 @@
         "11月26日木曜日の午後2時から、会議室B",
         "11月27日金曜日の午前10時から、会議室B"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép đúng ngày + giờ + phòng họp",
       "explain": "発表会は11月27日金曜日午後2時から会議室B；11月26日 không xuất hiện trong audio, 会議室A không được nhắc tới.",
       "explain_en": "発表会は11月27日金曜日午後2時から会議室B; 11月26日 does not appear in the audio, and 会議室A is not mentioned.",
@@ -313,7 +313,7 @@
         "3部",
         "160部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người × số bản mỗi người",
       "explain": "参加者40名 × 1人3部 = 120部；40 là số người, 3 là số bản mỗi người.",
       "explain_en": "参加者40名 × 1人3部 = 120部; 40 is the number of people, and 3 is the number of copies per person.",
@@ -329,7 +329,7 @@
         "まだ取引先に送っていないので、参加者が決まり次第、送る",
         "参加者が決まってから送るかどうか決める"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ送っていない」— 案内 chưa gửi",
       "explain": "案内はまだ取引先に送っていないので、参加者が決まり次第送る — bẫy \"chưa làm\" gắn với điều kiện tiếp theo.",
       "explain_en": "案内はまだ取引先に送っていないので、参加者が決まり次第送る — the \"not done yet\" trap combined with the next condition.",
