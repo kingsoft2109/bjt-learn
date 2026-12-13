@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-05",
+ "generatedAt": "2026-12-13",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
  "totalDays": 39,
  "totalQuestions": 456,
@@ -1689,38 +1689,55 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 状況把握（新製品の発売日を決める会議）",
-     "mp3": "assets/ngay32-doan1.mp3"
+     "title": "セット1 — 状況把握",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 資料聴読解（新製品キャンペーンの見積書）",
-     "mp3": "assets/ngay32-doan2.mp3"
+     "title": "セット2 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 資料聴読解（銀行からの融資のご案内メール）",
-     "mp3": "assets/ngay32-doan3.mp3"
+     "title": "セット3 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴読解（検査結果レポート＋営業部へのメール）",
-     "mp3": "assets/ngay32-doan4.mp3"
+     "title": "セット4 — 総合聴読解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay32-doan1.mp3",
-     "assets/ngay32-doan2.mp3",
-     "assets/ngay32-doan3.mp3",
-     "assets/ngay32-doan4.mp3"
+     "assets/day32-q1-v2.mp3",
+     "assets/day32-q10-v2.mp3",
+     "assets/day32-q11-v2.mp3",
+     "assets/day32-q12-v2.mp3",
+     "assets/day32-q2-v2.mp3",
+     "assets/day32-q3-v2.mp3",
+     "assets/day32-q4-v2.mp3",
+     "assets/day32-q5-v2.mp3",
+     "assets/day32-q6-v2.mp3",
+     "assets/day32-q7-v2.mp3",
+     "assets/day32-q8-v2.mp3",
+     "assets/day32-q9-v2.mp3",
+     "assets/day32-ren1.mp3",
+     "assets/day32-ren2.mp3",
+     "assets/day32-ren3.mp3",
+     "assets/day32-ren4.mp3"
     ],
-    "images": []
+    "images": [
+     "assets/mock1-LR1a-scene.jpg",
+     "assets/mock1-LR1b-scene.jpg",
+     "assets/mock1-LR1c-scene.jpg",
+     "assets/mock1-practice-lr1-scene.jpg"
+    ]
    },
    "dataUrl": "data/exams/day32.json",
    "hasJs": false,
-   "sizeBytes": 35692
+   "sizeBytes": 68815
   },
   {
    "day": 33,
@@ -1743,23 +1760,23 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 場面把握（クレーム・苦情対応）",
+     "title": "セット1 — 場面把握",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 発言聴解（採用・面接・人事）",
+     "title": "セット2 — 発言聴解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴解（出張・経費精算）",
-     "mp3": "assets/ngay33-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴解（オフィス移転・設備）",
-     "mp3": "assets/ngay33-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
@@ -1771,21 +1788,39 @@
      "assets/day33-L2-q4.mp3",
      "assets/day33-L2-q5.mp3",
      "assets/day33-L2-q6.mp3",
-     "assets/ngay33-doan3.mp3",
-     "assets/ngay33-doan4.mp3"
+     "assets/day33-q10-v2.mp3",
+     "assets/day33-q11-v2.mp3",
+     "assets/day33-q12-v2.mp3",
+     "assets/day33-q7-v2.mp3",
+     "assets/day33-q8-v2.mp3",
+     "assets/day33-q9-v2.mp3",
+     "assets/day33-ren1.mp3",
+     "assets/day33-ren2.mp3",
+     "assets/day33-ren3.mp3",
+     "assets/day33-ren4.mp3"
     ],
     "images": [
+     "assets/day27-seg3-q7.jpg",
+     "assets/day27-seg3-q8.jpg",
+     "assets/day27-seg3-q9.jpg",
+     "assets/day27-seg4-q10.jpg",
+     "assets/day27-seg4-q11.jpg",
+     "assets/day27-seg4-q12.jpg",
      "assets/day33-L1a-scene.jpg",
      "assets/day33-L1b-scene.jpg",
      "assets/day33-L1c-scene.jpg",
+     "assets/day33-ren1-scene.jpg",
      "assets/day33-seg2-q4.jpg",
      "assets/day33-seg2-q5.jpg",
-     "assets/day33-seg2-q6.jpg"
+     "assets/day33-seg2-q6.jpg",
+     "assets/mock1-L2a-scene.jpg",
+     "assets/mock1-L2b-scene.jpg",
+     "assets/mock1-L2c-scene.jpg"
     ]
    },
    "dataUrl": "data/exams/day33.json",
    "hasJs": false,
-   "sizeBytes": 42781
+   "sizeBytes": 68479
   },
   {
    "day": 34,
@@ -1808,22 +1843,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 語彙・文法：メール — 請求書の支払い条件の変更について",
+     "title": "セット1 — 語彙・文法",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 表現読解：電話の取り次ぎと伝言",
+     "title": "セット2 — 表現読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合読解：お知らせ — 健康保険証の更新について",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合読解：社内メール — 新聞の取材の申し込み",
+     "title": "セット4 — 総合読解",
      "mp3": null
     }
    ],
@@ -1834,7 +1869,7 @@
    },
    "dataUrl": "data/exams/day34.json",
    "hasJs": false,
-   "sizeBytes": 39647
+   "sizeBytes": 96643
   },
   {
    "day": 35,
@@ -1857,23 +1892,23 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 場面把握（店舗・接客）",
+     "title": "セット1 — 場面把握",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 発言聴解（顧客訪問・アポイント）",
+     "title": "セット2 — 発言聴解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴解（見積り・価格交渉）",
-     "mp3": "assets/ngay35-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴解（在庫・発注・検品）",
-     "mp3": "assets/ngay35-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
@@ -1885,21 +1920,39 @@
      "assets/day35-L2-q4.mp3",
      "assets/day35-L2-q5.mp3",
      "assets/day35-L2-q6.mp3",
-     "assets/ngay35-doan3.mp3",
-     "assets/ngay35-doan4.mp3"
+     "assets/day35-q10-v2.mp3",
+     "assets/day35-q11-v2.mp3",
+     "assets/day35-q12-v2.mp3",
+     "assets/day35-q7-v2.mp3",
+     "assets/day35-q8-v2.mp3",
+     "assets/day35-q9-v2.mp3",
+     "assets/day35-ren1.mp3",
+     "assets/day35-ren2.mp3",
+     "assets/day35-ren3.mp3",
+     "assets/day35-ren4.mp3"
     ],
     "images": [
+     "assets/day25-seg3-q7.jpg",
+     "assets/day25-seg3-q8.jpg",
+     "assets/day25-seg3-q9.jpg",
+     "assets/day25-seg4-q10.jpg",
+     "assets/day25-seg4-q11.jpg",
+     "assets/day25-seg4-q12.jpg",
      "assets/day35-L1a-scene.jpg",
      "assets/day35-L1b-scene.jpg",
      "assets/day35-L1c-scene.jpg",
+     "assets/day35-ren1-scene.jpg",
      "assets/day35-seg2-q4.jpg",
      "assets/day35-seg2-q5.jpg",
-     "assets/day35-seg2-q6.jpg"
+     "assets/day35-seg2-q6.jpg",
+     "assets/mock1-LR1a-scene.jpg",
+     "assets/mock1-practice-l2-scene.jpg",
+     "assets/mock1-practice-l3-scene.jpg"
     ]
    },
    "dataUrl": "data/exams/day35.json",
    "hasJs": false,
-   "sizeBytes": 44089
+   "sizeBytes": 70244
   },
   {
    "day": 36,
@@ -1922,22 +1975,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 語彙・文法：メール — 新製品発表会のプレゼン資料の送付",
+     "title": "セット1 — 語彙・文法",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 表現読解：新システム導入の相談",
+     "title": "セット2 — 表現読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合読解：報告書 — A社向け製品の誤配送について",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合読解：手紙 — 新製品展示会のご案内",
+     "title": "セット4 — 総合読解",
      "mp3": null
     }
    ],
@@ -1948,7 +2001,7 @@
    },
    "dataUrl": "data/exams/day36.json",
    "hasJs": false,
-   "sizeBytes": 46846
+   "sizeBytes": 112162
   },
   {
    "day": 37,
@@ -2004,10 +2057,15 @@
      "assets/day37-q6-v2.mp3",
      "assets/day37-q7-v2.mp3",
      "assets/day37-q8-v2.mp3",
-     "assets/day37-q9-v2.mp3"
+     "assets/day37-q9-v2.mp3",
+     "assets/day37-ren1.mp3",
+     "assets/day37-ren2.mp3",
+     "assets/day37-ren3.mp3",
+     "assets/day37-ren4.mp3"
     ],
     "images": [
      "assets/day37-q1-scene.jpg",
+     "assets/day37-ren1-scene.jpg",
      "assets/mock1-LR1b-scene.jpg",
      "assets/mock1-LR1c-scene.jpg"
     ]
@@ -2119,12 +2177,18 @@
      "assets/day39-q11-v2.mp3",
      "assets/day39-q12-v2.mp3",
      "assets/day39-q8-v2.mp3",
-     "assets/day39-q9-v2.mp3"
+     "assets/day39-q9-v2.mp3",
+     "assets/day39-ren1.mp3",
+     "assets/day39-ren2.mp3",
+     "assets/day39-ren3.mp3",
+     "assets/day39-ren4.mp3"
     ],
     "images": [
      "assets/day39-L1a-scene.jpg",
      "assets/day39-L1b-scene.jpg",
      "assets/day39-L1c-scene.jpg",
+     "assets/day39-ren1-scene.jpg",
+     "assets/day39-ren2-scene.jpg",
      "assets/day39-seg2-q4.jpg",
      "assets/day39-seg2-q5.jpg",
      "assets/day39-seg2-q6.jpg",
@@ -2133,7 +2197,9 @@
      "assets/mock1-L3-q9.jpg",
      "assets/mock1-L4-q10.jpg",
      "assets/mock1-L4-q11.jpg",
-     "assets/mock1-L4-q12.jpg"
+     "assets/mock1-L4-q12.jpg",
+     "assets/mock1-LR1a-scene.jpg",
+     "assets/mock1-practice-l3-scene.jpg"
     ]
    },
    "dataUrl": "data/exams/day39.json",
