@@ -172,7 +172,7 @@
         "1,180万円",
         "1,090万円"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Cộng đúng 3 tháng của quý 3 (7–9月)",
       "explain": "380+410+390 = 1.180万円.",
       "explain_en": "380+410+390 = 1.180万円.",
@@ -188,7 +188,7 @@
         "6月",
         "8月"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Tìm tháng thấp nhất của B店 trong bảng",
       "explain": "B店 thấp nhất là tháng 5, 260万円.",
       "explain_en": "Store B's lowest month is May, at 260万円.",
@@ -204,7 +204,7 @@
         "110万円",
         "90万円"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Hiệu số tháng 8 giữa hai cửa hàng",
       "explain": "410 − 310 = 100万円.",
       "explain_en": "410 − 310 = 100万円.",
@@ -220,7 +220,7 @@
         "木曜日15時・大会議室",
         "水曜日13時・第2会議室"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Audio ghi đè bảng — lịch đã thay đổi",
       "explain": "audio ghi đè bảng — dời sang thứ Năm 13 giờ, phòng họp số 2.",
       "explain_en": "The audio overrides the table — moved to Thursday at 13:00, Meeting Room 2.",
@@ -236,7 +236,7 @@
         "第2会議室",
         "大会議室"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Chỉ đổi địa điểm, giờ giữ nguyên",
       "explain": "chỉ đổi địa điểm sang phòng họp số 3, giờ giữ nguyên.",
       "explain_en": "Only the location changes to Meeting Room 3; the time stays the same.",
@@ -252,7 +252,7 @@
         "変更はない",
         "中止になった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「その他は表の通り」= không thay đổi",
       "explain": "「その他は表の通り」— không thay đổi.",
       "explain_en": "「その他は表の通り」 — no changes.",
@@ -268,7 +268,7 @@
         "会議室B・2時間",
         "会議室A・2時間"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Sức chứa phòng A (10名) nhỏ hơn 18名",
       "explain": "18 người vượt sức chứa phòng A (10 người); 9 giờ đến 12 giờ là 3 tiếng.",
       "explain_en": "18 people exceeds Room A's capacity (10 people); 9:00 to 12:00 is 3 hours.",
@@ -284,7 +284,7 @@
         "7,200円",
         "8,000円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Giảm 1割 chỉ tính trên tiền phòng",
       "explain": "3.000 × 3 = 9.000, giảm 1割 còn 8.100円.",
       "explain_en": "3.000 × 3 = 9.000, with a 1割 discount it becomes 8.100円.",
@@ -300,7 +300,7 @@
         "8,100円",
         "9,100円"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Thiết bị không thuộc diện giảm giá",
       "explain": "8.100 + 1.000 = 9.100円. B là khi giảm giá cả thiết bị; A là quên giảm giá; C là quên tiền máy chiếu.",
       "explain_en": "8.100 + 1.000 = 9.100円. B is discounting the equipment as well; A is forgetting the discount; C is forgetting the projector fee.",
