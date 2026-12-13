@@ -153,7 +153,7 @@
         "900万円",
         "1,140万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng đúng quý — tháng 10 thuộc quý 4",
       "explain": "240+260+300=800万円； 720万円 là quý trước, 1,140万円 là cộng nhầm cả tháng 10 (quý 4).",
       "explain_en": "240+260+300=800万円; 720万円 is the previous quarter, and 1,140万円 is the mistaken total that also includes October (Q4).",
@@ -169,7 +169,7 @@
         "10月",
         "9月"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Cao nhất trong quý 3 — không tính tháng 10",
       "explain": "Trong quý 3, cao nhất là 9月 300万円； 10月 340万円 cao hơn nhưng thuộc quý 4, không tính.",
       "explain_en": "In Q3, the highest is 9月 at 300万円; 10月 at 340万円 is higher but belongs to Q4, so it does not count.",
@@ -185,7 +185,7 @@
         "340万円増加した",
         "変わらなかった"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Mức tăng = quý này − quý trước",
       "explain": "800−720=80万円増加； 340万円 là doanh số tháng 10, không phải mức tăng.",
       "explain_en": "800−720=80万円増加; 340万円 is October sales, not the amount of the increase.",
@@ -201,7 +201,7 @@
         "432,000円",
         "180,000円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Tính lại tổng sau khi đổi số lượng",
       "explain": "D 180,000円 + E 180×1,200=216,000円 = 396,000円； 360,000円 là tổng trước khi đổi.",
       "explain_en": "D 180,000円 + E 180×1,200=216,000円 = 396,000円; 360,000円 is the total before the change.",
@@ -217,7 +217,7 @@
         "11月14日",
         "11月18日"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày giao cũ trong email vs ngày giao mới",
       "explain": "納期 đổi từ 11月12日 sang 11月16日.",
       "explain_en": "納期 changed from 11月12日 to 11月16日.",
@@ -233,7 +233,7 @@
         "まだ発行していないので、納品後に発行する",
         "注文と一緒に送った"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ発行していない」— chưa phát hành",
       "explain": "請求書はまだ発行していない、納品後に発行.",
       "explain_en": "請求書はまだ発行していない、納品後に発行.",
@@ -249,7 +249,7 @@
         "11月18日午後2時",
         "11月16日午前10時"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Lịch cũ trong bảng vs lịch mới trong hội thoại",
       "explain": "Lịch mới là 11月18日水曜日午後2時； 11月17日午後3時 là lịch cũ, 午前11時 cùng ngày là 社内会議.",
       "explain_en": "The new schedule is 11月18日水曜日午後2時; 11月17日午後3時 is the old schedule, and 午前11時 on the same day is the 社内会議.",
@@ -265,7 +265,7 @@
         "承認がまだ得られていないので口頭での説明のみになる",
         "資料は当日までに承認される"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ承認を得ていない」— chưa được duyệt",
       "explain": "資料はまだ承認を得ていないので当日は口頭のみ； 資料 sẽ gửi sau khi 承認が下りてから.",
       "explain_en": "資料はまだ承認を得ていないので当日は口頭のみ; 資料 will be sent after 承認が下りてから.",
@@ -281,7 +281,7 @@
         "11月18日午後2時",
         "11月16日午前10時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Mục không đổi vs mục đã dời trong cùng ngày",
       "explain": "社内会議 giữ nguyên 11月18日水曜日午前11時； 午後2時 cùng ngày là 研修 đã dời tới.",
       "explain_en": "社内会議 remains unchanged at 11月18日水曜日午前11時; 午後2時 on the same day is the 研修 that was moved there.",
@@ -297,7 +297,7 @@
         "午後2時から午後5時まで",
         "午後3時から午後4時まで"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Không ghép chéo giờ bắt đầu cũ với giờ kết thúc mới",
       "explain": "時間 đổi từ 午後2時〜午後4時 sang 午後3時〜午後5時； không ghép chéo giờ bắt đầu cũ với giờ kết thúc mới.",
       "explain_en": "時間 changed from 午後2時〜午後4時 to 午後3時〜午後5時; do not cross-combine the old start time with the new end time.",
@@ -313,7 +313,7 @@
         "会議室C・10名",
         "会議室B・15名"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Phải lấy cả hai vế mới — không ghép chéo cũ–mới",
       "explain": "会議室 B→C và 参加者 10名→15名, phải lấy cả hai vế mới, không ghép chéo cũ–mới.",
       "explain_en": "会議室 B→C and 参加者 10名→15名 — you must take both new parts; do not cross-combine old and new.",
@@ -329,7 +329,7 @@
         "手配は中止になった",
         "プロジェクターは不要になった"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ承認を得ていない」— chưa được duyệt",
       "explain": "プロジェクターはまだ承認を得ていないため、承認が得られ次第手配する.",
       "explain_en": "プロジェクターはまだ承認を得ていないため、承認が得られ次第手配する.",
