@@ -145,7 +145,7 @@
         "36部",
         "48部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người vs số bản in",
       "explain": "12名 × 1人2部 = 24部；12部 là số người, không phải số bản in.",
       "explain_en": "12名 × 1人2部 = 24部; 12部 is the number of people, not the number of copies to print.",
@@ -161,7 +161,7 @@
         "承認がまだ来ていないので白黒で印刷する",
         "経理部がカラー印刷を担当する"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「承認がまだ来ていない」— chưa được duyệt",
       "explain": "予算の承認がまだ来ていないので、白黒で印刷し、カラーは承認が来てから。",
       "explain_en": "予算の承認がまだ来ていないので、白黒で印刷し、カラーは承認が来てから。 — Because the budget approval has not come yet, print in black and white, and do colour only after the approval comes.",
@@ -177,7 +177,7 @@
         "2名",
         "12名"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Gắn đúng số với đúng đối tượng",
       "explain": "参加者は12名；24 là số bản in, 2 là số bản mỗi người.",
       "explain_en": "There are 12名 participants; 24 is the number of printed copies, 2 is the number of copies per person.",
@@ -193,7 +193,7 @@
         "木曜日の午後3時",
         "水曜日の午前11時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Lịch cũ vs lịch mới đã thay đổi",
       "explain": "Lịch mới là 水曜日午後3時；火曜日11時 là lịch cũ đã bị thay.",
       "explain_en": "The new schedule is Wednesday at 3 p.m.; Tuesday at 11 is the old schedule that was replaced.",
@@ -209,7 +209,7 @@
         "水曜日の夜",
         "月曜日の夜"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Đêm khách sạn đổi theo lịch thăm",
       "explain": "Vì lịch thăm đổi sang thứ Tư nên khách sạn đổi từ đêm thứ Ba sang đêm thứ Tư.",
       "explain_en": "Because the visit was moved to Wednesday, the hotel changes from Tuesday night to Wednesday night.",
@@ -225,7 +225,7 @@
         "先方が送る必要はない",
         "まだ経理部から届いていない"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "「まだ届いていない」— chưa đến",
       "explain": "先方から依頼された売上データは、まだ経理部から届いていない；cần xác nhận với 経理部 trong hôm nay.",
       "explain_en": "先方から依頼された売上データは、まだ経理部から届いていない; it needs to be confirmed with 経理部 today.",
@@ -241,7 +241,7 @@
         "800個",
         "300個"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Phân biệt số của A社 / B社 / tồn kho",
       "explain": "注文は800個；500 là tồn kho, 300 là số thiếu, 200 là đơn B社 riêng.",
       "explain_en": "注文は800個; 500 is the stock, 300 is the shortage, 200 is B社's separate order.",
@@ -257,7 +257,7 @@
         "500個",
         "800個"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Số thiếu = đơn hàng − tồn kho",
       "explain": "在庫500個に対して注文800個なので不足300個；300個追加 sẽ nhập về trước thứ Hai tuần sau.",
       "explain_en": "在庫500個に対して注文800個なので不足300個; the additional 300個 will arrive before Monday next week.",
@@ -273,7 +273,7 @@
         "今週金曜日",
         "来週火曜日"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Ngày nhập hàng vs ngày giao hàng",
       "explain": "納期は来週火曜日；thứ Hai là hạn nhập hàng bổ sung, không phải ngày giao.",
       "explain_en": "納期は来週火曜日; Monday is the deadline for the supplementary stock to arrive, not the delivery date.",
@@ -289,7 +289,7 @@
         "アプリの使い方を説明する",
         "清掃の担当者を募集する"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Mục đích chính của thông báo",
       "explain": "Thông báo nhằm báo thay đổi giờ mở cửa nhà ăn từ 1/11.",
       "explain_en": "The notice is to announce a change to the cafeteria's opening hours from 1/11.",
@@ -305,7 +305,7 @@
         "11時半",
         "14時"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Giờ đóng cửa riêng ngày thứ Sáu",
       "explain": "Thứ Sáu đóng cửa 13:00 để dọn dẹp; 13時半 là giờ đóng cửa ngày thường — bẫy nghe nhầm.",
       "explain_en": "On Friday it closes at 13:00 for cleaning; 13時半 is the usual closing time on weekdays — a mishearing trap.",
@@ -321,7 +321,7 @@
         "水曜日は食べられない",
         "金曜日だけ予約できる"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「事前予約のみ」— chỉ đặt trước qua app",
       "explain": "Suất đặc biệt thứ Tư chỉ nhận đặt trước qua ứng dụng, không đặt trong ngày.",
       "explain_en": "Wednesday's special set meal can only be reserved in advance via the app; same-day orders are not accepted.",
