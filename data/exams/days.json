@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "kind": "bjt.dailyPracticeIndex",
- "generatedAt": "2026-12-11",
+ "generatedAt": "2026-12-05",
  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
  "totalDays": 39,
  "totalQuestions": 456,
@@ -41,7 +41,7 @@
      "mp3": "assets/day1-seg3.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/day1-seg1.mp3",
@@ -51,7 +51,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day1.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24292
   },
   {
@@ -89,13 +89,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day2.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 11997
   },
   {
@@ -133,7 +133,7 @@
      "mp3": "assets/day3-seg3.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/day3-seg1.mp3",
@@ -143,7 +143,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day3.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 17956
   },
   {
@@ -181,7 +181,7 @@
      "mp3": "assets/day4-seg3.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/day4-seg1.mp3",
@@ -191,7 +191,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day4.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 20542
   },
   {
@@ -234,7 +234,7 @@
      "mp3": "assets/ngay5-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay5-doan1.mp3",
@@ -245,7 +245,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day5.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24018
   },
   {
@@ -288,13 +288,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day6.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 16774
   },
   {
@@ -337,7 +337,7 @@
      "mp3": "assets/ngay7-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay7-doan1.mp3",
@@ -348,7 +348,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day7.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24782
   },
   {
@@ -391,7 +391,7 @@
      "mp3": "assets/ngay8-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay8-doan1.mp3",
@@ -402,7 +402,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day8.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24104
   },
   {
@@ -445,13 +445,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day9.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 18731
   },
   {
@@ -494,7 +494,7 @@
      "mp3": "assets/ngay10-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay10-doan1.mp3",
@@ -505,7 +505,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day10.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24642
   },
   {
@@ -548,7 +548,7 @@
      "mp3": "assets/ngay11-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay11-doan1.mp3",
@@ -559,7 +559,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day11.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 25846
   },
   {
@@ -602,13 +602,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day12.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 26074
   },
   {
@@ -651,13 +651,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day13.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 24648
   },
   {
@@ -700,7 +700,7 @@
      "mp3": "assets/ngay14-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay14-doan1.mp3",
@@ -711,7 +711,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day14.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 26303
   },
   {
@@ -754,13 +754,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day15.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 28340
   },
   {
@@ -803,7 +803,7 @@
      "mp3": "assets/ngay16-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay16-doan1.mp3",
@@ -814,7 +814,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day16.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 22114
   },
   {
@@ -857,7 +857,7 @@
      "mp3": "assets/ngay17-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay17-doan1.mp3",
@@ -868,7 +868,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day17.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 28925
   },
   {
@@ -911,13 +911,13 @@
      "mp3": null
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [],
     "images": []
    },
    "dataUrl": "data/exams/day18.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 31624
   },
   {
@@ -960,7 +960,7 @@
      "mp3": "assets/ngay19-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay19-doan1.mp3",
@@ -971,7 +971,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day19.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 25729
   },
   {
@@ -1014,7 +1014,7 @@
      "mp3": "assets/ngay20-doan4.mp3"
     }
    ],
-   "ansFormat": "letter",
+   "ansFormat": "number",
    "media": {
     "audio": [
      "assets/ngay20-doan1.mp3",
@@ -1025,7 +1025,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day20.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 28197
   },
   {
@@ -1074,7 +1074,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day21.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 30674
   },
   {
@@ -1128,7 +1128,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day22.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 35083
   },
   {
@@ -1195,7 +1195,7 @@
     ]
    },
    "dataUrl": "data/exams/day23.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 30437
   },
   {
@@ -1244,7 +1244,7 @@
     "images": []
    },
    "dataUrl": "data/exams/day24.json",
-   "hasJs": true,
+   "hasJs": false,
    "sizeBytes": 33512
   },
   {
@@ -1948,7 +1948,7 @@
    },
    "dataUrl": "data/exams/day36.json",
    "hasJs": false,
-   "sizeBytes": 46845
+   "sizeBytes": 46846
   },
   {
    "day": 37,
@@ -2051,7 +2051,7 @@
    },
    "dataUrl": "data/exams/day38.json",
    "hasJs": false,
-   "sizeBytes": 42597
+   "sizeBytes": 42573
   },
   {
    "day": 39,
@@ -2120,7 +2120,7 @@
    },
    "dataUrl": "data/exams/day39.json",
    "hasJs": false,
-   "sizeBytes": 68756
+   "sizeBytes": 68600
   }
  ]
 }
