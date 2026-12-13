@@ -2055,9 +2055,20 @@ document.addEventListener('play', function(e){
 function fmtT(s){ var m=Math.floor(s/60), ss=s%60; return (m<10?'0':'')+m+':'+(ss<10?'0':'')+ss; }
 function safeScrollToEl(el){
   if(!el) return;
-  try{ el.scrollIntoView({behavior:'smooth', block:'start'}); return; }catch(e){}
-  try{ el.scrollIntoView(); return; }catch(e){}
-  try{ window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 70)); }catch(e){}
+  // Land exactly on the question card head (below the sticky topbar).
+  // Smooth scrollIntoView raced with button focus + late image layout and
+  // left the page below the answers, forcing a manual scroll up (Dang,
+  // 13 Dec 2026). Blur first, then instant-scroll in two passes.
+  try{ if(document.activeElement && document.activeElement.blur) document.activeElement.blur(); }catch(e){}
+  function go(){
+    try{
+      var y = el.getBoundingClientRect().top + window.pageYOffset - 64;
+      window.scrollTo(0, Math.max(0, y));
+    }catch(e){}
+  }
+  go();
+  try{ requestAnimationFrame(go); }catch(e){}
+  setTimeout(go, 120);
 }
 function cycleFontSize(){
   var large = document.body.getAttribute('data-fs')==='2';
