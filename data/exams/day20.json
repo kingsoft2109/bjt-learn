@@ -125,7 +125,7 @@
         "11月25日水曜日午後3時",
         "11月23日月曜日午後3時"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Giờ cũ vs giờ mới của buổi họp",
       "explain": "打ち合わせの時間は午後2時から午後3時に変更; 午後2時 là giờ cũ; 11月25日・11月23日 không được nhắc tới.",
       "explain_en": "打ち合わせの時間は午後2時から午後3時に変更; 午後2時 is the old time; 11月25日・11月23日 are not mentioned.",
@@ -141,7 +141,7 @@
         "18名",
         "43名"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Tổng số vs đã xác nhận vs chưa trả lời",
       "explain": "全部25名のうち18名は参加が決まっている; 7名 là số chưa trả lời; 25名 là tổng số; 43名 = 25+18, không xuất hiện trong audio.",
       "explain_en": "Of 全部25名, 18名 are confirmed to participate; 7名 is the number who have not yet replied; 25名 is the total; 43名 = 25+18 and does not appear in the audio.",
@@ -157,7 +157,7 @@
         "まだ返事が来ていない",
         "11月24日に連絡することになった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ返事が来ていない」— 7 người chưa trả lời",
       "explain": "残りの7名はまだ返事が来ていません — bẫy まだ〜ていない: nghe thấy まだ〜ていない thì ghi ngay “CHƯA + hệ quả”.",
       "explain_en": "残りの7名はまだ返事が来ていません — the まだ〜ていない trap: when you hear まだ〜ていない, immediately note down \"NOT YET + consequence\".",
@@ -173,7 +173,7 @@
         "1階食堂",
         "3階研修室"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Phòng cũ vs phòng mới + hai sự kiện cùng ngày",
       "explain": "研修 giữ giờ 午前10時 nhưng đổi 会場 sang 3階大会議室; 2階研修室 là 会場 cũ; 1階食堂 là nơi tổ chức 懇親会 cùng ngày.",
       "explain_en": "研修 keeps the time 午前10時 but changes the 会場 to 3階大会議室; 2階研修室 is the old 会場; 1階食堂 is where the 懇親会 will be held on the same day.",
@@ -189,7 +189,7 @@
         "11月27日金曜日午後6時",
         "11月26日木曜日午後5時"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ghép chéo giờ của hai sự kiện cùng ngày",
       "explain": "懇親会は同じ日 (11月26日木曜日) の午後6時から; 午前10時 cùng ngày là 研修; 11月27日 không được nhắc tới.",
       "explain_en": "懇親会は同じ日 (11月26日木曜日) の午後6時から; 午前10時 on the same day is the 研修; 11月27日 is not mentioned.",
@@ -205,7 +205,7 @@
         "まだ全員に送っていないので今日中に送る",
         "送らないことになった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ全員に送っていない」— thư mời chưa gửi hết",
       "explain": "懇親会の案内はまだ全員に送っていないので今日中に送る — bẫy まだ〜ていない gắn với hệ quả + thời hạn cụ thể (今日中); đáp án B chỉ nêu hệ quả mà bỏ trạng thái “chưa gửi”.",
       "explain_en": "懇親会の案内はまだ全員に送っていないので今日中に送る — the まだ〜ていない trap tied to a consequence + a specific deadline (今日中); answer B only states the consequence and omits the \"not yet sent\" state.",
@@ -221,7 +221,7 @@
         "7万円",
         "2万円"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Phí phòng vs phí thuê 1 máy vs tổng cộng",
       "explain": "会議室の利用料は1日5万円; 1万円 là レンタル料 của 1台プロジェクター; 7万円 là 合計.",
       "explain_en": "会議室の利用料は1日5万円; 1万円 is the レンタル料 for 1台プロジェクター; 7万円 is the 合計.",
@@ -237,7 +237,7 @@
         "7万円",
         "10万円"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Tổng tiền = phí phòng + phí thuê 2 máy",
       "explain": "会議室5万円 + プロジェクター1万円×2台 = 7万円; 6万円 là quên nhân 2台 (5+1); 10万円 = 5万円×2, không xuất hiện trong audio.",
       "explain_en": "会議室5万円 + プロジェクター1万円×2台 = 7万円; 6万円 is forgetting to multiply by 2台 (5+1); 10万円 = 5万円×2 and does not appear in the audio.",
@@ -253,7 +253,7 @@
         "まだ発行していないので、ご利用後に発行する",
         "会議室の利用料と一緒に送った"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ発行していない」— hóa đơn chưa phát hành",
       "explain": "請求書はまだ発行していませんので、ご利用後に発行いたします — bẫy まだ〜ていない: nghe thấy まだ〜ていない thì ghi ngay “CHƯA + hệ quả”.",
       "explain_en": "請求書はまだ発行していませんので、ご利用後に発行いたします — the まだ〜ていない trap: when you hear まだ〜ていない, immediately note down \"NOT YET + consequence\".",
@@ -269,7 +269,7 @@
         "11月27日金曜日",
         "12月3日木曜日"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày 研修 vs ngày gửi 資料 vs hạn đăng ký",
       "explain": "研修は12月2日水曜日に行う; 12月1日 là ngày gửi 資料 (前日); 11月27日 là 申込締切.",
       "explain_en": "研修は12月2日水曜日に行う; 12月1日 is the date for sending the 資料 (前日); 11月27日 is the 申込締切.",
@@ -285,7 +285,7 @@
         "11月27日金曜日",
         "11月26日木曜日"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Hạn đăng ký vs ngày diễn ra 研修 (gắn nhầm vai trò của ngày)",
       "explain": "申込の締め切りは11月27日金曜日; 12月2日 là ngày 研修 (gắn nhầm vai trò của ngày — cùng họ lỗi Ngày 14 câu 10: hạn đăng ký ↔ ngày sự kiện); 12月1日 là ngày gửi 資料.",
       "explain_en": "申込の締め切りは11月27日金曜日; 12月2日 is the date of the 研修 (attaching the wrong role to the date — the same error family as Day 14, question 10: registration deadline ↔ event date); 12月1日 is the date for sending the 資料.",
@@ -301,7 +301,7 @@
         "研修の当日に渡す",
         "送らないことになった"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ用意していない」— tài liệu chưa chuẩn bị + hạn gửi",
       "explain": "研修の資料はまだ用意していない; 研修の前日 (12月1日火曜日) までにメールで送る — bẫy “chưa làm” gắn với điều kiện + hạn chót cụ thể.",
       "explain_en": "研修の資料はまだ用意していない; 研修の前日 (12月1日火曜日) までにメールで送る — the \"not yet done\" trap tied to a condition + a specific deadline.",
