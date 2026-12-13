@@ -113,7 +113,7 @@
         "あたっては",
         "あたりに"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với dạng này",
       "explain": "「出張にあたって」= nhân dịp, khi tiến hành chuyến công tác; 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với dạng này; 「あたっては」 thiếu に và mang nghĩa điều kiện \"khi nói đến…\"; 「あたりに」 không phải dạng đúng.",
       "explain_en": "「出張にあたって」 = on the occasion of / when undertaking the business trip; 「あたり」 means \"per / approximately\" (1人あたり) and does not go with this form; 「あたっては」 lacks に and carries a conditional meaning, \"when it comes to…\"; 「あたりに」 is not the correct form.",
@@ -129,7 +129,7 @@
         "なさいます",
         "くださいませ"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận — sai hướng nhờ vả",
       "explain": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận (sai hướng — người hỏi là phía đọc văn bản); なさいます là câu trần thuật tôn kính, không phải câu nhờ; くださいませ là dạng cổ, sai văn phong.",
       "explain_en": "お問い合わせください is the standard request form; いただきます is what one's own side receives (wrong direction — the person asking is the reader of the text); なさいます is an honorific declarative statement, not a request; くださいませ is an old-fashioned form, wrong in style.",
@@ -145,7 +145,7 @@
         "いたします",
         "する"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo cho đối phương)",
       "explain": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo); A dở dang, B sai dạng, D là thể thường, sai văn phong trang trọng.",
       "explain_en": "「ご案内いたします」 is the standard humble form (one's own side giving notice); A is incomplete, B is the wrong form, D is the plain form, wrong for a formal register.",
@@ -161,7 +161,7 @@
         "85万円",
         "66万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng 3 khoản tháng 11 (30+26+20); 90万円 là予算, 85万円 là見込み tháng 12",
       "explain": "30+26+20=76万円; 90万円 là予算, 85万円 là見込み12月, 66万円 là cộng nhầm (30+26+10 — lấy nhầm教材費).",
       "explain_en": "30+26+20=76万円; 90万円 is the 予算, 85万円 is the 見込み for 12月, and 66万円 is a miscalculation (30+26+10 — taking the wrong 教材費).",
@@ -177,7 +177,7 @@
         "5万円余った",
         "14万円不足した"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "予算90−実績76=14万円余った; 9万円 và 5万円 đều lấy cặp số sai (không phải hai vế của câu hỏi)",
       "explain": "予算90−実績76=14万円余った; 9万円 là見込み12月85−実績76 (cặp sai — không phải hai vế câu hỏi), 5万円 là予算90−見込み85 (cặp sai).",
       "explain_en": "予算90−実績76=14万円 left over; 9万円 is 見込み12月85−実績76 (the wrong pair — not the two sides the question asks for), and 5万円 is 予算90−見込み85 (the wrong pair).",
@@ -193,7 +193,7 @@
         "12月の見込みに含めていない（まだ社内承認を得ていないため）",
         "11月の研修費に含めている"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
       "explain": "福岡の新規研修計画はまだ社内承認を得ていないため、12月の見込みには含めていない.",
       "explain_en": "The new training plan in Fukuoka has not yet received internal approval, so it is not included in the December forecast.",
@@ -209,7 +209,7 @@
         "KK-200の製品名を変更してほしい",
         "AA-100のパッケージを変えてほしい"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Việc chính là検討 bao bì KK-200 +措置 thích đáng; 不具合・製品名 không hề được nhắc tới; D đảo chủ thể",
       "explain": "手紙はKK-200のパッケージがAA-100と似ていると指摘し、至急検討してしかるべき措置を取るよう求めている; A 不具合 không được nhắc tới, C 製品名 không được nhắc tới, D đảo chủ thể (AA-100 là sản phẩm của bên gửi, không phải bên bị yêu cầu đổi).",
       "explain_en": "The letter points out that KK-200's packaging resembles AA-100's and asks that it be examined urgently and appropriate measures taken; A, 不具合, is not mentioned; C, 製品名, is not mentioned; D reverses the subjects (AA-100 is the sender's product, not the one asked to change).",
@@ -225,7 +225,7 @@
         "12月25日金曜日まで",
         "決まっていない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Hạn trả lời ghi rõ trong thư: 11月25日水曜日まで; hai ngày còn lại không xuất hiện trong thư",
       "explain": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 không xuất hiện trong thư; 期限 đã nêu rõ nên D sai.",
       "explain_en": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 do not appear in the letter; the 期限 is clearly stated, so D is wrong.",
@@ -241,7 +241,7 @@
         "KK-200のパッケージを作った",
         "お客様から指摘を受けたのはKK-200の会社だ"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Bên gửi là công ty của AA-100 (当社); KK-200 là của bên nhận (貴社); 指摘を受けたのも当社 — D đảo chủ thể",
       "explain": "送り主はAA-100の会社 (当社の商品「AA-100」); KK-200 là sản phẩm của貴社 (bên nhận thư); 指摘を受けたのは当社 (bên gửi) chứ không phải KK-200の会社 — D đảo chủ thể.",
       "explain_en": "The sender is AA-100's company (当社の商品「AA-100」); KK-200 is 貴社's product (the letter's recipient); the one who received the 指摘 is 当社 (the sender), not KK-200の会社 — D reverses the subjects.",
@@ -257,7 +257,7 @@
         "11月15日日曜日",
         "まだ決まっていない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "発売日 đã決定 (12月15日火曜日); cái \"chưa xác nhận\" chỉ áp cho広告掲載, không phải発売日",
       "explain": "発売日は12月15日火曜日と決定した; 11月10日 là ngày họp; D sai vì発売日 đã決定 — chỉ広告掲載 là chờ最終確認, không phải発売日. Phải phân biệt \"chưa xác nhận\" áp cho hạng mục nào.",
       "explain_en": "発売日は12月15日火曜日と決定した; 11月10日 is the date of the meeting; D is wrong because the 発売日 has been decided — only the 広告掲載 awaits 最終確認, not the 発売日. You must distinguish which item \"not yet confirmed\" applies to.",
@@ -273,7 +273,7 @@
         "掲載しないことになった",
         "開発部長が担当する"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "まだ〜ていない dạng Đọc: 最終確認 chưa xong → hoãn掲載 (控える), không phải hủy bỏ hẳn",
       "explain": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — bẫy まだ〜ていない dạng Đọc: chưa xong → hoãn hành động, không phải hủy bỏ (C) hay làm ngay (A).",
       "explain_en": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — the まだ〜ていない trap in Reading form: not yet done → postpone the action, not cancel it (C) or do it right away (A).",
@@ -289,7 +289,7 @@
         "営業部長",
         "開発部長"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hoán đổi vai trò hai người: 販売店への案内＝鈴木さん (総務部); 佐藤さん phụ trách広告",
       "explain": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — bẫy hoán đổi vai trò hai người (giữ đúng cặp \"việc → người\").",
       "explain_en": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — the trap swapping the two people's roles (keep the correct \"task → person\" pairing).",
