@@ -157,7 +157,7 @@
         "23部",
         "3部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người vs số bản in",
       "explain": "20名 × 1人3部 = 60部；20部 là số người, 3部 là số bản mỗi người.",
       "explain_en": "20名 × 1人3部 = 60部; 20部 is the number of people, and 3部 is the number of copies per person.",
@@ -173,7 +173,7 @@
         "確認が終わるまで印刷を控える",
         "部長が印刷する"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「確認が終わるまで印刷を控える」— chưa xác nhận xong thì chưa in",
       "explain": "最終確認をまだいただいていないので、確認が終わるまでは印刷を控える；確認が終わり次第印刷する.",
       "explain_en": "最終確認をまだいただいていないので、確認が終わるまでは印刷を控える；確認が終わり次第印刷する.",
@@ -189,7 +189,7 @@
         "3名",
         "12名"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Gắn đúng số với đúng đối tượng",
       "explain": "参加者は20名；60 là số bản in, 3 là số bản mỗi người.",
       "explain_en": "参加者は20名; 60 is the number of copies printed, and 3 is the number of copies per person.",
@@ -205,7 +205,7 @@
         "11月12日木曜日の午前10時",
         "11月10日火曜日の午後2時"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Lịch cũ vs lịch mới + hai sự kiện cùng ngày",
       "explain": "打ち合わせ đổi từ 11月10日火曜日午前11時 sang 11月12日木曜日午後2時；午前10時 cùng ngày là 報告会.",
       "explain_en": "打ち合わせ changed from 11月10日火曜日午前11時 to 11月12日木曜日午後2時; 午前10時 on the same day is the 報告会.",
@@ -221,7 +221,7 @@
         "承認がまだ得られていないので当日は概要のみの説明になる",
         "報告会は中止になった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ承認を得ていない」— chưa được duyệt thì chỉ giải thích 概要",
       "explain": "資料はまだ承認を得ていないので当日は概要のみ；資料 sẽ gửi sau khi 承認が下りてから.",
       "explain_en": "資料はまだ承認を得ていないので当日は概要のみ; 資料 will be sent after 承認が下りてから.",
@@ -237,7 +237,7 @@
         "11月10日火曜日の午前11時",
         "11月10日火曜日の午前10時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép chéo giờ của hai sự kiện cùng ngày",
       "explain": "報告会 giữ nguyên 11月12日木曜日午前10時；午後2時 cùng ngày là 打ち合わせ đã dời tới.",
       "explain_en": "報告会 remains unchanged at 11月12日木曜日午前10時; 午後2時 on the same day is the 打ち合わせ that was moved there.",
@@ -253,7 +253,7 @@
         "35台",
         "65台"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Đã xuất vs còn lại vs tổng số",
       "explain": "全50台のうち出荷済み35台；15 là số còn lại, 50 là tổng số.",
       "explain_en": "全50台のうち出荷済み35台; 15 is the number remaining, and 50 is the total number.",
@@ -269,7 +269,7 @@
         "11月19日木曜日",
         "まだ決まっていない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Hạn phát送 phần còn lại",
       "explain": "残り15台は11月20日金曜日までに発送する予定.",
       "explain_en": "残り15台は11月20日金曜日までに発送する予定.",
@@ -285,7 +285,7 @@
         "発行しないことになった",
         "出荷と一緒に送った"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ発行していない」— chưa phát hành hóa đơn",
       "explain": "請求書はまだ発行していない、納品後に発行.",
       "explain_en": "請求書はまだ発行していない、納品後に発行.",
@@ -301,7 +301,7 @@
         "11月18日水曜日の午後2時から、会議室A",
         "11月19日木曜日の午前10時から、会議室A"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép đúng ngày + giờ + phòng",
       "explain": "会場は11月19日木曜日午後2時から会議室A.",
       "explain_en": "会場は11月19日木曜日午後2時から会議室A.",
@@ -317,7 +317,7 @@
         "90部",
         "2部"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số người vs số bản in",
       "explain": "参加者30名 × 1人2部 = 60部；30 là số người, 2 là số bản mỗi người.",
       "explain_en": "参加者30名 × 1人2部 = 60部; 30 is the number of people, and 2 is the number of copies per person.",
@@ -333,7 +333,7 @@
         "まだ取引先に送っていないので、会場が決まり次第、送る",
         "会場が決まってから送るかどうか決める"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ送っていない」— chưa gửi thông báo",
       "explain": "案内はまだ取引先に送っていないので、会場が決まり次第送る.",
       "explain_en": "案内はまだ取引先に送っていないので、会場が決まり次第送る.",
