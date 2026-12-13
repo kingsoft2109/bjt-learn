@@ -2662,6 +2662,25 @@ function mkBeginTestPart(p, resumed, saved){
   if(mkStage === 'q') mkTestAutoplay(); else mkTestAutoplayPrac();
   mkV2Save();
 }
+function mkQCountTick(){
+  /* Seconds left before this screen auto-advances (test mode, Parts 1-2):
+     remaining audio time of the current question/practice file. */
+  var t = document.getElementById('mkTimer'); if(!t) return;
+  var el = document.getElementById('mkQCount');
+  if(!el){ el = document.createElement('div'); el.id = 'mkQCount';
+    el.style.cssText = 'margin-top:6px;font-weight:800;font-size:15px;color:var(--navy);text-align:center';
+    t.parentNode.insertBefore(el, t.nextSibling); }
+  if(!mkTest || mkPart > 2 || mkFinished){ el.textContent = ''; return; }
+  var a = (mkStage==='prac') ? mkPracPlayer : mkPlayer;
+  if(a && isFinite(a.duration) && a.duration > 0){
+    var left = Math.max(0, Math.ceil(a.duration - a.currentTime));
+    el.textContent = '次の問題まで あと ' + left + ' 秒';
+    el.style.color = left <= 5 ? '#b91c1c' : 'var(--navy)';
+  } else {
+    el.textContent = '次の問題まで あと -- 秒';
+    el.style.color = 'var(--navy)';
+  }
+}
 function mkTestStartPartTimer(){
   clearInterval(mkTimerId);
   mkTimerId = setInterval(function(){
@@ -2671,6 +2690,7 @@ function mkTestStartPartTimer(){
     el.textContent = fmtT(mkRemain);
     if(mkRemain<=60) el.classList.add('warn');
     if(mkRemain % 5 === 0) mkV2Save();
+mkQCountTick();
   }, 1000);
 }
 function mkTestMark(){
@@ -2994,7 +3014,7 @@ function mkBuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -3050,9 +3070,21 @@ function mkBuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mkSegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mkMode==='real' ? ' · 本番モード：この音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mkMode==='real' ? ' · 本番モード：この音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -3081,7 +3113,7 @@ function mkBuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mkToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -3995,7 +4027,7 @@ function mk2BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -4051,9 +4083,21 @@ function mk2BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk2SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk2Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk2Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -4082,7 +4126,7 @@ function mk2BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk2ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -4598,7 +4642,7 @@ function mk3BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -4654,9 +4698,21 @@ function mk3BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk3SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk3Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk3Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -4685,7 +4741,7 @@ function mk3BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk3ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -5201,7 +5257,7 @@ function mk4BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -5257,9 +5313,21 @@ function mk4BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk4SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk4Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk4Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -5288,7 +5356,7 @@ function mk4BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk4ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -5804,7 +5872,7 @@ function mk5BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -5860,9 +5928,21 @@ function mk5BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk5SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk5Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk5Mode==='real' ? ' · 本番モード：このセットの音声は1回のみ再生できます。' : ' · 練習モード：くり返し聞けます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -5891,7 +5971,7 @@ function mk5BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mkflagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk5ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mkqOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','第' + n + '問の答え');
@@ -6471,6 +6551,25 @@ safeScrollToEl(document.getElementById('mk7Exam'));
 if(mk7Stage === 'q') mk7TestAutoplay(); else mk7TestAutoplayPrac();
 mk7V2Save();
 }
+function mk7QCountTick(){
+  /* Seconds left before this screen auto-advances (test mode, Parts 1-2):
+     remaining audio time of the current question/practice file. */
+  var t = document.getElementById('mk7Timer'); if(!t) return;
+  var el = document.getElementById('mk7QCount');
+  if(!el){ el = document.createElement('div'); el.id = 'mk7QCount';
+    el.style.cssText = 'margin-top:6px;font-weight:800;font-size:15px;color:var(--navy);text-align:center';
+    t.parentNode.insertBefore(el, t.nextSibling); }
+  if(!mk7Test || mk7Part > 2 || mk7Finished){ el.textContent = ''; return; }
+  var a = (mk7Stage==='prac') ? mk7PracPlayer : mk7Player;
+  if(a && isFinite(a.duration) && a.duration > 0){
+    var left = Math.max(0, Math.ceil(a.duration - a.currentTime));
+    el.textContent = '次の問題まで あと ' + left + ' 秒';
+    el.style.color = left <= 5 ? '#b91c1c' : 'var(--navy)';
+  } else {
+    el.textContent = '次の問題まで あと -- 秒';
+    el.style.color = 'var(--navy)';
+  }
+}
 function mk7TestStartPartTimer(){
 clearInterval(mk7TimerId);
 mk7TimerId = setInterval(function(){
@@ -6480,6 +6579,7 @@ var el = document.getElementById('mk7Timer');
 el.textContent = fmtT(mk7Remain);
 if(mk7Remain<=60) el.classList.add('warn');
 if(mk7Remain % 5 === 0) mk7V2Save();
+mk7QCountTick();
 }, 1000);
 }
 function mk7TestMark(){
@@ -6816,7 +6916,7 @@ function mk7BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -6872,9 +6972,21 @@ function mk7BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk7SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk7Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk7Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -6903,7 +7015,7 @@ function mk7BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mk7flagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk7ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mk7qOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -7561,6 +7673,25 @@ safeScrollToEl(document.getElementById('mk8Exam'));
 if(mk8Stage === 'q') mk8TestAutoplay(); else mk8TestAutoplayPrac();
 mk8V2Save();
 }
+function mk8QCountTick(){
+  /* Seconds left before this screen auto-advances (test mode, Parts 1-2):
+     remaining audio time of the current question/practice file. */
+  var t = document.getElementById('mk8Timer'); if(!t) return;
+  var el = document.getElementById('mk8QCount');
+  if(!el){ el = document.createElement('div'); el.id = 'mk8QCount';
+    el.style.cssText = 'margin-top:6px;font-weight:800;font-size:15px;color:var(--navy);text-align:center';
+    t.parentNode.insertBefore(el, t.nextSibling); }
+  if(!mk8Test || mk8Part > 2 || mk8Finished){ el.textContent = ''; return; }
+  var a = (mk8Stage==='prac') ? mk8PracPlayer : mk8Player;
+  if(a && isFinite(a.duration) && a.duration > 0){
+    var left = Math.max(0, Math.ceil(a.duration - a.currentTime));
+    el.textContent = '次の問題まで あと ' + left + ' 秒';
+    el.style.color = left <= 5 ? '#b91c1c' : 'var(--navy)';
+  } else {
+    el.textContent = '次の問題まで あと -- 秒';
+    el.style.color = 'var(--navy)';
+  }
+}
 function mk8TestStartPartTimer(){
 clearInterval(mk8TimerId);
 mk8TimerId = setInterval(function(){
@@ -7570,6 +7701,7 @@ var el = document.getElementById('mk8Timer');
 el.textContent = fmtT(mk8Remain);
 if(mk8Remain<=60) el.classList.add('warn');
 if(mk8Remain % 5 === 0) mk8V2Save();
+mk8QCountTick();
 }, 1000);
 }
 function mk8TestMark(){
@@ -7906,7 +8038,7 @@ function mk8BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -7962,9 +8094,21 @@ function mk8BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk8SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk8Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk8Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -7993,7 +8137,7 @@ function mk8BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mk8flagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk8ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mk8qOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
@@ -8651,6 +8795,25 @@ safeScrollToEl(document.getElementById('mk9Exam'));
 if(mk9Stage === 'q') mk9TestAutoplay(); else mk9TestAutoplayPrac();
 mk9V2Save();
 }
+function mk9QCountTick(){
+  /* Seconds left before this screen auto-advances (test mode, Parts 1-2):
+     remaining audio time of the current question/practice file. */
+  var t = document.getElementById('mk9Timer'); if(!t) return;
+  var el = document.getElementById('mk9QCount');
+  if(!el){ el = document.createElement('div'); el.id = 'mk9QCount';
+    el.style.cssText = 'margin-top:6px;font-weight:800;font-size:15px;color:var(--navy);text-align:center';
+    t.parentNode.insertBefore(el, t.nextSibling); }
+  if(!mk9Test || mk9Part > 2 || mk9Finished){ el.textContent = ''; return; }
+  var a = (mk9Stage==='prac') ? mk9PracPlayer : mk9Player;
+  if(a && isFinite(a.duration) && a.duration > 0){
+    var left = Math.max(0, Math.ceil(a.duration - a.currentTime));
+    el.textContent = '次の問題まで あと ' + left + ' 秒';
+    el.style.color = left <= 5 ? '#b91c1c' : 'var(--navy)';
+  } else {
+    el.textContent = '次の問題まで あと -- 秒';
+    el.style.color = 'var(--navy)';
+  }
+}
 function mk9TestStartPartTimer(){
 clearInterval(mk9TimerId);
 mk9TimerId = setInterval(function(){
@@ -8660,6 +8823,7 @@ var el = document.getElementById('mk9Timer');
 el.textContent = fmtT(mk9Remain);
 if(mk9Remain<=60) el.classList.add('warn');
 if(mk9Remain % 5 === 0) mk9V2Save();
+mk9QCountTick();
 }, 1000);
 }
 function mk9TestMark(){
@@ -8996,7 +9160,7 @@ function mk9BuildPracticeCard(p){
     while(mw.firstChild) card.appendChild(mw.firstChild);
   }
   var body = document.createElement('div'); body.style.cssText = 'padding:4px 22px 6px';
-  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = p.question;
+  var qt = document.createElement('p'); qt.className = 'q-text jp'; qt.textContent = (p.section && p.section.indexOf('part2')===0) ? '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。' : p.question;
   body.appendChild(qt);
   var opts = document.createElement('div'); opts.className = 'options';
   var letters = ['1','2','3','4']; var sel = null; var revealed = false; var btns = [];
@@ -9052,9 +9216,21 @@ function mk9BuildGroups(){
     var group = document.createElement('div');
     group.className = 'seg-group'; group.id = 'mk9SegGroup' + g.id;
     var banner = document.createElement('div'); banner.className = 'seg-banner';
-    var st = document.createElement('div'); st.className = 'seg-title jp'; st.textContent = g.title;
+    var st = document.createElement('div'); st.className = 'seg-title jp';
     var sd = document.createElement('div'); sd.className = 'seg-desc';
-    sd.textContent = g.desc + (g.audio ? (mk9Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    if(g.part===2){
+      /* Real BJT Part 2 screen (official sample, kanken.or.jp/bjt):
+         photo/document + options 1-4 only; the question is heard, never
+         printed. Show only the official section instruction. */
+      var sec1 = (g.label==='状況把握') || /^LR1/.test(g.id);
+      st.textContent = '第2部 — 聴読解 · ' + (g.label || (sec1 ? '状況把握' : (/^LR2/.test(g.id) ? '資料聴読解' : '総合聴読解')));
+      sd.textContent = sec1
+        ? 'このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。'
+        : 'このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。';
+    } else {
+      st.textContent = g.title;
+      sd.textContent = g.desc + (g.audio ? (mk9Mode==='real' ? ' · 本番モード：このセットの音声は1回だけ再生されます。' : ' · 練習モード：聞き直しできます。') : '');
+    }
     banner.appendChild(st); banner.appendChild(sd);
     if(g.audio){
       var arow = document.createElement('div'); arow.className = 'audio-row';
@@ -9083,7 +9259,7 @@ function mk9BuildGroups(){
       fb.type = 'button'; fb.className = 'flag-btn'; fb.id = 'mk9flagBtn' + n;
       (function(nn){ fb.addEventListener('click', function(){ mk9ToggleFlag(nn); }); })(n);
       meta.appendChild(qn); meta.appendChild(fb);
-      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
+      var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem || g.part===2){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
       var opts = document.createElement('div');
       opts.className = 'options'; opts.id = 'mk9qOptions' + n;
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label',t('qAnswerAria') + n);
