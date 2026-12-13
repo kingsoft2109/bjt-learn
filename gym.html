@@ -510,8 +510,19 @@ table.vid-vocab .r{display:block;font-size:12.5px;color:var(--muted);font-weight
 #examMock1 .q-text,#examMock2 .q-text,#examMock3 .q-text,#examMock4 .q-text,#examMock5 .q-text{font-size:21px;line-height:1.75}
 #examMock1 .d1opt,#examMock2 .d1opt,#examMock3 .d1opt,#examMock4 .d1opt,#examMock5 .d1opt{font-size:17px;padding:16px 18px}
 #examMock1 .seg-group,#examMock2 .seg-group,#examMock3 .seg-group,#examMock4 .seg-group,#examMock5 .seg-group{max-width:1020px;margin-left:auto;margin-right:auto}
-#examMock1 .qcard img,#examMock2 .qcard img,#examMock3 .qcard img,#examMock4 .qcard img,#examMock5 .qcard img{max-height:54vh}
+#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examContainer .seg-group img,#examContainer .qcard img{max-height:40vh;max-height:40dvh;width:auto;max-width:100%;object-fit:contain;cursor:zoom-in}
+img.bjt-img-zoomed{max-height:92vh!important;max-height:92dvh!important;cursor:zoom-out}
+@media (max-width:640px){#examMock1 .seg-group img,#examMock1 .qcard img,#examMock2 .seg-group img,#examMock2 .qcard img,#examMock3 .seg-group img,#examMock3 .qcard img,#examMock4 .seg-group img,#examMock4 .qcard img,#examMock5 .seg-group img,#examMock5 .qcard img,#examContainer .seg-group img,#examContainer .qcard img{max-height:34vh;max-height:34dvh}}
 </style>
+<script>
+/* Click a scene/document image to zoom it, click again to shrink. */
+document.addEventListener('click', function(e){
+  var im = e.target;
+  if(!im || im.tagName !== 'IMG') return;
+  if(!im.closest('.seg-group,.qcard,.practice-card,#examContainer')) return;
+  im.classList.toggle('bjt-img-zoomed');
+});
+</script>
 <script src="js/media.js"></script>
 <script src="js/i18n.js"></script>
 </head>
