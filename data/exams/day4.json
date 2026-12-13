@@ -186,7 +186,7 @@
         "770万円",
         "800万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng đúng 3 tháng của quý 3 (7–9月) — viết số hạng ra nháp theo hàng–cột",
       "explain": "260+250+270 = 780万円. Bẫy C (770) là khi lấy nhầm 240 của tháng 5 thay cho 250 của tháng 8.",
       "explain_en": "260+250+270 = 780万円. Trap C (770) comes from mistakenly using May's 240 instead of August's 250.",
@@ -202,7 +202,7 @@
         "6月",
         "7月"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Tìm tháng thấp nhất của Q店 trong bảng",
       "explain": "Q店 thấp nhất là tháng 4, 180万円 — audio cũng xác nhận 「上半期では一番低かった」.",
       "explain_en": "Store Q's lowest month is April, at 180万円 — the audio also confirms 「上半期では一番低かった」.",
@@ -218,7 +218,7 @@
         "45万円",
         "65万円"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Hiệu số tháng 9 giữa hai cửa hàng",
       "explain": "270 − 225 = 45万円.",
       "explain_en": "270 − 225 = 45万円.",
@@ -234,7 +234,7 @@
         "木曜日 11:00",
         "金曜日 9:30"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Audio ghi đè bảng — lịch đã thay đổi",
       "explain": "Audio ghi đè bảng: C倉庫 dời từ thứ Tư sang thứ Năm, giờ giữ nguyên 9:30. Bẫy C (thứ Năm 11:00) là lịch của D倉庫.",
       "explain_en": "The audio overrides the table: C倉庫 moves from Wednesday to Thursday, with the time unchanged at 9:30. Trap C (Thursday 11:00) is D倉庫's schedule.",
@@ -250,7 +250,7 @@
         "中止（延期なし）",
         "木曜日 10:30に変更"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「今週は中止して、来週月曜日に延期」— hủy tuần này nhưng có ngày thay thế",
       "explain": "Vì thiếu hàng tồn, chuyến E倉庫 tuần này hủy và dời sang thứ Hai tuần sau, 10:30.",
       "explain_en": "Because of a stock shortage, this week's E倉庫 trip is cancelled and moved to Monday next week, at 10:30.",
@@ -266,7 +266,7 @@
         "D倉庫",
         "E倉庫"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Audio mở đầu nói rõ 「変更が2件」— đếm đủ 2 thay đổi",
       "explain": "Hai thay đổi là C倉庫 và E倉庫. D倉庫 chỉ được nhắc để xác nhận (vẫn thứ Năm 11:00), không đổi.",
       "explain_en": "The two changes are C倉庫 and E倉庫. D倉庫 is only mentioned for confirmation (still Thursday 11:00) and does not change.",
@@ -282,7 +282,7 @@
         "15,300円",
         "17,100円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nhân đơn giá × số máy × số ngày rồi mới trừ 1割",
       "explain": "3.000 × 2台 × 3日 = 18.000円, thuê 3 ngày nên giảm 1割 còn 16.200円. A là khi quên giảm giá.",
       "explain_en": "3.000 × 2台 × 3日 = 18.000円, and since it is a 3-day rental there is a 1割 discount, giving 16.200円. A is what you get if you forget the discount.",
@@ -298,7 +298,7 @@
         "8,100円",
         "8,500円"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Tính riêng từng thiết bị sau giảm giá rồi cộng",
       "explain": "プロジェクター 2.000×3日 = 6.000 → giảm còn 5.400円; スピーカー 1.000×3日 = 3.000 → giảm còn 2.700円. Tổng 5.400+2.700 = 8.100円.",
       "explain_en": "プロジェクター 2.000×3日 = 6.000 → discounted to 5.400円; スピーカー 1.000×3日 = 3.000 → discounted to 2.700円. Total 5.400+2.700 = 8.100円.",
@@ -314,7 +314,7 @@
         "23,400円",
         "25,200円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng 3 khoản đã giảm giá của cả bộ thiết bị",
       "explain": "16.200 + 5.400 + 2.700 = 24.300円. A (27.000) là tổng trước giảm giá.",
       "explain_en": "16.200 + 5.400 + 2.700 = 24.300円. A (27.000) is the total before the discount.",
