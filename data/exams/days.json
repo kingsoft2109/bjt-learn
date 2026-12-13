@@ -1971,38 +1971,50 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 状況把握（クレームの電話 — 電気ケトルの水漏れ）",
-     "mp3": "assets/ngay37-doan1.mp3"
+     "title": "セット1 — 状況把握",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 資料聴読解（面接スケジュール表）",
-     "mp3": "assets/ngay37-doan2.mp3"
+     "title": "セット2 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 資料聴読解（引越し会社の広告）",
-     "mp3": "assets/ngay37-doan3.mp3"
+     "title": "セット3 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴読解（システムメンテナンスのお知らせ＋手順書）",
-     "mp3": "assets/ngay37-doan4.mp3"
+     "title": "セット4 — 総合聴読解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay37-doan1.mp3",
-     "assets/ngay37-doan2.mp3",
-     "assets/ngay37-doan3.mp3",
-     "assets/ngay37-doan4.mp3"
+     "assets/day37-q1-v2.mp3",
+     "assets/day37-q10-v2.mp3",
+     "assets/day37-q11-v2.mp3",
+     "assets/day37-q12-v2.mp3",
+     "assets/day37-q2-v2.mp3",
+     "assets/day37-q3-v2.mp3",
+     "assets/day37-q4-v2.mp3",
+     "assets/day37-q5-v2.mp3",
+     "assets/day37-q6-v2.mp3",
+     "assets/day37-q7-v2.mp3",
+     "assets/day37-q8-v2.mp3",
+     "assets/day37-q9-v2.mp3"
     ],
-    "images": []
+    "images": [
+     "assets/day37-q1-scene.jpg",
+     "assets/mock1-LR1b-scene.jpg",
+     "assets/mock1-LR1c-scene.jpg"
+    ]
    },
    "dataUrl": "data/exams/day37.json",
    "hasJs": false,
-   "sizeBytes": 50205
+   "sizeBytes": 85600
   },
   {
    "day": 38,
@@ -2025,22 +2037,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 語彙・文法：社内連絡 — 情報セキュリティのルール変更",
+     "title": "セット1 — 語彙・文法",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 表現読解：電話 — 慶弔休暇の申請",
+     "title": "セット2 — 表現読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合読解：手順書 — 不良品が見つかったときの対応手順",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合読解：製品説明文 — 新型タブレット「ABCタブレット Pro」のご紹介",
+     "title": "セット4 — 総合読解",
      "mp3": null
     }
    ],
@@ -2051,7 +2063,7 @@
    },
    "dataUrl": "data/exams/day38.json",
    "hasJs": false,
-   "sizeBytes": 42573
+   "sizeBytes": 93840
   },
   {
    "day": 39,
@@ -2074,22 +2086,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 場面把握（店舗・接客）",
+     "title": "セット1 — 場面把握",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 発言聴解（顧客訪問）",
+     "title": "セット2 — 発言聴解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴解（在庫・発注）",
+     "title": "セット3 — 総合聴解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴解（契約更新）",
+     "title": "セット4 — 総合聴解",
      "mp3": null
     }
    ],
@@ -2103,11 +2115,11 @@
      "assets/day39-L2-q5.mp3",
      "assets/day39-L2-q6.mp3",
      "assets/day39-L3-q7.mp3",
-     "assets/day39-L3-q8.mp3",
-     "assets/day39-L3-q9.mp3",
      "assets/day39-L4-q10.mp3",
-     "assets/day39-L4-q11.mp3",
-     "assets/day39-L4-q12.mp3"
+     "assets/day39-q11-v2.mp3",
+     "assets/day39-q12-v2.mp3",
+     "assets/day39-q8-v2.mp3",
+     "assets/day39-q9-v2.mp3"
     ],
     "images": [
      "assets/day39-L1a-scene.jpg",
@@ -2115,12 +2127,18 @@
      "assets/day39-L1c-scene.jpg",
      "assets/day39-seg2-q4.jpg",
      "assets/day39-seg2-q5.jpg",
-     "assets/day39-seg2-q6.jpg"
+     "assets/day39-seg2-q6.jpg",
+     "assets/mock1-L3-q7.jpg",
+     "assets/mock1-L3-q8.jpg",
+     "assets/mock1-L3-q9.jpg",
+     "assets/mock1-L4-q10.jpg",
+     "assets/mock1-L4-q11.jpg",
+     "assets/mock1-L4-q12.jpg"
     ]
    },
    "dataUrl": "data/exams/day39.json",
    "hasJs": false,
-   "sizeBytes": 68600
+   "sizeBytes": 74197
   }
  ]
 }
