@@ -200,7 +200,7 @@
         "決める必要がない",
         "来週の月曜日に決まる"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ〜ていない」— chưa xác nhận",
       "explain": "Hội thoại nói rõ「まだ決まっておらず、総務部に確認中」— phòng họp CHƯA chốt. A là bẫy kinh điển: nghe thấy nhắc tới “phòng họp” liền tưởng đã quyết định.",
       "explain_en": "The dialogue clearly says 「まだ決まっておらず、総務部に確認中」 — the meeting room has NOT been decided yet. A is a classic trap: you hear “meeting room” mentioned and assume it has already been decided.",
@@ -216,7 +216,7 @@
         "午後に変更になった",
         "まだ何も決まっていない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Dự kiến ≠ xác định (予定だが未確認)",
       "explain": "「午前10時の予定だが、最終確認が取れていない」— 10 giờ mới là dự kiến. A sai ở chữ「確定」; D cũng sai vì đã có giờ dự kiến rồi, không phải “chưa có gì”.",
       "explain_en": "「午前10時の予定だが、最終確認が取れていない」 — 10 o'clock is only the planned time. A is wrong because of the word 「確定」; D is also wrong because there is already a planned time, so it is not “nothing has been decided.”",
@@ -232,7 +232,7 @@
         "資料を作り直すこと",
         "先方の担当者に直接電話すること"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nghe đúng yêu cầu của sếp",
       "explain": "Sếp chốt bằng câu「確認が取れたら、すぐに私に連絡してくれ」— việc cần làm là báo ngay khi có xác nhận, không phải tự quyết phòng họp hay làm lại tài liệu.",
       "explain_en": "The boss concludes with 「確認が取れたら、すぐに私に連絡してくれ」 — what needs to be done is to report immediately once confirmation is obtained, not to decide the meeting room yourself or redo the documents.",
@@ -248,7 +248,7 @@
         "1,200個",
         "1,550個"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số đơn hàng vs số tồn kho",
       "explain": "1,200 là lượng ĐƠN HÀNG của A社（注文は全部で1,200個）, còn tồn kho chỉ có「在庫は850個しかない」. C (1,200) là bẫy kinh điển: nghe số to nhất liền chọn. Ghi nhãn ngay khi nghe: 注文1,200・在庫850・不足350.",
       "explain_en": "1,200 is the ORDER quantity from A社 (注文は全部で1,200個), while stock is only 「在庫は850個しかない」. C (1,200) is a classic trap: you hear the biggest number and pick it. Label the numbers as you hear them: 注文1,200・在庫850・不足350.",
@@ -264,7 +264,7 @@
         "1,200個",
         "出荷しない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Gắn đúng số với đúng mốc thời gian",
       "explain": "「在庫の850個は今週の金曜日に全て出荷」— thứ Sáu xuất toàn bộ 850 đang có trong kho. 350 là phần còn THIẾU chưa có hàng; 1,200 là tổng đơn hàng.",
       "explain_en": "「在庫の850個は今週の金曜日に全て出荷」 — on Friday, all 850 currently in stock will be shipped. 350 is the SHORTAGE still without stock; 1,200 is the total order.",
@@ -280,7 +280,7 @@
         "キャンセルになった",
         "今週の金曜日に一緒に出荷する"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「正式な回答を待っている」= chưa chốt",
       "explain": "Phần thiếu 350 (1,200 − 850)「まだ決まっておらず、仕入先の正式な回答を待っている」— chưa có hạn giao. A và D đều gán cho nó một ngày cụ thể mà hội thoại không hề nói.",
       "explain_en": "For the shortage of 350 (1,200 − 850), 「まだ決まっておらず、仕入先の正式な回答を待っている」 — there is no delivery deadline yet. Both A and D assign it a specific date that the dialogue never mentions.",
@@ -296,7 +296,7 @@
         "出張の日程が決まっていない",
         "上司が許可していない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「承認がまだ下りていない」",
       "explain": "Lịch trình ĐÃ chốt (日程は決まっている), vướng duy nhất là「経理部の承認がまだ下りていない」. C là bẫy phủ định ngược; người chưa duyệt là phòng kế toán, không phải sếp.",
       "explain_en": "The schedule HAS been decided (日程は決まっている); the only hold-up is 「経理部の承認がまだ下りていない」. C is a reversed-negation trap; the one who has not approved it is the accounting department, not the boss.",
@@ -312,7 +312,7 @@
         "来週になることが確定している",
         "すでに出ている"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "「見込みだが確実ではない」",
       "explain": "Nguyên văn:「明日の午後の見込みではございますが、確実ではございません」. Mọi đáp án có chữ「確定」đều là bẫy — “dự kiến” không bao giờ bằng “chắc chắn”.",
       "explain_en": "Verbatim: 「明日の午後の見込みではございますが、確実ではございません」. Every answer containing the word 「確定」 is a trap — a “forecast/expectation” never equals “certainty.”",
@@ -328,7 +328,7 @@
         "上司に報告だけする",
         "見積書を作り直す"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Nghe trọn chỉ thị ở cuối đoạn",
       "explain": "Sếp dặn「承認が下りたら、すぐに航空券を予約して、ホテルも押さえてくれ」— gồm CẢ vé máy bay VÀ khách sạn. Chỉ “báo cáo thôi” (C) là thiếu một nửa chỉ thị.",
       "explain_en": "The boss instructs 「承認が下りたら、すぐに航空券を予約して、ホテルも押さえてくれ」 — that includes BOTH the plane ticket AND the hotel. Just “reporting” (C) is only half the instruction.",
