@@ -2198,6 +2198,7 @@ function startMock1(){
   if(status) status.textContent = '';
 }
 function mkBeginPart(p, auto){
+  mkStopAudio();
   mkPart = p;
   var part = mkParts[p-1];
   mkCurrent = part.from;
@@ -2256,7 +2257,7 @@ function mkBuildPracticeCard(p){
     state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
     (function(stateEl){
       pb.addEventListener('click', function(){
-        mkStopPracticeAudio();
+        mkStopAudio();
         var a = new Audio(); mkPracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
         a.onended = function(){ if(mkPracPlayer===a){ mkPracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
@@ -2422,6 +2423,7 @@ function mkMarkActive(){
   }
 }
 function mkSetActive(n, scroll){
+  if(n !== mkCurrent) mkStopAudio();
   mkCurrent = n;
   mkMarkActive();
   mkRenderPalette();
@@ -2510,8 +2512,8 @@ function mkToggleFlag(n){
   mkMarkActive();
   mkRenderPalette();
 }
-function mkPrevQ(){ var part = mkParts[mkPart-1]; if(mkCurrent > part.from) mkSetActive(mkCurrent-1, true); }
-function mkNextQ(){ var part = mkParts[mkPart-1]; if(mkCurrent < part.to) mkSetActive(mkCurrent+1, true); }
+function mkPrevQ(){ mkStopAudio(); var part = mkParts[mkPart-1]; if(mkCurrent > part.from) mkSetActive(mkCurrent-1, true); }
+function mkNextQ(){ mkStopAudio(); var part = mkParts[mkPart-1]; if(mkCurrent < part.to) mkSetActive(mkCurrent+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mkRefreshPlayUI(){
@@ -2533,9 +2535,14 @@ function mkSetPlayState(gid, msg){
 }
 function mkStopAudio(){
   if(mkWatchdog){ clearTimeout(mkWatchdog); mkWatchdog = null; }
+  if(typeof mkDelayTimer !== 'undefined' && mkDelayTimer){ clearTimeout(mkDelayTimer); mkDelayTimer = null; mkDelayUntil = 0; }
   if(mkPlayer){
     var old = mkPlayer; mkPlayer = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  if(typeof mkPracPlayer !== 'undefined' && mkPracPlayer){
+    var oldP = mkPracPlayer; mkPracPlayer = null;
+    try{ oldP.onended = null; oldP.onerror = null; oldP.onplaying = null; oldP.pause(); try{ oldP.currentTime = 0; }catch(e2){} oldP.removeAttribute('src'); oldP.load(); }catch(e){}
   }
   mkSpeaking = false;
 }
@@ -2661,6 +2668,7 @@ function mkLockPart(auto){
   }
 }
 function mkFinish(auto){
+  mkStopAudio();
   mkFinished = true;
   document.getElementById('mkExam').classList.add('hidden');
   var banner = document.getElementById('mkPartBanner');
@@ -3115,6 +3123,7 @@ function startMock2(){
   if(status) status.textContent = '';
 }
 function mk2BeginPart(p, auto){
+  mk2StopAudio();
   mk2Part = p;
   var part = mk2Parts[p-1];
   mk2Current = part.from;
@@ -3173,7 +3182,7 @@ function mk2BuildPracticeCard(p){
     state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
     (function(stateEl){
       pb.addEventListener('click', function(){
-        mk2StopPracticeAudio();
+        mk2StopAudio();
         var a = new Audio(); mk2PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
         a.onended = function(){ if(mk2PracPlayer===a){ mk2PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
@@ -3339,6 +3348,7 @@ function mk2MarkActive(){
   }
 }
 function mk2SetActive(n, scroll){
+  if(n !== mk2Current) mk2StopAudio();
   mk2Current = n;
   mk2MarkActive();
   mk2RenderPalette();
@@ -3427,8 +3437,8 @@ function mk2ToggleFlag(n){
   mk2MarkActive();
   mk2RenderPalette();
 }
-function mk2PrevQ(){ var part = mk2Parts[mk2Part-1]; if(mk2Current > part.from) mk2SetActive(mk2Current-1, true); }
-function mk2NextQ(){ var part = mk2Parts[mk2Part-1]; if(mk2Current < part.to) mk2SetActive(mk2Current+1, true); }
+function mk2PrevQ(){ mk2StopAudio(); var part = mk2Parts[mk2Part-1]; if(mk2Current > part.from) mk2SetActive(mk2Current-1, true); }
+function mk2NextQ(){ mk2StopAudio(); var part = mk2Parts[mk2Part-1]; if(mk2Current < part.to) mk2SetActive(mk2Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk2RefreshPlayUI(){
@@ -3450,9 +3460,14 @@ function mk2SetPlayState(gid, msg){
 }
 function mk2StopAudio(){
   if(mk2Watchdog){ clearTimeout(mk2Watchdog); mk2Watchdog = null; }
+  if(typeof mk2DelayTimer !== 'undefined' && mk2DelayTimer){ clearTimeout(mk2DelayTimer); mk2DelayTimer = null; mk2DelayUntil = 0; }
   if(mk2Player){
     var old = mk2Player; mk2Player = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  if(typeof mk2PracPlayer !== 'undefined' && mk2PracPlayer){
+    var oldP = mk2PracPlayer; mk2PracPlayer = null;
+    try{ oldP.onended = null; oldP.onerror = null; oldP.onplaying = null; oldP.pause(); try{ oldP.currentTime = 0; }catch(e2){} oldP.removeAttribute('src'); oldP.load(); }catch(e){}
   }
   mk2Speaking = false;
 }
@@ -3578,6 +3593,7 @@ function mk2LockPart(auto){
   }
 }
 function mk2Finish(auto){
+  mk2StopAudio();
   mk2Finished = true;
   document.getElementById('mk2Exam').classList.add('hidden');
   var banner = document.getElementById('mk2PartBanner');
@@ -3712,6 +3728,7 @@ function startMock3(){
   if(status) status.textContent = '';
 }
 function mk3BeginPart(p, auto){
+  mk3StopAudio();
   mk3Part = p;
   var part = mk3Parts[p-1];
   mk3Current = part.from;
@@ -3770,7 +3787,7 @@ function mk3BuildPracticeCard(p){
     state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
     (function(stateEl){
       pb.addEventListener('click', function(){
-        mk3StopPracticeAudio();
+        mk3StopAudio();
         var a = new Audio(); mk3PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
         a.onended = function(){ if(mk3PracPlayer===a){ mk3PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
@@ -3936,6 +3953,7 @@ function mk3MarkActive(){
   }
 }
 function mk3SetActive(n, scroll){
+  if(n !== mk3Current) mk3StopAudio();
   mk3Current = n;
   mk3MarkActive();
   mk3RenderPalette();
@@ -4024,8 +4042,8 @@ function mk3ToggleFlag(n){
   mk3MarkActive();
   mk3RenderPalette();
 }
-function mk3PrevQ(){ var part = mk3Parts[mk3Part-1]; if(mk3Current > part.from) mk3SetActive(mk3Current-1, true); }
-function mk3NextQ(){ var part = mk3Parts[mk3Part-1]; if(mk3Current < part.to) mk3SetActive(mk3Current+1, true); }
+function mk3PrevQ(){ mk3StopAudio(); var part = mk3Parts[mk3Part-1]; if(mk3Current > part.from) mk3SetActive(mk3Current-1, true); }
+function mk3NextQ(){ mk3StopAudio(); var part = mk3Parts[mk3Part-1]; if(mk3Current < part.to) mk3SetActive(mk3Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk3RefreshPlayUI(){
@@ -4047,9 +4065,14 @@ function mk3SetPlayState(gid, msg){
 }
 function mk3StopAudio(){
   if(mk3Watchdog){ clearTimeout(mk3Watchdog); mk3Watchdog = null; }
+  if(typeof mk3DelayTimer !== 'undefined' && mk3DelayTimer){ clearTimeout(mk3DelayTimer); mk3DelayTimer = null; mk3DelayUntil = 0; }
   if(mk3Player){
     var old = mk3Player; mk3Player = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  if(typeof mk3PracPlayer !== 'undefined' && mk3PracPlayer){
+    var oldP = mk3PracPlayer; mk3PracPlayer = null;
+    try{ oldP.onended = null; oldP.onerror = null; oldP.onplaying = null; oldP.pause(); try{ oldP.currentTime = 0; }catch(e2){} oldP.removeAttribute('src'); oldP.load(); }catch(e){}
   }
   mk3Speaking = false;
 }
@@ -4175,6 +4198,7 @@ function mk3LockPart(auto){
   }
 }
 function mk3Finish(auto){
+  mk3StopAudio();
   mk3Finished = true;
   document.getElementById('mk3Exam').classList.add('hidden');
   var banner = document.getElementById('mk3PartBanner');
@@ -4309,6 +4333,7 @@ function startMock4(){
   if(status) status.textContent = '';
 }
 function mk4BeginPart(p, auto){
+  mk4StopAudio();
   mk4Part = p;
   var part = mk4Parts[p-1];
   mk4Current = part.from;
@@ -4367,7 +4392,7 @@ function mk4BuildPracticeCard(p){
     state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
     (function(stateEl){
       pb.addEventListener('click', function(){
-        mk4StopPracticeAudio();
+        mk4StopAudio();
         var a = new Audio(); mk4PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
         a.onended = function(){ if(mk4PracPlayer===a){ mk4PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
@@ -4533,6 +4558,7 @@ function mk4MarkActive(){
   }
 }
 function mk4SetActive(n, scroll){
+  if(n !== mk4Current) mk4StopAudio();
   mk4Current = n;
   mk4MarkActive();
   mk4RenderPalette();
@@ -4621,8 +4647,8 @@ function mk4ToggleFlag(n){
   mk4MarkActive();
   mk4RenderPalette();
 }
-function mk4PrevQ(){ var part = mk4Parts[mk4Part-1]; if(mk4Current > part.from) mk4SetActive(mk4Current-1, true); }
-function mk4NextQ(){ var part = mk4Parts[mk4Part-1]; if(mk4Current < part.to) mk4SetActive(mk4Current+1, true); }
+function mk4PrevQ(){ mk4StopAudio(); var part = mk4Parts[mk4Part-1]; if(mk4Current > part.from) mk4SetActive(mk4Current-1, true); }
+function mk4NextQ(){ mk4StopAudio(); var part = mk4Parts[mk4Part-1]; if(mk4Current < part.to) mk4SetActive(mk4Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk4RefreshPlayUI(){
@@ -4644,9 +4670,14 @@ function mk4SetPlayState(gid, msg){
 }
 function mk4StopAudio(){
   if(mk4Watchdog){ clearTimeout(mk4Watchdog); mk4Watchdog = null; }
+  if(typeof mk4DelayTimer !== 'undefined' && mk4DelayTimer){ clearTimeout(mk4DelayTimer); mk4DelayTimer = null; mk4DelayUntil = 0; }
   if(mk4Player){
     var old = mk4Player; mk4Player = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  if(typeof mk4PracPlayer !== 'undefined' && mk4PracPlayer){
+    var oldP = mk4PracPlayer; mk4PracPlayer = null;
+    try{ oldP.onended = null; oldP.onerror = null; oldP.onplaying = null; oldP.pause(); try{ oldP.currentTime = 0; }catch(e2){} oldP.removeAttribute('src'); oldP.load(); }catch(e){}
   }
   mk4Speaking = false;
 }
@@ -4772,6 +4803,7 @@ function mk4LockPart(auto){
   }
 }
 function mk4Finish(auto){
+  mk4StopAudio();
   mk4Finished = true;
   document.getElementById('mk4Exam').classList.add('hidden');
   var banner = document.getElementById('mk4PartBanner');
@@ -4906,6 +4938,7 @@ function startMock5(){
   if(status) status.textContent = '';
 }
 function mk5BeginPart(p, auto){
+  mk5StopAudio();
   mk5Part = p;
   var part = mk5Parts[p-1];
   mk5Current = part.from;
@@ -4964,7 +4997,7 @@ function mk5BuildPracticeCard(p){
     state.textContent = '未再生 — 押して練習問題の音声を聞きましょう。何回でも聞き直せます。';
     (function(stateEl){
       pb.addEventListener('click', function(){
-        mk5StopPracticeAudio();
+        mk5StopAudio();
         var a = new Audio(); mk5PracPlayer = a;
         stateEl.textContent = '再生中：練習の音声…';
         a.onended = function(){ if(mk5PracPlayer===a){ mk5PracPlayer = null; stateEl.textContent = '再生済み — もう一度聞くこともできます。'; } };
@@ -5130,6 +5163,7 @@ function mk5MarkActive(){
   }
 }
 function mk5SetActive(n, scroll){
+  if(n !== mk5Current) mk5StopAudio();
   mk5Current = n;
   mk5MarkActive();
   mk5RenderPalette();
@@ -5218,8 +5252,8 @@ function mk5ToggleFlag(n){
   mk5MarkActive();
   mk5RenderPalette();
 }
-function mk5PrevQ(){ var part = mk5Parts[mk5Part-1]; if(mk5Current > part.from) mk5SetActive(mk5Current-1, true); }
-function mk5NextQ(){ var part = mk5Parts[mk5Part-1]; if(mk5Current < part.to) mk5SetActive(mk5Current+1, true); }
+function mk5PrevQ(){ mk5StopAudio(); var part = mk5Parts[mk5Part-1]; if(mk5Current > part.from) mk5SetActive(mk5Current-1, true); }
+function mk5NextQ(){ mk5StopAudio(); var part = mk5Parts[mk5Part-1]; if(mk5Current < part.to) mk5SetActive(mk5Current+1, true); }
 /* Playback mirrors Day 4: fresh Audio per press, play counted only once
    audio actually starts, watchdog unwedges a stuck button. */
 function mk5RefreshPlayUI(){
@@ -5241,9 +5275,14 @@ function mk5SetPlayState(gid, msg){
 }
 function mk5StopAudio(){
   if(mk5Watchdog){ clearTimeout(mk5Watchdog); mk5Watchdog = null; }
+  if(typeof mk5DelayTimer !== 'undefined' && mk5DelayTimer){ clearTimeout(mk5DelayTimer); mk5DelayTimer = null; mk5DelayUntil = 0; }
   if(mk5Player){
     var old = mk5Player; mk5Player = null;
-    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); old.removeAttribute('src'); old.load(); }catch(e){}
+    try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
+  }
+  if(typeof mk5PracPlayer !== 'undefined' && mk5PracPlayer){
+    var oldP = mk5PracPlayer; mk5PracPlayer = null;
+    try{ oldP.onended = null; oldP.onerror = null; oldP.onplaying = null; oldP.pause(); try{ oldP.currentTime = 0; }catch(e2){} oldP.removeAttribute('src'); oldP.load(); }catch(e){}
   }
   mk5Speaking = false;
 }
@@ -5369,6 +5408,7 @@ function mk5LockPart(auto){
   }
 }
 function mk5Finish(auto){
+  mk5StopAudio();
   mk5Finished = true;
   document.getElementById('mk5Exam').classList.add('hidden');
   var banner = document.getElementById('mk5PartBanner');
