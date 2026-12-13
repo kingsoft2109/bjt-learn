@@ -30,13 +30,52 @@ function ExamEngine(cfg){
   // Daily Days use the same one-question-at-a-time display as the mocks
   // (Dang, 13 Dec 2026); mock6 already opted in via cfg.singleQ.
   this.singleQ = (cfg.singleQ === true) || /^day\d+$/.test(cfg.id);
-  // Optional 練習 (unscored practice) items, one per section — only exams whose
-  // data carries cfg.practice (e.g. mock6). Daily Days have none: no effect.
-  this.practice = (cfg.practice && cfg.practice.length) ? cfg.practice : null;
-  if(this.practice){
-    this.practiceBySection = {};
-    this.practice.forEach(function(pr, i){ this.practiceBySection[pr.section] = { item: pr, idx: i }; }.bind(this));
-    this.pracPlays = {};
+  // Optional 練習 (unscored practice) items, one per segment/section.
+  // Schema (see data/exams/SCHEMA.md): cfg.practice[] items keyed by `seg`
+  // (Daily Days: the segment number they precede) or legacy `section` +
+  // `beforeN` (mock6). Each item is a full worked example: q/question, opts/
+  // options, ans/answer, explain*, audio, img, visual/mat (document HTML),
+  // subject/body (reading passage), lines/vi/en/ja (transcript),
+  // spokenOptions/spokenStem. Exams without cfg.practice are unaffected.
+  this.practice = null;
+  this.practiceBySeg = {};
+  this.pracPlays = {};
+  this.pracSeen = {};
+  this.showingPractice = null;
+  this.revealed = {};
+  this.paused = false;
+  this.audioKey = null;
+  this.pendingSeek = null;
+  if(cfg.practice && cfg.practice.length){
+    var firstQOfSeg = {}, firstQOfSection = {};
+    cfg.questions.forEach(function(q){
+      if(!(q.seg in firstQOfSeg)) firstQOfSeg[q.seg] = q.n;
+      if(q.section && !(q.section in firstQOfSection)) firstQOfSection[q.section] = q.n;
+    });
+    this.practice = cfg.practice.map(function(pr){
+      var item = {};
+      for(var k in pr) item[k] = pr[k];
+      item.q = pr.q || pr.question || '';
+      item.opts = pr.opts || pr.options || [];
+      item.ans = String(pr.ans || pr.answer || '');
+      if(item.seg == null && pr.beforeN != null){
+        var bq = cfg.questions[pr.beforeN - 1];
+        if(bq) item.seg = bq.seg;
+      }
+      if(item.beforeN == null){
+        item.beforeN = (item.seg != null && firstQOfSeg[item.seg]) ||
+          (pr.section && firstQOfSection[pr.section]) || 1;
+      }
+      if(item.seg == null){
+        var fq = cfg.questions[item.beforeN - 1];
+        item.seg = fq ? fq.seg : this.segNums[0];
+      }
+      item.title = pr.title || '練習';
+      return item;
+    }.bind(this));
+    this.practice.forEach(function(pr, i){
+      if(!(pr.seg in this.practiceBySeg)) this.practiceBySeg[pr.seg] = { item: pr, idx: i };
+    }.bind(this));
   }
   this.remain = cfg.timeSeconds;
   this.timerId = null;
@@ -71,19 +110,43 @@ var OFFICIAL_DESC = {
   '表現読解': '文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。',
   '総合読解': '文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。'
 };
-ExamEngine.prototype.segFormat = function(seg){
+var FORMAT_KEYS = ['場面把握','発言聴解','総合聴解','状況把握','資料聴読解','総合聴読解','語彙・文法','表現読解','総合読解'];
+ExamEngine.prototype.segFormat = function(seg, segNum){
+  // Explicit schema field wins: segments[N].format (or .fmt).
+  if(seg && (seg.format || seg.fmt)) return seg.format || seg.fmt;
   var t = (seg && seg.title) || '';
-  var keys = ['場面把握','発言聴解','総合聴解','状況把握','資料聴読解','総合聴読解','語彙・文法','表現読解','総合読解'];
-  for(var i=0;i<keys.length;i++){ if(t.indexOf(keys[i])>=0) return keys[i]; }
+  for(var i=0;i<FORMAT_KEYS.length;i++){ if(t.indexOf(FORMAT_KEYS[i])>=0) return FORMAT_KEYS[i]; }
+  // Legacy segNames may carry the format (array form, Day 33/35/39).
+  var sn = this.rawSegName(segNum);
+  if(sn && FORMAT_KEYS.indexOf(sn) >= 0) return sn;
   if(this.cfg.type === 'choukai') return '総合聴解';
   if(this.cfg.type === 'choudokkai'){
     if(seg && seg.visual) return '資料聴読解';
-    if(/表|グラフ|メール|カタログ|見積|広告|スケジュール|議事録|メモ|申込|料金|注文|日程/.test(t)) return '資料聴読解';
+    // The desc is the strongest legacy signal: document sets say
+    // 「〜を見ながら」; 状況把握 sets have no document. (Fixes the sets the
+    // title-only heuristic misread, e.g. 売上報告 / 機器レンタル / 申請書.)
+    var d = (seg && seg.desc) || '';
+    if(/見ながら/.test(d)) return '資料聴読解';
+    if(/資料はありません|会話を聞いて|音声だけ/.test(d)) return '状況把握';
+    if(/表|グラフ|メール|カタログ|見積|広告|スケジュール|議事録|メモ|申込|申請|料金|注文|日程|報告|レンタル|チラシ|依頼書|案内|書類/.test(t)) return '資料聴読解';
     return '状況把握';
   }
   if(/穴埋め|文法|語彙/.test(t)) return '語彙・文法';
-  if(/表現|敬語/.test(t)) return '表現読解';
+  if(/表現|敬語|丁寧/.test(t)) return '表現読解';
   return '総合読解';
+};
+// segNames comes in two shapes: object {"1": name} and array [name, ...]
+// (0-based). Reading an array by segment number shifts every name by one.
+ExamEngine.prototype.rawSegName = function(segNum){
+  var sn = this.cfg.segNames;
+  if(!sn || segNum == null) return '';
+  return (Array.isArray(sn) ? sn[segNum - 1] : sn[segNum]) || '';
+};
+ExamEngine.prototype.segNameOf = function(segNum){
+  // Daily Days show only the format, never the stored topic name (it leaks
+  // the situation, same rule as the segment banner).
+  if(this.isDay) return this.segFormat(this.cfg.segments[segNum], segNum);
+  return this.rawSegName(segNum);
 };
 
 ExamEngine.prototype.setMode = function(m){
@@ -95,11 +158,9 @@ ExamEngine.prototype.setMode = function(m){
   var pracBtn = el('modePrac' + this.idSuffix());
   if(realBtn) realBtn.classList.toggle('active', m==='real');
   if(pracBtn) pracBtn.classList.toggle('active', m==='practice');
-  if(this.hasAudio){
-    var g = el(this.p + 'Groups');
-    if(g && g.children.length){ try{ this.buildGroups(); }catch(e){ this.refreshPlayUI(); } }
-    else this.refreshPlayUI();
-  }
+  var g = el(this.p + 'Groups');
+  if(g && g.children.length){ try{ this.buildGroups(); }catch(e){ if(this.hasAudio) this.refreshPlayUI(); } }
+  else if(this.hasAudio) this.refreshPlayUI();
 };
 
 ExamEngine.prototype.idSuffix = function(){
@@ -133,7 +194,10 @@ ExamEngine.prototype.start = function(){
       if(self.remain<=60) t.classList.add('warn');
     },1000);
     safeScrollToEl(el(this.p+'Exam'));
-    this.scheduleAuto();
+    var q1 = this.cfg.questions[0];
+    var pr0 = q1 && this.practiceBySeg[q1.seg];
+    if(pr0 && this.singleQ) this.enterPractice(pr0.idx);
+    else this.scheduleAuto();
     if(status) status.textContent = '';
     setTimeout(function(){
       var ex = el(self.p+'Exam');
@@ -155,7 +219,6 @@ ExamEngine.prototype.buildGroups = function(){
   var self = this;
   var cfg = this.cfg;
   var isReading = (cfg.type === 'dokkai');
-  var seenSections = {};
 
   this.segNums.forEach(function(segNum){
     var seg = cfg.segments[segNum];
@@ -168,7 +231,7 @@ ExamEngine.prototype.buildGroups = function(){
     if(self.isDay){
       // Mock format: banner is section name + official instruction only.
       // Stored Day titles/descs leak the situation, numbers and hints.
-      var fmt = self.segFormat(seg);
+      var fmt = self.segFormat(seg, segNum);
       st.textContent = 'セット' + segNum + ' — ' + fmt;
       sd.textContent = OFFICIAL_DESC[fmt] + (self.hasAudio ? (self.mode==='real' ? t('modeRealNote') : t('modePracNote')) : '');
     } else {
@@ -182,20 +245,19 @@ ExamEngine.prototype.buildGroups = function(){
     banner.appendChild(st); banner.appendChild(sd);
 
     if(self.hasAudio && seg.mp3){
-      var arow = document.createElement('div'); arow.className = 'audio-row';
-      var pb = document.createElement('button');
-      pb.type = 'button'; pb.className = 'play-btn'; pb.id = self.p + 'playBtn' + segNum;
-      pb.innerHTML = '<span class="tri">▶</span><span>' + t('audioLabel') + ' ' + segNum + '</span>';
-      (function(s){ pb.addEventListener('click', function(){ self.playSegment(s); }); })(segNum);
-      var ps = document.createElement('span'); ps.className = 'play-state'; ps.id = self.p + 'playState' + segNum;
-      arow.appendChild(pb); arow.appendChild(ps);
-      banner.appendChild(arow);
+      banner.appendChild(self.buildAudioRow('seg' + segNum,
+        self.p + 'playBtn' + segNum, self.p + 'playState' + segNum,
+        t('audioLabel') + ' ' + segNum,
+        (function(s){ return function(){ self.playSegment(s); }; })(segNum)));
     }
 
     group.appendChild(banner);
 
+    var prEntry = self.practiceBySeg[segNum];
+    if(prEntry) group.appendChild(self.buildPracticeCard(prEntry.item, prEntry.idx));
+
     if(isReading && seg.subject){
-      var passage = document.createElement('div'); passage.className = 'read-passage jp';
+      var passage = document.createElement('div'); passage.className = 'read-passage jp seg-material';
       var subj = document.createElement('span'); subj.className = 'subj'; subj.textContent = seg.subject;
       passage.appendChild(subj);
       passage.appendChild(document.createTextNode('\n\n' + seg.body));
@@ -203,25 +265,20 @@ ExamEngine.prototype.buildGroups = function(){
     }
 
     if((cfg.type === 'choudokkai' || cfg.type === 'choukai') && seg.visual){
-      var vis = document.createElement('div'); vis.className = 'visual-material';
+      var vis = document.createElement('div'); vis.className = 'visual-material seg-material';
       vis.innerHTML = seg.visual;
       group.appendChild(vis);
     }
 
     cfg.questions.forEach(function(item){
       if(item.seg !== segNum) return;
-      if(self.practice && !seenSections[item.section]){
-        seenSections[item.section] = 1;
-        var prEntry = self.practiceBySection[item.section];
-        if(prEntry) group.appendChild(self.buildPracticeCard(prEntry.item, prEntry.idx));
-      }
       var card = document.createElement('div');
       card.className = 'qcard'; card.id = self.p + 'qcard-' + item.n;
 
       var meta = document.createElement('div'); meta.className = 'q-meta';
       var qn = document.createElement('span'); qn.className = 'q-num';
       var segLabel = cfg.segLabel || (isReading ? 'セット' : 'セット');
-      var segName = cfg.segNames ? cfg.segNames[item.seg] : (isReading ? '' : '');
+      var segName = self.segNameOf(item.seg);
       qn.textContent = t('questionWord') + ' ' + item.n + ' / ' + self.qCount + ' · ' + segLabel + ' ' + item.seg + (segName ? ' — ' + segName : '');
 
       var fb = document.createElement('button');
@@ -232,7 +289,8 @@ ExamEngine.prototype.buildGroups = function(){
       var qt = document.createElement('p'); qt.className = 'q-text jp';
       // Listening+reading Days follow Part 2 of the real exam: the question
       // is heard, never printed (mock de-thi hides it for part===2).
-      var hideStem = item.spokenStem || (self.isDay && cfg.type === 'choudokkai');
+      var itemFmt = self.segFormat(cfg.segments[item.seg], item.seg);
+      var hideStem = item.spokenStem || (self.isDay && ['状況把握','資料聴読解','総合聴読解'].indexOf(itemFmt) >= 0);
       if(hideStem){ qt.textContent = '質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。'; }
       else { qt.textContent = item.q; }
       var opts = document.createElement('div');
@@ -240,6 +298,17 @@ ExamEngine.prototype.buildGroups = function(){
       opts.setAttribute('role','radiogroup'); opts.setAttribute('aria-label','問題の答え ' + item.n);
 
       card.appendChild(meta);
+      if(item.subject || item.body){
+        var qp = document.createElement('div'); qp.className = 'read-passage jp';
+        if(item.subject){ var qs = document.createElement('span'); qs.className = 'subj'; qs.textContent = item.subject; qp.appendChild(qs); }
+        qp.appendChild(document.createTextNode('\n\n' + (item.body || '')));
+        card.appendChild(qp);
+      }
+      if(item.visual || item.mat){
+        var qv = document.createElement('div'); qv.className = 'visual-material';
+        qv.innerHTML = item.visual || item.mat;
+        card.appendChild(qv);
+      }
       if(item.img){
         var qimg = document.createElement('div');
         qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
@@ -249,16 +318,25 @@ ExamEngine.prototype.buildGroups = function(){
         qimg.appendChild(qim); card.appendChild(qimg);
       }
       if(self.hasAudio && item.audio){
-        var qarow = document.createElement('div'); qarow.className = 'audio-row';
-        var qpb = document.createElement('button');
-        qpb.type = 'button'; qpb.className = 'play-btn'; qpb.id = self.p + 'qPlayBtn' + item.n;
-        qpb.innerHTML = '<span class="tri">▶</span><span>' + t('audioOfQ') + item.n + '）</span>';
-        (function(n){ qpb.addEventListener('click', function(){ self.playQuestion(n); }); })(item.n);
-        var qps = document.createElement('span'); qps.className = 'play-state'; qps.id = self.p + 'qPlayState' + item.n;
-        qarow.appendChild(qpb); qarow.appendChild(qps);
-        card.appendChild(qarow);
+        card.appendChild(self.buildAudioRow('q' + item.n,
+          self.p + 'qPlayBtn' + item.n, self.p + 'qPlayState' + item.n,
+          t('audioOfQ') + item.n + '）',
+          (function(n){ return function(){ self.playQuestion(n); }; })(item.n)));
       }
       card.appendChild(qt); card.appendChild(opts);
+      if(self.mode === 'practice' && !self.submitted){
+        var rvBtn = document.createElement('button');
+        rvBtn.type = 'button'; rvBtn.className = 'reveal-btn nav-btn';
+        rvBtn.id = self.p + 'revealBtn' + item.n;
+        rvBtn.style.cssText = 'margin:12px 22px 16px';
+        rvBtn.textContent = '答えを見る';
+        var rvPanel = document.createElement('div');
+        rvPanel.className = 'reveal-panel'; rvPanel.id = self.p + 'revealPanel' + item.n;
+        rvPanel.style.cssText = 'display:none;margin:0 22px 16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px';
+        (function(n){ rvBtn.addEventListener('click', function(ev){ ev.stopPropagation(); self.toggleReveal(n); }); })(item.n);
+        card.appendChild(rvBtn); card.appendChild(rvPanel);
+        if(self.revealed[item.n]){ rvPanel.style.display = ''; rvBtn.textContent = '答えを隠す'; self.fillReveal(item.n, rvPanel); }
+      }
       (function(n){ card.addEventListener('click', function(){ self.setActiveQ(n, false); }); })(item.n);
       group.appendChild(card);
     });
@@ -268,6 +346,122 @@ ExamEngine.prototype.buildGroups = function(){
   for(var i=1;i<=this.qCount;i++) this.updateQuestion(i);
   this.markActiveCard();
   if(this.hasAudio) this.refreshPlayUI();
+};
+
+function fmtClock(sec){
+  if(!isFinite(sec) || sec < 0) sec = 0;
+  var m = Math.floor(sec / 60), ss = Math.floor(sec % 60);
+  return m + ':' + (ss < 10 ? '0' : '') + ss;
+}
+
+// Audio row: play button + state, plus (practice mode only, Dang 13 Dec
+// 2026) a seek bar the learner can drag freely. Real mode renders no seek
+// bar at all, so test-mode audio cannot be scrubbed.
+ExamEngine.prototype.buildAudioRow = function(key, btnId, stateId, label, playFn){
+  var self = this;
+  var row = document.createElement('div'); row.className = 'audio-row';
+  var pb = document.createElement('button');
+  pb.type = 'button'; pb.className = 'play-btn'; pb.id = btnId;
+  pb.innerHTML = '<span class="tri">▶</span><span></span>';
+  pb.querySelector('span:last-child').textContent = label;
+  pb.addEventListener('click', function(ev){ ev.stopPropagation(); playFn(); });
+  var ps = document.createElement('span'); ps.className = 'play-state'; ps.id = stateId;
+  row.appendChild(pb); row.appendChild(ps);
+  if(this.mode === 'practice'){
+    var wrap = document.createElement('span'); wrap.className = 'seek-wrap';
+    wrap.style.cssText = 'display:inline-flex;align-items:center;gap:8px;margin-left:10px;vertical-align:middle';
+    var seek = document.createElement('input');
+    seek.type = 'range'; seek.className = 'seek-bar'; seek.id = this.p + 'seek-' + key;
+    seek.min = '0'; seek.max = '1000'; seek.value = '0'; seek.step = '1';
+    seek.setAttribute('aria-label', '音声の再生位置');
+    seek.style.cssText = 'width:min(260px,55vw)';
+    var tm = document.createElement('span'); tm.className = 'seek-time'; tm.id = this.p + 'seekTime-' + key;
+    tm.style.cssText = 'font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)';
+    tm.textContent = '0:00 / 0:00';
+    seek.addEventListener('click', function(ev){ ev.stopPropagation(); });
+    seek.addEventListener('input', function(){
+      var frac = Number(seek.value) / 1000;
+      if(self.player && self.audioKey === key && isFinite(self.player.duration) && self.player.duration > 0){
+        self.player.currentTime = frac * self.player.duration;
+        self.updateSeek(key, self.player);
+      } else {
+        // Not playing yet: start this audio, then jump to the dragged spot.
+        self.pendingSeek = { key: key, frac: frac };
+        playFn();
+      }
+    });
+    wrap.appendChild(seek); wrap.appendChild(tm);
+    row.appendChild(wrap);
+  }
+  return row;
+};
+
+ExamEngine.prototype.updateSeek = function(key, a){
+  var seek = el(this.p + 'seek-' + key), tm = el(this.p + 'seekTime-' + key);
+  if(!seek || !a) return;
+  var dur = isFinite(a.duration) ? a.duration : 0;
+  if(document.activeElement !== seek) seek.value = dur > 0 ? String(Math.round(1000 * (a.currentTime || 0) / dur)) : '0';
+  if(tm) tm.textContent = fmtClock(a.currentTime || 0) + ' / ' + fmtClock(dur);
+};
+
+// Practice mode only: reveal this question's answer + explanation +
+// transcript in place, without submitting the whole exam (Dang 13 Dec 2026).
+ExamEngine.prototype.toggleReveal = function(n){
+  if(this.mode !== 'practice' || this.submitted) return;
+  this.revealed[n] = !this.revealed[n];
+  var panel = el(this.p + 'revealPanel' + n), btn = el(this.p + 'revealBtn' + n);
+  if(panel){ panel.style.display = this.revealed[n] ? '' : 'none'; if(this.revealed[n]) this.fillReveal(n, panel); }
+  if(btn) btn.textContent = this.revealed[n] ? '答えを隠す' : '答えを見る';
+  this.updateQuestion(n);
+};
+
+ExamEngine.prototype.fillReveal = function(n, panel){
+  var item = this.cfg.questions[n-1];
+  if(!item || !panel) return;
+  panel.innerHTML = '';
+  var ansLine = document.createElement('p');
+  ansLine.style.cssText = 'margin:0 0 6px;font-weight:700';
+  ansLine.appendChild(document.createTextNode('正解：' + item.ans + ' — '));
+  var as = document.createElement('span'); as.className = 'jp';
+  as.textContent = item.opts['1234'.indexOf(item.ans)] || '';
+  ansLine.appendChild(as);
+  panel.appendChild(ansLine);
+  if(item.spokenStem || item.spokenOptions){
+    var stem = document.createElement('p'); stem.className = 'jp';
+    stem.style.cssText = 'margin:0 0 6px';
+    stem.textContent = item.q || '';
+    panel.appendChild(stem);
+    var ol = document.createElement('div'); ol.className = 'jp';
+    ol.style.cssText = 'margin:0 0 6px;white-space:pre-line';
+    ol.textContent = item.opts.map(function(o, i){ return (i+1) + '. ' + o; }).join('\n');
+    panel.appendChild(ol);
+  }
+  var ex = document.createElement('p'); ex.style.cssText = 'margin:0 0 6px';
+  ex.textContent = (typeof pickExpl === 'function') ? pickExpl(item) : (item.explain || '');
+  if(typeof regExpl === 'function') ex.setAttribute('data-expl-idx', regExpl(item));
+  panel.appendChild(ex);
+  if(item.trap){
+    var tp = document.createElement('p'); tp.style.cssText = 'margin:0 0 6px;color:var(--muted)';
+    tp.textContent = '注意：' + item.trap;
+    panel.appendChild(tp);
+  }
+  var seg = this.cfg.segments[item.seg];
+  var trSrc = (item.lines && item.lines.length) ? item : (seg && seg.lines && seg.lines.length ? seg : null);
+  if(trSrc){
+    var tr = document.createElement('div'); tr.className = 'transcript jp';
+    tr.style.margin = '6px 0 0';
+    tr.textContent = '';
+    var hd = document.createElement('strong');
+    hd.textContent = trSrc === item ? 'Transcript:' : 'Transcript（セット' + item.seg + '）:';
+    tr.appendChild(hd);
+    tr.appendChild(document.createTextNode('\n' + trSrc.lines.map(function(l){ return (typeof l === 'string') ? l : (l.text || ''); }).join('\n')));
+    panel.appendChild(tr);
+    if(typeof viTrHtml === 'function'){
+      var holder = document.createElement('div');
+      holder.innerHTML = viTrHtml(trSrc, 'Transcript の翻訳');
+      if(holder.firstChild) panel.appendChild(holder.firstChild);
+    }
+  }
 };
 
 // Builds one 練習 (practice) card: a worked example shown at the start of a
@@ -281,7 +475,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
 
   var meta = document.createElement('div'); meta.className = 'q-meta';
   var qn = document.createElement('span'); qn.className = 'q-num';
-  qn.textContent = item.title + '（採点対象外）· ' + item.section;
+  qn.textContent = item.title + '（採点対象外）' + (item.section ? ' · ' + item.section : ' · セット' + item.seg + ' — ' + this.segFormat(this.cfg.segments[item.seg], item.seg));
   meta.appendChild(qn);
   card.appendChild(meta);
 
@@ -291,6 +485,17 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     ds.textContent = item.desc;
     card.appendChild(ds);
   }
+  if(item.subject || item.body){
+    var pp = document.createElement('div'); pp.className = 'read-passage jp';
+    if(item.subject){ var psu = document.createElement('span'); psu.className = 'subj'; psu.textContent = item.subject; pp.appendChild(psu); }
+    pp.appendChild(document.createTextNode('\n\n' + (item.body || '')));
+    card.appendChild(pp);
+  }
+  if(item.visual || item.mat){
+    var pv = document.createElement('div'); pv.className = 'visual-material';
+    pv.innerHTML = item.visual || item.mat;
+    card.appendChild(pv);
+  }
   if(item.img){
     var qimg = document.createElement('div');
     qimg.style.cssText = 'margin:18px 22px 2px;text-align:center';
@@ -299,15 +504,11 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     qim.style.cssText = 'max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px';
     qimg.appendChild(qim); card.appendChild(qimg);
   }
-  if(this.hasAudio && item.audio){
-    var qarow = document.createElement('div'); qarow.className = 'audio-row';
-    var qpb = document.createElement('button');
-    qpb.type = 'button'; qpb.className = 'play-btn'; qpb.id = this.p + 'pPlayBtn' + idx;
-    qpb.innerHTML = '<span class="tri">▶</span><span>' + t('audioOfQ') + '練習）</span>';
-    (function(i){ qpb.addEventListener('click', function(){ self.playPractice(i); }); })(idx);
-    var qps = document.createElement('span'); qps.className = 'play-state'; qps.id = this.p + 'pPlayState' + idx;
-    qarow.appendChild(qpb); qarow.appendChild(qps);
-    card.appendChild(qarow);
+  if(item.audio){
+    card.appendChild(this.buildAudioRow('prac' + idx,
+      this.p + 'pPlayBtn' + idx, this.p + 'pPlayState' + idx,
+      t('audioOfQ') + '練習）',
+      (function(i){ return function(){ self.playPractice(i); }; })(idx)));
   }
   var qt = document.createElement('p'); qt.className = 'q-text jp'; if(item.spokenStem){ qt.style.display = 'none'; } else { qt.textContent = item.q; }
   card.appendChild(qt);
@@ -318,7 +519,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
     var b = document.createElement('div');
     b.className = 'd1opt' + (letters[oi] === item.ans ? ' correct' : '');
     b.innerHTML = '<span class="letter">' + letters[oi] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = (item.spokenOptions && !self.submitted) ? '' : opt;
+    b.querySelector('.jp').textContent = opt;
     if(letters[oi] === item.ans){
       var ck = document.createElement('span');
       ck.textContent = ' ✓ 正解';
@@ -346,7 +547,7 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
   if(item.lines && item.lines.length){
     var tr = document.createElement('div'); tr.className = 'transcript jp';
     tr.style.margin = '0 22px 12px';
-    tr.innerHTML = '<strong>Transcript:</strong>\n' + item.lines.join('\n');
+    tr.textContent = ''; var thd = document.createElement('strong'); thd.textContent = 'Transcript:'; tr.appendChild(thd); tr.appendChild(document.createTextNode('\n' + item.lines.map(function(l){ return (typeof l === 'string') ? l : (l.text || ''); }).join('\n')));
     card.appendChild(tr);
     if(typeof viTrHtml === 'function'){
       var holder = document.createElement('div');
@@ -370,7 +571,7 @@ ExamEngine.prototype.renderPalette = function(){
     var b = document.createElement('button');
     b.className = 'pal-btn'; b.setAttribute('aria-label','問題 '+i);
     b.innerHTML = '<span class="pnum">' + i + '</span><span class="plabel"></span><span class="pstat"></span>';
-    var segName = cfg.segNames ? cfg.segNames[item.seg] : (isReading ? '' : '聴解');
+    var segName = self.segNameOf(item.seg) || (isReading ? '' : '聴解');
     b.querySelector('.plabel').textContent = segLabel + ' ' + item.seg + (segName ? ' · ' + segName : '');
     var st = b.querySelector('.pstat');
     if(this.sel[i]) b.classList.add('answered');
@@ -396,7 +597,9 @@ ExamEngine.prototype.renderPalette = function(){
 ExamEngine.prototype.updateFootNav = function(){
   var fs = el(this.p + 'FootStatus');
   var done = Object.keys(this.sel).filter(function(k){return this.sel[k];}.bind(this)).length;
-  if(fs) fs.textContent = t('showingQ') + this.current + ' / ' + this.qCount + ' · ' + t('answeredCount') + done + ' / ' + this.qCount;
+  if(fs) fs.textContent = this.showingPractice !== null
+    ? '練習（採点対象外） · ' + t('answeredCount') + done + ' / ' + this.qCount
+    : t('showingQ') + this.current + ' / ' + this.qCount + ' · ' + t('answeredCount') + done + ' / ' + this.qCount;
 };
 
 ExamEngine.prototype.markActiveCard = function(){
@@ -416,11 +619,26 @@ ExamEngine.prototype.markActiveCard = function(){
     }.bind(this));
   }
   if(this.practice){
-    var curQ = this.cfg.questions[this.current-1];
     this.practice.forEach(function(pr, idx){
       var pc = el(this.p + 'pcard-' + idx);
-      if(pc) pc.style.display = this.singleQ ? ((curQ && curQ.n === pr.beforeN) ? '' : 'none') : '';
+      if(pc) pc.style.display = this.singleQ ? (this.showingPractice === idx ? '' : 'none') : '';
     }.bind(this));
+    if(this.singleQ && this.showingPractice !== null){
+      var prSeg = this.practice[this.showingPractice].seg;
+      this.segNums.forEach(function(sg){
+        var g = el(this.p + 'SegGroup' + sg);
+        if(g) g.style.display = (sg === prSeg) ? '' : 'none';
+      }.bind(this));
+      for(var k=1;k<=this.qCount;k++){
+        var ck = el(this.p + 'qcard-' + k);
+        if(ck) ck.style.display = 'none';
+      }
+      var mats = document.querySelectorAll('#' + this.p + 'SegGroup' + prSeg + ' .seg-material');
+      for(var mi=0;mi<mats.length;mi++) mats[mi].style.display = 'none';
+    } else if(this.singleQ){
+      var mats2 = document.querySelectorAll('#' + this.p + 'Groups .seg-material');
+      for(var mj=0;mj<mats2.length;mj++) mats2[mj].style.display = '';
+    }
   }
 };
 
@@ -431,13 +649,54 @@ ExamEngine.prototype.cancelAuto = function(){
   if(chip) chip.style.display = 'none';
 };
 
-// Mock test-mode flow for Days whose questions carry their own audio:
-// 3s silence, auto-play once, per-question countdown, auto-advance.
+ExamEngine.prototype.enterPractice = function(idx){
+  if(!this.practice || !this.practice[idx]) return;
+  this.cancelAuto();
+  this.stopAudio();
+  this.showingPractice = idx;
+  this.pracSeen[idx] = 1;
+  this.current = this.practice[idx].beforeN;
+  this.markActiveCard();
+  this.renderPalette();
+  var pc = el(this.p + 'pcard-' + idx);
+  if(pc) safeScrollToEl(pc);
+  this.scheduleAuto();
+};
+
+ExamEngine.prototype.exitPractice = function(){
+  this.showingPractice = null;
+  this.markActiveCard();
+  this.renderPalette();
+  var c = el(this.p + 'qcard-' + this.current);
+  if(c) safeScrollToEl(c);
+  this.scheduleAuto();
+};
+
+// Mock test-mode flow: 3s silence, auto-play once, countdown, auto-advance.
+// Applies to a 練習 stage (then on to its first question) and to scored
+// questions carrying their own audio. Practice mode never auto-plays.
 ExamEngine.prototype.scheduleAuto = function(){
   this.cancelAuto();
-  if(!this.isDay || !this.hasAudio || this.mode !== 'real' || !this.started || this.submitted) return;
+  if(this.mode !== 'real' || !this.started || this.submitted) return;
+  var self = this;
+  if(this.showingPractice !== null){
+    var prIdx = this.showingPractice, pr = this.practice[prIdx];
+    if(!pr || !pr.audio || (this.pracPlays[prIdx]||0) >= 1) return;
+    this.armAuto(function(onEnded){ self.playPractice(prIdx, onEnded, true); }, function(){
+      if(self.showingPractice === prIdx) self.exitPractice();
+    });
+    return;
+  }
+  if(!this.isDay) return;
   var item = this.cfg.questions[this.current-1];
   if(!item || !item.audio || (this.qPlays[item.n]||0) >= 1) return;
+  this.armAuto(function(onEnded){ self.playQuestion(item.n, onEnded, true); }, function(){
+    if(self.current === item.n && item.n < self.qCount) self.gotoQ(item.n + 1);
+    else self.cancelAuto();
+  }, item.n);
+};
+
+ExamEngine.prototype.armAuto = function(playFn, onEnded, guardN){
   var self = this, left = 3;
   var chip = el(this.p + 'CountChip');
   function show(msg, warn){
@@ -454,11 +713,9 @@ ExamEngine.prototype.scheduleAuto = function(){
   this.autoTimer = setTimeout(function(){
     self.autoTimer = null;
     if(self.countTimer){ clearInterval(self.countTimer); self.countTimer = null; }
-    if(self.current !== item.n || self.submitted) return;
-    self.playQuestion(item.n, function(){
-      if(self.current === item.n && item.n < self.qCount) self.gotoQ(item.n + 1);
-      else self.cancelAuto();
-    });
+    if(self.submitted) return;
+    if(guardN != null && self.current !== guardN) return;
+    playFn(onEnded);
     self.countTimer = setInterval(function(){
       var a = self.player;
       if(!a || !isFinite(a.duration)){ return; }
@@ -469,6 +726,7 @@ ExamEngine.prototype.scheduleAuto = function(){
 };
 
 ExamEngine.prototype.setActiveQ = function(n, scroll){
+  this.showingPractice = null;
   if(n !== this.current && this.hasAudio) this.stopAudio();
   if(n !== this.current) this.cancelAuto();
   this.current = n;
@@ -498,7 +756,7 @@ ExamEngine.prototype.updateQuestion = function(n){
     b.className = 'd1opt'; b.type = 'button';
     if(self.sel[n] === letters[idx]) b.classList.add('selected');
     b.innerHTML = '<span class="letter">' + letters[idx] + '</span><span class="jp"></span>';
-    b.querySelector('.jp').textContent = (item.spokenOptions && !self.submitted) ? '' : opt;
+    b.querySelector('.jp').textContent = (item.spokenOptions && !self.submitted && !self.revealed[n]) ? '' : opt;
     (function(nn, v){ b.addEventListener('click', function(){ self.pick(nn, v); }); })(n, letters[idx]);
     box.appendChild(b);
   });
@@ -513,7 +771,7 @@ ExamEngine.prototype.updateSubmitHint = function(){
 };
 
 ExamEngine.prototype.pick = function(n, v){
-  if(this.submitted) return;
+  if(this.submitted || this.showingPractice !== null) return;
   if(typeof v === 'undefined'){ v = n; n = this.current; }
   this.sel[n] = v;
   this.current = n;
@@ -524,6 +782,7 @@ ExamEngine.prototype.pick = function(n, v){
 };
 
 ExamEngine.prototype.toggleFlag = function(n){
+  if(this.showingPractice !== null) return;
   if(typeof n !== 'number') n = this.current;
   this.flag[n] = !this.flag[n];
   this.current = n;
@@ -533,6 +792,27 @@ ExamEngine.prototype.toggleFlag = function(n){
 };
 
 ExamEngine.prototype.gotoQ = function(n){
+  if(this.singleQ && this.practice && this.started && !this.submitted){
+    if(this.showingPractice !== null){
+      if(n > this.current){ this.exitPractice(); return; }
+      if(n < this.current){ this.showingPractice = null; this.setActiveQ(Math.max(1, this.current - 1), true); return; }
+      return;
+    }
+    var cur = this.cfg.questions[this.current-1];
+    var tgt = this.cfg.questions[Math.min(Math.max(n,1), this.qCount)-1];
+    // Back from a segment's first question -> its 練習 stage.
+    if(cur && n === this.current - 1){
+      var prBack = this.practiceBySeg[cur.seg];
+      var firstOfCur = !this.cfg.questions.some(function(q){ return q.seg === cur.seg && q.n < cur.n; });
+      if(prBack && firstOfCur){ this.enterPractice(prBack.idx); return; }
+    }
+    // Forward into a segment whose 練習 has not been shown yet -> stage first.
+    if(tgt && n > this.current){
+      var prFwd = this.practiceBySeg[tgt.seg];
+      var firstOfTgt = !this.cfg.questions.some(function(q){ return q.seg === tgt.seg && q.n < tgt.n; });
+      if(prFwd && firstOfTgt && !this.pracSeen[prFwd.idx]){ this.enterPractice(prFwd.idx); return; }
+    }
+  }
   if(this.singleQ){
     if(n>this.qCount) n = this.qCount;
     if(n<1) n = 1;
@@ -608,7 +888,7 @@ ExamEngine.prototype.grade = function(auto){
     var c = 0;
     cfg.questions.forEach(function(q){ if(q.seg===s && self.sel[q.n]===q.ans) c++; });
     var perSeg = cfg.questions.filter(function(q){return q.seg===s;}).length;
-    var name = cfg.segNames ? cfg.segNames[s] : '';
+    var name = self.segNameOf(s);
     return segLabel + ' ' + s + (name ? ' (' + name + ')' : '') + ': ' + c + '/' + perSeg;
   });
   el(this.p + 'ScoreDetail').textContent = (auto ? t('timeUp') : '') + segScore.join('  ·  ');
@@ -620,7 +900,7 @@ ExamEngine.prototype.grade = function(auto){
       lastSeg = item.seg;
       var seg = cfg.segments[item.seg];
       var tcard = document.createElement('div'); tcard.className = 'review-card';
-      var segName = cfg.segNames ? cfg.segNames[item.seg] : '';
+      var segName = self.segNameOf(item.seg);
       var thtml = '<div class="q-num">' + segLabel + ' ' + item.seg + (segName ? ' — ' + segName : '') + '</div>';
       thtml += '<p class="q-text jp" style="font-size:16px;margin:6px 0 8px"></p>';
       thtml += viTrHtml(seg, t('refTranslation') + segLabel + ' ' + item.seg);
@@ -631,7 +911,7 @@ ExamEngine.prototype.grade = function(auto){
 
     var card = document.createElement('div'); card.className = 'review-card';
     var isOk = self.sel[item.n] === item.ans;
-    var segName2 = cfg.segNames ? cfg.segNames[item.seg] : '';
+    var segName2 = self.segNameOf(item.seg);
     var html = '<div class="q-num">問題 ' + item.n + ' · ' + segLabel + ' ' + item.seg + (segName2 ? ' — ' + segName2 : '') + '</div>';
     html += '<p class="q-text jp" style="font-size:17px;margin:6px 0 10px"></p>';
     html += '<p style="margin:0 0 6px">' + t('yourAnswer') + '<strong>' + (self.sel[item.n] ? self.sel[item.n] + ' — ' : '未選択') + '</strong>' + (self.sel[item.n] ? '<span class="jp"></span>' : '') + '</p>';
@@ -714,7 +994,8 @@ ExamEngine.prototype.reset = function(){
     this.speaking = false;
     this.stopAudio();
   }
-  if(this.practice) this.pracPlays = {};
+  this.pracPlays = {}; this.pracSeen = {}; this.showingPractice = null;
+  this.revealed = {}; this.paused = false; this.audioKey = null; this.pendingSeek = null;
   var t = el(this.p+'Timer'); t.textContent = fmtT(this.remain); t.classList.remove('warn');
   el(this.p+'Result').classList.remove('show');
   el(this.p+'Review').innerHTML = '';
@@ -740,7 +1021,7 @@ ExamEngine.prototype.refreshPlayUI = function(){
 ExamEngine.prototype.refreshPracPlayUI = function(idx){
   var btn = el(this.p + 'pPlayBtn' + idx), st = el(this.p + 'pPlayState' + idx);
   if(!btn || !st) return;
-  if(this.speaking && this.audioQ===-(idx+1)){ btn.disabled = true; st.textContent = '練習問題の音声を再生中…'; return; }
+  if(this.speaking && this.audioQ===-(idx+1)){ btn.disabled = this.mode !== 'practice'; st.textContent = this.paused ? '一時停止中（押すと再開）' : '練習問題の音声を再生中…'; return; }
   btn.disabled = false;
   if(this.speaking){ st.textContent = this.currentAudioLabel() + t('playingNow'); return; }
   st.textContent = (this.pracPlays[idx]||0)>0 ? (t('playedTimes') + this.pracPlays[idx] + t('timesSuffix') + t('replaySuffix')) : '練習問題の音声はまだ再生していません。何回でも聞けます。';
@@ -754,16 +1035,31 @@ ExamEngine.prototype.setPracPlayState = function(idx, msg){
 // Practice audio is replayable in both modes (it is a worked example, and its
 // own track announces the answer). Marked with a negative audioQ so the
 // per-question play UI never confuses it with a scored question's audio.
-ExamEngine.prototype.playPractice = function(idx){
-  if(!this.hasAudio || !this.practice) return;
+// Practice mode: pressing the playing audio's button pauses/resumes it
+// (pairs with the seek bar). Returns true when it handled the press.
+ExamEngine.prototype.togglePause = function(key){
+  if(this.mode !== 'practice' || !this.player || this.audioKey !== key) return false;
+  if(this.paused){ this.paused = false; try{ this.player.play(); }catch(e){} }
+  else { this.paused = true; try{ this.player.pause(); }catch(e){} }
+  this.refreshPlayUI();
+  return true;
+};
+
+ExamEngine.prototype.playPractice = function(idx, onEnded, auto){
+  if(!this.practice) return;
   var item = this.practice[idx];
   if(!item || !item.audio) return;
+  if(this.togglePause('prac' + idx)) return;
   if(this.speaking && this.audioQ===-(idx+1)) return;
+  if(!auto) this.cancelAuto();
   this.audioQ = -(idx+1);
   this.audioSeg = 0;
   var self = this;
   this._play({
+    key: 'prac' + idx,
     url: item.audio,
+    onEnded: onEnded || (this.mode === 'real' && this.showingPractice === idx
+      ? function(){ if(self.showingPractice === idx) self.exitPractice(); } : null),
     retryKey: this.id + '-prac' + idx,
     loadingLabel: '練習問題の音声',
     count: function(){ self.pracPlays[idx] = (self.pracPlays[idx]||0)+1; },
@@ -780,7 +1076,7 @@ ExamEngine.prototype.currentAudioLabel = function(){
 ExamEngine.prototype.refreshOnePlayUI = function(seg){
   var btn = el(this.p + 'playBtn' + seg), st = el(this.p + 'playState' + seg);
   if(!btn || !st) return;
-  if(this.speaking && this.audioSeg===seg && !this.audioQ){ btn.disabled = true; st.textContent = t('audioLabel') + ' ' + seg + '…'; return; }
+  if(this.speaking && this.audioSeg===seg && !this.audioQ){ btn.disabled = this.mode !== 'practice'; st.textContent = this.paused ? '一時停止中（押すと再開）' : t('audioLabel') + ' ' + seg + '…'; return; }
   if(this.mode==='real' && this.plays[seg]>=1){ btn.disabled = true; st.textContent = t('audioLabel') + ' ' + seg + t('playedOnceReal'); return; }
   btn.disabled = false;
   if(this.speaking){ st.textContent = this.currentAudioLabel() + t('playingNowSeg') + seg + '.'; return; }
@@ -790,7 +1086,7 @@ ExamEngine.prototype.refreshOnePlayUI = function(seg){
 ExamEngine.prototype.refreshOneQPlayUI = function(n){
   var btn = el(this.p + 'qPlayBtn' + n), st = el(this.p + 'qPlayState' + n);
   if(!btn || !st) return;
-  if(this.speaking && this.audioQ===n){ btn.disabled = true; st.textContent = t('questionWord') + ' ' + n + t('playingQAudio'); return; }
+  if(this.speaking && this.audioQ===n){ btn.disabled = this.mode !== 'practice'; st.textContent = this.paused ? '一時停止中（押すと再開）' : t('questionWord') + ' ' + n + t('playingQAudio'); return; }
   if(this.mode==='real' && (this.qPlays[n]||0)>=1){ btn.disabled = true; st.textContent = t('thisAudioPlayedOnce'); return; }
   btn.disabled = false;
   if(this.speaking){ st.textContent = this.currentAudioLabel() + t('playingNow'); return; }
@@ -814,16 +1110,20 @@ ExamEngine.prototype.stopAudio = function(){
     try{ old.onended = null; old.onerror = null; old.onplaying = null; old.pause(); try{ old.currentTime = 0; }catch(e2){} old.removeAttribute('src'); old.load(); }catch(e){}
   }
   this.speaking = false;
+  this.paused = false;
+  this.audioKey = null;
 };
 
 ExamEngine.prototype.playSegment = function(seg){
   if(typeof seg !== 'number') seg = this.cfg.questions[this.current-1].seg;
+  if(this.togglePause('seg' + seg)) return;
   if(this.speaking && this.audioSeg===seg && !this.audioQ) return;
   if(this.mode==='real' && this.plays[seg]>=1) return;
   this.audioSeg = seg;
   this.audioQ = 0;
   var self = this;
   this._play({
+    key: 'seg' + seg,
     url: this.cfg.segments[seg].mp3,
     retryKey: this.id + '-' + seg,
     loadingLabel: '音声 ' + seg,
@@ -832,15 +1132,18 @@ ExamEngine.prototype.playSegment = function(seg){
   });
 };
 
-ExamEngine.prototype.playQuestion = function(n, onEnded){
+ExamEngine.prototype.playQuestion = function(n, onEnded, auto){
   var item = this.cfg.questions[n-1];
   if(!item || !item.audio) return;
+  if(this.togglePause('q' + n)) return;
   if(this.speaking && this.audioQ===n) return;
+  if(!auto) this.cancelAuto();
   if(this.mode==='real' && (this.qPlays[n]||0)>=1) return;
   this.audioQ = n;
   this.audioSeg = 0;
   var self = this;
   this._play({
+    key: 'q' + n,
     url: item.audio,
     retryKey: this.id + '-q' + n,
     loadingLabel: '問題 ' + n + ' の音声',
@@ -856,7 +1159,23 @@ ExamEngine.prototype._play = function(o){
   this.stopAudio();
   var a = new Audio();
   this.player = a;
+  this.audioKey = o.key || null;
+  this.paused = false;
   this.speaking = true; this.refreshPlayUI();
+  var seekSelf = this;
+  function onSeekMeta(){
+    if(seekSelf.player !== a) return;
+    if(seekSelf.pendingSeek && seekSelf.pendingSeek.key === o.key && isFinite(a.duration) && a.duration > 0){
+      try{ a.currentTime = seekSelf.pendingSeek.frac * a.duration; }catch(e){}
+      seekSelf.pendingSeek = null;
+    }
+    if(o.key) seekSelf.updateSeek(o.key, a);
+  }
+  if(a.addEventListener){
+    a.addEventListener('timeupdate', function(){ if(seekSelf.player===a && o.key) seekSelf.updateSeek(o.key, a); });
+    a.addEventListener('loadedmetadata', onSeekMeta);
+    a.addEventListener('durationchange', onSeekMeta);
+  }
   var self = this;
   var counted = false;
   a.onplaying = function(){
@@ -866,7 +1185,8 @@ ExamEngine.prototype._play = function(o){
   };
   a.onended = function(){
     if(self.player!==a) return;
-    self.player = null; self.speaking = false;
+    if(o.key) self.updateSeek(o.key, a);
+    self.player = null; self.speaking = false; self.paused = false; self.audioKey = null;
     self.audioQ = 0;
     self.refreshPlayUI();
     if(o.onEnded) o.onEnded();
