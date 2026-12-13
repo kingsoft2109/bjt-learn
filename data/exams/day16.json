@@ -165,7 +165,7 @@
         "1,260万円",
         "1,380万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Số cũ trên bảng vs số đã đính chính trong hội thoại",
       "explain": "東京は480万円ではなく520万円に訂正 → 520+350+290+180=1,340万円.",
       "explain_en": "東京 was corrected from 480万円 to 520万円 → 520+350+290+180=1,340万円.",
@@ -181,7 +181,7 @@
         "名古屋支店",
         "福岡支店"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Chi nhánh cao nhất — theo số sau đính chính",
       "explain": "東京支店520万円が一番多い.",
       "explain_en": "東京支店520万円が一番多い.",
@@ -197,7 +197,7 @@
         "360万円",
         "240万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hiệu số phải tính theo số mới của Tokyo",
       "explain": "520−180=340万円； 300万円 là lấy số cũ 480−180.",
       "explain_en": "520−180=340万円; 300万円 comes from using the old figure, 480−180.",
@@ -213,7 +213,7 @@
         "9月",
         "10月"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Tháng sản xuất nhiều nhất trên biểu đồ",
       "explain": "9月180台が一番多い.",
       "explain_en": "9月180台が一番多い.",
@@ -229,7 +229,7 @@
         "430台",
         "470台"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Tổng đúng 3 tháng — không cộng tháng 10",
       "explain": "120+150+180=450台； 610台 là cộng cả tháng 10.",
       "explain_en": "120+150+180=450台; 610台 includes October as well.",
@@ -245,7 +245,7 @@
         "30台減った",
         "変わらない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Chiều thay đổi — tăng hay giảm",
       "explain": "180−160=20台の減少.",
       "explain_en": "180−160=20台の減少.",
@@ -261,7 +261,7 @@
         "まだ発行していないので、納品後に発行する",
         "発行しない"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ発行していない」— chưa phát hành",
       "explain": "請求書はまだ発行していませんので、納品後に発行いたします.",
       "explain_en": "請求書はまだ発行していませんので、納品後に発行いたします.",
@@ -277,7 +277,7 @@
         "11月末",
         "12月13日金曜日"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày giao hàng vs hạn thanh toán",
       "explain": "11月13日金曜日に納品する； 11月末 là hạn thanh toán, không phải ngày giao.",
       "explain_en": "11月13日金曜日に納品する; 11月末 is the payment deadline, not the delivery date.",
@@ -293,7 +293,7 @@
         "12月末まで",
         "期限はない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Hạn thanh toán vs ngày giao hàng",
       "explain": "お支払いは11月末までにお願いいたします.",
       "explain_en": "お支払いは11月末までにお願いいたします.",
@@ -309,7 +309,7 @@
         "11月18日午後2時",
         "11月19日午後2時"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Giờ họp cũ vs giờ họp mới sau khi đổi",
       "explain": "打ち合わせは午後2時からに変更になった； 午前10時 là giờ cũ trước khi đổi.",
       "explain_en": "打ち合わせは午後2時からに変更になった; 午前10時 is the old time before the change.",
@@ -325,7 +325,7 @@
         "11月19日午後2時",
         "11月19日午後5時"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Ngày về và giờ về — không ghép chéo",
       "explain": "11月19日木曜日の午後5時の新幹線で帰る； 午後2時 ngày 19 là giờ họp đã đổi (ở lựa chọn C của câu 10), không phải giờ tàu.",
       "explain_en": "11月19日木曜日の午後5時の新幹線で帰る; 午後2時 on the 19th is the changed meeting time (in option C of question 10), not the train time.",
@@ -341,7 +341,7 @@
         "取引先の会社",
         "自宅"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Nơi ở ghi trong đơn và được xác nhận trong hội thoại",
       "explain": "宿泊はホテルAの予定です.",
       "explain_en": "宿泊はホテルAの予定です.",
