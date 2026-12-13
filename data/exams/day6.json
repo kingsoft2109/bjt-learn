@@ -45,7 +45,7 @@
         "11月13日",
         "11月14日"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày mới vs ngày cũ đã đổi",
       "explain": "Lịch mới là 11月17日（火）10時；11月10日 là lịch cũ đã đổi, 11月13日 là hạn liên hệ khi không tham dự.",
       "explain_en": "The new schedule is 11月17日（火）10時; 11月10日 is the old schedule that was changed, 11月13日 is the deadline to contact them if you cannot attend.",
@@ -61,7 +61,7 @@
         "11月10日までに提出する",
         "新しい日程の3日前までに人事部へ提出する"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Hạn nộp = 3 ngày trước ngày mới",
       "explain": "資料は研修の3日前までに人事部へ提出；資料 đã nộp cho lịch cũ vẫn dùng được, không phải nộp lại.",
       "explain_en": "資料は研修の3日前までに人事部へ提出; the materials submitted for the old schedule can still be used, they do not need to be submitted again.",
@@ -77,7 +77,7 @@
         "連絡は不要だ",
         "会場を変更する"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Không tham dự → liên hệ人事部 trước 11月13日",
       "explain": "参加できない方は11月13日（金）までに人事部まで連絡.",
       "explain_en": "参加できない方は11月13日（金）までに人事部まで連絡 — Anyone who cannot attend should contact the HR department by 11月13日（金）.",
@@ -93,7 +93,7 @@
         "事前に申請が必要だ",
         "上限は5,000円だ"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Taxi cần申請 trước (ただし)",
       "explain": "タクシーは事前の申請が必要；交通費 nói chung mới là 実費精算.",
       "explain_en": "タクシーは事前の申請が必要; general transportation expenses are the ones settled at actual cost (実費精算).",
@@ -109,7 +109,7 @@
         "参加者名簿のみ",
         "事前申請書"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Vượt 5,000円 → cần cả hai giấy tờ",
       "explain": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要；6,000円 đã vượt ngưỡng.",
       "explain_en": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要; 6,000円 has already exceeded the threshold.",
@@ -125,7 +125,7 @@
         "出張終了後1か月以内",
         "出張終了後2週間以内に経理部へ提出する"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Hạn nộp精算書 = 2 tuần sau chuyến đi",
       "explain": "精算書は出張終了後2週間以内に経理部へ提出；không có領収書 thì không được精算.",
       "explain_en": "精算書は出張終了後2週間以内に経理部へ提出; without a 領収書, expenses cannot be reimbursed (精算).",
@@ -141,7 +141,7 @@
         "来年1月",
         "まだ決まっていない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày họp vs ngày phát hành",
       "explain": "発売日は12月1日を予定；10月28日 là ngày họp, 来年1月 là thời điểm検討関西.",
       "explain_en": "発売日は12月1日を予定; 10月28日 is the meeting date, 来年1月 is when 関西 will be considered.",
@@ -157,7 +157,7 @@
         "まだ最終承認を受けていない",
         "広報部が承認した"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ〜ていない」— chưa được duyệt cuối",
       "explain": "パッケージデザインはまだ最終承認を受けていない；chỉ khi承認が得られ次第広報部 mới作成発表資料.",
       "explain_en": "パッケージデザインはまだ最終承認を受けていない; only 承認が得られ次第 will 広報部 create the announcement materials.",
@@ -173,7 +173,7 @@
         "関西のみ",
         "関東と関西同時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Trước mắt chỉ関東；関西 mới là検討",
       "explain": "まず関東のみ；関西は来年1月以降に検討, không phải bán đồng thời.",
       "explain_en": "まず関東のみ; 関西は来年1月以降に検討 — it will not be sold at the same time.",
@@ -189,7 +189,7 @@
         "1,300万円",
         "1,260万円"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Cộng 3 tháng của quý 3 (420+380+460)",
       "explain": "420 + 380 + 460 = 1,260万円；1,150万円 là quý trước, không phải quý 3.",
       "explain_en": "420 + 380 + 460 = 1,260万円; 1,150万円 is the previous quarter, not Q3.",
@@ -205,7 +205,7 @@
         "関東は300万円だった",
         "九州が最も大きい"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Gắn đúng số với đúng khu vực",
       "explain": "九州 tăng 50万円 so với quý trước；lớn nhất là関東580万円, 300万円 là九州.",
       "explain_en": "九州 increased by 50万円 compared with the previous quarter; the largest is 関東 at 580万円, and 300万円 is 九州.",
@@ -221,7 +221,7 @@
         "関西の新店舗計画はまだ承認を得ていないので、売上見込みに含めていない",
         "営業担当の追加は関西である"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ承認を得ていないため含めていない」",
       "explain": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない；営業担当追加 là九州, 重点 gồm九州の新規開拓.",
       "explain_en": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない; the additional sales staff is for 九州, and the focus includes 九州の新規開拓.",
