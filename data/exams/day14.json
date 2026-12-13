@@ -161,7 +161,7 @@
         "100個",
         "160個"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Số đã đặt vs số đã gửi vs số còn lại",
       "explain": "注文は100個；60個 là số đã発送, 40個 là số còn lại.",
       "explain_en": "注文は100個; 60個 is the number already 発送, and 40個 is the number remaining.",
@@ -177,7 +177,7 @@
         "11月19日木曜日",
         "まだ決まっていない"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hạn giao phần còn lại",
       "explain": "残り40個は11月16日月曜日までにお届けする.",
       "explain_en": "残り40個は11月16日月曜日までにお届けする.",
@@ -193,7 +193,7 @@
         "送らないことになった",
         "商品と一緒に送った"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ送っていない」— 見積書 chưa gửi",
       "explain": "見積書はまだ送っていないので、金額を確認してから送る.",
       "explain_en": "見積書はまだ送っていないので、金額を確認してから送る.",
@@ -209,7 +209,7 @@
         "12月4日金曜日の午後4時",
         "12月2日水曜日の午前11時"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Lịch cũ vs lịch mới + hai sự kiện cùng ngày",
       "explain": "社内説明会 đổi từ 12月2日水曜日午後2時 sang 12月4日金曜日午前11時；午後4時 cùng ngày là商品研修, không phải説明会.",
       "explain_en": "社内説明会 changed from 12月2日水曜日午後2時 to 12月4日金曜日午前11時; 午後4時 on the same day is the 商品研修, not the 説明会.",
@@ -225,7 +225,7 @@
         "承認がまだ得られていないので当日は概要のみの説明になる",
         "商品研修は中止になった"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "「まだ承認を得ていない」— chưa được duyệt thì chỉ giải thích 概要",
       "explain": "資料はまだ承認を得ていないので当日は概要のみ；資料 sẽ gửi sau khi承認が下りてから.",
       "explain_en": "資料はまだ承認を得ていないので当日は概要のみ; 資料 will be sent after 承認が下りてから.",
@@ -241,7 +241,7 @@
         "12月2日水曜日の午後2時",
         "12月2日水曜日の午後4時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép chéo giờ của hai sự kiện cùng ngày",
       "explain": "商品研修 giữ nguyên 12月4日金曜日午後4時；午前11時 cùng ngày là社内説明会 đã dời tới.",
       "explain_en": "商品研修 remains unchanged at 12月4日金曜日午後4時; 午前11時 on the same day is the 社内説明会 that was moved there.",
@@ -257,7 +257,7 @@
         "120個",
         "320個"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Đã xuất vs còn lại vs tổng số",
       "explain": "全200個のうち出荷済み120個；80 là số còn lại, 200 là tổng số.",
       "explain_en": "全200個のうち出荷済み120個; 80 is the number remaining, and 200 is the total number.",
@@ -273,7 +273,7 @@
         "80個",
         "40個"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Gắn đúng số với đúng đối tượng",
       "explain": "残りは80個；120 là số đã出荷, 200 là tổng số.",
       "explain_en": "残りは80個; 120 is the number already 出荷, and 200 is the total number.",
@@ -289,7 +289,7 @@
         "契約しないことになった",
         "出荷と一緒に結んだ"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ結んでいない」— 契約書 chưa ký",
       "explain": "契約書はまだ結んでいない、金額が決まり次第結ぶ.",
       "explain_en": "契約書はまだ結んでいない、金額が決まり次第結ぶ.",
@@ -305,7 +305,7 @@
         "12月7日月曜日、午前10時から午後3時まで、本社5階の会議室B",
         "12月9日水曜日、午後3時から午後5時まで、本社5階の会議室B"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Ghép đúng ngày + giờ + địa điểm; 12月7日 là hạn đăng ký",
       "explain": "研修は12月9日水曜日午前10時から午後3時まで、本社5階の会議室B；12月7日 là hạn申し込み, không phải ngày研修.",
       "explain_en": "研修は12月9日水曜日午前10時から午後3時まで、本社5階の会議室B; 12月7日 is the application deadline, not the training date.",
@@ -321,7 +321,7 @@
         "12月9日水曜日",
         "申し込みは不要"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Hạn đăng ký vs ngày tổ chức研修",
       "explain": "申し込みは12月7日月曜日まで；12月9日 là ngày研修, 参加費は無料 nhưng vẫn cần申し込み.",
       "explain_en": "申し込みは12月7日月曜日まで; 12月9日 is the training date, and 参加費は無料 but an application is still required.",
@@ -337,7 +337,7 @@
         "申し込み時に送る",
         "配らないことになった"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ用意できていない」— 資料 chưa chuẩn bị xong",
       "explain": "資料はまだ用意できていないので当日会場で配る.",
       "explain_en": "資料はまだ用意できていないので当日会場で配る.",
