@@ -153,7 +153,7 @@
         "900万円",
         "1,360万円"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Cộng đúng quý — tháng 10 thuộc quý 4",
       "explain": "320+280+350=950万円； 860万円 là quý trước, 1,360万円 là cộng nhầm cả tháng 10 (quý 4).",
       "explain_en": "320+280+350=950万円; 860万円 is the previous quarter, 1,360万円 is mistakenly adding October (Q4) as well.",
@@ -169,7 +169,7 @@
         "10月",
         "9月"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "Cao nhất trong quý 3 — không tính tháng 10",
       "explain": "Trong quý 3, cao nhất là 9月 350万円； 10月 410万円 cao hơn nhưng thuộc quý 4, không tính.",
       "explain_en": "In Q3, the highest is September at 350万円; October at 410万円 is higher but belongs to Q4, so it does not count.",
@@ -185,7 +185,7 @@
         "410万円増加した",
         "変わらなかった"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Mức tăng = quý này − quý trước",
       "explain": "950−860=90万円増加； 410万円 là doanh số tháng 10, không phải mức tăng.",
       "explain_en": "950−860=90万円 increase; 410万円 is October's sales, not the increase.",
@@ -201,7 +201,7 @@
         "11月11日午後3時",
         "11月9日午前10時"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Lịch cũ trong bảng vs lịch mới trong hội thoại",
       "explain": "Lịch mới là 水曜日午後3時； 火曜日午後2時 là lịch cũ trong bảng, 午前9時 thứ Tư là 工場見学.",
       "explain_en": "The new schedule is Wednesday at 3 p.m.; Tuesday at 2 p.m. is the old schedule in the table, and Wednesday at 9 a.m. is the factory tour (工場見学).",
@@ -217,7 +217,7 @@
         "資料は当日までに承認される",
         "承認がまだ得られていないので口頭での説明のみになる"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "「まだ承認を得ていない」— chưa được duyệt",
       "explain": "資料はまだ承認を得ていないので当日は口頭のみ； tài liệu sẽ gửi sau khi 承認が下りてから.",
       "explain_en": "資料はまだ承認を得ていないので当日は口頭のみ; the materials will be sent after approval is granted — 承認が下りてから.",
@@ -233,7 +233,7 @@
         "11月11日午後3時",
         "11月9日午前10時"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Mục không đổi vs mục đã dời trong cùng ngày",
       "explain": "工場見学 giữ nguyên 水曜日午前9時； 午後3時 cùng ngày là 会議 với B社 đã dời tới.",
       "explain_en": "工場見学 stays unchanged on Wednesday at 9 a.m.; 3 p.m. the same day is the meeting with B社 that was moved there.",
@@ -249,7 +249,7 @@
         "270,000円",
         "300,000円"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Tính lại tổng sau khi đổi số lượng",
       "explain": "A 120,000円 + B 100×1,500=150,000円 = 270,000円； 240,000円 là tổng trong email trước khi đổi.",
       "explain_en": "A 120,000円 + B 100×1,500=150,000円 = 270,000円; 240,000円 was the total in the email before the change.",
@@ -265,7 +265,7 @@
         "11月6日",
         "11月8日"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "Ngày giao cũ trong email vs ngày giao mới",
       "explain": "納期 đổi từ 11月5日 (trong email) sang 11月7日.",
       "explain_en": "納期 changes from 11月5日 (in the email) to 11月7日.",
@@ -281,7 +281,7 @@
         "注文と一緒に送った",
         "まだ発行していないので、納品後に発行する"
       ],
-      "ans": "D",
+      "ans": "4",
       "trap": "「まだ発行していない」— chưa phát hành",
       "explain": "請求書はまだ発行していないので、納品後に発行する.",
       "explain_en": "請求書はまだ発行していないので、納品後に発行する。 — The invoice has not yet been issued, so it will be issued after delivery.",
@@ -297,7 +297,7 @@
         "2,500円",
         "まだ決まっていない"
       ],
-      "ans": "A",
+      "ans": "1",
       "trap": "Giá cũ trong memo vs giá mới",
       "explain": "価格 đổi từ 3,000円 (trong memo) sang 2,800円 vì 競合の価格.",
       "explain_en": "価格 changes from 3,000円 (in the memo) to 2,800円 because of 競合の価格.",
@@ -313,7 +313,7 @@
         "まず関東のみで、関西は来年1月以降に検討する",
         "全国で同時発売する"
       ],
-      "ans": "C",
+      "ans": "3",
       "trap": "Bán đồng thời vs bán theo giai đoạn",
       "explain": "まず関東のみ； 関西は来年1月以降に検討 — không bán đồng thời như memo ghi.",
       "explain_en": "まず関東のみ; 関西は来年1月以降に検討 — not sold simultaneously as the memo states.",
@@ -329,7 +329,7 @@
         "発表は中止になった",
         "広告資料は不要になった"
       ],
-      "ans": "B",
+      "ans": "2",
       "trap": "「まだ承認を得ていない」— chưa được duyệt",
       "explain": "広告資料はまだ承認を得ていないため、承認が得られ次第発表する.",
       "explain_en": "広告資料はまだ承認を得ていないため、承認が得られ次第発表する。 — The advertising materials have not yet received approval, so they will be announced as soon as approval is obtained.",
