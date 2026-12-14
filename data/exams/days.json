@@ -1401,55 +1401,67 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 場面把握（展示会のブース）",
+     "title": "セット1 — 場面把握",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 発言聴解（顧客訪問・アポイント）",
+     "title": "セット2 — 発言聴解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴解（新商品の検品）",
-     "mp3": "assets/ngay27-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴解（銀行融資の申し込み）",
-     "mp3": "assets/ngay27-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/day27-L1-q1.mp3",
-     "assets/day27-L1-q2.mp3",
-     "assets/day27-L1-q3.mp3",
-     "assets/day27-L2-q4.mp3",
-     "assets/day27-L2-q5.mp3",
-     "assets/day27-L2-q6.mp3",
-     "assets/ngay27-doan3.mp3",
-     "assets/ngay27-doan4.mp3"
+     "assets/day27-q1-v2.mp3",
+     "assets/day27-q10-v2.mp3",
+     "assets/day27-q11-v2.mp3",
+     "assets/day27-q12-v2.mp3",
+     "assets/day27-q2-v2.mp3",
+     "assets/day27-q3-v2.mp3",
+     "assets/day27-q4-v2.mp3",
+     "assets/day27-q5-v2.mp3",
+     "assets/day27-q6-v2.mp3",
+     "assets/day27-q7-v2.mp3",
+     "assets/day27-q8-v2.mp3",
+     "assets/day27-q9-v2.mp3",
+     "assets/day27-ren1.mp3",
+     "assets/day27-ren2.mp3",
+     "assets/day27-ren3.mp3",
+     "assets/day27-ren4.mp3"
     ],
     "images": [
      "assets/day27-L1a-scene.jpg",
      "assets/day27-L1b-scene.jpg",
      "assets/day27-L1c-scene.jpg",
+     "assets/day27-ren1-scene.jpg",
      "assets/day27-seg2-q4.jpg",
      "assets/day27-seg2-q5.jpg",
      "assets/day27-seg2-q6.jpg",
-     "assets/day27-seg3-q7.jpg",
-     "assets/day27-seg3-q8.jpg",
-     "assets/day27-seg3-q9.jpg",
-     "assets/day27-seg4-q10.jpg",
-     "assets/day27-seg4-q11.jpg",
-     "assets/day27-seg4-q12.jpg"
+     "assets/mock7-L3g-scene.jpg",
+     "assets/mock8-L2-ren-scene.jpg",
+     "assets/mock8-L3a-scene.jpg",
+     "assets/mock8-L3b-scene.jpg",
+     "assets/mock8-L3c-scene.jpg",
+     "assets/mock8-L3d-scene.jpg",
+     "assets/mock8-L3e-scene.jpg",
+     "assets/mock8-L3f-scene.jpg",
+     "assets/mock9-L3-ren-scene.jpg"
     ]
    },
    "dataUrl": "data/exams/day27.json",
    "hasJs": false,
-   "sizeBytes": 39377
+   "sizeBytes": 67613
   },
   {
    "day": 28,
@@ -1472,22 +1484,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 語彙・文法：社内連絡 — 新製品発表会のプレゼン資料について",
+     "title": "セット1 — 語彙・文法",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 表現読解：会話の穴埋め — 新製品キャンペーン",
+     "title": "セット2 — 表現読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合読解：新聞記事 — 人気商品の自主回収について",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合読解：社内メール — A社向け商品の配送遅れについて",
+     "title": "セット4 — 総合読解",
      "mp3": null
     }
    ],
@@ -1498,7 +1510,7 @@
    },
    "dataUrl": "data/exams/day28.json",
    "hasJs": false,
-   "sizeBytes": 37784
+   "sizeBytes": 82105
   },
   {
    "day": 29,
@@ -1521,38 +1533,59 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 状況把握（出張の予定変更 + 経費精算）",
-     "mp3": "assets/ngay29-doan1.mp3"
+     "title": "セット1 — 状況把握",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 資料聴読解（新オフィス用備品カタログ）",
-     "mp3": "assets/ngay29-doan2.mp3"
+     "title": "セット2 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴読解（採用面接スケジュール + 人事部メモ）",
-     "mp3": "assets/ngay29-doan3.mp3"
+     "title": "セット3 — 総合聴読解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 状況把握（プリンターの不具合 — クレームの電話）",
-     "mp3": "assets/ngay29-doan4.mp3"
+     "title": "セット4 — 状況把握",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay29-doan1.mp3",
-     "assets/ngay29-doan2.mp3",
-     "assets/ngay29-doan3.mp3",
-     "assets/ngay29-doan4.mp3"
+     "assets/day29-q1-v2.mp3",
+     "assets/day29-q10-v2.mp3",
+     "assets/day29-q11-v2.mp3",
+     "assets/day29-q12-v2.mp3",
+     "assets/day29-q2-v2.mp3",
+     "assets/day29-q3-v2.mp3",
+     "assets/day29-q4-v2.mp3",
+     "assets/day29-q5-v2.mp3",
+     "assets/day29-q6-v2.mp3",
+     "assets/day29-q7-v2.mp3",
+     "assets/day29-q8-v2.mp3",
+     "assets/day29-q9-v2.mp3",
+     "assets/day29-ren1.mp3",
+     "assets/day29-ren2.mp3",
+     "assets/day29-ren3.mp3",
+     "assets/day29-ren4.mp3"
     ],
-    "images": []
+    "images": [
+     "assets/mock7-LR1-Q26-scene.jpg",
+     "assets/mock7-LR1-Q27-scene.jpg",
+     "assets/mock7-LR1-Q28-scene.jpg",
+     "assets/mock7-LR1-Q29-scene.jpg",
+     "assets/mock7-LR1-Q30-scene.jpg",
+     "assets/mock8-LR1-Q26-scene.jpg",
+     "assets/mock8-LR1-renshu-scene.jpg",
+     "assets/mock9-LR1-renshu-scene.jpg"
+    ]
    },
    "dataUrl": "data/exams/day29.json",
    "hasJs": false,
-   "sizeBytes": 37422
+   "sizeBytes": 70038
   },
   {
    "day": 30,
@@ -1575,49 +1608,67 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 場面把握（スーパーのレジ前）",
+     "title": "セット1 — 場面把握",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 発言聴解（電話応対・取次ぎ・伝言）",
+     "title": "セット2 — 発言聴解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合聴解（見積り・価格交渉）",
-     "mp3": "assets/ngay30-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合聴解（契約・請求・支払い条件）",
-     "mp3": "assets/ngay30-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/day30-L1-q1.mp3",
-     "assets/day30-L1-q2.mp3",
-     "assets/day30-L1-q3.mp3",
-     "assets/day30-L2-q4.mp3",
-     "assets/day30-L2-q5.mp3",
-     "assets/day30-L2-q6.mp3",
-     "assets/ngay30-doan3.mp3",
-     "assets/ngay30-doan4.mp3"
+     "assets/day30-q1-v2.mp3",
+     "assets/day30-q10-v2.mp3",
+     "assets/day30-q11-v2.mp3",
+     "assets/day30-q12-v2.mp3",
+     "assets/day30-q2-v2.mp3",
+     "assets/day30-q3-v2.mp3",
+     "assets/day30-q4-v2.mp3",
+     "assets/day30-q5-v2.mp3",
+     "assets/day30-q6-v2.mp3",
+     "assets/day30-q7-v2.mp3",
+     "assets/day30-q8-v2.mp3",
+     "assets/day30-q9-v2.mp3",
+     "assets/day30-ren1.mp3",
+     "assets/day30-ren2.mp3",
+     "assets/day30-ren3.mp3",
+     "assets/day30-ren4.mp3"
     ],
     "images": [
      "assets/day30-L1a-scene.jpg",
      "assets/day30-L1b-scene.jpg",
      "assets/day30-L1c-scene.jpg",
+     "assets/day30-ren1-scene.jpg",
      "assets/day30-seg2-q4.jpg",
      "assets/day30-seg2-q5.jpg",
-     "assets/day30-seg2-q6.jpg"
+     "assets/day30-seg2-q6.jpg",
+     "assets/mock7-L2-ren-scene.jpg",
+     "assets/mock7-L3-ren-scene.jpg",
+     "assets/mock7-L3a-scene.jpg",
+     "assets/mock7-L3b-scene.jpg",
+     "assets/mock7-L3c-scene.jpg",
+     "assets/mock7-L3d-scene.jpg",
+     "assets/mock7-L3e-scene.jpg",
+     "assets/mock7-L3f-scene.jpg",
+     "assets/mock8-L3-ren-scene.jpg"
     ]
    },
    "dataUrl": "data/exams/day30.json",
    "hasJs": false,
-   "sizeBytes": 44204
+   "sizeBytes": 68247
   },
   {
    "day": 31,
@@ -1640,22 +1691,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 語彙・文法：社内連絡 — 備品の発注手続きの変更について",
+     "title": "セット1 — 語彙・文法",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 表現読解：会話の穴埋め — 顧客訪問・アポイント",
+     "title": "セット2 — 表現読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 総合読解：掲示 — 新製品展示会のご案内",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 総合読解：報告書 — 社内システムの障害に関する調査報告",
+     "title": "セット4 — 総合読解",
      "mp3": null
     }
    ],
@@ -1666,7 +1717,7 @@
    },
    "dataUrl": "data/exams/day31.json",
    "hasJs": false,
-   "sizeBytes": 36250
+   "sizeBytes": 76766
   },
   {
    "day": 32,
