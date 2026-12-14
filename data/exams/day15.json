@@ -1,325 +1,619 @@
 {
-  "id": "day15",
-  "type": "dokkai",
-  "title": "第15回 — 練習 <span class=\"jp\">読解</span>",
-  "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月10日（火）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 語彙・文法：社内連絡 — 新オフィスへの移転について",
-      "desc": "新オフィスへの移転についての社内通知 — 各文の（　　）に入る最も正しい語句を選びましょう：〜にあたって、何とぞ、謙譲語の お知らせいたします。",
-      "subject": "社内連絡：新オフィスへの移転について",
-      "body": "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。",
-      "vi": [
-        "Từ ngày 1 tháng sau, công ty sẽ chuyển sang văn phòng mới. Nhân dịp chuyển văn phòng, chúng tôi xin phép tạm dừng hoạt động. Chúng tôi thành thật xin lỗi vì sự bất tiện này và rất mong nhận được sự thông cảm của quý vị.",
-        "Ngoài ra, địa chỉ sau khi chuyển văn phòng sẽ được thông báo qua email nội bộ vào tuần tới."
-      ],
-      "en": [
-        "From the 1st of next month, the company will move to a new office. On the occasion of the office relocation, we will temporarily suspend operations. We sincerely apologize for this inconvenience and greatly appreciate your understanding.",
-        "In addition, the address after the relocation will be announced by internal email next week."
-      ],
-      "ja": [
-        "来月1日より、当社は新しい事務所へ移転いたします。事務所移転に伴い、一時的に業務を休止させていただきます。ご不便をおかけし誠に申し訳ございませんが、ご理解のほどよろしくお願いいたします。",
-        "なお、移転後の住所は来週、社内メールでお知らせします。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 短文読解：社内メール — 10月度 売上報告",
-      "desc": "3支店の10月の売上報告と11月の予測 — 数字ごとに項目名（10月の実績／11月の予測）をメモに書いてから加減しましょう。札幌の計画は まだ社内承認を得ていない ので、予測には入れません。",
-      "subject": "件名：10月度 売上報告",
-      "body": "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
-      "vi": [
-        "Doanh số tháng 10: chi nhánh Tokyo 520 vạn yên, chi nhánh Osaka 410 vạn yên, chi nhánh Nagoya 360 vạn yên, tổng cộng 1.290 vạn yên, tăng 70 vạn yên so với tháng trước.",
-        "Dự báo doanh số tháng 11: chi nhánh Tokyo 550 vạn yên, chi nhánh Osaka 430 vạn yên, chi nhánh Nagoya 380 vạn yên, tổng cộng 1.360 vạn yên. Xin lưu ý, kế hoạch mở cửa hàng mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa tính vào dự báo tháng 11."
-      ],
-      "en": [
-        "October sales: Tokyo branch 520 ten thousand yen, Osaka branch 410 ten thousand yen, Nagoya branch 360 ten thousand yen, 1,290 ten thousand yen in total, an increase of 70 ten thousand yen compared with the previous month.",
-        "November sales forecast: Tokyo branch 550 ten thousand yen, Osaka branch 430 ten thousand yen, Nagoya branch 380 ten thousand yen, 1,360 ten thousand yen in total. Please note that the plan to open a new store in Sapporo has not yet been approved internally, so it is not included in the November forecast."
-      ],
-      "ja": [
-        "10月の売上：東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月より70万円増加しました。",
-        "11月の売上予測：東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新店舗開設の計画はまだ社内で承認されていないため、11月の予測には含まれていません。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 短文読解：報告書 — 新規事業報告書（オンライン相談窓口）",
-      "desc": "オンライン相談窓口の第3四半期報告書：420件は3か月の合計です（月ごとではありません）。受付時間は次期から延長され、土曜日は引き続き受け付けません。",
-      "subject": "2026年度第3四半期　新規事業報告書（抜粋）",
-      "body": "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。",
-      "vi": [
-        "Số lượt sử dụng cửa sổ tư vấn trực tuyến bắt đầu từ tháng 10 là tổng cộng 420 lượt trong 3 tháng. Mức độ hài lòng của người dùng cao, nên cửa sổ này sẽ được tiếp tục trong kỳ tới.",
-        "Ngoài ra, giờ tiếp nhận của cửa sổ hiện là các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều, nhưng từ kỳ tới sẽ kéo dài đến 7 giờ tối. Việc tiếp nhận vào thứ Bảy, kỳ tới cũng sẽ không thực hiện.",
-        "Vì có nhiều ý kiến của người dùng mong muốn được tư vấn vào buổi tối, nên đã đi đến quyết định kéo dài giờ tiếp nhận."
-      ],
-      "en": [
-        "The number of uses of the online consultation desk, which started in October, was a total of 420 uses over 3 months. User satisfaction is high, so this desk will be continued in the next period.",
-        "In addition, the desk's current reception hours are on weekdays from 9 a.m. to 5 p.m., but from the next period they will be extended until 7 p.m. Reception on Saturdays will not be provided in the next period either.",
-        "Because there were many opinions from users wishing to receive consultations in the evening, it was decided to extend the reception hours."
-      ],
-      "ja": [
-        "10月に開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度が高いため、この窓口は来期も継続します。",
-        "なお、窓口の現在の受付時間は平日の午前9時から午後5時までですが、来期からは午後7時まで延長します。土曜日の受付は来期も行いません。",
-        "利用者から夜間に相談したいという意見が多かったため、受付時間を延長することになりました。"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 社内規定：テレワークの利用について",
-      "desc": "在宅勤務についての社内規則 — ただし（繁忙期の例外）の文、申請期限 前日の午後5時まで、連絡手段 社内チャット（電話は緊急時のみ）に注意しましょう。",
-      "subject": "社内規定：テレワークの利用について（抜粋）",
-      "body": "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。",
-      "vi": [
-        "1. Làm việc từ xa có thể sử dụng tối đa 2 ngày mỗi tuần. Tuy nhiên, trong mùa bận rộn của dự án thì tối đa 1 ngày mỗi tuần.",
-        "2. Khi muốn sử dụng làm việc từ xa, vui lòng đăng ký với cấp trên trước 5 giờ chiều ngày hôm trước. Nếu đăng ký trễ, sẽ không được sử dụng làm việc từ xa.",
-        "3. Việc liên lạc trong khi làm việc từ xa, vui lòng thực hiện qua chat nội bộ. Liên lạc bằng điện thoại chỉ giới hạn trong trường hợp khẩn cấp."
-      ],
-      "en": [
-        "1. Remote work may be used for up to 2 days per week. However, during the busy season for a project, it is up to 1 day per week.",
-        "2. When you wish to use remote work, please apply to your supervisor by 5 p.m. on the previous day. If you apply late, you will not be able to use remote work.",
-        "3. Communication while working remotely should be carried out via internal chat. Communication by telephone is limited to emergencies only."
-      ],
-      "ja": [
-        "1．在宅勤務は週に最大2日まで利用できます。ただし、プロジェクトの繁忙期は週に最大1日までです。",
-        "2．在宅勤務を利用したい場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、在宅勤務を利用できません。",
-        "3．在宅勤務中の連絡は、社内チャットで行ってください。電話での連絡は緊急の場合に限ります。"
-      ]
-    }
+ "id": "day15",
+ "type": "dokkai",
+ "title": "第15回 — 練習 <span class=\"jp\">読解</span>",
+ "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月10日（火）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "subject": "社内連絡：新オフィスへの移転について",
+   "body": "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。",
+   "vi": [
+    "Từ ngày 1 tháng sau, công ty sẽ chuyển sang văn phòng mới. Nhân dịp chuyển văn phòng, chúng tôi xin phép tạm dừng hoạt động. Chúng tôi thành thật xin lỗi vì sự bất tiện này và rất mong nhận được sự thông cảm của quý vị.",
+    "Ngoài ra, địa chỉ sau khi chuyển văn phòng sẽ được thông báo qua email nội bộ vào tuần tới."
+   ],
+   "en": [
+    "From the 1st of next month, the company will move to a new office. On the occasion of the office relocation, we will temporarily suspend operations. We sincerely apologize for this inconvenience and greatly appreciate your understanding.",
+    "In addition, the address after the relocation will be announced by internal email next week."
+   ],
+   "ja": [
+    "来月1日より、当社は新しい事務所へ移転いたします。事務所移転に伴い、一時的に業務を休止させていただきます。ご不便をおかけし誠に申し訳ございませんが、ご理解のほどよろしくお願いいたします。",
+    "なお、移転後の住所は来週、社内メールでお知らせします。"
+   ],
+   "format": "語彙・文法"
   },
-  "segNames": {
-    "1": "語彙・文法",
-    "2": "短文読解 — 売上報告",
-    "3": "短文読解 — 報告書",
-    "4": "社内規定 — テレワーク"
+  "2": {
+   "title": "セット2 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "件名：10月度 売上報告",
+   "body": "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 520 vạn yên, chi nhánh Osaka 410 vạn yên, chi nhánh Nagoya 360 vạn yên, tổng cộng 1.290 vạn yên, tăng 70 vạn yên so với tháng trước.",
+    "Dự báo doanh số tháng 11: chi nhánh Tokyo 550 vạn yên, chi nhánh Osaka 430 vạn yên, chi nhánh Nagoya 380 vạn yên, tổng cộng 1.360 vạn yên. Xin lưu ý, kế hoạch mở cửa hàng mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 520 ten thousand yen, Osaka branch 410 ten thousand yen, Nagoya branch 360 ten thousand yen, 1,290 ten thousand yen in total, an increase of 70 ten thousand yen compared with the previous month.",
+    "November sales forecast: Tokyo branch 550 ten thousand yen, Osaka branch 430 ten thousand yen, Nagoya branch 380 ten thousand yen, 1,360 ten thousand yen in total. Please note that the plan to open a new store in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上：東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月より70万円増加しました。",
+    "11月の売上予測：東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新店舗開設の計画はまだ社内で承認されていないため、11月の予測には含まれていません。"
+   ],
+   "format": "総合読解"
   },
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "移転に（　　）、業務を一時停止させていただきます。",
-      "opts": [
-        "あたり",
-        "あたっては",
-        "あたって",
-        "あたりに"
-      ],
-      "ans": "3",
-      "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với に theo nghĩa này",
-      "explain": "「〜にあたって」= nhân dịp, khi tiến hành việc gì (移転にあたって); 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với に theo nghĩa này; 「あたっては」 mang nghĩa điều kiện \"khi nói đến…\" (sai ngữ cảnh); 「あたりに」 không phải dạng đúng.",
-      "explain_en": "「〜にあたって」 = on the occasion of / when carrying something out (移転にあたって); 「あたり」 means \"per/approximately\" (1人あたり) and does not go with に in this meaning; 「あたっては」 carries a conditional meaning, \"when it comes to…\" (wrong context); 「あたりに」 is not the correct form.",
-      "explain_ja": "「〜にあたって」＝何かを行う際・その機会に（移転にあたって）という意味です。「あたり」は「1人あたり」のように「〜につき・およそ」を表し、この意味ではにとは続きません。「あたっては」は「〜については」という条件的な意味になり（文脈が違います）、「あたりに」は正しい形ではありません。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "ご不便をおかけしますが、（　　）ご理解のほどお願い申し上げます。",
-      "opts": [
-        "何とぞ",
-        "どうぞ",
-        "ぜひ",
-        "どうか"
-      ],
-      "ans": "1",
-      "trap": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng",
-      "explain": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng; 「どうぞ」 dùng với lời nhờ cụ thể (どうぞお越しください), 「ぜひ」 diễn tả mong muốn mạnh chứ không phải cụm xin thông cảm trang trọng, 「どうか」 không đi với お願い申し上げます theo dạng này.",
-      "explain_en": "「何とぞご理解のほどお願い申し上げます」 is a fixed phrase in formal documents; 「どうぞ」 is used with a specific request (どうぞお越しください), 「ぜひ」 expresses a strong wish rather than the formal phrase asking for understanding, and 「どうか」 does not go with お願い申し上げます in this form.",
-      "explain_ja": "「何とぞご理解のほどお願い申し上げます」は正式な文書の定型表現です。「どうぞ」は具体的な依頼に使い（どうぞお越しください）、「ぜひ」は強い希望を表すもので正式な理解を求める表現ではなく、「どうか」はこの形ではお願い申し上げますには続きません。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "移転後の住所は、来週、社内メールで（　　）いたします。",
-      "opts": [
-        "お知らせして",
-        "知らせ",
-        "お知らせになっ",
-        "お知らせ"
-      ],
-      "ans": "4",
-      "trap": "「お知らせいたします」 là khiêm nhường ngữ chuẩn; 「お〜になる」 là tôn kính ngữ, sai hướng",
-      "explain": "「お知らせいたします」 là dạng khiêm nhường ngữ chuẩn; A 「お知らせして…いたします」 sai ngữ pháp; B 「知らせ」 là thể thường, sai văn phong trang trọng; C 「お知らせになっ」 là dạng tôn kính ngữ dở dang, sai hướng.",
-      "explain_en": "「お知らせいたします」 is the standard humble form; A 「お知らせして…いたします」 is ungrammatical; B 「知らせ」 is the plain form and is wrong in formal style; C 「お知らせになっ」 is an incomplete honorific form and has the wrong direction.",
-      "explain_ja": "「お知らせいたします」が標準的な謙譲語です。A「お知らせして…いたします」は文法的に誤りです。B「知らせ」は普通体で、正式な文体には不適切です。C「お知らせになっ」は中途半端な尊敬語の形で、方向が違います。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "10月の売上合計はいくらですか。",
-      "opts": [
-        "1,220万円",
-        "1,290万円",
-        "1,360万円",
-        "1,320万円"
-      ],
-      "ans": "2",
-      "trap": "Cộng 3 chi nhánh tháng 10 (520+410+360); 1,360 là dự báo tháng 11, 1,220 là doanh số tháng 9 suy ra",
-      "explain": "520+410+360=1,290万円; 1,220万円 là doanh số tháng 9 suy ra (1,290−70), 1,360万円 là dự báo tháng 11, 1,320万円 là cộng nhầm tháng (550+410+360 — lấy số tháng 11 của東京).",
-      "explain_en": "520+410+360=1,290万円; 1,220万円 is September sales, derived as (1,290−70), 1,360万円 is the November forecast, and 1,320万円 is a total with the wrong month added (550+410+360 — taking 東京's November figure).",
-      "explain_ja": "520+410+360=1,290万円です。1,220万円は逆算した9月の売上（1,290−70）で、1,360万円は11月の予測、1,320万円は月を誤って合計したもの（550+410+360 ― 東京の11月の数字を使用）です。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "11月の見込みは、10月の実績と比べてどうなりますか。",
-      "opts": [
-        "70万円増える",
-        "70万円減る",
-        "140万円増える",
-        "変わらない"
-      ],
-      "ans": "1",
-      "trap": "1,360−1,290=70万円の増加; 140 là cộng gấp đôi mức tăng (70+70) — bẫy nhân đôi",
-      "explain": "1,360−1,290=70万円の増加; 140万円 là cộng gấp đôi mức tăng (70+70), bẫy nhân đôi.",
-      "explain_en": "1,360−1,290=70万円の増加; 140万円 is the increase doubled (70+70) — a doubling trap.",
-      "explain_ja": "1,360−1,290=70万円の増加です。140万円は増加分を2倍にしたもの（70+70）で、2倍の引っかけです。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "札幌の新規出店計画について正しいものはどれですか。",
-      "opts": [
-        "11月の見込みに含めている",
-        "すでに社内承認を得ている",
-        "11月の見込みに含めていない（まだ社内承認を得ていないため）",
-        "10月の売上に含めている"
-      ],
-      "ans": "3",
-      "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
-      "explain": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — bẫy \"chưa duyệt = không tính vào dự báo\".",
-      "explain_en": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — the trap \"not yet approved = not included in the forecast\".",
-      "explain_ja": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — 「まだ承認されていない＝見込みに含めない」という引っかけです。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "オンライン相談窓口について正しいものはどれですか。",
-      "opts": [
-        "来期は中止する",
-        "来期も継続する",
-        "利用件数は月420件",
-        "利用者の満足度は低い"
-      ],
-      "ans": "2",
-      "trap": "420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い",
-      "explain": "窓口は来期も継続する; 420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い.",
-      "explain_en": "窓口は来期も継続する; 420件 is the total for 3 months (an average of 140件/month), not 420件/month; 満足度は高い.",
-      "explain_ja": "窓口は来期も継続する。420件は3か月の合計（平均140件/月）であり、420件/月ではありません。満足度は高いです。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "来期からの受付時間はどうなりますか。",
-      "opts": [
-        "午前9時から午後5時まで",
-        "土曜日も受付する",
-        "24時間受付する",
-        "午前9時から午後7時まで"
-      ],
-      "ans": "4",
-      "trap": "来期からは午前9時から午後7時まで延長; 午後5時まで là giờ hiện tại, thứ Bảy vẫn không tiếp nhận",
-      "explain": "来期からは午前9時から午後7時までに延長; 午後5時まで là giờ hiện tại, 土曜日の受付は来期も行わない.",
-      "explain_en": "来期からは午前9時から午後7時までに延長; 午後5時まで is the current closing time, and 土曜日の受付は来期も行わない.",
-      "explain_ja": "来期からは午前9時から午後7時までに延長します。午後5時までは現在の終了時刻で、土曜日の受付は来期も行いません。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "受付時間を延長した理由は何ですか。",
-      "opts": [
-        "「夜間の相談を希望する」という利用者の声が多かったから",
-        "利用件数が少ないから",
-        "満足度が低いから",
-        "土曜日の受付を始めるため"
-      ],
-      "ans": "1",
-      "trap": "Lý do nêu thẳng trong bài: nhiều ý kiến muốn tư vấn buổi tối — không suy diễn từ件数 hay満足度",
-      "explain": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — phải giữ đúng lý do được nêu (nhu cầu buổi tối), không suy diễn từ件数 hay満足度.",
-      "explain_en": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — you must keep the exact reason given (demand in the evening), and not infer it from 件数 or 満足度.",
-      "explain_ja": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — 述べられた理由（夜間の需要）をそのまま押さえ、件数や満足度から推測してはいけません。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "テレワークは週に何日まで利用できますか。",
-      "opts": [
-        "週1日まで",
-        "週3日まで",
-        "週2日まで（ただし繁忙期は週1日まで）",
-        "制限はない"
-      ],
-      "ans": "3",
-      "trap": "Nguyên tắc 週2日まで + ngoại lệ ただし繁忙期は週1日まで — phải giữ cả hai vế, không tuyệt đối hóa vế nào",
-      "explain": "テレワークは週2日まで、ただし繁忙期は週1日まで — phải giữ cả hai vế (nguyên tắc + ngoại lệ), không tuyệt đối hóa vế nào; 週1日 chỉ là ngoại lệ繁忙期.",
-      "explain_en": "テレワークは週2日まで、ただし繁忙期は週1日まで — you must keep both parts (the principle + the exception) and not make either part absolute; 週1日 is only the 繁忙期 exception.",
-      "explain_ja": "テレワークは週2日まで、ただし繁忙期は週1日まで — 両方の部分（原則＋例外）を押さえ、どちらか一方を絶対化してはいけません。週1日は繁忙期の例外にすぎません。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "テレワークの申請について正しいものはどれですか。",
-      "opts": [
-        "当日の朝までに申請する",
-        "前日の午後5時までに上司に申請する",
-        "申請は不要",
-        "申請が遅れても利用できる"
-      ],
-      "ans": "2",
-      "trap": "Hạn đăng ký là 前日の午後5時まで; 申請が遅れた場合は利用できない",
-      "explain": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
-      "explain_en": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
-      "explain_ja": "前日の午後5時までに上司に申請する。申請が遅れた場合は利用できない。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "テレワーク中の連絡について正しいものはどれですか。",
-      "opts": [
-        "電話で連絡する",
-        "メールで連絡する",
-        "連絡は不要",
-        "社内チャットで行い、電話は緊急の場合に限る"
-      ],
-      "ans": "4",
-      "trap": "Kênh liên lạc chính là 社内チャット; 電話は緊急の場合に限る",
-      "explain": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
-      "explain_en": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
-      "explain_ja": "連絡は社内チャットで行い、電話は緊急の場合に限る."
-    }
-  ],
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は <span class=\"jp\">語彙・文法</span> — 新オフィスへの移転についての <span class=\"jp\">社内連絡</span> の穴埋め（<span class=\"jp\">〜にあたって</span>、<span class=\"jp\">何とぞ</span>、謙譲語の <span class=\"jp\">お知らせいたします</span>）。セット2は <span class=\"jp\">短文読解</span> — 3支店の10月の売上報告と11月の予測のメール。<span class=\"jp\">札幌</span> の出店計画は <span class=\"jp\">まだ社内承認を得ていない</span> ので予測に入れないことに注意。セット3は <span class=\"jp\">短文読解</span> — オンライン相談窓口の報告書（420件は3か月の合計、受付時間は次期から延長）。セット4は在宅勤務についての <span class=\"jp\">社内規定</span> — <span class=\"jp\">ただし</span>（例外）の文、申請期限、連絡手段に注意。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 読解 — 第15回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "約40分",
-    "format": "語彙・文法 · 短文読解（メール・報告書） · 社内規定"
+  "3": {
+   "title": "セット3 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "2026年度第3四半期　新規事業報告書（抜粋）",
+   "body": "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。",
+   "vi": [
+    "Số lượt sử dụng cửa sổ tư vấn trực tuyến bắt đầu từ tháng 10 là tổng cộng 420 lượt trong 3 tháng. Mức độ hài lòng của người dùng cao, nên cửa sổ này sẽ được tiếp tục trong kỳ tới.",
+    "Ngoài ra, giờ tiếp nhận của cửa sổ hiện là các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều, nhưng từ kỳ tới sẽ kéo dài đến 7 giờ tối. Việc tiếp nhận vào thứ Bảy, kỳ tới cũng sẽ không thực hiện.",
+    "Vì có nhiều ý kiến của người dùng mong muốn được tư vấn vào buổi tối, nên đã đi đến quyết định kéo dài giờ tiếp nhận."
+   ],
+   "en": [
+    "The number of uses of the online consultation desk, which started in October, was a total of 420 uses over 3 months. User satisfaction is high, so this desk will be continued in the next period.",
+    "In addition, the desk's current reception hours are on weekdays from 9 a.m. to 5 p.m., but from the next period they will be extended until 7 p.m. Reception on Saturdays will not be provided in the next period either.",
+    "Because there were many opinions from users wishing to receive consultations in the evening, it was decided to extend the reception hours."
+   ],
+   "ja": [
+    "10月に開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度が高いため、この窓口は来期も継続します。",
+    "なお、窓口の現在の受付時間は平日の午前9時から午後5時までですが、来期からは午後7時まで延長します。土曜日の受付は来期も行いません。",
+    "利用者から夜間に相談したいという意見が多かったため、受付時間を延長することになりました。"
+   ],
+   "format": "総合読解"
   },
-  "tips": "セット2では、数字ごとに項目名（9月は推定／10月の実績／11月の予測）をメモに書いてから加減しましょう。<span class=\"jp\">まだ〜ていない</span>が出たら、それに伴う結果を覚えておきましょう — 未承認なら予測に入れません。セット4では、<span class=\"jp\">ただし</span>の両面を押さえましょう：原則と繁忙期の例外です。",
-  "footerNote": "第15回 — 練習 読解：オフィス移転の社内通知、10月の売上報告メール、オンライン相談窓口の報告書、在宅勤務の規則。音声はありません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第15回の読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 文法、数値、規則が安定しています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 数値、条件、敬語に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "数値の読み方と条件文を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "4": {
+   "title": "セット4 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "社内規定：テレワークの利用について（抜粋）",
+   "body": "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。",
+   "vi": [
+    "1. Làm việc từ xa có thể sử dụng tối đa 2 ngày mỗi tuần. Tuy nhiên, trong mùa bận rộn của dự án thì tối đa 1 ngày mỗi tuần.",
+    "2. Khi muốn sử dụng làm việc từ xa, vui lòng đăng ký với cấp trên trước 5 giờ chiều ngày hôm trước. Nếu đăng ký trễ, sẽ không được sử dụng làm việc từ xa.",
+    "3. Việc liên lạc trong khi làm việc từ xa, vui lòng thực hiện qua chat nội bộ. Liên lạc bằng điện thoại chỉ giới hạn trong trường hợp khẩn cấp."
+   ],
+   "en": [
+    "1. Remote work may be used for up to 2 days per week. However, during the busy season for a project, it is up to 1 day per week.",
+    "2. When you wish to use remote work, please apply to your supervisor by 5 p.m. on the previous day. If you apply late, you will not be able to use remote work.",
+    "3. Communication while working remotely should be carried out via internal chat. Communication by telephone is limited to emergencies only."
+   ],
+   "ja": [
+    "1．在宅勤務は週に最大2日まで利用できます。ただし、プロジェクトの繁忙期は週に最大1日までです。",
+    "2．在宅勤務を利用したい場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、在宅勤務を利用できません。",
+    "3．在宅勤務中の連絡は、社内チャットで行ってください。電話での連絡は緊急の場合に限ります。"
+   ],
+   "format": "総合読解"
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "短文読解 — 売上報告",
+  "3": "短文読解 — 報告書",
+  "4": "社内規定 — テレワーク"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "移転に（　　）、業務を一時停止させていただきます。",
+   "opts": [
+    "あたり",
+    "あたっては",
+    "あたって",
+    "あたりに"
+   ],
+   "ans": "3",
+   "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với に theo nghĩa này",
+   "explain": "「〜にあたって」= nhân dịp, khi tiến hành việc gì (移転にあたって); 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với に theo nghĩa này; 「あたっては」 mang nghĩa điều kiện \"khi nói đến…\" (sai ngữ cảnh); 「あたりに」 không phải dạng đúng.",
+   "explain_en": "「〜にあたって」 = on the occasion of / when carrying something out (移転にあたって); 「あたり」 means \"per/approximately\" (1人あたり) and does not go with に in this meaning; 「あたっては」 carries a conditional meaning, \"when it comes to…\" (wrong context); 「あたりに」 is not the correct form.",
+   "explain_ja": "「〜にあたって」＝何かを行う際・その機会に（移転にあたって）という意味です。「あたり」は「1人あたり」のように「〜につき・およそ」を表し、この意味ではにとは続きません。「あたっては」は「〜については」という条件的な意味になり（文脈が違います）、「あたりに」は正しい形ではありません。",
+   "subject": "社内連絡：新オフィスへの移転について",
+   "body": "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。",
+   "lines": [
+    "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng sau, công ty sẽ chuyển sang văn phòng mới. Nhân dịp chuyển văn phòng, chúng tôi xin phép tạm dừng hoạt động. Chúng tôi thành thật xin lỗi vì sự bất tiện này và rất mong nhận được sự thông cảm của quý vị. Ngoài ra, địa chỉ sau khi chuyển văn phòng sẽ được thông báo qua email nội bộ vào tuần tới."
+   ],
+   "en": [
+    "From the 1st of next month, the company will move to a new office. On the occasion of the office relocation, we will temporarily suspend operations. We sincerely apologize for this inconvenience and greatly appreciate your understanding. In addition, the address after the relocation will be announced by internal email next week."
+   ],
+   "ja": [
+    "来月1日より、当社は新しい事務所へ移転いたします。事務所移転に伴い、一時的に業務を休止させていただきます。ご不便をおかけし誠に申し訳ございませんが、ご理解のほどよろしくお願いいたします。 なお、移転後の住所は来週、社内メールでお知らせします。"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "ご不便をおかけしますが、（　　）ご理解のほどお願い申し上げます。",
+   "opts": [
+    "何とぞ",
+    "どうぞ",
+    "ぜひ",
+    "どうか"
+   ],
+   "ans": "1",
+   "trap": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng",
+   "explain": "「何とぞご理解のほどお願い申し上げます」 là cụm cố định trong văn bản trang trọng; 「どうぞ」 dùng với lời nhờ cụ thể (どうぞお越しください), 「ぜひ」 diễn tả mong muốn mạnh chứ không phải cụm xin thông cảm trang trọng, 「どうか」 không đi với お願い申し上げます theo dạng này.",
+   "explain_en": "「何とぞご理解のほどお願い申し上げます」 is a fixed phrase in formal documents; 「どうぞ」 is used with a specific request (どうぞお越しください), 「ぜひ」 expresses a strong wish rather than the formal phrase asking for understanding, and 「どうか」 does not go with お願い申し上げます in this form.",
+   "explain_ja": "「何とぞご理解のほどお願い申し上げます」は正式な文書の定型表現です。「どうぞ」は具体的な依頼に使い（どうぞお越しください）、「ぜひ」は強い希望を表すもので正式な理解を求める表現ではなく、「どうか」はこの形ではお願い申し上げますには続きません。",
+   "subject": "社内連絡：新オフィスへの移転について",
+   "body": "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。",
+   "lines": [
+    "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng sau, công ty sẽ chuyển sang văn phòng mới. Nhân dịp chuyển văn phòng, chúng tôi xin phép tạm dừng hoạt động. Chúng tôi thành thật xin lỗi vì sự bất tiện này và rất mong nhận được sự thông cảm của quý vị. Ngoài ra, địa chỉ sau khi chuyển văn phòng sẽ được thông báo qua email nội bộ vào tuần tới."
+   ],
+   "en": [
+    "From the 1st of next month, the company will move to a new office. On the occasion of the office relocation, we will temporarily suspend operations. We sincerely apologize for this inconvenience and greatly appreciate your understanding. In addition, the address after the relocation will be announced by internal email next week."
+   ],
+   "ja": [
+    "来月1日より、当社は新しい事務所へ移転いたします。事務所移転に伴い、一時的に業務を休止させていただきます。ご不便をおかけし誠に申し訳ございませんが、ご理解のほどよろしくお願いいたします。 なお、移転後の住所は来週、社内メールでお知らせします。"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "移転後の住所は、来週、社内メールで（　　）いたします。",
+   "opts": [
+    "お知らせして",
+    "知らせ",
+    "お知らせになっ",
+    "お知らせ"
+   ],
+   "ans": "4",
+   "trap": "「お知らせいたします」 là khiêm nhường ngữ chuẩn; 「お〜になる」 là tôn kính ngữ, sai hướng",
+   "explain": "「お知らせいたします」 là dạng khiêm nhường ngữ chuẩn; A 「お知らせして…いたします」 sai ngữ pháp; B 「知らせ」 là thể thường, sai văn phong trang trọng; C 「お知らせになっ」 là dạng tôn kính ngữ dở dang, sai hướng.",
+   "explain_en": "「お知らせいたします」 is the standard humble form; A 「お知らせして…いたします」 is ungrammatical; B 「知らせ」 is the plain form and is wrong in formal style; C 「お知らせになっ」 is an incomplete honorific form and has the wrong direction.",
+   "explain_ja": "「お知らせいたします」が標準的な謙譲語です。A「お知らせして…いたします」は文法的に誤りです。B「知らせ」は普通体で、正式な文体には不適切です。C「お知らせになっ」は中途半端な尊敬語の形で、方向が違います。",
+   "subject": "社内連絡：新オフィスへの移転について",
+   "body": "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。",
+   "lines": [
+    "来月1日から、新オフィスへ移転することになりました。移転に（　　1　　）、業務を一時停止させていただきます。ご不便をおかけしますが、（　　2　　）ご理解のほどお願い申し上げます。なお、移転後の住所は、来週、社内メールで（　　3　　）いたします。"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng sau, công ty sẽ chuyển sang văn phòng mới. Nhân dịp chuyển văn phòng, chúng tôi xin phép tạm dừng hoạt động. Chúng tôi thành thật xin lỗi vì sự bất tiện này và rất mong nhận được sự thông cảm của quý vị. Ngoài ra, địa chỉ sau khi chuyển văn phòng sẽ được thông báo qua email nội bộ vào tuần tới."
+   ],
+   "en": [
+    "From the 1st of next month, the company will move to a new office. On the occasion of the office relocation, we will temporarily suspend operations. We sincerely apologize for this inconvenience and greatly appreciate your understanding. In addition, the address after the relocation will be announced by internal email next week."
+   ],
+   "ja": [
+    "来月1日より、当社は新しい事務所へ移転いたします。事務所移転に伴い、一時的に業務を休止させていただきます。ご不便をおかけし誠に申し訳ございませんが、ご理解のほどよろしくお願いいたします。 なお、移転後の住所は来週、社内メールでお知らせします。"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "10月の売上合計はいくらですか。",
+   "opts": [
+    "1,220万円",
+    "1,290万円",
+    "1,360万円",
+    "1,320万円"
+   ],
+   "ans": "2",
+   "trap": "Cộng 3 chi nhánh tháng 10 (520+410+360); 1,360 là dự báo tháng 11, 1,220 là doanh số tháng 9 suy ra",
+   "explain": "520+410+360=1,290万円; 1,220万円 là doanh số tháng 9 suy ra (1,290−70), 1,360万円 là dự báo tháng 11, 1,320万円 là cộng nhầm tháng (550+410+360 — lấy số tháng 11 của東京).",
+   "explain_en": "520+410+360=1,290万円; 1,220万円 is September sales, derived as (1,290−70), 1,360万円 is the November forecast, and 1,320万円 is a total with the wrong month added (550+410+360 — taking 東京's November figure).",
+   "explain_ja": "520+410+360=1,290万円です。1,220万円は逆算した9月の売上（1,290−70）で、1,360万円は11月の予測、1,320万円は月を誤って合計したもの（550+410+360 ― 東京の11月の数字を使用）です。",
+   "subject": "件名：10月度 売上報告",
+   "body": "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 520 vạn yên, chi nhánh Osaka 410 vạn yên, chi nhánh Nagoya 360 vạn yên, tổng cộng 1.290 vạn yên, tăng 70 vạn yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 550 vạn yên, chi nhánh Osaka 430 vạn yên, chi nhánh Nagoya 380 vạn yên, tổng cộng 1.360 vạn yên. Xin lưu ý, kế hoạch mở cửa hàng mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 520 ten thousand yen, Osaka branch 410 ten thousand yen, Nagoya branch 360 ten thousand yen, 1,290 ten thousand yen in total, an increase of 70 ten thousand yen compared with the previous month. November sales forecast: Tokyo branch 550 ten thousand yen, Osaka branch 430 ten thousand yen, Nagoya branch 380 ten thousand yen, 1,360 ten thousand yen in total. Please note that the plan to open a new store in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上：東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月より70万円増加しました。 11月の売上予測：東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新店舗開設の計画はまだ社内で承認されていないため、11月の予測には含まれていません。"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "11月の見込みは、10月の実績と比べてどうなりますか。",
+   "opts": [
+    "70万円増える",
+    "70万円減る",
+    "140万円増える",
+    "変わらない"
+   ],
+   "ans": "1",
+   "trap": "1,360−1,290=70万円の増加; 140 là cộng gấp đôi mức tăng (70+70) — bẫy nhân đôi",
+   "explain": "1,360−1,290=70万円の増加; 140万円 là cộng gấp đôi mức tăng (70+70), bẫy nhân đôi.",
+   "explain_en": "1,360−1,290=70万円の増加; 140万円 is the increase doubled (70+70) — a doubling trap.",
+   "explain_ja": "1,360−1,290=70万円の増加です。140万円は増加分を2倍にしたもの（70+70）で、2倍の引っかけです。",
+   "subject": "件名：10月度 売上報告",
+   "body": "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 520 vạn yên, chi nhánh Osaka 410 vạn yên, chi nhánh Nagoya 360 vạn yên, tổng cộng 1.290 vạn yên, tăng 70 vạn yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 550 vạn yên, chi nhánh Osaka 430 vạn yên, chi nhánh Nagoya 380 vạn yên, tổng cộng 1.360 vạn yên. Xin lưu ý, kế hoạch mở cửa hàng mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 520 ten thousand yen, Osaka branch 410 ten thousand yen, Nagoya branch 360 ten thousand yen, 1,290 ten thousand yen in total, an increase of 70 ten thousand yen compared with the previous month. November sales forecast: Tokyo branch 550 ten thousand yen, Osaka branch 430 ten thousand yen, Nagoya branch 380 ten thousand yen, 1,360 ten thousand yen in total. Please note that the plan to open a new store in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上：東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月より70万円増加しました。 11月の売上予測：東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新店舗開設の計画はまだ社内で承認されていないため、11月の予測には含まれていません。"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "札幌の新規出店計画について正しいものはどれですか。",
+   "opts": [
+    "11月の見込みに含めている",
+    "すでに社内承認を得ている",
+    "11月の見込みに含めていない（まだ社内承認を得ていないため）",
+    "10月の売上に含めている"
+   ],
+   "ans": "3",
+   "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
+   "explain": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — bẫy \"chưa duyệt = không tính vào dự báo\".",
+   "explain_en": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — the trap \"not yet approved = not included in the forecast\".",
+   "explain_ja": "札幌の新規出店計画はまだ社内承認を得ていないため、11月の見込みには含めていない — 「まだ承認されていない＝見込みに含めない」という引っかけです。",
+   "subject": "件名：10月度 売上報告",
+   "body": "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月比70万円の増加となりました。\n11月の売上見込みは、東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 520 vạn yên, chi nhánh Osaka 410 vạn yên, chi nhánh Nagoya 360 vạn yên, tổng cộng 1.290 vạn yên, tăng 70 vạn yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 550 vạn yên, chi nhánh Osaka 430 vạn yên, chi nhánh Nagoya 380 vạn yên, tổng cộng 1.360 vạn yên. Xin lưu ý, kế hoạch mở cửa hàng mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 520 ten thousand yen, Osaka branch 410 ten thousand yen, Nagoya branch 360 ten thousand yen, 1,290 ten thousand yen in total, an increase of 70 ten thousand yen compared with the previous month. November sales forecast: Tokyo branch 550 ten thousand yen, Osaka branch 430 ten thousand yen, Nagoya branch 380 ten thousand yen, 1,360 ten thousand yen in total. Please note that the plan to open a new store in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上：東京支店520万円、大阪支店410万円、名古屋支店360万円、合計1,290万円で、前月より70万円増加しました。 11月の売上予測：東京支店550万円、大阪支店430万円、名古屋支店380万円、合計1,360万円です。なお、札幌の新店舗開設の計画はまだ社内で承認されていないため、11月の予測には含まれていません。"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "オンライン相談窓口について正しいものはどれですか。",
+   "opts": [
+    "来期は中止する",
+    "来期も継続する",
+    "利用件数は月420件",
+    "利用者の満足度は低い"
+   ],
+   "ans": "2",
+   "trap": "420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い",
+   "explain": "窓口は来期も継続する; 420件 là tổng 3 tháng (trung bình 140件/tháng), không phải 420件/tháng; 満足度は高い.",
+   "explain_en": "窓口は来期も継続する; 420件 is the total for 3 months (an average of 140件/month), not 420件/month; 満足度は高い.",
+   "explain_ja": "窓口は来期も継続する。420件は3か月の合計（平均140件/月）であり、420件/月ではありません。満足度は高いです。",
+   "subject": "2026年度第3四半期　新規事業報告書（抜粋）",
+   "body": "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。",
+   "lines": [
+    "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。"
+   ],
+   "vi": [
+    "Số lượt sử dụng cửa sổ tư vấn trực tuyến bắt đầu từ tháng 10 là tổng cộng 420 lượt trong 3 tháng. Mức độ hài lòng của người dùng cao, nên cửa sổ này sẽ được tiếp tục trong kỳ tới. Ngoài ra, giờ tiếp nhận của cửa sổ hiện là các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều, nhưng từ kỳ tới sẽ kéo dài đến 7 giờ tối. Việc tiếp nhận vào thứ Bảy, kỳ tới cũng sẽ không thực hiện. Vì có nhiều ý kiến của người dùng mong muốn được tư vấn vào buổi tối, nên đã đi đến quyết định kéo dài giờ tiếp nhận."
+   ],
+   "en": [
+    "The number of uses of the online consultation desk, which started in October, was a total of 420 uses over 3 months. User satisfaction is high, so this desk will be continued in the next period. In addition, the desk's current reception hours are on weekdays from 9 a.m. to 5 p.m., but from the next period they will be extended until 7 p.m. Reception on Saturdays will not be provided in the next period either. Because there were many opinions from users wishing to receive consultations in the evening, it was decided to extend the reception hours."
+   ],
+   "ja": [
+    "10月に開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度が高いため、この窓口は来期も継続します。 なお、窓口の現在の受付時間は平日の午前9時から午後5時までですが、来期からは午後7時まで延長します。土曜日の受付は来期も行いません。 利用者から夜間に相談したいという意見が多かったため、受付時間を延長することになりました。"
+   ]
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "来期からの受付時間はどうなりますか。",
+   "opts": [
+    "午前9時から午後5時まで",
+    "土曜日も受付する",
+    "24時間受付する",
+    "午前9時から午後7時まで"
+   ],
+   "ans": "4",
+   "trap": "来期からは午前9時から午後7時まで延長; 午後5時まで là giờ hiện tại, thứ Bảy vẫn không tiếp nhận",
+   "explain": "来期からは午前9時から午後7時までに延長; 午後5時まで là giờ hiện tại, 土曜日の受付は来期も行わない.",
+   "explain_en": "来期からは午前9時から午後7時までに延長; 午後5時まで is the current closing time, and 土曜日の受付は来期も行わない.",
+   "explain_ja": "来期からは午前9時から午後7時までに延長します。午後5時までは現在の終了時刻で、土曜日の受付は来期も行いません。",
+   "subject": "2026年度第3四半期　新規事業報告書（抜粋）",
+   "body": "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。",
+   "lines": [
+    "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。"
+   ],
+   "vi": [
+    "Số lượt sử dụng cửa sổ tư vấn trực tuyến bắt đầu từ tháng 10 là tổng cộng 420 lượt trong 3 tháng. Mức độ hài lòng của người dùng cao, nên cửa sổ này sẽ được tiếp tục trong kỳ tới. Ngoài ra, giờ tiếp nhận của cửa sổ hiện là các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều, nhưng từ kỳ tới sẽ kéo dài đến 7 giờ tối. Việc tiếp nhận vào thứ Bảy, kỳ tới cũng sẽ không thực hiện. Vì có nhiều ý kiến của người dùng mong muốn được tư vấn vào buổi tối, nên đã đi đến quyết định kéo dài giờ tiếp nhận."
+   ],
+   "en": [
+    "The number of uses of the online consultation desk, which started in October, was a total of 420 uses over 3 months. User satisfaction is high, so this desk will be continued in the next period. In addition, the desk's current reception hours are on weekdays from 9 a.m. to 5 p.m., but from the next period they will be extended until 7 p.m. Reception on Saturdays will not be provided in the next period either. Because there were many opinions from users wishing to receive consultations in the evening, it was decided to extend the reception hours."
+   ],
+   "ja": [
+    "10月に開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度が高いため、この窓口は来期も継続します。 なお、窓口の現在の受付時間は平日の午前9時から午後5時までですが、来期からは午後7時まで延長します。土曜日の受付は来期も行いません。 利用者から夜間に相談したいという意見が多かったため、受付時間を延長することになりました。"
+   ]
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "受付時間を延長した理由は何ですか。",
+   "opts": [
+    "「夜間の相談を希望する」という利用者の声が多かったから",
+    "利用件数が少ないから",
+    "満足度が低いから",
+    "土曜日の受付を始めるため"
+   ],
+   "ans": "1",
+   "trap": "Lý do nêu thẳng trong bài: nhiều ý kiến muốn tư vấn buổi tối — không suy diễn từ件数 hay満足度",
+   "explain": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — phải giữ đúng lý do được nêu (nhu cầu buổi tối), không suy diễn từ件数 hay満足度.",
+   "explain_en": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — you must keep the exact reason given (demand in the evening), and not infer it from 件数 or 満足度.",
+   "explain_ja": "利用者の声として「夜間の相談を希望する」という意見が多かったため、延長の判断に至った — 述べられた理由（夜間の需要）をそのまま押さえ、件数や満足度から推測してはいけません。",
+   "subject": "2026年度第3四半期　新規事業報告書（抜粋）",
+   "body": "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。",
+   "lines": [
+    "10月から開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度は高く、来期も継続することになりました。\nなお、窓口の受付時間は、現在、平日の午前9時から午後5時までですが、来期からは午前9時から午後7時までに延長します。土曜日の受付は、来期も行いません。\n利用者の声として、「夜間の相談を希望する」という意見が多かったため、延長の判断に至りました。"
+   ],
+   "vi": [
+    "Số lượt sử dụng cửa sổ tư vấn trực tuyến bắt đầu từ tháng 10 là tổng cộng 420 lượt trong 3 tháng. Mức độ hài lòng của người dùng cao, nên cửa sổ này sẽ được tiếp tục trong kỳ tới. Ngoài ra, giờ tiếp nhận của cửa sổ hiện là các ngày trong tuần từ 9 giờ sáng đến 5 giờ chiều, nhưng từ kỳ tới sẽ kéo dài đến 7 giờ tối. Việc tiếp nhận vào thứ Bảy, kỳ tới cũng sẽ không thực hiện. Vì có nhiều ý kiến của người dùng mong muốn được tư vấn vào buổi tối, nên đã đi đến quyết định kéo dài giờ tiếp nhận."
+   ],
+   "en": [
+    "The number of uses of the online consultation desk, which started in October, was a total of 420 uses over 3 months. User satisfaction is high, so this desk will be continued in the next period. In addition, the desk's current reception hours are on weekdays from 9 a.m. to 5 p.m., but from the next period they will be extended until 7 p.m. Reception on Saturdays will not be provided in the next period either. Because there were many opinions from users wishing to receive consultations in the evening, it was decided to extend the reception hours."
+   ],
+   "ja": [
+    "10月に開始したオンライン相談窓口の利用件数は、3か月で合計420件でした。利用者の満足度が高いため、この窓口は来期も継続します。 なお、窓口の現在の受付時間は平日の午前9時から午後5時までですが、来期からは午後7時まで延長します。土曜日の受付は来期も行いません。 利用者から夜間に相談したいという意見が多かったため、受付時間を延長することになりました。"
+   ]
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "テレワークは週に何日まで利用できますか。",
+   "opts": [
+    "週1日まで",
+    "週3日まで",
+    "週2日まで（ただし繁忙期は週1日まで）",
+    "制限はない"
+   ],
+   "ans": "3",
+   "trap": "Nguyên tắc 週2日まで + ngoại lệ ただし繁忙期は週1日まで — phải giữ cả hai vế, không tuyệt đối hóa vế nào",
+   "explain": "テレワークは週2日まで、ただし繁忙期は週1日まで — phải giữ cả hai vế (nguyên tắc + ngoại lệ), không tuyệt đối hóa vế nào; 週1日 chỉ là ngoại lệ繁忙期.",
+   "explain_en": "テレワークは週2日まで、ただし繁忙期は週1日まで — you must keep both parts (the principle + the exception) and not make either part absolute; 週1日 is only the 繁忙期 exception.",
+   "explain_ja": "テレワークは週2日まで、ただし繁忙期は週1日まで — 両方の部分（原則＋例外）を押さえ、どちらか一方を絶対化してはいけません。週1日は繁忙期の例外にすぎません。",
+   "subject": "社内規定：テレワークの利用について（抜粋）",
+   "body": "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。",
+   "lines": [
+    "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。"
+   ],
+   "vi": [
+    "1. Làm việc từ xa có thể sử dụng tối đa 2 ngày mỗi tuần. Tuy nhiên, trong mùa bận rộn của dự án thì tối đa 1 ngày mỗi tuần. 2. Khi muốn sử dụng làm việc từ xa, vui lòng đăng ký với cấp trên trước 5 giờ chiều ngày hôm trước. Nếu đăng ký trễ, sẽ không được sử dụng làm việc từ xa. 3. Việc liên lạc trong khi làm việc từ xa, vui lòng thực hiện qua chat nội bộ. Liên lạc bằng điện thoại chỉ giới hạn trong trường hợp khẩn cấp."
+   ],
+   "en": [
+    "1. Remote work may be used for up to 2 days per week. However, during the busy season for a project, it is up to 1 day per week. 2. When you wish to use remote work, please apply to your supervisor by 5 p.m. on the previous day. If you apply late, you will not be able to use remote work. 3. Communication while working remotely should be carried out via internal chat. Communication by telephone is limited to emergencies only."
+   ],
+   "ja": [
+    "1．在宅勤務は週に最大2日まで利用できます。ただし、プロジェクトの繁忙期は週に最大1日までです。 2．在宅勤務を利用したい場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、在宅勤務を利用できません。 3．在宅勤務中の連絡は、社内チャットで行ってください。電話での連絡は緊急の場合に限ります。"
+   ]
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "テレワークの申請について正しいものはどれですか。",
+   "opts": [
+    "当日の朝までに申請する",
+    "前日の午後5時までに上司に申請する",
+    "申請は不要",
+    "申請が遅れても利用できる"
+   ],
+   "ans": "2",
+   "trap": "Hạn đăng ký là 前日の午後5時まで; 申請が遅れた場合は利用できない",
+   "explain": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
+   "explain_en": "前日の午後5時までに上司に申請する; 申請が遅れた場合は利用できない.",
+   "explain_ja": "前日の午後5時までに上司に申請する。申請が遅れた場合は利用できない。",
+   "subject": "社内規定：テレワークの利用について（抜粋）",
+   "body": "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。",
+   "lines": [
+    "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。"
+   ],
+   "vi": [
+    "1. Làm việc từ xa có thể sử dụng tối đa 2 ngày mỗi tuần. Tuy nhiên, trong mùa bận rộn của dự án thì tối đa 1 ngày mỗi tuần. 2. Khi muốn sử dụng làm việc từ xa, vui lòng đăng ký với cấp trên trước 5 giờ chiều ngày hôm trước. Nếu đăng ký trễ, sẽ không được sử dụng làm việc từ xa. 3. Việc liên lạc trong khi làm việc từ xa, vui lòng thực hiện qua chat nội bộ. Liên lạc bằng điện thoại chỉ giới hạn trong trường hợp khẩn cấp."
+   ],
+   "en": [
+    "1. Remote work may be used for up to 2 days per week. However, during the busy season for a project, it is up to 1 day per week. 2. When you wish to use remote work, please apply to your supervisor by 5 p.m. on the previous day. If you apply late, you will not be able to use remote work. 3. Communication while working remotely should be carried out via internal chat. Communication by telephone is limited to emergencies only."
+   ],
+   "ja": [
+    "1．在宅勤務は週に最大2日まで利用できます。ただし、プロジェクトの繁忙期は週に最大1日までです。 2．在宅勤務を利用したい場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、在宅勤務を利用できません。 3．在宅勤務中の連絡は、社内チャットで行ってください。電話での連絡は緊急の場合に限ります。"
+   ]
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "テレワーク中の連絡について正しいものはどれですか。",
+   "opts": [
+    "電話で連絡する",
+    "メールで連絡する",
+    "連絡は不要",
+    "社内チャットで行い、電話は緊急の場合に限る"
+   ],
+   "ans": "4",
+   "trap": "Kênh liên lạc chính là 社内チャット; 電話は緊急の場合に限る",
+   "explain": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
+   "explain_en": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
+   "explain_ja": "連絡は社内チャットで行い、電話は緊急の場合に限る.",
+   "subject": "社内規定：テレワークの利用について（抜粋）",
+   "body": "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。",
+   "lines": [
+    "1．テレワークは、週2日まで利用できます。ただし、プロジェクトの繁忙期は、週1日までとします。\n2．テレワークを利用する場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、テレワークは利用できません。\n3．テレワーク中の連絡は、社内チャットで行ってください。電話での連絡は、緊急の場合に限ります。"
+   ],
+   "vi": [
+    "1. Làm việc từ xa có thể sử dụng tối đa 2 ngày mỗi tuần. Tuy nhiên, trong mùa bận rộn của dự án thì tối đa 1 ngày mỗi tuần. 2. Khi muốn sử dụng làm việc từ xa, vui lòng đăng ký với cấp trên trước 5 giờ chiều ngày hôm trước. Nếu đăng ký trễ, sẽ không được sử dụng làm việc từ xa. 3. Việc liên lạc trong khi làm việc từ xa, vui lòng thực hiện qua chat nội bộ. Liên lạc bằng điện thoại chỉ giới hạn trong trường hợp khẩn cấp."
+   ],
+   "en": [
+    "1. Remote work may be used for up to 2 days per week. However, during the busy season for a project, it is up to 1 day per week. 2. When you wish to use remote work, please apply to your supervisor by 5 p.m. on the previous day. If you apply late, you will not be able to use remote work. 3. Communication while working remotely should be carried out via internal chat. Communication by telephone is limited to emergencies only."
+   ],
+   "ja": [
+    "1．在宅勤務は週に最大2日まで利用できます。ただし、プロジェクトの繁忙期は週に最大1日までです。 2．在宅勤務を利用したい場合は、前日の午後5時までに上司に申請してください。申請が遅れた場合は、在宅勤務を利用できません。 3．在宅勤務中の連絡は、社内チャットで行ってください。電話での連絡は緊急の場合に限ります。"
+   ]
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は <span class=\"jp\">語彙・文法</span> — 新オフィスへの移転についての <span class=\"jp\">社内連絡</span> の穴埋め（<span class=\"jp\">〜にあたって</span>、<span class=\"jp\">何とぞ</span>、謙譲語の <span class=\"jp\">お知らせいたします</span>）。セット2は <span class=\"jp\">短文読解</span> — 3支店の10月の売上報告と11月の予測のメール。<span class=\"jp\">札幌</span> の出店計画は <span class=\"jp\">まだ社内承認を得ていない</span> ので予測に入れないことに注意。セット3は <span class=\"jp\">短文読解</span> — オンライン相談窓口の報告書（420件は3か月の合計、受付時間は次期から延長）。セット4は在宅勤務についての <span class=\"jp\">社内規定</span> — <span class=\"jp\">ただし</span>（例外）の文、申請期限、連絡手段に注意。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第15回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約40分",
+  "format": "語彙・文法 · 短文読解（メール・報告書） · 社内規定"
+ },
+ "tips": "セット2では、数字ごとに項目名（9月は推定／10月の実績／11月の予測）をメモに書いてから加減しましょう。<span class=\"jp\">まだ〜ていない</span>が出たら、それに伴う結果を覚えておきましょう — 未承認なら予測に入れません。セット4では、<span class=\"jp\">ただし</span>の両面を押さえましょう：原則と繁忙期の例外です。",
+ "footerNote": "第15回 — 練習 読解：オフィス移転の社内通知、10月の売上報告メール、オンライン相談窓口の報告書、在宅勤務の規則。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第15回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 文法、数値、規則が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数値、条件、敬語に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "数値の読み方と条件文を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "q": "見積もりができ（　　）、すぐにご連絡いたします。",
+   "opts": [
+    "次第",
+    "次第に",
+    "次第で",
+    "次第は"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — cụm 〜でき次第 (ngay khi làm xong).",
+   "explain_en": "Answer 1 — the expression 〜でき次第 (as soon as it is ready).",
+   "explain_ja": "答えは1です。「でき次第、すぐにご連絡いたします」が正しい言い方です。",
+   "lines": [
+    "見積もりができ（　　）、すぐにご連絡いたします。"
+   ],
+   "vi": [
+    "Ngay khi làm xong báo giá, tôi sẽ liên lạc ngay ạ."
+   ],
+   "en": [
+    "As soon as the estimate is ready, I will contact you right away."
+   ],
+   "ja": [
+    "見積もりができ（　　）、すぐにご連絡いたします。"
+   ],
+   "subject": "語彙・文法",
+   "body": "見積もりができ（　　）、すぐにご連絡いたします。"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このお知らせによると、エレベーターはいつ使えませんか。",
+   "opts": [
+    "来週の月曜日",
+    "来週の火曜日",
+    "今週の金曜日",
+    "来月の初め"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — thông báo ghi thứ Ba tuần tới kiểm tra thang máy nên không dùng được.",
+   "explain_en": "Answer 2 — the notice says the elevator cannot be used next Tuesday due to inspection.",
+   "explain_ja": "答えは2です。来週火曜日は点検のためエレベーターが使えません。",
+   "lines": [
+    "エレベーターの点検について"
+   ],
+   "vi": [
+    "Về việc kiểm tra thang máy"
+   ],
+   "en": [
+    "About the elevator inspection"
+   ],
+   "ja": [
+    "エレベーターの点検について"
+   ],
+   "subject": "お知らせ：エレベーターの点検について",
+   "body": "お知らせ\n来週の火曜日、エレベーターの点検を行います。点検の日はエレベーターを使うことができません。階段をご利用ください。\n総務課"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "この掲示によると、自転車はどこに置きますか。",
+   "opts": [
+    "玄関の前",
+    "駐車場",
+    "建物の裏の駐輪場",
+    "会議室の前"
+   ],
+   "ans": "3",
+   "explain": "Đáp án 3 — bảng thông báo ghi để xe đạp ở bãi đỗ xe đạp phía sau tòa nhà.",
+   "explain_en": "Answer 3 — the notice says to park bicycles in the bicycle parking area behind the building.",
+   "explain_ja": "答えは3です。自転車は建物の裏の駐輪場に置きます。",
+   "lines": [
+    "自転車の置き場所について"
+   ],
+   "vi": [
+    "Về nơi để xe đạp"
+   ],
+   "en": [
+    "About where to park bicycles"
+   ],
+   "ja": [
+    "自転車の置き場所について"
+   ],
+   "subject": "掲示：自転車の置き場所について",
+   "body": "掲示\n自転車は、建物の裏の駐輪場に置いてください。玄関の前には置かないでください。\n総務課"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このメールによると、システムはいつ止まりますか。",
+   "opts": [
+    "今週の金曜日の夜",
+    "今週の土曜日の朝",
+    "来週の月曜日の夜",
+    "来週の金曜日の夜"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — email ghi hệ thống dừng vào tối thứ Sáu tuần này để bảo trì.",
+   "explain_en": "Answer 1 — the email says the system will stop on Friday night this week for maintenance.",
+   "explain_ja": "答えは1です。今週金曜日の夜にシステムが止まります。",
+   "lines": [
+    "システムのメンテナンスについて"
+   ],
+   "vi": [
+    "Về việc bảo trì hệ thống"
+   ],
+   "en": [
+    "About system maintenance"
+   ],
+   "ja": [
+    "システムのメンテナンスについて"
+   ],
+   "subject": "社内メール：システムのメンテナンスについて",
+   "body": "社内メール\n今週の金曜日の夜、システムのメンテナンスを行います。その間、システムは使うことができません。土曜日の朝からは通常どおり使えます。\n情報システム課"
+  }
+ ]
 }
