@@ -475,7 +475,9 @@ ExamEngine.prototype.buildPracticeCard = function(item, idx){
 
   var meta = document.createElement('div'); meta.className = 'q-meta';
   var qn = document.createElement('span'); qn.className = 'q-num';
-  qn.textContent = item.title + '（採点対象外）' + (item.section ? ' · ' + item.section : ' · セット' + item.seg + ' — ' + this.segFormat(this.cfg.segments[item.seg], item.seg));
+  /* 練習 is guidance only, never numbered (Dang, 14 Dec 2026): no set or
+     question number on the practice card. */
+  qn.textContent = item.title + '（採点対象外）';
   meta.appendChild(qn);
   card.appendChild(meta);
 
