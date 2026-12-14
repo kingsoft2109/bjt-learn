@@ -128,7 +128,7 @@ def main():
         "schemaVersion": 1,
         "kind": "bjt.dailyPracticeIndex",
         "generatedAt": GENERATED_AT,
-        "baseUrl": "https://kingsoft2109.github.io/bjt-learn/",
+        "baseUrl": "https://bjtstudy.com/",
         "totalDays": len(days),
         "totalQuestions": total_questions,
         "days": days,
