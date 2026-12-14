@@ -6,14 +6,14 @@
 Web (`gym.html` và các trang shell khác) tải file này trước để biết có những ngày nào,
 Android app cũng tải file này để dựng danh sách động — không bên nào hardcode danh sách ngày nữa.
 
-URL live: `https://kingsoft2109.github.io/bjt-learn/data/exams/days.json`
+URL live: `https://bjtstudy.com/data/exams/days.json`
 
 ```jsonc
 {
   "schemaVersion": 1,
   "kind": "bjt.dailyPracticeIndex",
   "generatedAt": "2026-12-02",
-  "baseUrl": "https://kingsoft2109.github.io/bjt-learn/", // cộng với dataUrl/media để ra URL tuyệt đối
+  "baseUrl": "https://bjtstudy.com/", // cộng với dataUrl/media để ra URL tuyệt đối
   "totalDays": 32,
   "totalQuestions": 372,
   "days": [
