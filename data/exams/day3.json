@@ -1,345 +1,691 @@
 {
-  "id": "day3",
-  "type": "choudokkai",
-  "title": "第3回 — 診断テスト <span class=\"jp\">聴読解</span>",
-  "subtitle": "3セット · 9問 · 音声を聞きながら表を読み、聞いた数値と表の数値を照らし合わせる",
-  "timeSeconds": 2100,
-  "questionCount": 9,
-  "segmentCount": 3,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 月次売上表",
-      "mp3": "assets/day3-seg1.mp3",
-      "desc": "A店・B店の売上表（単位：万円）を見ながら会話を聞いてください。",
-      "lines": [
-        {
-          "who": "male",
-          "text": "来週の会議では、第3四半期の売上を報告してもらう。A店とB店、それぞれ準備しておいてくれ。"
-        },
-        {
-          "who": "female",
-          "text": "わかりました。第3四半期は7月から9月ですね。"
-        },
-        {
-          "who": "male",
-          "text": "それから、B店は月によって差が大きいから、一番低かった月も確認しておいてくれ。"
-        },
-        {
-          "who": "female",
-          "text": "はい。あと、8月は両店の差が目立っていたと思います。そのあたりも見ておきます。"
-        },
-        {
-          "who": "male",
-          "text": "頼むよ。"
-        }
-      ],
-      "vi": [
-        "Tại cuộc họp tuần tới, hãy báo cáo doanh số quý 3 giúp tôi. Cửa hàng A và cửa hàng B, mỗi bên chuẩn bị sẵn nhé.",
-        "Vâng, tôi hiểu rồi. Quý 3 là từ tháng 7 đến tháng 9 đúng không ạ.",
-        "Ngoài ra, cửa hàng B chênh lệch theo tháng khá lớn, nên hãy xác nhận cả tháng thấp nhất nữa nhé.",
-        "Vâng. Ngoài ra, tôi nghĩ tháng 8 chênh lệch giữa hai cửa hàng khá rõ rệt. Tôi sẽ xem cả phần đó ạ.",
-        "Nhờ em nhé."
-      ],
-      "en": [
-        "At next week's meeting, please report on third-quarter sales. Store A and Store B, please each prepare in advance.",
-        "Yes, I understand. The third quarter is from July to September, is that correct?",
-        "In addition, Store B has a fairly large variation by month, so please also check the lowest month.",
-        "Yes. In addition, I think the difference between the two stores in August is quite pronounced. I will also look at that part.",
-        "Please take care of it."
-      ],
-      "ja": [
-        "来週の会議で、第3四半期の売上を報告してください。A店とB店、それぞれ準備しておいてください。",
-        "はい、分かりました。第3四半期は7月から9月まででよろしいでしょうか。",
-        "それから、B店は月ごとの差がかなり大きいので、最も低い月も確認してください。",
-        "はい。それから、8月は2店舗の差がかなりはっきりしていると思います。その部分も見ておきます。",
-        "よろしくお願いします。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 週間会議スケジュール",
-      "mp3": "assets/day3-seg2.mp3",
-      "desc": "週間会議スケジュールを見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "lines": [
-        {
-          "who": "female",
-          "text": "総務部の担当者です。来週の会議スケジュールについて、2点変更があります。"
-        },
-        {
-          "who": "male",
-          "text": "はい、お願いします。"
-        },
-        {
-          "who": "female",
-          "text": "まず、水曜日の全社会議ですが、社長の出張のため、木曜日の13時からに変更します。場所も大会議室から第2会議室に変わります。"
-        },
-        {
-          "who": "male",
-          "text": "わかりました。もう1点は？"
-        },
-        {
-          "who": "female",
-          "text": "月曜日の営業会議は、時間は同じですが、場所が第1会議室から第3会議室への変更です。"
-        },
-        {
-          "who": "male",
-          "text": "了解しました。他の会議は変更なしですね。"
-        },
-        {
-          "who": "female",
-          "text": "はい、その他は表の通りです。"
-        }
-      ],
-      "vi": [
-        "Tôi là nhân viên phòng Hành chính tổng hợp. Về lịch họp tuần tới, có 2 điểm thay đổi.",
-        "Vâng, xin anh nói ạ.",
-        "Trước hết, cuộc họp toàn công ty vào thứ Tư, do Giám đốc đi công tác nên sẽ đổi sang thứ Năm, bắt đầu lúc 13 giờ. Địa điểm cũng đổi từ Phòng họp lớn sang Phòng họp số 2.",
-        "Vâng, tôi đã rõ. Điểm còn lại là gì ạ?",
-        "Cuộc họp kinh doanh vào thứ Hai, giờ vẫn giữ nguyên, nhưng địa điểm đổi từ Phòng họp số 1 sang Phòng họp số 3.",
-        "Tôi đã nắm được ạ. Các cuộc họp khác không thay đổi đúng không ạ.",
-        "Đúng vậy, các cuộc họp còn lại theo đúng bảng."
-      ],
-      "en": [
-        "I am a staff member of the General Affairs Department. Regarding next week's meeting schedule, there are two changes.",
-        "Yes, please go ahead.",
-        "First, the company-wide meeting on Wednesday will be moved to Thursday, starting at 13:00, because the Director is on a business trip. The venue will also change from the Large Meeting Room to Meeting Room No. 2.",
-        "Yes, I understand. What is the other point?",
-        "The business meeting on Monday will keep the same time, but the venue will change from Meeting Room No. 1 to Meeting Room No. 3.",
-        "I have noted that. The other meetings are unchanged, is that correct?",
-        "That's right, the remaining meetings are as shown in the table."
-      ],
-      "ja": [
-        "総務部の者です。来週の会議スケジュールについて、変更が2点あります。",
-        "はい、お願いいたします。",
-        "まず、水曜日の全社会議は、部長が出張のため木曜日に変更し、13時開始となります。場所も大会議室から第2会議室に変わります。",
-        "はい、分かりました。もう1点は何でしょうか。",
-        "月曜日の営業会議は時間はそのままですが、場所が第1会議室から第3会議室に変わります。",
-        "承知いたしました。その他の会議は変更なしでよろしいでしょうか。",
-        "はい、その通りです。その他の会議は表の通りです。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 研修室の料金表",
-      "mp3": "assets/day3-seg3.mp3",
-      "desc": "部屋の料金表を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "lines": [
-        {
-          "who": "female",
-          "text": "来週の研修の件ですが、参加者は18名になりました。"
-        },
-        {
-          "who": "male",
-          "text": "18名なら会議室Bだな。午前9時から12時までで予約してくれ。プロジェクターも使うよ。"
-        },
-        {
-          "who": "female",
-          "text": "かしこまりました。会議室Bを3時間ですね。3時間の利用なので、室料は1割引になります。"
-        },
-        {
-          "who": "male",
-          "text": "頼む。"
-        }
-      ],
-      "vi": [
-        "Về buổi đào tạo tuần tới, số người tham dự đã thành 18 người.",
-        "18 người thì là Phòng họp B nhỉ. Đặt phòng từ 9 giờ sáng đến 12 giờ giúp tôi. Có dùng máy chiếu nữa đấy.",
-        "Vâng, tôi đã rõ. Phòng họp B trong 3 giờ ạ. Vì sử dụng 3 giờ nên phí phòng được giảm 10% ạ.",
-        "Nhờ em nhé."
-      ],
-      "en": [
-        "Regarding next week's training, the number of participants has become 18.",
-        "With 18 people, it would be Meeting Room B, wouldn't it? Please book the room from 9:00 a.m. to 12:00 p.m. We will also use a projector.",
-        "Yes, I understand. Meeting Room B for 3 hours. Because it is used for 3 hours, the room fee is reduced by 10%.",
-        "Please take care of it."
-      ],
-      "ja": [
-        "来週の研修について、参加人数が18人になりました。",
-        "18人なら会議室Bですね。午前9時から12時まで予約してください。プロジェクターも使います。",
-        "はい、分かりました。会議室Bを3時間ですね。3時間の利用のため、室料が10％割引になります。",
-        "よろしくお願いします。"
-      ]
-    }
+ "id": "day3",
+ "type": "choudokkai",
+ "title": "第3回 — 診断テスト <span class=\"jp\">聴読解</span>",
+ "subtitle": "3セット · 9問 · 音声を聞きながら表を読み、聞いた数値と表の数値を照らし合わせる",
+ "timeSeconds": 2100,
+ "questionCount": 9,
+ "segmentCount": 3,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "第3四半期（7月から9月）のA店の売上の合計はいくらですか。",
-      "opts": [
-        "1,210万円",
-        "1,150万円",
-        "1,180万円",
-        "1,090万円"
-      ],
-      "ans": "3",
-      "trap": "Cộng đúng 3 tháng của quý 3 (7–9月)",
-      "explain": "380+410+390 = 1.180万円.",
-      "explain_en": "380+410+390 = 1.180万円.",
-      "explain_ja": "380+410+390 = 1.180万円です。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "B店の売上が最も低かったのは何月ですか。",
-      "opts": [
-        "4月",
-        "5月",
-        "6月",
-        "8月"
-      ],
-      "ans": "2",
-      "trap": "Tìm tháng thấp nhất của B店 trong bảng",
-      "explain": "B店 thấp nhất là tháng 5, 260万円.",
-      "explain_en": "Store B's lowest month is May, at 260万円.",
-      "explain_ja": "B店が最も低いのは5月で、260万円です。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "8月には、A店とB店の売上の差はいくらありましたか。",
-      "opts": [
-        "100万円",
-        "80万円",
-        "110万円",
-        "90万円"
-      ],
-      "ans": "1",
-      "trap": "Hiệu số tháng 8 giữa hai cửa hàng",
-      "explain": "410 − 310 = 100万円.",
-      "explain_en": "410 − 310 = 100万円.",
-      "explain_ja": "410 − 310 = 100万円です。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "全社会議は、変更後いつどこで開かれますか。",
-      "opts": [
-        "水曜日15時・大会議室",
-        "木曜日13時・第2会議室",
-        "木曜日15時・大会議室",
-        "水曜日13時・第2会議室"
-      ],
-      "ans": "2",
-      "trap": "Audio ghi đè bảng — lịch đã thay đổi",
-      "explain": "audio ghi đè bảng — dời sang thứ Năm 13 giờ, phòng họp số 2.",
-      "explain_en": "The audio overrides the table — moved to Thursday at 13:00, Meeting Room 2.",
-      "explain_ja": "音声が表より優先されます。木曜日の13時、第2会議室に変更されました。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "営業会議の場所は、変更後どこですか。",
-      "opts": [
-        "第3会議室",
-        "第1会議室",
-        "第2会議室",
-        "大会議室"
-      ],
-      "ans": "1",
-      "trap": "Chỉ đổi địa điểm, giờ giữ nguyên",
-      "explain": "chỉ đổi địa điểm sang phòng họp số 3, giờ giữ nguyên.",
-      "explain_en": "Only the location changes to Meeting Room 3; the time stays the same.",
-      "explain_ja": "場所が第3会議室に変更されるだけで、時刻は変わりません。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "金曜日の週報会議について正しいものはどれですか。",
-      "opts": [
-        "時間が変更になった",
-        "場所が変更になった",
-        "変更はない",
-        "中止になった"
-      ],
-      "ans": "3",
-      "trap": "「その他は表の通り」= không thay đổi",
-      "explain": "「その他は表の通り」— không thay đổi.",
-      "explain_en": "「その他は表の通り」 — no changes.",
-      "explain_ja": "「その他は表の通り」で、変更はありません。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "予約する部屋と時間の組み合わせとして正しいものはどれですか。",
-      "opts": [
-        "会議室B・3時間",
-        "会議室A・3時間",
-        "会議室B・2時間",
-        "会議室A・2時間"
-      ],
-      "ans": "1",
-      "trap": "Sức chứa phòng A (10名) nhỏ hơn 18名",
-      "explain": "18 người vượt sức chứa phòng A (10 người); 9 giờ đến 12 giờ là 3 tiếng.",
-      "explain_en": "18 people exceeds Room A's capacity (10 people); 9:00 to 12:00 is 3 hours.",
-      "explain_ja": "18名ではA室の定員（10名）を超えます。9時から12時までは3時間です。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "割引後の室料はいくらですか。",
-      "opts": [
-        "9,000円",
-        "8,100円",
-        "7,200円",
-        "8,000円"
-      ],
-      "ans": "2",
-      "trap": "Giảm 1割 chỉ tính trên tiền phòng",
-      "explain": "3.000 × 3 = 9.000, giảm 1割 còn 8.100円.",
-      "explain_en": "3.000 × 3 = 9.000, with a 1割 discount it becomes 8.100円.",
-      "explain_ja": "3.000 × 3 = 9.000で、1割引きで8.100円になります。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "プロジェクターも含めた合計はいくらですか。",
-      "opts": [
-        "10,000円",
-        "9,000円",
-        "8,100円",
-        "9,100円"
-      ],
-      "ans": "4",
-      "trap": "Thiết bị không thuộc diện giảm giá",
-      "explain": "8.100 + 1.000 = 9.100円. B là khi giảm giá cả thiết bị; A là quên giảm giá; C là quên tiền máy chiếu.",
-      "explain_en": "8.100 + 1.000 = 9.100円. B is discounting the equipment as well; A is forgetting the discount; C is forgetting the projector fee.",
-      "explain_ja": "8.100 + 1.000 = 9.100円です。Bは設備まで割り引いた場合、Aは割引を忘れた場合、Cはプロジェクター代を忘れた場合です。"
-    }
-  ],
-  "instructions": "<li>聴読解9問で <strong>35分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>3セット</strong> で、各セットは <strong>音声1つ + 表1つ + 問題3問</strong> です。セット全体が1画面に一緒に、CBT試験室形式の解答画面で表示されます — 表を見ながら聞いて照合しましょう。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、男女2つの異なる声が使われ、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>注意：<strong>音声が表を上書きする</strong> ことがあります（日程や場所の変更など）— 音声と表が異なり、問題が変更後の内容について聞いている場合は、音声を基準にしてください。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、トランスクリプトが表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 聴読解 — 第3回 診断テスト",
-    "questionInfo": "9問 · 3セット",
-    "time": "35分",
-    "format": "売上表 · 週間会議スケジュール · 研修室の料金表"
+  "2": {
+   "title": "セット2 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
   },
-  "tips": "数字を聞いたら、すぐ表の該当セルと照合してその場で暗算しましょう（四半期の合計、差額、割引）— セットを全部聞き終わってから計算に戻らないこと。月や店舗を取り違えやすくなります。",
-  "footerNote": "第3回 — 診断テスト 聴読解。音声は録音済みのMP3ファイルで、男女2つの異なる声が使われ、話者の名前は読み上げません。",
-  "scoreMessages": [
-    {
-      "min": 9,
-      "text": "優秀 — 聴読解9問すべて正解！"
-    },
-    {
-      "min": 7,
-      "text": "とても良い — 音声と表の照合が安定しています"
-    },
-    {
-      "min": 5,
-      "text": "まずまず安定 — 計算で注意が必要な箇所がまだあります"
-    },
-    {
-      "min": 3,
-      "text": "調子が出てきました — 音声が表を上書きする部分に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — トランスクリプトと一緒にセットを1つずつ聞き直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "数値の照合方法を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "第3四半期（7月から9月）のA店の売上の合計はいくらですか。",
+   "opts": [
+    "1,210万円",
+    "1,150万円",
+    "1,180万円",
+    "1,090万円"
+   ],
+   "ans": "3",
+   "trap": "Cộng đúng 3 tháng của quý 3 (7–9月)",
+   "explain": "380+410+390 = 1.180万円.",
+   "explain_en": "380+410+390 = 1.180万円.",
+   "explain_ja": "380+410+390 = 1.180万円です。",
+   "lines": [
+    "来週の会議では、第3四半期の売上を報告してもらう。A店とB店、それぞれ準備しておいてくれ。",
+    "わかりました。第3四半期は7月から9月ですね。",
+    "それから、B店は月によって差が大きいから、一番低かった月も確認しておいてくれ。",
+    "はい。あと、8月は両店の差が目立っていたと思います。そのあたりも見ておきます。",
+    "頼むよ。",
+    "第3四半期（7月から9月）のA店の売上の合計はいくらですか。"
+   ],
+   "vi": [
+    "Tại cuộc họp tuần tới, hãy báo cáo doanh số quý 3 giúp tôi. Cửa hàng A và cửa hàng B, mỗi bên chuẩn bị sẵn nhé.",
+    "Vâng, tôi hiểu rồi. Quý 3 là từ tháng 7 đến tháng 9 đúng không ạ.",
+    "Ngoài ra, cửa hàng B chênh lệch theo tháng khá lớn, nên hãy xác nhận cả tháng thấp nhất nữa nhé.",
+    "Vâng. Ngoài ra, tôi nghĩ tháng 8 chênh lệch giữa hai cửa hàng khá rõ rệt. Tôi sẽ xem cả phần đó ạ.",
+    "Nhờ em nhé.",
+    "Tổng doanh số quý 3 (tháng 7 đến tháng 9) của cửa hàng A là bao nhiêu?"
+   ],
+   "en": [
+    "At next week's meeting, please report on third-quarter sales. Store A and Store B, please each prepare in advance.",
+    "Yes, I understand. The third quarter is from July to September, is that correct?",
+    "In addition, Store B has a fairly large variation by month, so please also check the lowest month.",
+    "Yes. In addition, I think the difference between the two stores in August is quite pronounced. I will also look at that part.",
+    "Please take care of it.",
+    "What is Store A's total sales for Q3 (July to September)?"
+   ],
+   "ja": [
+    "来週の会議では、第3四半期の売上を報告してもらう。A店とB店、それぞれ準備しておいてくれ。",
+    "わかりました。第3四半期は7月から9月ですね。",
+    "それから、B店は月によって差が大きいから、一番低かった月も確認しておいてくれ。",
+    "はい。あと、8月は両店の差が目立っていたと思います。そのあたりも見ておきます。",
+    "頼むよ。",
+    "第3四半期（7月から9月）のA店の売上の合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>月次売上表（単位：万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\"></td><td style=\"border:1px solid #999;padding:4px 10px\">4月</td><td style=\"border:1px solid #999;padding:4px 10px\">5月</td><td style=\"border:1px solid #999;padding:4px 10px\">6月</td><td style=\"border:1px solid #999;padding:4px 10px\">7月</td><td style=\"border:1px solid #999;padding:4px 10px\">8月</td><td style=\"border:1px solid #999;padding:4px 10px\">9月</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">A店</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">340</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td><td style=\"border:1px solid #999;padding:4px 10px\">410</td><td style=\"border:1px solid #999;padding:4px 10px\">390</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">B店</td><td style=\"border:1px solid #999;padding:4px 10px\">280</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td><td style=\"border:1px solid #999;padding:4px 10px\">300</td><td style=\"border:1px solid #999;padding:4px 10px\">290</td><td style=\"border:1px solid #999;padding:4px 10px\">310</td><td style=\"border:1px solid #999;padding:4px 10px\">330</td></tr></table></div>",
+   "audio": "assets/day3-q1-v2.mp3"
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "B店の売上が最も低かったのは何月ですか。",
+   "opts": [
+    "4月",
+    "5月",
+    "6月",
+    "8月"
+   ],
+   "ans": "2",
+   "trap": "Tìm tháng thấp nhất của B店 trong bảng",
+   "explain": "B店 thấp nhất là tháng 5, 260万円.",
+   "explain_en": "Store B's lowest month is May, at 260万円.",
+   "explain_ja": "B店が最も低いのは5月で、260万円です。",
+   "lines": [
+    "B店の売上ですが、月によって差が大きいですね。",
+    "はい。4月から9月の中で、一番低かった月を確認しておきます。",
+    "頼むよ。表を見て確認してくれ。",
+    "B店の売上が最も低かったのは何月ですか。"
+   ],
+   "vi": [
+    "Doanh số cửa hàng B chênh lệch theo tháng khá lớn nhỉ.",
+    "Vâng. Trong tháng 4 đến tháng 9, tôi sẽ xác nhận tháng thấp nhất ạ.",
+    "Nhờ em nhé. Nhìn bảng mà xác nhận nhé.",
+    "Doanh số cửa hàng B thấp nhất vào tháng mấy?"
+   ],
+   "en": [
+    "Store B's sales vary a lot by month.",
+    "Yes. I will check the lowest month from April to September.",
+    "Please do. Check the table.",
+    "In which month were Store B's sales lowest?"
+   ],
+   "ja": [
+    "B店の売上ですが、月によって差が大きいですね。",
+    "はい。4月から9月の中で、一番低かった月を確認しておきます。",
+    "頼むよ。表を見て確認してくれ。",
+    "B店の売上が最も低かったのは何月ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>月次売上表（単位：万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\"></td><td style=\"border:1px solid #999;padding:4px 10px\">4月</td><td style=\"border:1px solid #999;padding:4px 10px\">5月</td><td style=\"border:1px solid #999;padding:4px 10px\">6月</td><td style=\"border:1px solid #999;padding:4px 10px\">7月</td><td style=\"border:1px solid #999;padding:4px 10px\">8月</td><td style=\"border:1px solid #999;padding:4px 10px\">9月</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">A店</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">340</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td><td style=\"border:1px solid #999;padding:4px 10px\">410</td><td style=\"border:1px solid #999;padding:4px 10px\">390</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">B店</td><td style=\"border:1px solid #999;padding:4px 10px\">280</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td><td style=\"border:1px solid #999;padding:4px 10px\">300</td><td style=\"border:1px solid #999;padding:4px 10px\">290</td><td style=\"border:1px solid #999;padding:4px 10px\">310</td><td style=\"border:1px solid #999;padding:4px 10px\">330</td></tr></table></div>",
+   "audio": "assets/day3-q2-v2.mp3"
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "8月には、A店とB店の売上の差はいくらありましたか。",
+   "opts": [
+    "100万円",
+    "80万円",
+    "110万円",
+    "90万円"
+   ],
+   "ans": "1",
+   "trap": "Hiệu số tháng 8 giữa hai cửa hàng",
+   "explain": "410 − 310 = 100万円.",
+   "explain_en": "410 − 310 = 100万円.",
+   "explain_ja": "410 − 310 = 100万円です。",
+   "lines": [
+    "8月は、A店とB店の売上の差が目立っていましたね。",
+    "はい。表で8月の数字を確認して、差を計算しておきます。",
+    "8月には、A店とB店の売上の差はいくらありましたか。"
+   ],
+   "vi": [
+    "Tháng 8 chênh lệch doanh số giữa cửa hàng A và B khá rõ rệt nhỉ.",
+    "Vâng. Tôi sẽ kiểm tra số tháng 8 trong bảng và tính chênh lệch ạ.",
+    "Tháng 8 chênh lệch doanh số giữa cửa hàng A và B là bao nhiêu?"
+   ],
+   "en": [
+    "In August, the sales difference between Stores A and B stood out.",
+    "Yes. I will check the August figures in the table and calculate the difference.",
+    "How large was the sales difference between Stores A and B in August?"
+   ],
+   "ja": [
+    "8月は、A店とB店の売上の差が目立っていましたね。",
+    "はい。表で8月の数字を確認して、差を計算しておきます。",
+    "8月には、A店とB店の売上の差はいくらありましたか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>月次売上表（単位：万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\"></td><td style=\"border:1px solid #999;padding:4px 10px\">4月</td><td style=\"border:1px solid #999;padding:4px 10px\">5月</td><td style=\"border:1px solid #999;padding:4px 10px\">6月</td><td style=\"border:1px solid #999;padding:4px 10px\">7月</td><td style=\"border:1px solid #999;padding:4px 10px\">8月</td><td style=\"border:1px solid #999;padding:4px 10px\">9月</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">A店</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">340</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td><td style=\"border:1px solid #999;padding:4px 10px\">410</td><td style=\"border:1px solid #999;padding:4px 10px\">390</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">B店</td><td style=\"border:1px solid #999;padding:4px 10px\">280</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td><td style=\"border:1px solid #999;padding:4px 10px\">300</td><td style=\"border:1px solid #999;padding:4px 10px\">290</td><td style=\"border:1px solid #999;padding:4px 10px\">310</td><td style=\"border:1px solid #999;padding:4px 10px\">330</td></tr></table></div>",
+   "audio": "assets/day3-q3-v2.mp3"
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "全社会議は、変更後いつどこで開かれますか。",
+   "opts": [
+    "水曜日15時・大会議室",
+    "木曜日13時・第2会議室",
+    "木曜日15時・大会議室",
+    "水曜日13時・第2会議室"
+   ],
+   "ans": "2",
+   "trap": "Audio ghi đè bảng — lịch đã thay đổi",
+   "explain": "audio ghi đè bảng — dời sang thứ Năm 13 giờ, phòng họp số 2.",
+   "explain_en": "The audio overrides the table — moved to Thursday at 13:00, Meeting Room 2.",
+   "explain_ja": "音声が表より優先されます。木曜日の13時、第2会議室に変更されました。",
+   "lines": [
+    "総務部の担当者です。来週の会議スケジュールについて、2点変更があります。",
+    "はい、お願いします。",
+    "まず、水曜日の全社会議ですが、社長の出張のため、木曜日の13時からに変更します。場所も大会議室から第2会議室に変わります。",
+    "わかりました。もう1点は？",
+    "月曜日の営業会議は、時間は同じですが、場所が第1会議室から第3会議室への変更です。",
+    "了解しました。他の会議は変更なしですね。",
+    "はい、その他は表の通りです。",
+    "全社会議は、変更後いつどこで開かれますか。"
+   ],
+   "vi": [
+    "Tôi là nhân viên phòng Hành chính tổng hợp. Về lịch họp tuần tới, có 2 điểm thay đổi.",
+    "Vâng, xin anh nói ạ.",
+    "Trước hết, cuộc họp toàn công ty vào thứ Tư, do Giám đốc đi công tác nên sẽ đổi sang thứ Năm, bắt đầu lúc 13 giờ. Địa điểm cũng đổi từ Phòng họp lớn sang Phòng họp số 2.",
+    "Vâng, tôi đã rõ. Điểm còn lại là gì ạ?",
+    "Cuộc họp kinh doanh vào thứ Hai, giờ vẫn giữ nguyên, nhưng địa điểm đổi từ Phòng họp số 1 sang Phòng họp số 3.",
+    "Tôi đã nắm được ạ. Các cuộc họp khác không thay đổi đúng không ạ.",
+    "Đúng vậy, các cuộc họp còn lại theo đúng bảng.",
+    "Sau khi thay đổi, cuộc họp toàn công ty tổ chức khi nào, ở đâu?"
+   ],
+   "en": [
+    "I am a staff member of the General Affairs Department. Regarding next week's meeting schedule, there are two changes.",
+    "Yes, please go ahead.",
+    "First, the company-wide meeting on Wednesday will be moved to Thursday, starting at 13:00, because the Director is on a business trip. The venue will also change from the Large Meeting Room to Meeting Room No. 2.",
+    "Yes, I understand. What is the other point?",
+    "The business meeting on Monday will keep the same time, but the venue will change from Meeting Room No. 1 to Meeting Room No. 3.",
+    "I have noted that. The other meetings are unchanged, is that correct?",
+    "That's right, the remaining meetings are as shown in the table.",
+    "After the change, when and where will the company-wide meeting be held?"
+   ],
+   "ja": [
+    "総務部の担当者です。来週の会議スケジュールについて、2点変更があります。",
+    "はい、お願いします。",
+    "まず、水曜日の全社会議ですが、社長の出張のため、木曜日の13時からに変更します。場所も大会議室から第2会議室に変わります。",
+    "わかりました。もう1点は？",
+    "月曜日の営業会議は、時間は同じですが、場所が第1会議室から第3会議室への変更です。",
+    "了解しました。他の会議は変更なしですね。",
+    "はい、その他は表の通りです。",
+    "全社会議は、変更後いつどこで開かれますか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>週間会議スケジュール</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">時間</td><td style=\"border:1px solid #999;padding:4px 10px\">会議</td><td style=\"border:1px solid #999;padding:4px 10px\">場所</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">月曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:00</td><td style=\"border:1px solid #999;padding:4px 10px\">営業会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">火曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">13:00–14:00</td><td style=\"border:1px solid #999;padding:4px 10px\">開発会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第2会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">水曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">15:00–16:00</td><td style=\"border:1px solid #999;padding:4px 10px\">全社会議</td><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">木曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:30</td><td style=\"border:1px solid #999;padding:4px 10px\">人事面談</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">16:00–17:00</td><td style=\"border:1px solid #999;padding:4px 10px\">週報会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr></table></div>",
+   "audio": "assets/day3-q4-v2.mp3"
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "営業会議の場所は、変更後どこですか。",
+   "opts": [
+    "第3会議室",
+    "第1会議室",
+    "第2会議室",
+    "大会議室"
+   ],
+   "ans": "1",
+   "trap": "Chỉ đổi địa điểm, giờ giữ nguyên",
+   "explain": "chỉ đổi địa điểm sang phòng họp số 3, giờ giữ nguyên.",
+   "explain_en": "Only the location changes to Meeting Room 3; the time stays the same.",
+   "explain_ja": "場所が第3会議室に変更されるだけで、時刻は変わりません。",
+   "lines": [
+    "月曜日の営業会議について、変更があります。",
+    "時間ですか、場所ですか。",
+    "場所です。時間は同じで、場所が第1会議室から第3会議室に変わります。",
+    "営業会議の場所は、変更後どこですか。"
+   ],
+   "vi": [
+    "Về cuộc họp kinh doanh thứ Hai, có thay đổi ạ.",
+    "Giờ hay địa điểm ạ?",
+    "Địa điểm ạ. Giờ giữ nguyên, địa điểm đổi từ Phòng họp số 1 sang Phòng họp số 3 ạ.",
+    "Sau khi thay đổi, địa điểm cuộc họp kinh doanh ở đâu?"
+   ],
+   "en": [
+    "There is a change regarding Monday's sales meeting.",
+    "The time or the venue?",
+    "The venue. The time is the same; the venue changes from Meeting Room 1 to Meeting Room 3.",
+    "After the change, where is the sales meeting venue?"
+   ],
+   "ja": [
+    "月曜日の営業会議について、変更があります。",
+    "時間ですか、場所ですか。",
+    "場所です。時間は同じで、場所が第1会議室から第3会議室に変わります。",
+    "営業会議の場所は、変更後どこですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>週間会議スケジュール</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">時間</td><td style=\"border:1px solid #999;padding:4px 10px\">会議</td><td style=\"border:1px solid #999;padding:4px 10px\">場所</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">月曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:00</td><td style=\"border:1px solid #999;padding:4px 10px\">営業会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">火曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">13:00–14:00</td><td style=\"border:1px solid #999;padding:4px 10px\">開発会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第2会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">水曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">15:00–16:00</td><td style=\"border:1px solid #999;padding:4px 10px\">全社会議</td><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">木曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:30</td><td style=\"border:1px solid #999;padding:4px 10px\">人事面談</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">16:00–17:00</td><td style=\"border:1px solid #999;padding:4px 10px\">週報会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr></table></div>",
+   "audio": "assets/day3-q5-v2.mp3"
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "金曜日の週報会議について正しいものはどれですか。",
+   "opts": [
+    "時間が変更になった",
+    "場所が変更になった",
+    "変更はない",
+    "中止になった"
+   ],
+   "ans": "3",
+   "trap": "「その他は表の通り」= không thay đổi",
+   "explain": "「その他は表の通り」— không thay đổi.",
+   "explain_en": "「その他は表の通り」 — no changes.",
+   "explain_ja": "「その他は表の通り」で、変更はありません。",
+   "lines": [
+    "金曜日の週報会議も、変更がありますか。",
+    "いいえ、金曜日の週報会議は変更ありません。その他は表の通りです。",
+    "金曜日の週報会議について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Cuộc họp báo cáo tuần thứ Sáu cũng có thay đổi ạ?",
+    "Không ạ, cuộc họp báo cáo tuần thứ Sáu không thay đổi. Các cuộc họp khác theo đúng bảng ạ.",
+    "Về cuộc họp báo cáo tuần thứ Sáu, điều nào đúng?"
+   ],
+   "en": [
+    "Is there also a change to Friday's weekly report meeting?",
+    "No, Friday's weekly report meeting is unchanged. The rest are as shown in the table.",
+    "Which is correct about Friday's weekly report meeting?"
+   ],
+   "ja": [
+    "金曜日の週報会議も、変更がありますか。",
+    "いいえ、金曜日の週報会議は変更ありません。その他は表の通りです。",
+    "金曜日の週報会議について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>週間会議スケジュール</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">時間</td><td style=\"border:1px solid #999;padding:4px 10px\">会議</td><td style=\"border:1px solid #999;padding:4px 10px\">場所</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">月曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:00</td><td style=\"border:1px solid #999;padding:4px 10px\">営業会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">火曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">13:00–14:00</td><td style=\"border:1px solid #999;padding:4px 10px\">開発会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第2会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">水曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">15:00–16:00</td><td style=\"border:1px solid #999;padding:4px 10px\">全社会議</td><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">木曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00–11:30</td><td style=\"border:1px solid #999;padding:4px 10px\">人事面談</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">16:00–17:00</td><td style=\"border:1px solid #999;padding:4px 10px\">週報会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr></table></div>",
+   "audio": "assets/day3-q6-v2.mp3"
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "予約する部屋と時間の組み合わせとして正しいものはどれですか。",
+   "opts": [
+    "会議室B・3時間",
+    "会議室A・3時間",
+    "会議室B・2時間",
+    "会議室A・2時間"
+   ],
+   "ans": "1",
+   "trap": "Sức chứa phòng A (10名) nhỏ hơn 18名",
+   "explain": "18 người vượt sức chứa phòng A (10 người); 9 giờ đến 12 giờ là 3 tiếng.",
+   "explain_en": "18 people exceeds Room A's capacity (10 people); 9:00 to 12:00 is 3 hours.",
+   "explain_ja": "18名ではA室の定員（10名）を超えます。9時から12時までは3時間です。",
+   "lines": [
+    "来週の研修の件ですが、参加者は18名になりました。",
+    "18名なら会議室Bだな。午前9時から12時までで予約してくれ。プロジェクターも使うよ。",
+    "かしこまりました。会議室Bを3時間ですね。3時間の利用なので、室料は1割引になります。",
+    "頼む。",
+    "予約する部屋と時間の組み合わせとして正しいものはどれですか。"
+   ],
+   "vi": [
+    "Về buổi đào tạo tuần tới, số người tham dự đã thành 18 người.",
+    "18 người thì là Phòng họp B nhỉ. Đặt phòng từ 9 giờ sáng đến 12 giờ giúp tôi. Có dùng máy chiếu nữa đấy.",
+    "Vâng, tôi đã rõ. Phòng họp B trong 3 giờ ạ. Vì sử dụng 3 giờ nên phí phòng được giảm 10% ạ.",
+    "Nhờ em nhé.",
+    "Tổ hợp phòng và thời gian đặt phòng nào đúng?"
+   ],
+   "en": [
+    "Regarding next week's training, the number of participants has become 18.",
+    "With 18 people, it would be Meeting Room B, wouldn't it? Please book the room from 9:00 a.m. to 12:00 p.m. We will also use a projector.",
+    "Yes, I understand. Meeting Room B for 3 hours. Because it is used for 3 hours, the room fee is reduced by 10%.",
+    "Please take care of it.",
+    "Which combination of room and duration is correct?"
+   ],
+   "ja": [
+    "来週の研修の件ですが、参加者は18名になりました。",
+    "18名なら会議室Bだな。午前9時から12時までで予約してくれ。プロジェクターも使うよ。",
+    "かしこまりました。会議室Bを3時間ですね。3時間の利用なので、室料は1割引になります。",
+    "頼む。",
+    "予約する部屋と時間の組み合わせとして正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>研修室・備品 料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">料金</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室A（10名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 2,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室B（20名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 3,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1回 1,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">無料</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">※</td><td style=\"border:1px solid #999;padding:4px 10px\">室料のみ、3時間以上のご利用で1割引（備品は割引の対象外）</td></tr></table></div>",
+   "audio": "assets/day3-q7-v2.mp3"
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "割引後の室料はいくらですか。",
+   "opts": [
+    "9,000円",
+    "8,100円",
+    "7,200円",
+    "8,000円"
+   ],
+   "ans": "2",
+   "trap": "Giảm 1割 chỉ tính trên tiền phòng",
+   "explain": "3.000 × 3 = 9.000, giảm 1割 còn 8.100円.",
+   "explain_en": "3.000 × 3 = 9.000, with a 1割 discount it becomes 8.100円.",
+   "explain_ja": "3.000 × 3 = 9.000で、1割引きで8.100円になります。",
+   "lines": [
+    "会議室Bを3時間予約します。料金表では1時間3,000円ですね。",
+    "はい。3時間以上の利用なので、室料は1割引になります。",
+    "割引後の室料はいくらですか。"
+   ],
+   "vi": [
+    "Đặt Phòng họp B 3 giờ ạ. Bảng giá là 3.000 yên một giờ đúng không ạ.",
+    "Vâng. Vì dùng từ 3 giờ trở lên nên phí phòng giảm 10% ạ.",
+    "Phí phòng sau giảm giá là bao nhiêu?"
+   ],
+   "en": [
+    "We will book Meeting Room B for 3 hours. The price list says 3,000 yen per hour.",
+    "Yes. For use of 3 hours or more, the room fee is discounted by 10%.",
+    "What is the room fee after the discount?"
+   ],
+   "ja": [
+    "会議室Bを3時間予約します。料金表では1時間3,000円ですね。",
+    "はい。3時間以上の利用なので、室料は1割引になります。",
+    "割引後の室料はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>研修室・備品 料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">料金</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室A（10名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 2,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室B（20名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 3,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1回 1,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">無料</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">※</td><td style=\"border:1px solid #999;padding:4px 10px\">室料のみ、3時間以上のご利用で1割引（備品は割引の対象外）</td></tr></table></div>",
+   "audio": "assets/day3-q8-v2.mp3"
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "プロジェクターも含めた合計はいくらですか。",
+   "opts": [
+    "10,000円",
+    "9,000円",
+    "8,100円",
+    "9,100円"
+   ],
+   "ans": "4",
+   "trap": "Thiết bị không thuộc diện giảm giá",
+   "explain": "8.100 + 1.000 = 9.100円. B là khi giảm giá cả thiết bị; A là quên giảm giá; C là quên tiền máy chiếu.",
+   "explain_en": "8.100 + 1.000 = 9.100円. B is discounting the equipment as well; A is forgetting the discount; C is forgetting the projector fee.",
+   "explain_ja": "8.100 + 1.000 = 9.100円です。Bは設備まで割り引いた場合、Aは割引を忘れた場合、Cはプロジェクター代を忘れた場合です。",
+   "lines": [
+    "会議室Bの室料は、割引後で8,100円です。",
+    "プロジェクターも使います。備品は割引の対象外でしたね。",
+    "はい。プロジェクターは1回1,000円です。",
+    "プロジェクターも含めた合計はいくらですか。"
+   ],
+   "vi": [
+    "Phí Phòng họp B sau giảm giá là 8.100 yên ạ.",
+    "Có dùng máy chiếu nữa. Thiết bị không thuộc diện giảm giá đúng không ạ.",
+    "Vâng. Máy chiếu là 1.000 yên một lần ạ.",
+    "Tổng cộng gồm cả máy chiếu là bao nhiêu?"
+   ],
+   "en": [
+    "The Meeting Room B fee after discount is 8,100 yen.",
+    "We will also use a projector. Equipment is not eligible for the discount, right?",
+    "Yes. The projector is 1,000 yen per use.",
+    "What is the total including the projector?"
+   ],
+   "ja": [
+    "会議室Bの室料は、割引後で8,100円です。",
+    "プロジェクターも使います。備品は割引の対象外でしたね。",
+    "はい。プロジェクターは1回1,000円です。",
+    "プロジェクターも含めた合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>研修室・備品 料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">料金</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室A（10名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 2,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室B（20名まで）</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 3,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1回 1,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">無料</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">※</td><td style=\"border:1px solid #999;padding:4px 10px\">室料のみ、3時間以上のご利用で1割引（備品は割引の対象外）</td></tr></table></div>",
+   "audio": "assets/day3-q9-v2.mp3"
+  }
+ ],
+ "instructions": "<li>聴読解9問で <strong>35分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>3セット</strong> で、各セットは <strong>音声1つ + 表1つ + 問題3問</strong> です。セット全体が1画面に一緒に、CBT試験室形式の解答画面で表示されます — 表を見ながら聞いて照合しましょう。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、男女2つの異なる声が使われ、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>注意：<strong>音声が表を上書きする</strong> ことがあります（日程や場所の変更など）— 音声と表が異なり、問題が変更後の内容について聞いている場合は、音声を基準にしてください。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、トランスクリプトが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴読解 — 第3回 診断テスト",
+  "questionInfo": "9問 · 3セット",
+  "time": "35分",
+  "format": "売上表 · 週間会議スケジュール · 研修室の料金表"
+ },
+ "tips": "数字を聞いたら、すぐ表の該当セルと照合してその場で暗算しましょう（四半期の合計、差額、割引）— セットを全部聞き終わってから計算に戻らないこと。月や店舗を取り違えやすくなります。",
+ "footerNote": "第3回 — 診断テスト 聴読解。音声は録音済みのMP3ファイルで、男女2つの異なる声が使われ、話者の名前は読み上げません。",
+ "scoreMessages": [
+  {
+   "min": 9,
+   "text": "優秀 — 聴読解9問すべて正解！"
+  },
+  {
+   "min": 7,
+   "text": "とても良い — 音声と表の照合が安定しています"
+  },
+  {
+   "min": 5,
+   "text": "まずまず安定 — 計算で注意が必要な箇所がまだあります"
+  },
+  {
+   "min": 3,
+   "text": "調子が出てきました — 音声が表を上書きする部分に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — トランスクリプトと一緒にセットを1つずつ聞き直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "数値の照合方法を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "2時間使う場合、料金はいくらですか。",
+   "opts": [
+    "2,000円",
+    "4,000円",
+    "1,000円",
+    "6,000円"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — 2.000 × 2 giờ = 4.000 yên.",
+   "explain_en": "Answer 2 — 2,000 × 2 hours = 4,000 yen.",
+   "explain_ja": "答えは2です。2,000円×2時間で4,000円です。",
+   "lines": [
+    "料金表を見てください。会議室は1時間2,000円です。",
+    "2時間使う場合は、いくらですか。",
+    "2時間使う場合、料金はいくらですか。",
+    "1。",
+    "2,000円",
+    "2。",
+    "4,000円",
+    "3。",
+    "1,000円",
+    "4。",
+    "6,000円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Hãy nhìn bảng giá. Phòng họp là 2.000 yên một giờ.",
+    "Nếu dùng 2 giờ thì bao nhiêu tiền?",
+    "Nếu dùng 2 giờ, phí là bao nhiêu?",
+    "1.",
+    "2.000 yên",
+    "2.",
+    "4.000 yên",
+    "3.",
+    "1.000 yên",
+    "4.",
+    "6.000 yên",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Please look at the price list. The meeting room is 2,000 yen per hour.",
+    "How much is it for two hours?",
+    "How much is the fee for two hours?",
+    "1.",
+    "2,000 yen",
+    "2.",
+    "4,000 yen",
+    "3.",
+    "1,000 yen",
+    "4.",
+    "6,000 yen",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "料金表を見てください。会議室は1時間2,000円です。",
+    "2時間使う場合は、いくらですか。",
+    "2時間使う場合、料金はいくらですか。",
+    "1。",
+    "2,000円",
+    "2。",
+    "4,000円",
+    "3。",
+    "1,000円",
+    "4。",
+    "6,000円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>会議室 料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">料金</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1時間 2,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1回 1,000円</td></tr></table></div>",
+   "audio": "assets/day3-ren1.mp3"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "明日の会議はどこで開かれますか。",
+   "opts": [
+    "第1会議室",
+    "第2会議室",
+    "大会議室",
+    "会議室A"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — địa điểm đổi sang Phòng họp số 2.",
+   "explain_en": "Answer 2 — the venue changed to Meeting Room 2.",
+   "explain_ja": "答えは2です。第2会議室に変更になりました。",
+   "lines": [
+    "スケジュール表を見てください。明日の会議は10時からです。",
+    "ただし、場所は第2会議室に変更になりました。",
+    "明日の会議はどこで開かれますか。",
+    "1。",
+    "第1会議室",
+    "2。",
+    "第2会議室",
+    "3。",
+    "大会議室",
+    "4。",
+    "会議室A",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Hãy nhìn bảng lịch. Cuộc họp ngày mai từ 10 giờ.",
+    "Tuy nhiên, địa điểm đã đổi sang Phòng họp số 2.",
+    "Cuộc họp ngày mai tổ chức ở đâu?",
+    "1.",
+    "Phòng họp số 1",
+    "2.",
+    "Phòng họp số 2",
+    "3.",
+    "Phòng họp lớn",
+    "4.",
+    "Phòng họp A",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Please look at the schedule. Tomorrow's meeting starts at 10.",
+    "However, the venue has changed to Meeting Room 2.",
+    "Where will tomorrow's meeting be held?",
+    "1.",
+    "Meeting Room 1",
+    "2.",
+    "Meeting Room 2",
+    "3.",
+    "Large Meeting Room",
+    "4.",
+    "Meeting Room A",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "スケジュール表を見てください。明日の会議は10時からです。",
+    "ただし、場所は第2会議室に変更になりました。",
+    "明日の会議はどこで開かれますか。",
+    "1。",
+    "第1会議室",
+    "2。",
+    "第2会議室",
+    "3。",
+    "大会議室",
+    "4。",
+    "会議室A",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>会議スケジュール</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">曜日</td><td style=\"border:1px solid #999;padding:4px 10px\">時間</td><td style=\"border:1px solid #999;padding:4px 10px\">会議</td><td style=\"border:1px solid #999;padding:4px 10px\">場所</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">明日</td><td style=\"border:1px solid #999;padding:4px 10px\">10:00</td><td style=\"border:1px solid #999;padding:4px 10px\">営業会議</td><td style=\"border:1px solid #999;padding:4px 10px\">第1会議室</td></tr></table></div>",
+   "audio": "assets/day3-ren2.mp3"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "4月と5月の売上の合計はいくらですか。",
+   "opts": [
+    "200万円",
+    "250万円",
+    "150万円",
+    "100万円"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — 100 + 150 = 250万円.",
+   "explain_en": "Answer 2 — 100 + 150 = 250万円.",
+   "explain_ja": "答えは2です。100万円と150万円で250万円です。",
+   "lines": [
+    "売上表を見てください。A店の売上は、4月が100万円、5月が150万円です。",
+    "4月と5月の売上の合計はいくらですか。",
+    "1。",
+    "200万円",
+    "2。",
+    "250万円",
+    "3。",
+    "150万円",
+    "4。",
+    "100万円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Hãy nhìn bảng doanh số. Doanh số cửa hàng A tháng 4 là 1 triệu yên, tháng 5 là 1,5 triệu yên.",
+    "Tổng doanh số tháng 4 và tháng 5 là bao nhiêu?",
+    "1.",
+    "200万円",
+    "2.",
+    "250万円",
+    "3.",
+    "150万円",
+    "4.",
+    "100万円",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Please look at the sales table. Store A sales were 1 million yen in April and 1.5 million in May.",
+    "What is the total sales for April and May?",
+    "1.",
+    "2 million yen",
+    "2.",
+    "2.5 million yen",
+    "3.",
+    "1.5 million yen",
+    "4.",
+    "1 million yen",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "売上表を見てください。A店の売上は、4月が100万円、5月が150万円です。",
+    "4月と5月の売上の合計はいくらですか。",
+    "1。",
+    "200万円",
+    "2。",
+    "250万円",
+    "3。",
+    "150万円",
+    "4。",
+    "100万円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>月次売上表（単位：万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\"></td><td style=\"border:1px solid #999;padding:4px 10px\">4月</td><td style=\"border:1px solid #999;padding:4px 10px\">5月</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">A店</td><td style=\"border:1px solid #999;padding:4px 10px\">100</td><td style=\"border:1px solid #999;padding:4px 10px\">150</td></tr></table></div>",
+   "audio": "assets/day3-ren3.mp3"
+  }
+ ]
 }
