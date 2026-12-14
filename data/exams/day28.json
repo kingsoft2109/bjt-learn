@@ -1,313 +1,607 @@
 {
-  "candidateInfo": {
-    "format": "語彙・文法 · 表現読解 · 新聞記事 · 社内メール",
-    "questionInfo": "12問 · 4セット",
-    "subject": "BJT 読解 — 第28回 練習",
-    "time": "約40分"
+ "candidateInfo": {
+  "format": "語彙・文法 · 表現読解 · 新聞記事 · 社内メール",
+  "questionInfo": "12問 · 4セット",
+  "subject": "BJT 読解 — 第28回 練習",
+  "time": "約40分"
+ },
+ "footerNote": "第28回 — 練習 読解：新製品発表会のプレゼン資料（ご説明いたします / 〜たうえで / 整い次第）、新製品キャンペーンの会話、新聞記事 人気商品の自主回収、社内メール A社向け配送遅れ。音声はありません。",
+ "id": "day28",
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料についての社内連絡の穴埋め）1セット、<span class=\"jp\">表現読解</span>（新製品キャンペーンの会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">新聞記事</span>（人気商品の自主回収）1セット、<span class=\"jp\">社内メール</span>（A社向け商品の配送遅れ）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 自分側は謙譲（<span class=\"jp\">お〜いたします</span>／<span class=\"jp\">〜させていただく</span>）、相手側は尊敬です。<span class=\"jp\">表現読解</span> のセットでは、<strong>まず共感してから反対意見を言う</strong> 言い方にも注意しましょう。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) <strong>まだ〜ていない</strong>（未の状態） — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかと、それに伴う結果を明確にすること。(2) <strong>数値</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（総数か、届いた分か、残りか）メモに書いてから、問われたペアを正確に選ぶこと。(3) <strong>日付の役割</strong> — 製造月と賞味期限、届いた日と残りが届く日など、似た日付を入れ替えないこと。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "questionCount": 12,
+ "questions": [
+  {
+   "ans": "2",
+   "explain": "Câu gốc đã có sẵn 「いたします」 ngay sau chỗ trống, nên chỗ trống chỉ cần điền 「ご説明」 để hoàn thành cụm khiêm nhường 「ご説明いたします」 (bên mình giải thích cho khách hàng). 3 sai vì sẽ thành 「ご説明いたしますいたします」 — lặp động từ hai lần. 1「ご説明になります」 là tôn kính ngữ, dùng cho hành động của đối phương nên sai hướng. 4 là cách nói nhờ vả/tôn kính, không hợp với câu thông báo việc bên mình sẽ làm.",
+   "explain_en": "The stem already has 「いたします」 right after the blank, so the blank only needs 「ご説明」 to complete the humble form 「ご説明いたします」 (our side explaining to a customer). Option 3 would duplicate the verb — 「ご説明いたしますいたします」. Option 1 「ご説明になります」 is respectful language for the other party's action, the wrong direction. Option 4 is a request/respectful form, not a statement of what our side will do.",
+   "explain_ja": "文には空欄の直後に「いたします」が既にあります。だから空欄には「ご説明」だけを入れ、「ご説明いたします」という謙譲表現を完成させます（自社側がお客様に説明する言い方）。3を選ぶと「ご説明いたしますいたします」と動詞が重なってしまいます。1「ご説明になります」は尊敬語で相手の動作に使うため方向が逆です。4は依頼・尊敬の形で、自社側の行動を述べる文には合いません。",
+   "n": 1,
+   "opts": [
+    "ご説明になります",
+    "ご説明",
+    "ご説明いたします",
+    "説明してくださいます"
+   ],
+   "q": "開発部の田中が新製品の特徴について（　　）いたします。",
+   "seg": 1,
+   "trap": "謙譲語「ご説明いたします」",
+   "subject": "社内連絡：新製品発表会のプレゼン資料について",
+   "body": "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。",
+   "lines": [
+    "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。"
+   ],
+   "vi": [
+    "Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 5 tháng tới, chúng tôi xin thông báo như sau. Tại buổi giới thiệu, anh Tanaka thuộc Phòng Phát triển sẽ trình bày về đặc điểm của sản phẩm mới. Bản cuối cùng của tài liệu sẽ được đưa đi in sau khi đã được phê duyệt trong công ty. Vào ngày diễn ra sự kiện, ngay khi công tác chuẩn bị hội trường hoàn tất, chúng tôi sẽ bắt đầu buổi diễn tập."
+   ],
+   "en": [
+    "Regarding the presentation materials for the new product presentation to be held on the 5th of next month, we would like to inform you as follows. At the presentation, Mr. Tanaka of the Development Department will present the features of the new product. The final version of the materials will be sent for printing after it has been approved within the company. On the day of the event, as soon as the venue preparations are complete, we will begin the rehearsal."
+   ],
+   "ja": [
+    "来月5日に開催される新製品発表会のプレゼンテーション資料について、以下のとおりお知らせいたします。発表会では、開発部の田中さんが新製品の特徴について発表いたします。資料の最終版は、社内で承認された後、印刷に出されます。当日は、会場の準備が整い次第、リハーサルを開始いたします。"
+   ]
   },
-  "footerNote": "第28回 — 練習 読解：新製品発表会のプレゼン資料（ご説明いたします / 〜たうえで / 整い次第）、新製品キャンペーンの会話、新聞記事 人気商品の自主回収、社内メール A社向け配送遅れ。音声はありません。",
-  "id": "day28",
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料についての社内連絡の穴埋め）1セット、<span class=\"jp\">表現読解</span>（新製品キャンペーンの会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">新聞記事</span>（人気商品の自主回収）1セット、<span class=\"jp\">社内メール</span>（A社向け商品の配送遅れ）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 自分側は謙譲（<span class=\"jp\">お〜いたします</span>／<span class=\"jp\">〜させていただく</span>）、相手側は尊敬です。<span class=\"jp\">表現読解</span> のセットでは、<strong>まず共感してから反対意見を言う</strong> 言い方にも注意しましょう。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) <strong>まだ〜ていない</strong>（未の状態） — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかと、それに伴う結果を明確にすること。(2) <strong>数値</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（総数か、届いた分か、残りか）メモに書いてから、問われたペアを正確に選ぶこと。(3) <strong>日付の役割</strong> — 製造月と賞味期限、届いた日と残りが届く日など、似た日付を入れ替えないこと。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "questionCount": 12,
-  "questions": [
-    {
-      "ans": "2",
-      "explain": "Câu gốc đã có sẵn 「いたします」 ngay sau chỗ trống, nên chỗ trống chỉ cần điền 「ご説明」 để hoàn thành cụm khiêm nhường 「ご説明いたします」 (bên mình giải thích cho khách hàng). 3 sai vì sẽ thành 「ご説明いたしますいたします」 — lặp động từ hai lần. 1「ご説明になります」 là tôn kính ngữ, dùng cho hành động của đối phương nên sai hướng. 4 là cách nói nhờ vả/tôn kính, không hợp với câu thông báo việc bên mình sẽ làm.",
-      "explain_en": "The stem already has 「いたします」 right after the blank, so the blank only needs 「ご説明」 to complete the humble form 「ご説明いたします」 (our side explaining to a customer). Option 3 would duplicate the verb — 「ご説明いたしますいたします」. Option 1 「ご説明になります」 is respectful language for the other party's action, the wrong direction. Option 4 is a request/respectful form, not a statement of what our side will do.",
-      "explain_ja": "文には空欄の直後に「いたします」が既にあります。だから空欄には「ご説明」だけを入れ、「ご説明いたします」という謙譲表現を完成させます（自社側がお客様に説明する言い方）。3を選ぶと「ご説明いたしますいたします」と動詞が重なってしまいます。1「ご説明になります」は尊敬語で相手の動作に使うため方向が逆です。4は依頼・尊敬の形で、自社側の行動を述べる文には合いません。",
-      "n": 1,
-      "opts": [
-        "ご説明になります",
-        "ご説明",
-        "ご説明いたします",
-        "説明してくださいます"
-      ],
-      "q": "開発部の田中が新製品の特徴について（　　）いたします。",
-      "seg": 1,
-      "trap": "謙譲語「ご説明いたします」"
-    },
-    {
-      "ans": "2",
-      "explain": "決まった言い方「〜たうえで」= 何かを済ませたあとで（承認を得てから印刷に回す）。1・3・4はこの言い方に合わない形（て形・辞書形・ます形は「うえで」と一緒に使えない）。",
-      "explain_en": "The fixed expression 「〜たうえで」 = after finishing something (send it to printing after obtaining approval). 1・3・4 are forms that do not fit this expression (the て-form, the dictionary form, and the ます-form cannot be used together with 「うえで」).",
-      "explain_ja": "決まった言い方「〜たうえで」= 何かを済ませたあとで（承認を得てから印刷に回す）。1・3・4はこの言い方に合わない形（て形・辞書形・ます形は「うえで」と一緒に使えない）。",
-      "n": 2,
-      "opts": [
-        "得て",
-        "得た",
-        "得る",
-        "得ます"
-      ],
-      "q": "資料の最終版は、社内の承認を（　　）うえで、印刷に回します。",
-      "seg": 1,
-      "trap": "固定表現「〜たうえで」"
-    },
-    {
-      "ans": "4",
-      "explain": "決まった言い方「整い次第」= 準備ができ次第すぐに（改まった文では漢字の「次第」を使う）。2はひらがなの「しだい」で、この言い方の正しい形ではない。1・3は「次第」の前に来る形ではない（「次第」は連用形「整い」のあとに付く）。",
-      "explain_en": "The fixed expression 「整い次第」 = as soon as preparations are ready (in formal writing, the kanji 「次第」 is used). 2 is the hiragana 「しだい」, which is not the correct form of this expression. 1・3 are not forms that come before 「次第」 (「次第」 attaches after the continuative form 「整い」).",
-      "explain_ja": "決まった言い方「整い次第」= 準備ができ次第すぐに（改まった文では漢字の「次第」を使う）。2はひらがなの「しだい」で、この言い方の正しい形ではない。1・3は「次第」の前に来る形ではない（「次第」は連用形「整い」のあとに付く）。",
-      "n": 3,
-      "opts": [
-        "整う",
-        "整いしだい",
-        "整って",
-        "整い"
-      ],
-      "q": "当日は、会場の設営が（　　）次第、リハーサルを開始いたします。",
-      "seg": 1,
-      "trap": "固定表現「整い次第」"
-    },
-    {
-      "ans": "1",
-      "explain": "丁寧な許可の求め方の決まった形「ご説明させていただいてもよろしいでしょうか」。2は平叙文で、許可を求める質問ではない。3は「ご」がなく、上司に対する言い方として丁寧さが足りない。4は許可を求める決まった形ではない。",
-      "explain_en": "The fixed form for politely asking permission is 「ご説明させていただいてもよろしいでしょうか」. 2 is a declarative sentence, not a question asking for permission. 3 has no 「ご」, so it is not polite enough as a way of speaking to a superior. 4 is not the fixed form for asking permission.",
-      "explain_ja": "丁寧な許可の求め方の決まった形「ご説明させていただいてもよろしいでしょうか」。2は平叙文で、許可を求める質問ではない。3は「ご」がなく、上司に対する言い方として丁寧さが足りない。4は許可を求める決まった形ではない。",
-      "n": 4,
-      "opts": [
-        "ご説明させていただいても",
-        "ご説明させていただきます",
-        "説明させていただいても",
-        "ご説明しても"
-      ],
-      "q": "A：課長、新製品のキャンペーン案がまとまりましたので、（　　）よろしいでしょうか。",
-      "seg": 2,
-      "trap": "丁寧な許可の求め方「ご説明させていただいてもよろしいでしょうか」"
-    },
-    {
-      "ans": "2",
-      "explain": "「おっしゃるとおりですが」は、まず相手に同意してから、やわらかく反対意見を言う言い方。1は頼みごとや謝罪の切り出しに使う言い方で、同意してからの反対には合わない。3は相手が心配を口にしていないので合わない。4は割り込んで話すときの謝罪の言い方で、反対意見を言う場面ではない。",
-      "explain_en": "「おっしゃるとおりですが」 is a way of first agreeing with the other person and then softly stating an opposing opinion. 1 is a phrase used to open a request or an apology, and does not fit stating an opposing opinion after agreeing. 3 does not fit because the other person has not voiced a concern. 4 is an apologetic phrase used when interrupting to speak, not a situation for stating an opposing opinion.",
-      "explain_ja": "「おっしゃるとおりですが」は、まず相手に同意してから、やわらかく反対意見を言う言い方。1は頼みごとや謝罪の切り出しに使う言い方で、同意してからの反対には合わない。3は相手が心配を口にしていないので合わない。4は割り込んで話すときの謝罪の言い方で、反対意見を言う場面ではない。",
-      "n": 5,
-      "opts": [
-        "恐縮ですが",
-        "おっしゃるとおりですが",
-        "ご心配はよくわかりますが",
-        "失礼ですが"
-      ],
-      "q": "B：なるほど。（　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。",
-      "seg": 2,
-      "trap": "同意してから反対意見を言う「おっしゃるとおりですが」"
-    },
-    {
-      "ans": "2",
-      "explain": "「併用する」はビジネスの正しい言葉 = 2つの方法を組み合わせて使う。1「両用して」は正しい言葉ではない（「両用」は「2つの目的に使う」という名詞で、この意味では「して」と一緒に使わない）。3・4は日常的な言い方で、ビジネス文としては正確さに欠ける。",
-      "explain_en": "「併用する」 is the correct business word = to use two methods in combination. 1「両用して」 is not a correct word (「両用」 is a noun meaning 'use for two purposes', and in this meaning it is not used together with 「して」). 3・4 are everyday expressions and lack precision as business writing.",
-      "explain_ja": "「併用する」はビジネスの正しい言葉 = 2つの方法を組み合わせて使う。1「両用して」は正しい言葉ではない（「両用」は「2つの目的に使う」という名詞で、この意味では「して」と一緒に使わない）。3・4は日常的な言い方で、ビジネス文としては正確さに欠ける。",
-      "n": 6,
-      "opts": [
-        "両用して",
-        "併用して",
-        "同時に",
-        "一緒に"
-      ],
-      "q": "A：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　）使うことで、幅広い世代に情報を届けられると思います。",
-      "seg": 2,
-      "trap": "「併用する」= 2つの方法を組み合わせて使う"
-    },
-    {
-      "ans": "2",
-      "explain": "対象は「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」— 製造月と賞味期限の両方の条件に合うものだけが正しい。1は賞味期限の条件が抜けている。3・4は製造月と賞味期限を入れ替えている。",
-      "explain_en": "The target is 「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」 — only those matching both conditions, the manufacturing month and the expiration date, are correct. 1 is missing the expiration-date condition. 3・4 swap the manufacturing month and the expiration date.",
-      "explain_ja": "対象は「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」— 製造月と賞味期限の両方の条件に合うものだけが正しい。1は賞味期限の条件が抜けている。3・4は製造月と賞味期限を入れ替えている。",
-      "n": 7,
-      "opts": [
-        "今年9月に製造されたすべての商品",
-        "今年9月に製造され、賞味期限が来年3月のもの",
-        "来年3月に製造されるもの",
-        "賞味期限が今年9月のもの"
-      ],
-      "q": "今回の自主回収の対象となる商品はどれですか。",
-      "seg": 3,
-      "trap": "両方の条件に合うもの：製造月 + 賞味期限"
-    },
-    {
-      "ans": "3",
-      "explain": "原因はまだ特定されていない（まだ原因が分かっていない）— 「まだ〜ていない」の落とし穴。1は意味が逆（すでに特定された）。2も意味が逆（異物の混入は見つかった）。4も意味が逆（健康被害の報告は今のところない）。",
-      "explain_en": "The cause has not yet been identified (the cause is not yet known) — the 「まだ〜ていない」 trap. 1 has the opposite meaning (it has already been identified). 2 also has the opposite meaning (the contamination by foreign matter was found). 4 also has the opposite meaning (there have so far been no reports of harm to health).",
-      "explain_ja": "原因はまだ特定されていない（まだ原因が分かっていない）— 「まだ〜ていない」の落とし穴。1は意味が逆（すでに特定された）。2も意味が逆（異物の混入は見つかった）。4も意味が逆（健康被害の報告は今のところない）。",
-      "n": 8,
-      "opts": [
-        "原因は特定され、製造ラインを停止した",
-        "異物の混入は見つかっていない",
-        "原因はまだ特定されていない",
-        "健康被害が多数報告された"
-      ],
-      "q": "回収の原因について正しいものはどれですか。",
-      "seg": 3,
-      "trap": "まだ〜ていない：原因はまだ特定されていない"
-    },
-    {
-      "ans": "1",
-      "explain": "同社の専用窓口に連絡すると、代金が返金される。2・3は本文に書かれていない方法（新しい商品との交換やスーパーへの返品はない）。4は本文の指示を無視している。",
-      "explain_en": "If you contact the company's dedicated desk, the payment will be refunded. 2・3 are methods not written in the text (there is no exchange for a new product or return to a supermarket). 4 ignores the instructions in the text.",
-      "explain_ja": "同社の専用窓口に連絡すると、代金が返金される。2・3は本文に書かれていない方法（新しい商品との交換やスーパーへの返品はない）。4は本文の指示を無視している。",
-      "n": 9,
-      "opts": [
-        "同社の専用窓口に連絡すると、代金が返金される",
-        "スーパーに返品する",
-        "新しい商品と交換してもらえる",
-        "何もしなくていい"
-      ],
-      "q": "回収の対象となる商品を持っている人はどうすればいいですか。",
-      "seg": 3,
-      "trap": "専用窓口に連絡 → 代金が返金される"
-    },
-    {
-      "ans": "4",
-      "explain": "届いたのは80箱。120箱は総数（数字のラベルの落とし穴）。40箱は残り（まだ届いていない分）。160箱は120+40を足した数の落とし穴。",
-      "explain_en": "What arrived was 80 boxes. 120 boxes is the total (a number-label trap). 40 boxes is the remainder (the part that has not yet arrived). 160 boxes is a trap from adding 120+40.",
-      "explain_ja": "届いたのは80箱。120箱は総数（数字のラベルの落とし穴）。40箱は残り（まだ届いていない分）。160箱は120+40を足した数の落とし穴。",
-      "n": 10,
-      "opts": [
-        "120箱",
-        "40箱",
-        "160箱",
-        "80箱"
-      ],
-      "q": "A社に届いた商品は何箱ですか。",
-      "seg": 4,
-      "trap": "数字のラベル：届いた80箱 ≠ 総数120箱 ≠ 残り40箱"
-    },
-    {
-      "ans": "1",
-      "explain": "残りの40箱は明日午前中に届く見込みです。2は80箱が届いた時間（日付の役割の入れ替え）。3・4は本文に書かれていない（具体的な見込みがある）。",
-      "explain_en": "The remaining 40 boxes are expected to arrive tomorrow morning. 2 is the time when the 80 boxes arrived (a swap of the role of the date). 3・4 are not written in the text (there is a specific prospect).",
-      "explain_ja": "残りの40箱は明日午前中に届く見込みです。2は80箱が届いた時間（日付の役割の入れ替え）。3・4は本文に書かれていない（具体的な見込みがある）。",
-      "n": 11,
-      "opts": [
-        "明日の午前中",
-        "本日の午前中",
-        "来週",
-        "まだ決まっていない"
-      ],
-      "q": "残りの40箱が届くのはいつですか。",
-      "seg": 4,
-      "trap": "「残り」の日付：明日の午前中"
-    },
-    {
-      "ans": "4",
-      "explain": "配送業者の手違いにより、まだ倉庫に届いていない — 「まだ〜ていない」の落とし穴：残りの40箱は「まだ届いていない」（明日の午前中に届く）のであって、「まだ製造されていない」（1）わけでも「届かない」わけでもない。2・3は本文に書かれていない。",
-      "explain_en": "Due to a mistake by the delivery company, it has not yet arrived at the warehouse — the 「まだ〜ていない」 trap: the remaining 40 boxes have 'not yet arrived' (they will arrive tomorrow morning); they are not 'not yet manufactured' (1), nor is it that they 'will not arrive'. 2・3 are not written in the text.",
-      "explain_ja": "配送業者の手違いにより、まだ倉庫に届いていない — 「まだ〜ていない」の落とし穴：残りの40箱は「まだ届いていない」（明日の午前中に届く）のであって、「まだ製造されていない」（1）わけでも「届かない」わけでもない。2・3は本文に書かれていない。",
-      "n": 12,
-      "opts": [
-        "商品がまだ製造されていない",
-        "天候不良",
-        "A社の倉庫が休みだった",
-        "配送業者の手違い"
-      ],
-      "q": "配送が遅れた理由は何ですか。",
-      "seg": 4,
-      "trap": "まだ〜ていない：残りの40箱はまだ届いていない"
-    }
-  ],
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第28回の読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 文法、丁寧な言い方、数値、日付が安定しています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 固定表現、敬語の方向、「まだ〜ていない」に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "読解の基礎に穴があります — セットごとにテキストを読み直しましょう"
-    }
-  ],
-  "segLabel": "セット",
-  "segNames": {
-    "1": "語彙・文法",
-    "2": "表現読解 — 丁寧な言い方",
-    "3": "総合読解 — 新聞記事（人気商品の自主回収）",
-    "4": "総合読解 — 社内メール（A社向け配送遅れ）"
+  {
+   "ans": "2",
+   "explain": "決まった言い方「〜たうえで」= 何かを済ませたあとで（承認を得てから印刷に回す）。1・3・4はこの言い方に合わない形（て形・辞書形・ます形は「うえで」と一緒に使えない）。",
+   "explain_en": "The fixed expression 「〜たうえで」 = after finishing something (send it to printing after obtaining approval). 1・3・4 are forms that do not fit this expression (the て-form, the dictionary form, and the ます-form cannot be used together with 「うえで」).",
+   "explain_ja": "決まった言い方「〜たうえで」= 何かを済ませたあとで（承認を得てから印刷に回す）。1・3・4はこの言い方に合わない形（て形・辞書形・ます形は「うえで」と一緒に使えない）。",
+   "n": 2,
+   "opts": [
+    "得て",
+    "得た",
+    "得る",
+    "得ます"
+   ],
+   "q": "資料の最終版は、社内の承認を（　　）うえで、印刷に回します。",
+   "seg": 1,
+   "trap": "固定表現「〜たうえで」",
+   "subject": "社内連絡：新製品発表会のプレゼン資料について",
+   "body": "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。",
+   "lines": [
+    "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。"
+   ],
+   "vi": [
+    "Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 5 tháng tới, chúng tôi xin thông báo như sau. Tại buổi giới thiệu, anh Tanaka thuộc Phòng Phát triển sẽ trình bày về đặc điểm của sản phẩm mới. Bản cuối cùng của tài liệu sẽ được đưa đi in sau khi đã được phê duyệt trong công ty. Vào ngày diễn ra sự kiện, ngay khi công tác chuẩn bị hội trường hoàn tất, chúng tôi sẽ bắt đầu buổi diễn tập."
+   ],
+   "en": [
+    "Regarding the presentation materials for the new product presentation to be held on the 5th of next month, we would like to inform you as follows. At the presentation, Mr. Tanaka of the Development Department will present the features of the new product. The final version of the materials will be sent for printing after it has been approved within the company. On the day of the event, as soon as the venue preparations are complete, we will begin the rehearsal."
+   ],
+   "ja": [
+    "来月5日に開催される新製品発表会のプレゼンテーション資料について、以下のとおりお知らせいたします。発表会では、開発部の田中さんが新製品の特徴について発表いたします。資料の最終版は、社内で承認された後、印刷に出されます。当日は、会場の準備が整い次第、リハーサルを開始いたします。"
+   ]
   },
-  "segmentCount": 4,
-  "segments": {
-    "1": {
-      "body": "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。",
-      "desc": "新製品発表会のプレゼン資料についての社内連絡 — 各文の（　　）に入る最も正しい語句を選びましょう：ご説明いたします、〜たうえで、整い次第。",
-      "subject": "社内連絡：新製品発表会のプレゼン資料について",
-      "title": "セット1 — 語彙・文法：社内連絡 — 新製品発表会のプレゼン資料について",
-      "vi": [
-        "Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 5 tháng tới, chúng tôi xin thông báo như sau. Tại buổi giới thiệu, anh Tanaka thuộc Phòng Phát triển sẽ trình bày về đặc điểm của sản phẩm mới. Bản cuối cùng của tài liệu sẽ được đưa đi in sau khi đã được phê duyệt trong công ty. Vào ngày diễn ra sự kiện, ngay khi công tác chuẩn bị hội trường hoàn tất, chúng tôi sẽ bắt đầu buổi diễn tập."
-      ],
-      "en": [
-        "Regarding the presentation materials for the new product presentation to be held on the 5th of next month, we would like to inform you as follows. At the presentation, Mr. Tanaka of the Development Department will present the features of the new product. The final version of the materials will be sent for printing after it has been approved within the company. On the day of the event, as soon as the venue preparations are complete, we will begin the rehearsal."
-      ],
-      "ja": [
-        "来月5日に開催される新製品発表会のプレゼンテーション資料について、以下のとおりお知らせいたします。発表会では、開発部の田中さんが新製品の特徴について発表いたします。資料の最終版は、社内で承認された後、印刷に出されます。当日は、会場の準備が整い次第、リハーサルを開始いたします。"
-      ]
-    },
-    "2": {
-      "body": "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。\n\nA：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。\n\nA：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。",
-      "desc": "新製品キャンペーンについての短い会話が3つ、各会話に穴埋めが1つ — 最も正しい丁寧で柔らかい言い方を選びましょう：説明の許可を求める、同意してから反対意見を言う、2つの方法を組み合わせて使う。",
-      "subject": "表現読解 — 会話の穴埋め",
-      "title": "セット2 — 表現読解：会話の穴埋め — 新製品キャンペーン",
-      "vi": [
-        "A: Thưa trưởng phòng, phương án chiến dịch quảng cáo cho sản phẩm mới đã được tổng hợp xong, tôi có thể trình bày được không ạ. B: Ừ, cứ trình bày đi.",
-        "A: Trong chiến dịch lần này, chúng tôi muốn tập trung vào quảng cáo trên mạng xã hội. Vì với phương pháp chủ yếu dùng tờ rơi như trước đây, thông tin khó đến được với thế hệ trẻ. B: Ra vậy. Nhưng nếu bỏ hẳn tờ rơi thì thông tin sẽ khó đến được với khách hàng lớn tuổi, phải không?",
-        "A: Anh nói đúng ạ. Chúng tôi sẽ giảm số lượng tờ rơi nhưng vẫn tiếp tục phát, và tiến hành lấy quảng cáo trên mạng xã hội làm trung tâm. Tôi nghĩ bằng cách dùng kết hợp cả hai phương pháp, chúng tôi có thể đưa thông tin đến nhiều thế hệ."
-      ],
-      "en": [
-        "A: Manager, the advertising campaign proposal for the new product has been put together. May I present it? B: Yes, go ahead and present it.",
-        "A: In this campaign, we would like to focus on social media advertising. Because with the previous method, which mainly used flyers, information did not easily reach the younger generation. B: I see. But if we eliminate flyers altogether, information will not easily reach older customers, will it?",
-        "A: You are right. We will reduce the number of flyers but continue distributing them, and proceed with social media advertising as the focus. I think that by combining both methods, we can deliver information to many generations."
-      ],
-      "ja": [
-        "A：部長、新製品の広告キャンペーン案がまとまりました。発表してもよろしいでしょうか。B：うん、発表してください。",
-        "A：今回のキャンペーンでは、SNS広告に力を入れたいと考えています。これまでのチラシ中心の方法では、若い世代に情報が届きにくいためです。B：なるほど。ただ、チラシを完全になくすと、高齢のお客様に情報が届きにくくなるのではないですか。",
-        "A：おっしゃるとおりです。チラシの数を減らしながら配布を続け、SNS広告を中心に進めます。両方の方法を組み合わせることで、多くの世代に情報を届けられると思います。"
-      ]
-    },
-    "3": {
-      "body": "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。",
-      "desc": "人気商品「さくらクッキー」の自主回収についての新聞記事 — 対象商品、回収の原因、持っている人の対応。製造月と賞味期限の両方に注意しましょう。",
-      "subject": "人気商品の自主回収について",
-      "title": "セット3 — 総合読解：新聞記事 — 人気商品の自主回収について",
-      "vi": [
-        "Về việc thu hồi tự nguyện sản phẩm được yêu thích. Công ty thực phẩm lớn Yamada Foods hôm qua đã thông báo sẽ bắt đầu thu hồi tự nguyện một phần sản phẩm được yêu thích 'Bánh quy Sakura' do phát hiện vấn đề về chất lượng. Đối tượng thu hồi là những sản phẩm trong số khoảng 120.000 hộp được sản xuất vào tháng 9 năm nay, có hạn sử dụng đến tháng 3 năm sau, đã được bán tại các siêu thị trên toàn quốc. Theo công ty, trong quá trình kiểm tra dây chuyền sản xuất đã phát hiện có dị vật lẫn vào. Nguyên nhân vẫn chưa được xác định, nhưng công ty giải thích rằng 'chúng tôi đã quyết định thu hồi vì đặt sự an toàn của khách hàng lên hàng đầu'. Những ai đang có sản phẩm thuộc diện thu hồi, nếu liên hệ với bộ phận chuyên trách của công ty thì sẽ được hoàn lại tiền. Ngoài ra, trong số các sản phẩm đã bán ra, cho đến nay chưa có báo cáo nào về thiệt hại sức khỏe."
-      ],
-      "en": [
-        "On the voluntary recall of a beloved product. The major food company Yamada Foods announced yesterday that it will begin a voluntary recall of part of its beloved product 'Sakura Cookies' after a quality problem was discovered. The products subject to the recall are those among the approximately 120,000 boxes produced in September this year, with an expiration date until March next year, that were sold at supermarkets nationwide. According to the company, foreign matter was found to have gotten mixed in during an inspection of the production line. The cause has not yet been determined, but the company explained that 'we decided on the recall because we put our customers' safety first.' Those who have a product subject to the recall will receive a refund if they contact the company's dedicated department. In addition, among the products sold, there have been no reports of damage to health so far."
-      ],
-      "ja": [
-        "人気商品の自主回収について。大手食品会社ヤマダフーズは昨日、品質上の問題が見つかったため、人気商品「さくらクッキー」の一部について自主回収を開始すると発表しました。回収対象は、今年9月に製造された約120,000箱のうち、期限が来年3月までのもので、全国のスーパーで販売された製品です。同社によると、生産ラインの検査中に異物の混入が見つかりました。原因はまだ特定されていませんが、同社は「お客様の安全を最優先に考え、回収を決定しました」と説明しています。回収対象製品をお持ちの方は、同社の専用窓口に連絡すれば、返金を受けられます。また、販売された製品のうち、これまでに健康被害の報告はありません。"
-      ]
-    },
-    "4": {
-      "body": "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木",
-      "desc": "A社向け商品の配送遅れについての社内メール — 届いた箱数、残りの箱数が届く日時、遅れた理由。数字に項目名（総数・届いた分・残り）を付けて書きましょう。",
-      "subject": "社内メール：A社向け商品の配送遅れについて",
-      "title": "セット4 — 総合読解：社内メール — A社向け商品の配送遅れについて",
-      "vi": [
-        "Tiêu đề: Về việc giao hàng chậm cho Công ty A. Người gửi: Suzuki, Phòng Logistics. Người nhận: Anh Tanaka, Phòng Kinh doanh. Anh Tanaka, chào anh. Tôi là Suzuki thuộc Phòng Logistics. Tôi xin liên hệ về 120 thùng hàng dự kiến giao cho Công ty A. Sáng nay 80 thùng đã đến kho của Công ty A, nhưng 40 thùng còn lại do sơ suất của bên vận chuyển nên vẫn chưa đến kho. Theo bên vận chuyển, 40 thùng còn lại dự kiến sẽ đến vào sáng mai. Chúng tôi đã giải thích với Công ty A về việc giao hàng chậm và đã nhận được sự thông cảm của họ. Ngoài ra, ngay khi hàng đến vào sáng mai, chúng tôi sẽ liên hệ lại với Công ty A. Xin lỗi vì đã gây phiền phức, mong anh thông cảm. Suzuki, Phòng Logistics."
-      ],
-      "en": [
-        "Subject: Regarding the delayed delivery to Company A. Sender: Suzuki, Logistics Department. Recipient: Mr. Tanaka, Sales Department. Mr. Tanaka, hello. I am Suzuki of the Logistics Department. I am contacting you regarding the 120 cartons scheduled for delivery to Company A. This morning, 80 cartons arrived at Company A's warehouse, but the remaining 40 cartons have not yet arrived at the warehouse due to an oversight by the carrier. According to the carrier, the remaining 40 cartons are expected to arrive tomorrow morning. We have explained the delayed delivery to Company A and have received their understanding. In addition, as soon as the goods arrive tomorrow morning, we will contact Company A again. We apologize for the inconvenience and thank you for your understanding. Suzuki, Logistics Department."
-      ],
-      "ja": [
-        "件名：A社への納品遅延について。差出人：物流部の鈴木。宛先：営業部の田中さん。田中さん、こんにちは。物流部の鈴木です。A社へ納品予定の120箱についてご連絡いたします。今朝、80箱がA社の倉庫に到着しましたが、残りの40箱は運送会社の手違いにより、まだ倉庫に到着しておりません。運送会社によると、残りの40箱は明日の朝に到着する見込みです。A社には納品遅延について説明し、ご理解をいただいております。また、明日の朝、商品が到着次第、A社へ改めてご連絡いたします。ご迷惑をおかけして申し訳ございませんが、ご理解のほどよろしくお願いいたします。物流部 鈴木。"
-      ]
-    }
+  {
+   "ans": "4",
+   "explain": "決まった言い方「整い次第」= 準備ができ次第すぐに（改まった文では漢字の「次第」を使う）。2はひらがなの「しだい」で、この言い方の正しい形ではない。1・3は「次第」の前に来る形ではない（「次第」は連用形「整い」のあとに付く）。",
+   "explain_en": "The fixed expression 「整い次第」 = as soon as preparations are ready (in formal writing, the kanji 「次第」 is used). 2 is the hiragana 「しだい」, which is not the correct form of this expression. 1・3 are not forms that come before 「次第」 (「次第」 attaches after the continuative form 「整い」).",
+   "explain_ja": "決まった言い方「整い次第」= 準備ができ次第すぐに（改まった文では漢字の「次第」を使う）。2はひらがなの「しだい」で、この言い方の正しい形ではない。1・3は「次第」の前に来る形ではない（「次第」は連用形「整い」のあとに付く）。",
+   "n": 3,
+   "opts": [
+    "整う",
+    "整いしだい",
+    "整って",
+    "整い"
+   ],
+   "q": "当日は、会場の設営が（　　）次第、リハーサルを開始いたします。",
+   "seg": 1,
+   "trap": "固定表現「整い次第」",
+   "subject": "社内連絡：新製品発表会のプレゼン資料について",
+   "body": "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。",
+   "lines": [
+    "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。"
+   ],
+   "vi": [
+    "Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 5 tháng tới, chúng tôi xin thông báo như sau. Tại buổi giới thiệu, anh Tanaka thuộc Phòng Phát triển sẽ trình bày về đặc điểm của sản phẩm mới. Bản cuối cùng của tài liệu sẽ được đưa đi in sau khi đã được phê duyệt trong công ty. Vào ngày diễn ra sự kiện, ngay khi công tác chuẩn bị hội trường hoàn tất, chúng tôi sẽ bắt đầu buổi diễn tập."
+   ],
+   "en": [
+    "Regarding the presentation materials for the new product presentation to be held on the 5th of next month, we would like to inform you as follows. At the presentation, Mr. Tanaka of the Development Department will present the features of the new product. The final version of the materials will be sent for printing after it has been approved within the company. On the day of the event, as soon as the venue preparations are complete, we will begin the rehearsal."
+   ],
+   "ja": [
+    "来月5日に開催される新製品発表会のプレゼンテーション資料について、以下のとおりお知らせいたします。発表会では、開発部の田中さんが新製品の特徴について発表いたします。資料の最終版は、社内で承認された後、印刷に出されます。当日は、会場の準備が整い次第、リハーサルを開始いたします。"
+   ]
   },
-  "subtitle": "4セット · 12問 · §1 <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料） · §2 <span class=\"jp\">表現読解</span>（新製品キャンペーン） · §3 <span class=\"jp\">新聞記事</span>（人気商品の自主回収） + <span class=\"jp\">社内メール</span>（A社向け配送遅れ） · 2026年11月26日（木）",
-  "timeSeconds": 2400,
-  "tips": "文章を最後まで読んでから選択肢を見ましょう。穴埋め問題では、単語ごとの意味ではなく固定表現で選び、敬語の方向は「誰がこの行動をするのか？」という問いで確認しましょう。「まだ〜ていない」が出たら、その状態がどの項目に当てはまるかと、それに伴う結果を明確にしましょう。数値の問題では、数字ごとに項目名（総数か、届いた分か、残りか）をメモに書いてから、問われたペアを正確に選びましょう。日付の問題では、どの出来事の日付かを先に確認しましょう。",
-  "title": "第28回 — 練習 <span class=\"jp\">読解</span>",
-  "type": "dokkai"
+  {
+   "ans": "1",
+   "explain": "丁寧な許可の求め方の決まった形「ご説明させていただいてもよろしいでしょうか」。2は平叙文で、許可を求める質問ではない。3は「ご」がなく、上司に対する言い方として丁寧さが足りない。4は許可を求める決まった形ではない。",
+   "explain_en": "The fixed form for politely asking permission is 「ご説明させていただいてもよろしいでしょうか」. 2 is a declarative sentence, not a question asking for permission. 3 has no 「ご」, so it is not polite enough as a way of speaking to a superior. 4 is not the fixed form for asking permission.",
+   "explain_ja": "丁寧な許可の求め方の決まった形「ご説明させていただいてもよろしいでしょうか」。2は平叙文で、許可を求める質問ではない。3は「ご」がなく、上司に対する言い方として丁寧さが足りない。4は許可を求める決まった形ではない。",
+   "n": 4,
+   "opts": [
+    "ご説明させていただいても",
+    "ご説明させていただきます",
+    "説明させていただいても",
+    "ご説明しても"
+   ],
+   "q": "A：課長、新製品のキャンペーン案がまとまりましたので、（　　）よろしいでしょうか。",
+   "seg": 2,
+   "trap": "丁寧な許可の求め方「ご説明させていただいてもよろしいでしょうか」",
+   "subject": "表現読解 — 会話の穴埋め",
+   "body": "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。\n\nA：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。\n\nA：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。",
+   "lines": [
+    "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。"
+   ],
+   "vi": [
+    "A: Thưa trưởng phòng, phương án chiến dịch quảng cáo cho sản phẩm mới đã được tổng hợp xong, tôi có thể trình bày được không ạ. B: Ừ, cứ trình bày đi."
+   ],
+   "en": [
+    "A: Manager, the advertising campaign proposal for the new product has been put together. May I present it? B: Yes, go ahead and present it."
+   ],
+   "ja": [
+    "A：部長、新製品の広告キャンペーン案がまとまりました。発表してもよろしいでしょうか。B：うん、発表してください。"
+   ]
+  },
+  {
+   "ans": "2",
+   "explain": "「おっしゃるとおりですが」は、まず相手に同意してから、やわらかく反対意見を言う言い方。1は頼みごとや謝罪の切り出しに使う言い方で、同意してからの反対には合わない。3は相手が心配を口にしていないので合わない。4は割り込んで話すときの謝罪の言い方で、反対意見を言う場面ではない。",
+   "explain_en": "「おっしゃるとおりですが」 is a way of first agreeing with the other person and then softly stating an opposing opinion. 1 is a phrase used to open a request or an apology, and does not fit stating an opposing opinion after agreeing. 3 does not fit because the other person has not voiced a concern. 4 is an apologetic phrase used when interrupting to speak, not a situation for stating an opposing opinion.",
+   "explain_ja": "「おっしゃるとおりですが」は、まず相手に同意してから、やわらかく反対意見を言う言い方。1は頼みごとや謝罪の切り出しに使う言い方で、同意してからの反対には合わない。3は相手が心配を口にしていないので合わない。4は割り込んで話すときの謝罪の言い方で、反対意見を言う場面ではない。",
+   "n": 5,
+   "opts": [
+    "恐縮ですが",
+    "おっしゃるとおりですが",
+    "ご心配はよくわかりますが",
+    "失礼ですが"
+   ],
+   "q": "B：なるほど。（　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。",
+   "seg": 2,
+   "trap": "同意してから反対意見を言う「おっしゃるとおりですが」",
+   "subject": "表現読解 — 会話の穴埋め",
+   "body": "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。\n\nA：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。\n\nA：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。",
+   "lines": [
+    "A：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。"
+   ],
+   "vi": [
+    "A: Trong chiến dịch lần này, chúng tôi muốn tập trung vào quảng cáo trên mạng xã hội. Vì với phương pháp chủ yếu dùng tờ rơi như trước đây, thông tin khó đến được với thế hệ trẻ. B: Ra vậy. Nhưng nếu bỏ hẳn tờ rơi thì thông tin sẽ khó đến được với khách hàng lớn tuổi, phải không?"
+   ],
+   "en": [
+    "A: In this campaign, we would like to focus on social media advertising. Because with the previous method, which mainly used flyers, information did not easily reach the younger generation. B: I see. But if we eliminate flyers altogether, information will not easily reach older customers, will it?"
+   ],
+   "ja": [
+    "A：今回のキャンペーンでは、SNS広告に力を入れたいと考えています。これまでのチラシ中心の方法では、若い世代に情報が届きにくいためです。B：なるほど。ただ、チラシを完全になくすと、高齢のお客様に情報が届きにくくなるのではないですか。"
+   ]
+  },
+  {
+   "ans": "2",
+   "explain": "「併用する」はビジネスの正しい言葉 = 2つの方法を組み合わせて使う。1「両用して」は正しい言葉ではない（「両用」は「2つの目的に使う」という名詞で、この意味では「して」と一緒に使わない）。3・4は日常的な言い方で、ビジネス文としては正確さに欠ける。",
+   "explain_en": "「併用する」 is the correct business word = to use two methods in combination. 1「両用して」 is not a correct word (「両用」 is a noun meaning 'use for two purposes', and in this meaning it is not used together with 「して」). 3・4 are everyday expressions and lack precision as business writing.",
+   "explain_ja": "「併用する」はビジネスの正しい言葉 = 2つの方法を組み合わせて使う。1「両用して」は正しい言葉ではない（「両用」は「2つの目的に使う」という名詞で、この意味では「して」と一緒に使わない）。3・4は日常的な言い方で、ビジネス文としては正確さに欠ける。",
+   "n": 6,
+   "opts": [
+    "両用して",
+    "併用して",
+    "同時に",
+    "一緒に"
+   ],
+   "q": "A：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　）使うことで、幅広い世代に情報を届けられると思います。",
+   "seg": 2,
+   "trap": "「併用する」= 2つの方法を組み合わせて使う",
+   "subject": "表現読解 — 会話の穴埋め",
+   "body": "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。\n\nA：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。\n\nA：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。",
+   "lines": [
+    "A：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。"
+   ],
+   "vi": [
+    "A: Anh nói đúng ạ. Chúng tôi sẽ giảm số lượng tờ rơi nhưng vẫn tiếp tục phát, và tiến hành lấy quảng cáo trên mạng xã hội làm trung tâm. Tôi nghĩ bằng cách dùng kết hợp cả hai phương pháp, chúng tôi có thể đưa thông tin đến nhiều thế hệ."
+   ],
+   "en": [
+    "A: You are right. We will reduce the number of flyers but continue distributing them, and proceed with social media advertising as the focus. I think that by combining both methods, we can deliver information to many generations."
+   ],
+   "ja": [
+    "A：おっしゃるとおりです。チラシの数を減らしながら配布を続け、SNS広告を中心に進めます。両方の方法を組み合わせることで、多くの世代に情報を届けられると思います。"
+   ]
+  },
+  {
+   "ans": "2",
+   "explain": "対象は「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」— 製造月と賞味期限の両方の条件に合うものだけが正しい。1は賞味期限の条件が抜けている。3・4は製造月と賞味期限を入れ替えている。",
+   "explain_en": "The target is 「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」 — only those matching both conditions, the manufacturing month and the expiration date, are correct. 1 is missing the expiration-date condition. 3・4 swap the manufacturing month and the expiration date.",
+   "explain_ja": "対象は「今年9月に製造された約12万箱のうち、賞味期限が来年3月のもの」— 製造月と賞味期限の両方の条件に合うものだけが正しい。1は賞味期限の条件が抜けている。3・4は製造月と賞味期限を入れ替えている。",
+   "n": 7,
+   "opts": [
+    "今年9月に製造されたすべての商品",
+    "今年9月に製造され、賞味期限が来年3月のもの",
+    "来年3月に製造されるもの",
+    "賞味期限が今年9月のもの"
+   ],
+   "q": "今回の自主回収の対象となる商品はどれですか。",
+   "seg": 3,
+   "trap": "両方の条件に合うもの：製造月 + 賞味期限",
+   "subject": "人気商品の自主回収について",
+   "body": "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。",
+   "lines": [
+    "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。"
+   ],
+   "vi": [
+    "Về việc thu hồi tự nguyện sản phẩm được yêu thích. Công ty thực phẩm lớn Yamada Foods hôm qua đã thông báo sẽ bắt đầu thu hồi tự nguyện một phần sản phẩm được yêu thích 'Bánh quy Sakura' do phát hiện vấn đề về chất lượng. Đối tượng thu hồi là những sản phẩm trong số khoảng 120.000 hộp được sản xuất vào tháng 9 năm nay, có hạn sử dụng đến tháng 3 năm sau, đã được bán tại các siêu thị trên toàn quốc. Theo công ty, trong quá trình kiểm tra dây chuyền sản xuất đã phát hiện có dị vật lẫn vào. Nguyên nhân vẫn chưa được xác định, nhưng công ty giải thích rằng 'chúng tôi đã quyết định thu hồi vì đặt sự an toàn của khách hàng lên hàng đầu'. Những ai đang có sản phẩm thuộc diện thu hồi, nếu liên hệ với bộ phận chuyên trách của công ty thì sẽ được hoàn lại tiền. Ngoài ra, trong số các sản phẩm đã bán ra, cho đến nay chưa có báo cáo nào về thiệt hại sức khỏe."
+   ],
+   "en": [
+    "On the voluntary recall of a beloved product. The major food company Yamada Foods announced yesterday that it will begin a voluntary recall of part of its beloved product 'Sakura Cookies' after a quality problem was discovered. The products subject to the recall are those among the approximately 120,000 boxes produced in September this year, with an expiration date until March next year, that were sold at supermarkets nationwide. According to the company, foreign matter was found to have gotten mixed in during an inspection of the production line. The cause has not yet been determined, but the company explained that 'we decided on the recall because we put our customers' safety first.' Those who have a product subject to the recall will receive a refund if they contact the company's dedicated department. In addition, among the products sold, there have been no reports of damage to health so far."
+   ],
+   "ja": [
+    "人気商品の自主回収について。大手食品会社ヤマダフーズは昨日、品質上の問題が見つかったため、人気商品「さくらクッキー」の一部について自主回収を開始すると発表しました。回収対象は、今年9月に製造された約120,000箱のうち、期限が来年3月までのもので、全国のスーパーで販売された製品です。同社によると、生産ラインの検査中に異物の混入が見つかりました。原因はまだ特定されていませんが、同社は「お客様の安全を最優先に考え、回収を決定しました」と説明しています。回収対象製品をお持ちの方は、同社の専用窓口に連絡すれば、返金を受けられます。また、販売された製品のうち、これまでに健康被害の報告はありません。"
+   ]
+  },
+  {
+   "ans": "3",
+   "explain": "原因はまだ特定されていない（まだ原因が分かっていない）— 「まだ〜ていない」の落とし穴。1は意味が逆（すでに特定された）。2も意味が逆（異物の混入は見つかった）。4も意味が逆（健康被害の報告は今のところない）。",
+   "explain_en": "The cause has not yet been identified (the cause is not yet known) — the 「まだ〜ていない」 trap. 1 has the opposite meaning (it has already been identified). 2 also has the opposite meaning (the contamination by foreign matter was found). 4 also has the opposite meaning (there have so far been no reports of harm to health).",
+   "explain_ja": "原因はまだ特定されていない（まだ原因が分かっていない）— 「まだ〜ていない」の落とし穴。1は意味が逆（すでに特定された）。2も意味が逆（異物の混入は見つかった）。4も意味が逆（健康被害の報告は今のところない）。",
+   "n": 8,
+   "opts": [
+    "原因は特定され、製造ラインを停止した",
+    "異物の混入は見つかっていない",
+    "原因はまだ特定されていない",
+    "健康被害が多数報告された"
+   ],
+   "q": "回収の原因について正しいものはどれですか。",
+   "seg": 3,
+   "trap": "まだ〜ていない：原因はまだ特定されていない",
+   "subject": "人気商品の自主回収について",
+   "body": "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。",
+   "lines": [
+    "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。"
+   ],
+   "vi": [
+    "Về việc thu hồi tự nguyện sản phẩm được yêu thích. Công ty thực phẩm lớn Yamada Foods hôm qua đã thông báo sẽ bắt đầu thu hồi tự nguyện một phần sản phẩm được yêu thích 'Bánh quy Sakura' do phát hiện vấn đề về chất lượng. Đối tượng thu hồi là những sản phẩm trong số khoảng 120.000 hộp được sản xuất vào tháng 9 năm nay, có hạn sử dụng đến tháng 3 năm sau, đã được bán tại các siêu thị trên toàn quốc. Theo công ty, trong quá trình kiểm tra dây chuyền sản xuất đã phát hiện có dị vật lẫn vào. Nguyên nhân vẫn chưa được xác định, nhưng công ty giải thích rằng 'chúng tôi đã quyết định thu hồi vì đặt sự an toàn của khách hàng lên hàng đầu'. Những ai đang có sản phẩm thuộc diện thu hồi, nếu liên hệ với bộ phận chuyên trách của công ty thì sẽ được hoàn lại tiền. Ngoài ra, trong số các sản phẩm đã bán ra, cho đến nay chưa có báo cáo nào về thiệt hại sức khỏe."
+   ],
+   "en": [
+    "On the voluntary recall of a beloved product. The major food company Yamada Foods announced yesterday that it will begin a voluntary recall of part of its beloved product 'Sakura Cookies' after a quality problem was discovered. The products subject to the recall are those among the approximately 120,000 boxes produced in September this year, with an expiration date until March next year, that were sold at supermarkets nationwide. According to the company, foreign matter was found to have gotten mixed in during an inspection of the production line. The cause has not yet been determined, but the company explained that 'we decided on the recall because we put our customers' safety first.' Those who have a product subject to the recall will receive a refund if they contact the company's dedicated department. In addition, among the products sold, there have been no reports of damage to health so far."
+   ],
+   "ja": [
+    "人気商品の自主回収について。大手食品会社ヤマダフーズは昨日、品質上の問題が見つかったため、人気商品「さくらクッキー」の一部について自主回収を開始すると発表しました。回収対象は、今年9月に製造された約120,000箱のうち、期限が来年3月までのもので、全国のスーパーで販売された製品です。同社によると、生産ラインの検査中に異物の混入が見つかりました。原因はまだ特定されていませんが、同社は「お客様の安全を最優先に考え、回収を決定しました」と説明しています。回収対象製品をお持ちの方は、同社の専用窓口に連絡すれば、返金を受けられます。また、販売された製品のうち、これまでに健康被害の報告はありません。"
+   ]
+  },
+  {
+   "ans": "1",
+   "explain": "同社の専用窓口に連絡すると、代金が返金される。2・3は本文に書かれていない方法（新しい商品との交換やスーパーへの返品はない）。4は本文の指示を無視している。",
+   "explain_en": "If you contact the company's dedicated desk, the payment will be refunded. 2・3 are methods not written in the text (there is no exchange for a new product or return to a supermarket). 4 ignores the instructions in the text.",
+   "explain_ja": "同社の専用窓口に連絡すると、代金が返金される。2・3は本文に書かれていない方法（新しい商品との交換やスーパーへの返品はない）。4は本文の指示を無視している。",
+   "n": 9,
+   "opts": [
+    "同社の専用窓口に連絡すると、代金が返金される",
+    "スーパーに返品する",
+    "新しい商品と交換してもらえる",
+    "何もしなくていい"
+   ],
+   "q": "回収の対象となる商品を持っている人はどうすればいいですか。",
+   "seg": 3,
+   "trap": "専用窓口に連絡 → 代金が返金される",
+   "subject": "人気商品の自主回収について",
+   "body": "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。",
+   "lines": [
+    "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。"
+   ],
+   "vi": [
+    "Về việc thu hồi tự nguyện sản phẩm được yêu thích. Công ty thực phẩm lớn Yamada Foods hôm qua đã thông báo sẽ bắt đầu thu hồi tự nguyện một phần sản phẩm được yêu thích 'Bánh quy Sakura' do phát hiện vấn đề về chất lượng. Đối tượng thu hồi là những sản phẩm trong số khoảng 120.000 hộp được sản xuất vào tháng 9 năm nay, có hạn sử dụng đến tháng 3 năm sau, đã được bán tại các siêu thị trên toàn quốc. Theo công ty, trong quá trình kiểm tra dây chuyền sản xuất đã phát hiện có dị vật lẫn vào. Nguyên nhân vẫn chưa được xác định, nhưng công ty giải thích rằng 'chúng tôi đã quyết định thu hồi vì đặt sự an toàn của khách hàng lên hàng đầu'. Những ai đang có sản phẩm thuộc diện thu hồi, nếu liên hệ với bộ phận chuyên trách của công ty thì sẽ được hoàn lại tiền. Ngoài ra, trong số các sản phẩm đã bán ra, cho đến nay chưa có báo cáo nào về thiệt hại sức khỏe."
+   ],
+   "en": [
+    "On the voluntary recall of a beloved product. The major food company Yamada Foods announced yesterday that it will begin a voluntary recall of part of its beloved product 'Sakura Cookies' after a quality problem was discovered. The products subject to the recall are those among the approximately 120,000 boxes produced in September this year, with an expiration date until March next year, that were sold at supermarkets nationwide. According to the company, foreign matter was found to have gotten mixed in during an inspection of the production line. The cause has not yet been determined, but the company explained that 'we decided on the recall because we put our customers' safety first.' Those who have a product subject to the recall will receive a refund if they contact the company's dedicated department. In addition, among the products sold, there have been no reports of damage to health so far."
+   ],
+   "ja": [
+    "人気商品の自主回収について。大手食品会社ヤマダフーズは昨日、品質上の問題が見つかったため、人気商品「さくらクッキー」の一部について自主回収を開始すると発表しました。回収対象は、今年9月に製造された約120,000箱のうち、期限が来年3月までのもので、全国のスーパーで販売された製品です。同社によると、生産ラインの検査中に異物の混入が見つかりました。原因はまだ特定されていませんが、同社は「お客様の安全を最優先に考え、回収を決定しました」と説明しています。回収対象製品をお持ちの方は、同社の専用窓口に連絡すれば、返金を受けられます。また、販売された製品のうち、これまでに健康被害の報告はありません。"
+   ]
+  },
+  {
+   "ans": "4",
+   "explain": "届いたのは80箱。120箱は総数（数字のラベルの落とし穴）。40箱は残り（まだ届いていない分）。160箱は120+40を足した数の落とし穴。",
+   "explain_en": "What arrived was 80 boxes. 120 boxes is the total (a number-label trap). 40 boxes is the remainder (the part that has not yet arrived). 160 boxes is a trap from adding 120+40.",
+   "explain_ja": "届いたのは80箱。120箱は総数（数字のラベルの落とし穴）。40箱は残り（まだ届いていない分）。160箱は120+40を足した数の落とし穴。",
+   "n": 10,
+   "opts": [
+    "120箱",
+    "40箱",
+    "160箱",
+    "80箱"
+   ],
+   "q": "A社に届いた商品は何箱ですか。",
+   "seg": 4,
+   "trap": "数字のラベル：届いた80箱 ≠ 総数120箱 ≠ 残り40箱",
+   "subject": "社内メール：A社向け商品の配送遅れについて",
+   "body": "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木",
+   "lines": [
+    "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木"
+   ],
+   "vi": [
+    "Tiêu đề: Về việc giao hàng chậm cho Công ty A. Người gửi: Suzuki, Phòng Logistics. Người nhận: Anh Tanaka, Phòng Kinh doanh. Anh Tanaka, chào anh. Tôi là Suzuki thuộc Phòng Logistics. Tôi xin liên hệ về 120 thùng hàng dự kiến giao cho Công ty A. Sáng nay 80 thùng đã đến kho của Công ty A, nhưng 40 thùng còn lại do sơ suất của bên vận chuyển nên vẫn chưa đến kho. Theo bên vận chuyển, 40 thùng còn lại dự kiến sẽ đến vào sáng mai. Chúng tôi đã giải thích với Công ty A về việc giao hàng chậm và đã nhận được sự thông cảm của họ. Ngoài ra, ngay khi hàng đến vào sáng mai, chúng tôi sẽ liên hệ lại với Công ty A. Xin lỗi vì đã gây phiền phức, mong anh thông cảm. Suzuki, Phòng Logistics."
+   ],
+   "en": [
+    "Subject: Regarding the delayed delivery to Company A. Sender: Suzuki, Logistics Department. Recipient: Mr. Tanaka, Sales Department. Mr. Tanaka, hello. I am Suzuki of the Logistics Department. I am contacting you regarding the 120 cartons scheduled for delivery to Company A. This morning, 80 cartons arrived at Company A's warehouse, but the remaining 40 cartons have not yet arrived at the warehouse due to an oversight by the carrier. According to the carrier, the remaining 40 cartons are expected to arrive tomorrow morning. We have explained the delayed delivery to Company A and have received their understanding. In addition, as soon as the goods arrive tomorrow morning, we will contact Company A again. We apologize for the inconvenience and thank you for your understanding. Suzuki, Logistics Department."
+   ],
+   "ja": [
+    "件名：A社への納品遅延について。差出人：物流部の鈴木。宛先：営業部の田中さん。田中さん、こんにちは。物流部の鈴木です。A社へ納品予定の120箱についてご連絡いたします。今朝、80箱がA社の倉庫に到着しましたが、残りの40箱は運送会社の手違いにより、まだ倉庫に到着しておりません。運送会社によると、残りの40箱は明日の朝に到着する見込みです。A社には納品遅延について説明し、ご理解をいただいております。また、明日の朝、商品が到着次第、A社へ改めてご連絡いたします。ご迷惑をおかけして申し訳ございませんが、ご理解のほどよろしくお願いいたします。物流部 鈴木。"
+   ]
+  },
+  {
+   "ans": "1",
+   "explain": "残りの40箱は明日午前中に届く見込みです。2は80箱が届いた時間（日付の役割の入れ替え）。3・4は本文に書かれていない（具体的な見込みがある）。",
+   "explain_en": "The remaining 40 boxes are expected to arrive tomorrow morning. 2 is the time when the 80 boxes arrived (a swap of the role of the date). 3・4 are not written in the text (there is a specific prospect).",
+   "explain_ja": "残りの40箱は明日午前中に届く見込みです。2は80箱が届いた時間（日付の役割の入れ替え）。3・4は本文に書かれていない（具体的な見込みがある）。",
+   "n": 11,
+   "opts": [
+    "明日の午前中",
+    "本日の午前中",
+    "来週",
+    "まだ決まっていない"
+   ],
+   "q": "残りの40箱が届くのはいつですか。",
+   "seg": 4,
+   "trap": "「残り」の日付：明日の午前中",
+   "subject": "社内メール：A社向け商品の配送遅れについて",
+   "body": "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木",
+   "lines": [
+    "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木"
+   ],
+   "vi": [
+    "Tiêu đề: Về việc giao hàng chậm cho Công ty A. Người gửi: Suzuki, Phòng Logistics. Người nhận: Anh Tanaka, Phòng Kinh doanh. Anh Tanaka, chào anh. Tôi là Suzuki thuộc Phòng Logistics. Tôi xin liên hệ về 120 thùng hàng dự kiến giao cho Công ty A. Sáng nay 80 thùng đã đến kho của Công ty A, nhưng 40 thùng còn lại do sơ suất của bên vận chuyển nên vẫn chưa đến kho. Theo bên vận chuyển, 40 thùng còn lại dự kiến sẽ đến vào sáng mai. Chúng tôi đã giải thích với Công ty A về việc giao hàng chậm và đã nhận được sự thông cảm của họ. Ngoài ra, ngay khi hàng đến vào sáng mai, chúng tôi sẽ liên hệ lại với Công ty A. Xin lỗi vì đã gây phiền phức, mong anh thông cảm. Suzuki, Phòng Logistics."
+   ],
+   "en": [
+    "Subject: Regarding the delayed delivery to Company A. Sender: Suzuki, Logistics Department. Recipient: Mr. Tanaka, Sales Department. Mr. Tanaka, hello. I am Suzuki of the Logistics Department. I am contacting you regarding the 120 cartons scheduled for delivery to Company A. This morning, 80 cartons arrived at Company A's warehouse, but the remaining 40 cartons have not yet arrived at the warehouse due to an oversight by the carrier. According to the carrier, the remaining 40 cartons are expected to arrive tomorrow morning. We have explained the delayed delivery to Company A and have received their understanding. In addition, as soon as the goods arrive tomorrow morning, we will contact Company A again. We apologize for the inconvenience and thank you for your understanding. Suzuki, Logistics Department."
+   ],
+   "ja": [
+    "件名：A社への納品遅延について。差出人：物流部の鈴木。宛先：営業部の田中さん。田中さん、こんにちは。物流部の鈴木です。A社へ納品予定の120箱についてご連絡いたします。今朝、80箱がA社の倉庫に到着しましたが、残りの40箱は運送会社の手違いにより、まだ倉庫に到着しておりません。運送会社によると、残りの40箱は明日の朝に到着する見込みです。A社には納品遅延について説明し、ご理解をいただいております。また、明日の朝、商品が到着次第、A社へ改めてご連絡いたします。ご迷惑をおかけして申し訳ございませんが、ご理解のほどよろしくお願いいたします。物流部 鈴木。"
+   ]
+  },
+  {
+   "ans": "4",
+   "explain": "配送業者の手違いにより、まだ倉庫に届いていない — 「まだ〜ていない」の落とし穴：残りの40箱は「まだ届いていない」（明日の午前中に届く）のであって、「まだ製造されていない」（1）わけでも「届かない」わけでもない。2・3は本文に書かれていない。",
+   "explain_en": "Due to a mistake by the delivery company, it has not yet arrived at the warehouse — the 「まだ〜ていない」 trap: the remaining 40 boxes have 'not yet arrived' (they will arrive tomorrow morning); they are not 'not yet manufactured' (1), nor is it that they 'will not arrive'. 2・3 are not written in the text.",
+   "explain_ja": "配送業者の手違いにより、まだ倉庫に届いていない — 「まだ〜ていない」の落とし穴：残りの40箱は「まだ届いていない」（明日の午前中に届く）のであって、「まだ製造されていない」（1）わけでも「届かない」わけでもない。2・3は本文に書かれていない。",
+   "n": 12,
+   "opts": [
+    "商品がまだ製造されていない",
+    "天候不良",
+    "A社の倉庫が休みだった",
+    "配送業者の手違い"
+   ],
+   "q": "配送が遅れた理由は何ですか。",
+   "seg": 4,
+   "trap": "まだ〜ていない：残りの40箱はまだ届いていない",
+   "subject": "社内メール：A社向け商品の配送遅れについて",
+   "body": "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木",
+   "lines": [
+    "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木"
+   ],
+   "vi": [
+    "Tiêu đề: Về việc giao hàng chậm cho Công ty A. Người gửi: Suzuki, Phòng Logistics. Người nhận: Anh Tanaka, Phòng Kinh doanh. Anh Tanaka, chào anh. Tôi là Suzuki thuộc Phòng Logistics. Tôi xin liên hệ về 120 thùng hàng dự kiến giao cho Công ty A. Sáng nay 80 thùng đã đến kho của Công ty A, nhưng 40 thùng còn lại do sơ suất của bên vận chuyển nên vẫn chưa đến kho. Theo bên vận chuyển, 40 thùng còn lại dự kiến sẽ đến vào sáng mai. Chúng tôi đã giải thích với Công ty A về việc giao hàng chậm và đã nhận được sự thông cảm của họ. Ngoài ra, ngay khi hàng đến vào sáng mai, chúng tôi sẽ liên hệ lại với Công ty A. Xin lỗi vì đã gây phiền phức, mong anh thông cảm. Suzuki, Phòng Logistics."
+   ],
+   "en": [
+    "Subject: Regarding the delayed delivery to Company A. Sender: Suzuki, Logistics Department. Recipient: Mr. Tanaka, Sales Department. Mr. Tanaka, hello. I am Suzuki of the Logistics Department. I am contacting you regarding the 120 cartons scheduled for delivery to Company A. This morning, 80 cartons arrived at Company A's warehouse, but the remaining 40 cartons have not yet arrived at the warehouse due to an oversight by the carrier. According to the carrier, the remaining 40 cartons are expected to arrive tomorrow morning. We have explained the delayed delivery to Company A and have received their understanding. In addition, as soon as the goods arrive tomorrow morning, we will contact Company A again. We apologize for the inconvenience and thank you for your understanding. Suzuki, Logistics Department."
+   ],
+   "ja": [
+    "件名：A社への納品遅延について。差出人：物流部の鈴木。宛先：営業部の田中さん。田中さん、こんにちは。物流部の鈴木です。A社へ納品予定の120箱についてご連絡いたします。今朝、80箱がA社の倉庫に到着しましたが、残りの40箱は運送会社の手違いにより、まだ倉庫に到着しておりません。運送会社によると、残りの40箱は明日の朝に到着する見込みです。A社には納品遅延について説明し、ご理解をいただいております。また、明日の朝、商品が到着次第、A社へ改めてご連絡いたします。ご迷惑をおかけして申し訳ございませんが、ご理解のほどよろしくお願いいたします。物流部 鈴木。"
+   ]
+  }
+ ],
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第28回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 文法、丁寧な言い方、数値、日付が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 固定表現、敬語の方向、「まだ〜ていない」に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "読解の基礎に穴があります — セットごとにテキストを読み直しましょう"
+  }
+ ],
+ "segLabel": "セット",
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "表現読解 — 丁寧な言い方",
+  "3": "総合読解 — 新聞記事（人気商品の自主回収）",
+  "4": "総合読解 — 社内メール（A社向け配送遅れ）"
+ },
+ "segmentCount": 4,
+ "segments": {
+  "1": {
+   "body": "来月5日に開催される新製品発表会のプレゼン資料について、お知らせいたします。発表会では、開発部の田中が新製品の特徴について（　　1　　）いたします。資料の最終版は、社内の承認を（　　2　　）うえで、印刷に回します。当日は、会場の設営が（　　3　　）次第、リハーサルを開始いたします。",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "subject": "社内連絡：新製品発表会のプレゼン資料について",
+   "title": "セット1 — 語彙・文法",
+   "vi": [
+    "Về tài liệu thuyết trình cho buổi giới thiệu sản phẩm mới sẽ được tổ chức vào ngày 5 tháng tới, chúng tôi xin thông báo như sau. Tại buổi giới thiệu, anh Tanaka thuộc Phòng Phát triển sẽ trình bày về đặc điểm của sản phẩm mới. Bản cuối cùng của tài liệu sẽ được đưa đi in sau khi đã được phê duyệt trong công ty. Vào ngày diễn ra sự kiện, ngay khi công tác chuẩn bị hội trường hoàn tất, chúng tôi sẽ bắt đầu buổi diễn tập."
+   ],
+   "en": [
+    "Regarding the presentation materials for the new product presentation to be held on the 5th of next month, we would like to inform you as follows. At the presentation, Mr. Tanaka of the Development Department will present the features of the new product. The final version of the materials will be sent for printing after it has been approved within the company. On the day of the event, as soon as the venue preparations are complete, we will begin the rehearsal."
+   ],
+   "ja": [
+    "来月5日に開催される新製品発表会のプレゼンテーション資料について、以下のとおりお知らせいたします。発表会では、開発部の田中さんが新製品の特徴について発表いたします。資料の最終版は、社内で承認された後、印刷に出されます。当日は、会場の準備が整い次第、リハーサルを開始いたします。"
+   ],
+   "format": "語彙・文法"
+  },
+  "2": {
+   "body": "A（田中）：課長、新製品のキャンペーン案がまとまりましたので、（　　4　　）よろしいでしょうか。\nB（課長）：ああ、どうぞ。\n\nA：今回のキャンペーンでは、SNSでの広告に力を入れたいと考えております。従来のチラシ中心の方法では、若い世代に情報が届きにくいからです。\nB：なるほど。（　　5　　）、チラシをやめてしまうと、年配のお客様に情報が届きにくくなるのではないでしょうか。\n\nA：おっしゃるとおりです。チラシは部数を減らして続け、SNS広告を中心に進めたいと考えております。両方の方法を（　　6　　）使うことで、幅広い世代に情報を届けられると思います。",
+   "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+   "subject": "表現読解 — 会話の穴埋め",
+   "title": "セット2 — 表現読解",
+   "vi": [
+    "A: Thưa trưởng phòng, phương án chiến dịch quảng cáo cho sản phẩm mới đã được tổng hợp xong, tôi có thể trình bày được không ạ. B: Ừ, cứ trình bày đi.",
+    "A: Trong chiến dịch lần này, chúng tôi muốn tập trung vào quảng cáo trên mạng xã hội. Vì với phương pháp chủ yếu dùng tờ rơi như trước đây, thông tin khó đến được với thế hệ trẻ. B: Ra vậy. Nhưng nếu bỏ hẳn tờ rơi thì thông tin sẽ khó đến được với khách hàng lớn tuổi, phải không?",
+    "A: Anh nói đúng ạ. Chúng tôi sẽ giảm số lượng tờ rơi nhưng vẫn tiếp tục phát, và tiến hành lấy quảng cáo trên mạng xã hội làm trung tâm. Tôi nghĩ bằng cách dùng kết hợp cả hai phương pháp, chúng tôi có thể đưa thông tin đến nhiều thế hệ."
+   ],
+   "en": [
+    "A: Manager, the advertising campaign proposal for the new product has been put together. May I present it? B: Yes, go ahead and present it.",
+    "A: In this campaign, we would like to focus on social media advertising. Because with the previous method, which mainly used flyers, information did not easily reach the younger generation. B: I see. But if we eliminate flyers altogether, information will not easily reach older customers, will it?",
+    "A: You are right. We will reduce the number of flyers but continue distributing them, and proceed with social media advertising as the focus. I think that by combining both methods, we can deliver information to many generations."
+   ],
+   "ja": [
+    "A：部長、新製品の広告キャンペーン案がまとまりました。発表してもよろしいでしょうか。B：うん、発表してください。",
+    "A：今回のキャンペーンでは、SNS広告に力を入れたいと考えています。これまでのチラシ中心の方法では、若い世代に情報が届きにくいためです。B：なるほど。ただ、チラシを完全になくすと、高齢のお客様に情報が届きにくくなるのではないですか。",
+    "A：おっしゃるとおりです。チラシの数を減らしながら配布を続け、SNS広告を中心に進めます。両方の方法を組み合わせることで、多くの世代に情報を届けられると思います。"
+   ],
+   "format": "表現読解"
+  },
+  "3": {
+   "body": "大手食品メーカーの山田食品は、昨日、人気商品「さくらクッキー」の一部に品質上の問題が見つかったとして、自主回収を始めると発表した。対象となるのは、今年9月に製造された約12万箱のうち、賞味期限が来年3月のもので、全国のスーパーなどで販売された。同社によると、製造ラインの点検中に異物の混入が見つかった。原因はまだ特定されていないが、同社は「お客様の安全を最優先に考え、回収を決めた」と説明している。回収の対象となる商品を持っている人は、同社の専用窓口に連絡すると、代金が返金されるという。なお、すでに販売された商品のうち、健康被害の報告は今のところないという。",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "人気商品の自主回収について",
+   "title": "セット3 — 総合読解",
+   "vi": [
+    "Về việc thu hồi tự nguyện sản phẩm được yêu thích. Công ty thực phẩm lớn Yamada Foods hôm qua đã thông báo sẽ bắt đầu thu hồi tự nguyện một phần sản phẩm được yêu thích 'Bánh quy Sakura' do phát hiện vấn đề về chất lượng. Đối tượng thu hồi là những sản phẩm trong số khoảng 120.000 hộp được sản xuất vào tháng 9 năm nay, có hạn sử dụng đến tháng 3 năm sau, đã được bán tại các siêu thị trên toàn quốc. Theo công ty, trong quá trình kiểm tra dây chuyền sản xuất đã phát hiện có dị vật lẫn vào. Nguyên nhân vẫn chưa được xác định, nhưng công ty giải thích rằng 'chúng tôi đã quyết định thu hồi vì đặt sự an toàn của khách hàng lên hàng đầu'. Những ai đang có sản phẩm thuộc diện thu hồi, nếu liên hệ với bộ phận chuyên trách của công ty thì sẽ được hoàn lại tiền. Ngoài ra, trong số các sản phẩm đã bán ra, cho đến nay chưa có báo cáo nào về thiệt hại sức khỏe."
+   ],
+   "en": [
+    "On the voluntary recall of a beloved product. The major food company Yamada Foods announced yesterday that it will begin a voluntary recall of part of its beloved product 'Sakura Cookies' after a quality problem was discovered. The products subject to the recall are those among the approximately 120,000 boxes produced in September this year, with an expiration date until March next year, that were sold at supermarkets nationwide. According to the company, foreign matter was found to have gotten mixed in during an inspection of the production line. The cause has not yet been determined, but the company explained that 'we decided on the recall because we put our customers' safety first.' Those who have a product subject to the recall will receive a refund if they contact the company's dedicated department. In addition, among the products sold, there have been no reports of damage to health so far."
+   ],
+   "ja": [
+    "人気商品の自主回収について。大手食品会社ヤマダフーズは昨日、品質上の問題が見つかったため、人気商品「さくらクッキー」の一部について自主回収を開始すると発表しました。回収対象は、今年9月に製造された約120,000箱のうち、期限が来年3月までのもので、全国のスーパーで販売された製品です。同社によると、生産ラインの検査中に異物の混入が見つかりました。原因はまだ特定されていませんが、同社は「お客様の安全を最優先に考え、回収を決定しました」と説明しています。回収対象製品をお持ちの方は、同社の専用窓口に連絡すれば、返金を受けられます。また、販売された製品のうち、これまでに健康被害の報告はありません。"
+   ],
+   "format": "総合読解"
+  },
+  "4": {
+   "body": "件名：A社向け商品の配送遅れについて\n送信者：物流部　鈴木\n宛先：営業部　田中様\n\n田中様\nお疲れさまです。物流部の鈴木です。\nA社に納品予定の商品120箱について、ご連絡いたします。\n本日午前中に80箱がA社の倉庫に到着しましたが、残りの40箱は、配送業者の手違いにより、まだ倉庫に届いておりません。配送業者によると、残りの40箱は明日午前中に届く見込みです。\nA社には、すでに配送の遅れについてご説明し、ご了承をいただいております。なお、明日の午前中に商品が届き次第、改めてA社にご連絡いたします。\nお手数をおかけしますが、よろしくお願いいたします。\n物流部　鈴木",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "社内メール：A社向け商品の配送遅れについて",
+   "title": "セット4 — 総合読解",
+   "vi": [
+    "Tiêu đề: Về việc giao hàng chậm cho Công ty A. Người gửi: Suzuki, Phòng Logistics. Người nhận: Anh Tanaka, Phòng Kinh doanh. Anh Tanaka, chào anh. Tôi là Suzuki thuộc Phòng Logistics. Tôi xin liên hệ về 120 thùng hàng dự kiến giao cho Công ty A. Sáng nay 80 thùng đã đến kho của Công ty A, nhưng 40 thùng còn lại do sơ suất của bên vận chuyển nên vẫn chưa đến kho. Theo bên vận chuyển, 40 thùng còn lại dự kiến sẽ đến vào sáng mai. Chúng tôi đã giải thích với Công ty A về việc giao hàng chậm và đã nhận được sự thông cảm của họ. Ngoài ra, ngay khi hàng đến vào sáng mai, chúng tôi sẽ liên hệ lại với Công ty A. Xin lỗi vì đã gây phiền phức, mong anh thông cảm. Suzuki, Phòng Logistics."
+   ],
+   "en": [
+    "Subject: Regarding the delayed delivery to Company A. Sender: Suzuki, Logistics Department. Recipient: Mr. Tanaka, Sales Department. Mr. Tanaka, hello. I am Suzuki of the Logistics Department. I am contacting you regarding the 120 cartons scheduled for delivery to Company A. This morning, 80 cartons arrived at Company A's warehouse, but the remaining 40 cartons have not yet arrived at the warehouse due to an oversight by the carrier. According to the carrier, the remaining 40 cartons are expected to arrive tomorrow morning. We have explained the delayed delivery to Company A and have received their understanding. In addition, as soon as the goods arrive tomorrow morning, we will contact Company A again. We apologize for the inconvenience and thank you for your understanding. Suzuki, Logistics Department."
+   ],
+   "ja": [
+    "件名：A社への納品遅延について。差出人：物流部の鈴木。宛先：営業部の田中さん。田中さん、こんにちは。物流部の鈴木です。A社へ納品予定の120箱についてご連絡いたします。今朝、80箱がA社の倉庫に到着しましたが、残りの40箱は運送会社の手違いにより、まだ倉庫に到着しておりません。運送会社によると、残りの40箱は明日の朝に到着する見込みです。A社には納品遅延について説明し、ご理解をいただいております。また、明日の朝、商品が到着次第、A社へ改めてご連絡いたします。ご迷惑をおかけして申し訳ございませんが、ご理解のほどよろしくお願いいたします。物流部 鈴木。"
+   ],
+   "format": "総合読解"
+  }
+ },
+ "subtitle": "4セット · 12問 · §1 <span class=\"jp\">語彙・文法</span>（新製品発表会のプレゼン資料） · §2 <span class=\"jp\">表現読解</span>（新製品キャンペーン） · §3 <span class=\"jp\">新聞記事</span>（人気商品の自主回収） + <span class=\"jp\">社内メール</span>（A社向け配送遅れ） · 2026年11月26日（木）",
+ "timeSeconds": 2400,
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。穴埋め問題では、単語ごとの意味ではなく固定表現で選び、敬語の方向は「誰がこの行動をするのか？」という問いで確認しましょう。「まだ〜ていない」が出たら、その状態がどの項目に当てはまるかと、それに伴う結果を明確にしましょう。数値の問題では、数字ごとに項目名（総数か、届いた分か、残りか）をメモに書いてから、問われたペアを正確に選びましょう。日付の問題では、どの出来事の日付かを先に確認しましょう。",
+ "title": "第28回 — 練習 <span class=\"jp\">読解</span>",
+ "type": "dokkai",
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "q": "資料をご覧になりたい場合は、受付まで（　　）ください。",
+   "opts": [
+    "お申し付け",
+    "申し付け",
+    "お申し付けに",
+    "申し上げて"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — cụm cố định お申し付けください (xin cứ cho chúng tôi biết).",
+   "explain_en": "Answer 1 — the fixed expression お申し付けください.",
+   "explain_ja": "答えは1です。「受付までお申し付けください」が決まった言い方です。",
+   "lines": [
+    "資料をご覧になりたい場合は、受付まで（　　）ください。"
+   ],
+   "vi": [
+    "Nếu muốn xem tài liệu, xin cho quầy lễ tân biết ạ."
+   ],
+   "en": [
+    "If you would like to see the materials, please let reception know."
+   ],
+   "ja": [
+    "資料をご覧になりたい場合は、受付まで（　　）ください。"
+   ],
+   "subject": "語彙・文法",
+   "body": "資料をご覧になりたい場合は、受付まで（　　）ください。"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 表現読解",
+   "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+   "q": "電車の遅れで会議に遅れることを伝えるとき、何と言いますか。",
+   "opts": [
+    "会議に遅れる。",
+    "申し訳ございません。電車が遅れているため、会議に10分ほど遅れてしまいます。",
+    "電車が遅いです。",
+    "先に始めてください。"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — xin lỗi + lý do + mức chậm: 申し訳ございません。電車が遅れているため、〜遅れてしまいます.",
+   "explain_en": "Answer 2 — apology plus reason and delay: 申し訳ございません。電車が遅れているため、〜遅れてしまいます.",
+   "explain_ja": "答えは2です。謝罪と理由を丁寧に伝えています。",
+   "lines": [
+    "社員：申し訳ございません。電車が遅れているため、会議に10分ほど遅れてしまいます。"
+   ],
+   "vi": [
+    "Nhân viên: Tôi xin lỗi ạ. Vì tàu bị chậm nên tôi sẽ đến cuộc họp muộn khoảng 10 phút ạ."
+   ],
+   "en": [
+    "Employee: I am very sorry. The train is delayed, so I will be about 10 minutes late for the meeting."
+   ],
+   "ja": [
+    "社員：申し訳ございません。電車が遅れているため、会議に10分ほど遅れてしまいます。"
+   ],
+   "subject": "表現読解 — 遅刻の連絡",
+   "body": "社員：（　　）\n課長：分かりました。気をつけて来てください。"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "この記事によると、清掃活動の目的は何ですか。",
+   "opts": [
+    "商品を売ること",
+    "地域の人と交流すること",
+    "新しい店を開くこと",
+    "社員を募集すること"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — bài báo ghi hoạt động dọn dẹp nhằm giao lưu với người dân địa phương.",
+   "explain_en": "Answer 2 — the article says the clean-up aims to interact with local residents.",
+   "explain_ja": "答えは2です。地域の人との交流が目的です。",
+   "lines": [
+    "地域清掃活動について"
+   ],
+   "vi": [
+    "Về hoạt động dọn dẹp khu vực"
+   ],
+   "en": [
+    "About the local clean-up activity"
+   ],
+   "ja": [
+    "地域清掃活動について"
+   ],
+   "subject": "社内報：地域清掃活動について",
+   "body": "先週の土曜日、社員30人が会社の近くの公園で清掃活動を行いました。この活動は、地域の人と交流することを目的として、毎年行われています。当日は近くの学校の生徒も参加し、一緒にごみを集めました。"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このメールは、何についてのお礼ですか。",
+   "opts": [
+    "展示会への来場",
+    "商品の注文",
+    "会議への参加",
+    "資料の送付"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — email cảm ơn vì đã đến triển lãm hôm trước.",
+   "explain_en": "Answer 1 — the email thanks the customer for visiting the exhibition.",
+   "explain_ja": "答えは1です。展示会への来場についてのお礼です。",
+   "lines": [
+    "展示会ご来場のお礼"
+   ],
+   "vi": [
+    "Lời cảm ơn đã đến triển lãm"
+   ],
+   "en": [
+    "Thank you for visiting the exhibition"
+   ],
+   "ja": [
+    "展示会ご来場のお礼"
+   ],
+   "subject": "メール：展示会ご来場のお礼",
+   "body": "鈴木様\n昨日は弊社の展示会にご来場いただき、誠にありがとうございました。ご覧いただいた新製品について、ご質問がございましたら、お気軽にご連絡ください。\n営業部　田中"
+  }
+ ]
 }
