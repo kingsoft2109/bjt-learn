@@ -69,6 +69,195 @@
  ],
  "videos": [
   {
+   "slug": "ankeeto-shitsumon-koumoku",
+   "date": "2026-12-14",
+   "duration_sec": 74.1,
+   "category": "iken-kokan",
+   "situation": {
+    "en": "Survey question items — deciding four points on product image",
+    "jp": "アンケート調査の質問項目 ― 商品イメージを聞く4項目を決める",
+    "vi": "Hạng mục câu hỏi khảo sát — chốt 4 tiêu chí về hình ảnh sản phẩm"
+   },
+   "dialogue": [
+    {
+     "speaker": "kimura",
+     "jp": "なにしろ、この商品は日用品なんだから、親しみやすさというのは欠かせないんじゃないの？",
+     "vi": "Dù sao đây cũng là đồ dùng hằng ngày, nên cảm giác thân thiện là không thể thiếu, đúng không?",
+     "en": "After all, this is an everyday product, so friendliness is essential, isn't it?"
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "そうね、確かに。",
+     "vi": "Ừ, đúng vậy.",
+     "en": "Yes, that's true."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "それから、あかぬけているかどうかという点も侮れないわよ。",
+     "vi": "Với lại, điểm nó có tinh tế, sang hay không cũng không thể xem nhẹ đâu.",
+     "en": "And whether it looks refined is not to be underestimated either."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "つまり、デザイン性も大きいポイントよね。",
+     "vi": "Tức là tính thiết kế cũng là điểm quan trọng nhỉ.",
+     "en": "In other words, design is a big point too."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "そうだよな。",
+     "vi": "Đúng vậy nhỉ.",
+     "en": "That's right."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "やっぱり、まずは見た目だからね。",
+     "vi": "Quả nhiên, trước hết là vẻ bề ngoài mà.",
+     "en": "After all, first impressions come from how it looks."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "それに、もちろん、においも。",
+     "vi": "Thêm nữa, tất nhiên là mùi hương nữa.",
+     "en": "And of course, the scent too."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "最近はハーブがすごい人気じゃない？",
+     "vi": "Gần đây thảo mộc đang rất được ưa chuộng, phải không?",
+     "en": "Herbs are really popular lately, aren't they?"
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "こだわる人、多いと思うな。",
+     "vi": "Mình nghĩ nhiều người kỹ tính về chuyện này lắm.",
+     "en": "I think many people are particular about that."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "うん、そうだね。",
+     "vi": "Ừ, đúng vậy.",
+     "en": "Yeah, that's true."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "じゃ、豪華さってのはどう？",
+     "vi": "Vậy còn sự sang trọng thì sao?",
+     "en": "Then how about luxury?"
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "うーん、この商品のターゲットを考えたら、それほど重要じゃない気がするな。",
+     "vi": "Ừm, nếu xét đối tượng khách hàng của sản phẩm này thì mình thấy nó không quan trọng đến vậy.",
+     "en": "Hmm, considering this product's target customers, I don't think it's that important."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "そうだよね。",
+     "vi": "Đúng vậy nhỉ.",
+     "en": "You're right."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "じゃ、それは外そう。",
+     "vi": "Vậy thì loại cái đó ra nhé.",
+     "en": "Then let's leave that out."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "大きさもどうとらえているか知りたいところだな。",
+     "vi": "Mình cũng muốn biết họ cảm nhận thế nào về kích thước.",
+     "en": "I'd also like to know how they perceive the size."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "そうね。",
+     "vi": "Đúng vậy.",
+     "en": "Yes."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "扱いやすさにも通じるもんね。",
+     "vi": "Vì nó cũng liên quan đến độ dễ sử dụng mà.",
+     "en": "Because that also relates to ease of use."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "じゃ、この4項目で。",
+     "vi": "Vậy chốt 4 hạng mục này nhé.",
+     "en": "So, these four items then."
+    },
+    {
+     "speaker": "sasaki",
+     "jp": "後は、これを具体的にしていきましょう。",
+     "vi": "Sau đó, chúng ta hãy cụ thể hóa các mục này nhé.",
+     "en": "Next, let's make these more specific."
+    },
+    {
+     "speaker": "kimura",
+     "jp": "そうだね。",
+     "vi": "Ừ, vậy nhé.",
+     "en": "Sounds good."
+    }
+   ],
+   "vocabulary": [
+    {
+     "en": "everyday goods",
+     "jp": "日用品",
+     "reading": "にちようひん",
+     "vi": "đồ dùng hằng ngày"
+    },
+    {
+     "en": "friendliness, approachability",
+     "jp": "親しみやすさ",
+     "reading": "したしみやすさ",
+     "vi": "sự thân thiện, gần gũi"
+    },
+    {
+     "en": "essential, indispensable",
+     "jp": "欠かせない",
+     "reading": "かかせない",
+     "vi": "không thể thiếu"
+    },
+    {
+     "en": "not to be underestimated",
+     "jp": "侮れない",
+     "reading": "あなどれない",
+     "vi": "không thể xem nhẹ"
+    },
+    {
+     "en": "design quality",
+     "jp": "デザイン性",
+     "reading": "でざいんせい",
+     "vi": "tính thiết kế"
+    },
+    {
+     "en": "appearance, looks",
+     "jp": "見た目",
+     "reading": "みため",
+     "vi": "vẻ bề ngoài"
+    },
+    {
+     "en": "to be particular about",
+     "jp": "こだわる",
+     "reading": "こだわる",
+     "vi": "kỹ tính, cầu kỳ về"
+    },
+    {
+     "en": "target customers",
+     "jp": "ターゲット",
+     "reading": "たーげっと",
+     "vi": "đối tượng khách hàng mục tiêu"
+    },
+    {
+     "en": "ease of use",
+     "jp": "扱いやすさ",
+     "reading": "あつかいやすさ",
+     "vi": "độ dễ sử dụng"
+    }
+   ]
+  },
+  {
    "slug": "keppin-to-daitaihin-no-teian",
    "date": "2026-12-13",
    "duration_sec": 67.2,
