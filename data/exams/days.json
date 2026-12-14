@@ -318,38 +318,50 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 棒グラフ：新商品の月別売上",
-     "mp3": "assets/ngay7-doan1.mp3"
+     "title": "セット1 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 出張日程表",
-     "mp3": "assets/ngay7-doan2.mp3"
+     "title": "セット2 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 注文書メール",
-     "mp3": "assets/ngay7-doan3.mp3"
+     "title": "セット3 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 新商品の発売について（議事録メモ）",
-     "mp3": "assets/ngay7-doan4.mp3"
+     "title": "セット4 — 資料聴読解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay7-doan1.mp3",
-     "assets/ngay7-doan2.mp3",
-     "assets/ngay7-doan3.mp3",
-     "assets/ngay7-doan4.mp3"
+     "assets/day7-q1-v2.mp3",
+     "assets/day7-q10-v2.mp3",
+     "assets/day7-q11-v2.mp3",
+     "assets/day7-q12-v2.mp3",
+     "assets/day7-q2-v2.mp3",
+     "assets/day7-q3-v2.mp3",
+     "assets/day7-q4-v2.mp3",
+     "assets/day7-q5-v2.mp3",
+     "assets/day7-q6-v2.mp3",
+     "assets/day7-q7-v2.mp3",
+     "assets/day7-q8-v2.mp3",
+     "assets/day7-q9-v2.mp3",
+     "assets/day7-ren1.mp3",
+     "assets/day7-ren2.mp3",
+     "assets/day7-ren3.mp3",
+     "assets/day7-ren4.mp3"
     ],
     "images": []
    },
    "dataUrl": "data/exams/day7.json",
    "hasJs": false,
-   "sizeBytes": 24782
+   "sizeBytes": 53074
   },
   {
    "day": 8,
@@ -372,38 +384,67 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 会議資料の準備",
-     "mp3": "assets/ngay8-doan1.mp3"
+     "title": "セット1 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — お客様（A社）からの電話",
-     "mp3": "assets/ngay8-doan2.mp3"
+     "title": "セット2 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 進捗報告",
-     "mp3": "assets/ngay8-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 伝言メッセージ：会議室の変更（留守番電話）",
-     "mp3": "assets/ngay8-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay8-doan1.mp3",
-     "assets/ngay8-doan2.mp3",
-     "assets/ngay8-doan3.mp3",
-     "assets/ngay8-doan4.mp3"
+     "assets/day8-q1-v2.mp3",
+     "assets/day8-q10-v2.mp3",
+     "assets/day8-q11-v2.mp3",
+     "assets/day8-q12-v2.mp3",
+     "assets/day8-q2-v2.mp3",
+     "assets/day8-q3-v2.mp3",
+     "assets/day8-q4-v2.mp3",
+     "assets/day8-q5-v2.mp3",
+     "assets/day8-q6-v2.mp3",
+     "assets/day8-q7-v2.mp3",
+     "assets/day8-q8-v2.mp3",
+     "assets/day8-q9-v2.mp3",
+     "assets/day8-ren1.mp3",
+     "assets/day8-ren2.mp3",
+     "assets/day8-ren3.mp3",
+     "assets/day8-ren4.mp3"
     ],
-    "images": []
+    "images": [
+     "assets/mock7-L3-ren-scene.jpg",
+     "assets/mock7-L3a-scene.jpg",
+     "assets/mock7-L3b-scene.jpg",
+     "assets/mock7-L3c-scene.jpg",
+     "assets/mock8-L3-ren-scene.jpg",
+     "assets/mock9-L3-ren-scene.jpg",
+     "assets/mock9-L3a-scene.jpg",
+     "assets/mock9-L3b-scene.jpg",
+     "assets/mock9-L3c-scene.jpg",
+     "assets/mock9-L3d-scene.jpg",
+     "assets/mock9-L3e-scene.jpg",
+     "assets/mock9-L3f-scene.jpg",
+     "assets/mock9-L3g-scene.jpg",
+     "assets/mock9-L3h-scene.jpg",
+     "assets/mock9-L3i-scene.jpg",
+     "assets/mock9-L3j-scene.jpg"
+    ]
    },
    "dataUrl": "data/exams/day8.json",
    "hasJs": false,
-   "sizeBytes": 24104
+   "sizeBytes": 62173
   },
   {
    "day": 9,
@@ -426,22 +467,22 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — お客様のメール：注文数量の変更",
+     "title": "セット1 — 総合読解",
      "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 営業報告書：10月の売上",
+     "title": "セット2 — 総合読解",
      "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — お知らせ：在宅勤務の申請",
+     "title": "セット3 — 総合読解",
      "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 語彙・文法：メールに敬語を入れる",
+     "title": "セット4 — 語彙・文法",
      "mp3": null
     }
    ],
@@ -452,7 +493,7 @@
    },
    "dataUrl": "data/exams/day9.json",
    "hasJs": false,
-   "sizeBytes": 18731
+   "sizeBytes": 50547
   },
   {
    "day": 10,
@@ -475,38 +516,50 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 棒グラフ：新商品の月別売上",
-     "mp3": "assets/ngay10-doan1.mp3"
+     "title": "セット1 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — 注文書メール",
-     "mp3": "assets/ngay10-doan2.mp3"
+     "title": "セット2 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 日程表",
-     "mp3": "assets/ngay10-doan3.mp3"
+     "title": "セット3 — 資料聴読解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 会議室予約申込書",
-     "mp3": "assets/ngay10-doan4.mp3"
+     "title": "セット4 — 資料聴読解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay10-doan1.mp3",
-     "assets/ngay10-doan2.mp3",
-     "assets/ngay10-doan3.mp3",
-     "assets/ngay10-doan4.mp3"
+     "assets/day10-q1-v2.mp3",
+     "assets/day10-q10-v2.mp3",
+     "assets/day10-q11-v2.mp3",
+     "assets/day10-q12-v2.mp3",
+     "assets/day10-q2-v2.mp3",
+     "assets/day10-q3-v2.mp3",
+     "assets/day10-q4-v2.mp3",
+     "assets/day10-q5-v2.mp3",
+     "assets/day10-q6-v2.mp3",
+     "assets/day10-q7-v2.mp3",
+     "assets/day10-q8-v2.mp3",
+     "assets/day10-q9-v2.mp3",
+     "assets/day10-ren1.mp3",
+     "assets/day10-ren2.mp3",
+     "assets/day10-ren3.mp3",
+     "assets/day10-ren4.mp3"
     ],
     "images": []
    },
    "dataUrl": "data/exams/day10.json",
    "hasJs": false,
-   "sizeBytes": 24642
+   "sizeBytes": 54846
   },
   {
    "day": 11,
@@ -529,38 +582,67 @@
    "segments": [
     {
      "index": 1,
-     "title": "セット1 — 会議資料の準備",
-     "mp3": "assets/ngay11-doan1.mp3"
+     "title": "セット1 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 2,
-     "title": "セット2 — B社との会議の日程変更",
-     "mp3": "assets/ngay11-doan2.mp3"
+     "title": "セット2 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 3,
-     "title": "セット3 — 出荷の進捗",
-     "mp3": "assets/ngay11-doan3.mp3"
+     "title": "セット3 — 総合聴解",
+     "mp3": null
     },
     {
      "index": 4,
-     "title": "セット4 — 3人の会議：発表会の準備",
-     "mp3": "assets/ngay11-doan4.mp3"
+     "title": "セット4 — 総合聴解",
+     "mp3": null
     }
    ],
    "ansFormat": "number",
    "media": {
     "audio": [
-     "assets/ngay11-doan1.mp3",
-     "assets/ngay11-doan2.mp3",
-     "assets/ngay11-doan3.mp3",
-     "assets/ngay11-doan4.mp3"
+     "assets/day11-q1-v2.mp3",
+     "assets/day11-q10-v2.mp3",
+     "assets/day11-q11-v2.mp3",
+     "assets/day11-q12-v2.mp3",
+     "assets/day11-q2-v2.mp3",
+     "assets/day11-q3-v2.mp3",
+     "assets/day11-q4-v2.mp3",
+     "assets/day11-q5-v2.mp3",
+     "assets/day11-q6-v2.mp3",
+     "assets/day11-q7-v2.mp3",
+     "assets/day11-q8-v2.mp3",
+     "assets/day11-q9-v2.mp3",
+     "assets/day11-ren1.mp3",
+     "assets/day11-ren2.mp3",
+     "assets/day11-ren3.mp3",
+     "assets/day11-ren4.mp3"
     ],
-    "images": []
+    "images": [
+     "assets/mock7-L3-ren-scene.jpg",
+     "assets/mock7-L3a-scene.jpg",
+     "assets/mock7-L3b-scene.jpg",
+     "assets/mock7-L3c-scene.jpg",
+     "assets/mock7-L3d-scene.jpg",
+     "assets/mock7-L3e-scene.jpg",
+     "assets/mock7-L3f-scene.jpg",
+     "assets/mock7-L3g-scene.jpg",
+     "assets/mock7-L3h-scene.jpg",
+     "assets/mock7-L3i-scene.jpg",
+     "assets/mock7-L3j-scene.jpg",
+     "assets/mock8-L3-ren-scene.jpg",
+     "assets/mock9-L3-ren-scene.jpg",
+     "assets/mock9-L3a-scene.jpg",
+     "assets/mock9-L3b-scene.jpg",
+     "assets/mock9-L3c-scene.jpg"
+    ]
    },
    "dataUrl": "data/exams/day11.json",
    "hasJs": false,
-   "sizeBytes": 25846
+   "sizeBytes": 64396
   },
   {
    "day": 12,
