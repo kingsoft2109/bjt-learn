@@ -1,266 +1,560 @@
 {
-  "id": "day9",
-  "type": "dokkai",
-  "title": "第9回 — 練習 <span class=\"jp\">読解</span>",
-  "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年11月3日（火）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — お客様のメール：注文数量の変更",
-      "desc": "△△商事からのメール：商品Aの数量増加を依頼し、納期はそのまま。",
-      "subject": "件名：注文内容の変更について",
-      "body": "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
-    },
-    "2": {
-      "title": "セット2 — 営業報告書：10月の売上",
-      "desc": "10月の売上報告と11月の予測 — 数字が多いので、数字ごとに項目名をメモに書いてから加算しましょう。",
-      "subject": "10月度　営業報告書（抜粋）",
-      "body": "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
-    },
-    "3": {
-      "title": "セット3 — お知らせ：在宅勤務の申請",
-      "desc": "締め切り、申請方法、会議のある日のルールについての社内通知。",
-      "subject": "社内通知：在宅勤務の申請について",
-      "body": "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
-    },
-    "4": {
-      "title": "セット4 — 語彙・文法：メールに敬語を入れる",
-      "desc": "新形式：社内メールの3つの空欄（　1　）〜（　3　）に正しい敬語の語句を選びましょう。",
-      "subject": "社内メール：来週の会議資料について",
-      "body": "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
-    }
+ "id": "day9",
+ "type": "dokkai",
+ "title": "第9回 — 練習 <span class=\"jp\">読解</span>",
+ "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年11月3日（火）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "件名：注文内容の変更について",
+   "body": "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。",
+   "format": "総合読解"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "変更後の数量は何個ですか。",
-      "opts": [
-        "50個",
-        "80個",
-        "30個",
-        "130個"
-      ],
-      "ans": "2",
-      "trap": "Số mới 80 vs số cũ 50 / phần tăng thêm 30",
-      "explain": "数量を80個に変更 — 80 là số lượng mới; 50 là số cũ, 30 là phần tăng thêm, 130 là cộng nhầm cũ + mới.",
-      "explain_en": "数量を80個に変更 — 80 is the new quantity; 50 is the old number, 30 is the increase, 130 is mistakenly adding old + new.",
-      "explain_ja": "数量を80個に変更します。80は新しい数量で、50は古い数量、30は増加分、130は旧＋新を誤って加えたものです。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "納期について正しいものはどれですか。",
-      "opts": [
-        "11月20日から11月6日に変更になった",
-        "11月20日のままである",
-        "11月6日が納期である",
-        "まだ決まっていない"
-      ],
-      "ans": "2",
-      "trap": "11月6日 là hạn trả lời, không phải 納期",
-      "explain": "納期は11月20日のまま — 11月6日 là hạn trả lời về việc có chấp nhận thay đổi hay không, không phải 納期.",
-      "explain_en": "納期は11月20日のまま — 11月6日 is the deadline to reply about whether the change can be accepted, not the 納期.",
-      "explain_ja": "納期は11月20日のままです。11月6日は変更を受けられるかどうかを回答する期限であり、納期ではありません。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "追加分の代金の支払い方法はどれですか。",
-      "opts": [
-        "月末締め・翌月末払い",
-        "納品時に現金で支払う",
-        "前払い",
-        "11月20日に支払う"
-      ],
-      "ans": "1",
-      "trap": "Thanh toán giữ nguyên cách cũ （従来どおり）",
-      "explain": "従来どおり、月末締め・翌月末払いにてお支払い — giữ nguyên cách thanh toán cũ cho phần 追加分.",
-      "explain_en": "従来どおり、月末締め・翌月末払いにてお支払い — the previous payment terms are kept unchanged for the additional portion (追加分).",
-      "explain_ja": "従来どおり、月末締め・翌月末払いにてお支払いします。追加分についても、これまでの支払い条件がそのまま適用されます。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "10月の売上合計はいくらですか。",
-      "opts": [
-        "1,020万円",
-        "1,100万円",
-        "1,170万円",
-        "800万円"
-      ],
-      "ans": "2",
-      "trap": "Cộng 3 chi nhánh tháng 10 (420+380+300)",
-      "explain": "420 + 380 + 300 = 1,100万円; 1,170 là dự báo tháng 11, 1,020 là doanh số tháng 9 suy ra từ mức tăng 80万円 (1,100 − 80).",
-      "explain_en": "420 + 380 + 300 = 1,100万円; 1,170 is the November forecast, 1,020 is September's sales derived from the 80万円 increase (1,100 − 80).",
-      "explain_ja": "420 + 380 + 300 = 1,100万円です。1,170は11月の見込み、1,020は80万円の増加から逆算した9月の売上です（1,100 − 80）。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "11月の見込みについて正しいものはどれですか。",
-      "opts": [
-        "福岡の新規出店を含めている",
-        "福岡の新規出店は含めていない（まだ社内承認を得ていないため）",
-        "名古屋の見込みは300万円である",
-        "大阪の見込みは450万円である"
-      ],
-      "ans": "2",
-      "trap": "「まだ承認を得ていないため含めていない」",
-      "explain": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていない. 300万円 là doanh số tháng 10 của 名古屋 (dự báo là 320万円); 450万円 là dự báo của 東京, không phải 大阪.",
-      "explain_en": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていない. 300万円 is 名古屋's October sales (the forecast was 320万円); 450万円 is 東京's forecast, not 大阪's.",
-      "explain_ja": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていません。300万円は名古屋の10月の売上（見込みは320万円）で、450万円は東京の見込みであり、大阪のものではありません。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "11月の見込みは、10月の実績と比べてどうなりますか。",
-      "opts": [
-        "70万円増える",
-        "80万円増える",
-        "70万円減る",
-        "変わらない"
-      ],
-      "ans": "1",
-      "trap": "So tháng 11 với tháng 10, không phải tháng 10 với tháng 9",
-      "explain": "1,170 − 1,100 = 70万円の増加; 80万円 là mức tăng của tháng 10 so với tháng 9, không phải tháng 11 so với tháng 10.",
-      "explain_en": "1,170 − 1,100 = 70万円の増加; 80万円 is October's increase over September, not November's over October.",
-      "explain_ja": "1,170 − 1,100 = 70万円の増加です。80万円は9月に対する10月の増加であり、10月に対する11月の増加ではありません。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "在宅勤務の申請の締め切りはいつですか。",
-      "opts": [
-        "当日の朝まで",
-        "前週の金曜日まで",
-        "前週の月曜日まで",
-        "会議の前日まで"
-      ],
-      "ans": "2",
-      "trap": "Hạn 申請 = thứ Sáu tuần trước （前週の金曜日）",
-      "explain": "前週の金曜日までに、直属の上司に申請する.",
-      "explain_en": "前週の金曜日までに、直属の上司に申請する。 — Apply to your immediate supervisor by Friday of the previous week.",
-      "explain_ja": "前週の金曜日までに、直属の上司に申請する。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "申請方法について正しいものはどれですか。",
-      "opts": [
-        "メールで申請する",
-        "専用フォームから申請する",
-        "口頭で申請する",
-        "申請は不要である"
-      ],
-      "ans": "2",
-      "trap": "メールでの申請は受け付けない",
-      "explain": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている.",
-      "explain_en": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている. — It must be done via the dedicated form; it is explicitly stated that applications by email are not accepted.",
-      "explain_ja": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "会議がある日の在宅勤務について正しいものはどれですか。",
-      "opts": [
-        "原則として出社するが、上司の許可があれば在宅勤務でも会議に参加できる",
-        "会議がある日は必ず出社しなければならない",
-        "会議がある日は申請が不要である",
-        "在宅勤務の日は会議に参加できない"
-      ],
-      "ans": "1",
-      "trap": "Nguyên tắc + ngoại lệ （ただし）— giữ cả hai vế",
-      "explain": "原則として出社, ただし上司の許可があれば在宅でも参加できる — phải giữ cả hai vế (nguyên tắc + ngoại lệ), không tuyệt đối hóa vế nào.",
-      "explain_en": "原則として出社, ただし上司の許可があれば在宅でも参加できる — both parts must be kept (the principle + the exception); neither should be made absolute.",
-      "explain_ja": "原則として出社、ただし上司の許可があれば在宅でも参加できます。原則と例外の両方を押さえ、どちらか一方を絶対化しないことが大切です。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "（　1　）に入るものはどれですか。",
-      "opts": [
-        "ご確認させてください",
-        "ご確認してください",
-        "確認してあげる",
-        "確認させてもらう"
-      ],
-      "ans": "1",
-      "trap": "Hướng kính ngữ: xin phép xác nhận = ご確認させてください",
-      "explain": "ご確認させてください là 謙譲語 đúng khi xin phép xác nhận; ご確認してください là dạng mệnh lệnh, không dùng với cấp trên; 確認してあげる・確認させてもらう sai hướng kính ngữ và thiếu lịch sự trong email công việc.",
-      "explain_en": "ご確認させてください is the correct 謙譲語 when asking permission to confirm; ご確認してください is an imperative form and is not used to a superior; 確認してあげる・確認させてもらう use keigo in the wrong direction and lack politeness in a business email.",
-      "explain_ja": "ご確認させてくださいは、確認の許可を求めるときに使う正しい謙譲語です。ご確認してくださいは命令形で、上司には使いません。確認してあげる・確認させてもらうは敬語の方向が誤っており、ビジネスメールでは失礼にあたります。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "（　2　）に入るものはどれですか。",
-      "opts": [
-        "次第",
-        "までに",
-        "ながら",
-        "たら"
-      ],
-      "ans": "1",
-      "trap": "Cụm cố định 〜終わり次第",
-      "explain": "最終確認が終わり次第、印刷いたします là cụm cố định (ngay khi xong xác nhận cuối thì in); までに・ながら không hợp nghĩa ở đây; たら đứng sau dạng ます không thành câu đúng (phải là 終わったら).",
-      "explain_en": "最終確認が終わり次第、印刷いたします is a set phrase (print as soon as the final confirmation is finished); までに・ながら do not fit the meaning here; たら after a ます form does not make a correct sentence (it must be 終わったら).",
-      "explain_ja": "最終確認が終わり次第、印刷いたしますは定型の表現です（最終確認が終わったらすぐに印刷する）。までに・ながらはここでは意味が合いません。たらをます形の後に付けるのは正しい文にならず、終わったらが正しい形です。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "（　3　）に入るものはどれですか。",
-      "opts": [
-        "お気軽にお問い合わせ",
-        "気軽に問い合わせてあげ",
-        "問い合わせてやっ",
-        "問い合わせてちょうだい"
-      ],
-      "ans": "1",
-      "trap": "Mẫu lịch sự chuẩn お気軽にお問い合わせください",
-      "explain": "お気軽にお問い合わせください là mẫu câu lịch sự chuẩn khi mời liên hệ; các đáp án còn lại đều là cách nói suồng sã/thiếu lịch sự, không dùng trong email công việc.",
-      "explain_en": "お気軽にお問い合わせください is the standard polite pattern when inviting someone to contact you; all the other answers are casual / insufficiently polite phrasing and are not used in business emails.",
-      "explain_ja": "お気軽にお問い合わせくださいは、問い合わせを促すときの標準的な丁寧表現です。他の選択肢はいずれもくだけた、または丁寧さに欠ける言い方で、ビジネスメールでは使いません。"
-    }
-  ],
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は注文数量を変更するお客様のメール、セット2は加算と照合が必要な数字の多い10月の <span class=\"jp\">営業報告書</span>、セット3は <span class=\"jp\">在宅勤務</span> の規則についての社内通知、セット4は <strong>新形式の <span class=\"jp\">語彙・文法</span></strong>：社内メールの3つの空欄に正しい敬語の語句を入れます。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答えとベトナム語の解説は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 読解 — 第9回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "約40分",
-    "format": "業務メール · 営業報告書 · 社内通知 · 語彙・文法"
+  "2": {
+   "title": "セット2 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "10月度　営業報告書（抜粋）",
+   "body": "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "format": "総合読解"
   },
-  "tips": "セット2では、数字ごとに項目名（10月／11月の予測／9月）をメモに書いてから加算しましょう。セット4では、文型を選ぶ前に敬語の方向 — 誰が誰のために何をするか — を確認しましょう。",
-  "footerNote": "第9回 — 練習 読解：業務メール、売上報告書、社内通知、敬語の語彙・文法。音声はありません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 詳細と数値をしっかり読めています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 日時、条件、数値に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にテキストを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "詳細の読み方を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "社内通知：在宅勤務の申請について",
+   "body": "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。",
+   "format": "総合読解"
+  },
+  "4": {
+   "title": "セット4 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "subject": "社内メール：来週の会議資料について",
+   "body": "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。",
+   "format": "語彙・文法"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "変更後の数量は何個ですか。",
+   "opts": [
+    "50個",
+    "80個",
+    "30個",
+    "130個"
+   ],
+   "ans": "2",
+   "trap": "Số mới 80 vs số cũ 50 / phần tăng thêm 30",
+   "explain": "数量を80個に変更 — 80 là số lượng mới; 50 là số cũ, 30 là phần tăng thêm, 130 là cộng nhầm cũ + mới.",
+   "explain_en": "数量を80個に変更 — 80 is the new quantity; 50 is the old number, 30 is the increase, 130 is mistakenly adding old + new.",
+   "explain_ja": "数量を80個に変更します。80は新しい数量で、50は古い数量、30は増加分、130は旧＋新を誤って加えたものです。",
+   "subject": "件名：注文内容の変更について",
+   "body": "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。",
+   "lines": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ],
+   "vi": [
+    "Kính gửi anh Yamada, Phòng Kinh doanh, Công ty ○○. Cảm ơn quý công ty luôn hỗ trợ chúng tôi. Tôi là Sato của △△ Shoji. Về sản phẩm A (50 chiếc) đã đặt hôm trước, quý công ty có thể đổi số lượng thành 80 chiếc giúp chúng tôi được không? Thời hạn giao hàng xin giữ nguyên ngày 20 tháng 11. Về tiền của phần bổ sung, như trước đây, chúng tôi sẽ thanh toán theo hình thức chốt cuối tháng, trả cuối tháng sau. Xin lỗi vì làm phiền, mong quý công ty trả lời về việc có thể thay đổi hay không trước ngày 6 tháng 11. Rất mong được giúp đỡ."
+   ],
+   "en": [
+    "Dear Mr. Yamada, Sales Department, ○○ Co., Ltd. Thank you for your continued support. I am Sato of △△ Shoji. Regarding Product A (50 units) ordered the other day, could you change the quantity to 80 units? Please keep the delivery deadline as November 20. For the additional portion, as before, we will pay on end-of-month closing, end-of-next-month payment terms. We apologize for the trouble, and would appreciate your reply by November 6 on whether the change is possible. Thank you for your cooperation."
+   ],
+   "ja": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "納期について正しいものはどれですか。",
+   "opts": [
+    "11月20日から11月6日に変更になった",
+    "11月20日のままである",
+    "11月6日が納期である",
+    "まだ決まっていない"
+   ],
+   "ans": "2",
+   "trap": "11月6日 là hạn trả lời, không phải 納期",
+   "explain": "納期は11月20日のまま — 11月6日 là hạn trả lời về việc có chấp nhận thay đổi hay không, không phải 納期.",
+   "explain_en": "納期は11月20日のまま — 11月6日 is the deadline to reply about whether the change can be accepted, not the 納期.",
+   "explain_ja": "納期は11月20日のままです。11月6日は変更を受けられるかどうかを回答する期限であり、納期ではありません。",
+   "subject": "件名：注文内容の変更について",
+   "body": "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。",
+   "lines": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ],
+   "vi": [
+    "Kính gửi anh Yamada, Phòng Kinh doanh, Công ty ○○. Cảm ơn quý công ty luôn hỗ trợ chúng tôi. Tôi là Sato của △△ Shoji. Về sản phẩm A (50 chiếc) đã đặt hôm trước, quý công ty có thể đổi số lượng thành 80 chiếc giúp chúng tôi được không? Thời hạn giao hàng xin giữ nguyên ngày 20 tháng 11. Về tiền của phần bổ sung, như trước đây, chúng tôi sẽ thanh toán theo hình thức chốt cuối tháng, trả cuối tháng sau. Xin lỗi vì làm phiền, mong quý công ty trả lời về việc có thể thay đổi hay không trước ngày 6 tháng 11. Rất mong được giúp đỡ."
+   ],
+   "en": [
+    "Dear Mr. Yamada, Sales Department, ○○ Co., Ltd. Thank you for your continued support. I am Sato of △△ Shoji. Regarding Product A (50 units) ordered the other day, could you change the quantity to 80 units? Please keep the delivery deadline as November 20. For the additional portion, as before, we will pay on end-of-month closing, end-of-next-month payment terms. We apologize for the trouble, and would appreciate your reply by November 6 on whether the change is possible. Thank you for your cooperation."
+   ],
+   "ja": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "追加分の代金の支払い方法はどれですか。",
+   "opts": [
+    "月末締め・翌月末払い",
+    "納品時に現金で支払う",
+    "前払い",
+    "11月20日に支払う"
+   ],
+   "ans": "1",
+   "trap": "Thanh toán giữ nguyên cách cũ （従来どおり）",
+   "explain": "従来どおり、月末締め・翌月末払いにてお支払い — giữ nguyên cách thanh toán cũ cho phần 追加分.",
+   "explain_en": "従来どおり、月末締め・翌月末払いにてお支払い — the previous payment terms are kept unchanged for the additional portion (追加分).",
+   "explain_ja": "従来どおり、月末締め・翌月末払いにてお支払いします。追加分についても、これまでの支払い条件がそのまま適用されます。",
+   "subject": "件名：注文内容の変更について",
+   "body": "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。",
+   "lines": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ],
+   "vi": [
+    "Kính gửi anh Yamada, Phòng Kinh doanh, Công ty ○○. Cảm ơn quý công ty luôn hỗ trợ chúng tôi. Tôi là Sato của △△ Shoji. Về sản phẩm A (50 chiếc) đã đặt hôm trước, quý công ty có thể đổi số lượng thành 80 chiếc giúp chúng tôi được không? Thời hạn giao hàng xin giữ nguyên ngày 20 tháng 11. Về tiền của phần bổ sung, như trước đây, chúng tôi sẽ thanh toán theo hình thức chốt cuối tháng, trả cuối tháng sau. Xin lỗi vì làm phiền, mong quý công ty trả lời về việc có thể thay đổi hay không trước ngày 6 tháng 11. Rất mong được giúp đỡ."
+   ],
+   "en": [
+    "Dear Mr. Yamada, Sales Department, ○○ Co., Ltd. Thank you for your continued support. I am Sato of △△ Shoji. Regarding Product A (50 units) ordered the other day, could you change the quantity to 80 units? Please keep the delivery deadline as November 20. For the additional portion, as before, we will pay on end-of-month closing, end-of-next-month payment terms. We apologize for the trouble, and would appreciate your reply by November 6 on whether the change is possible. Thank you for your cooperation."
+   ],
+   "ja": [
+    "○○株式会社　営業部　山田様\nいつもお世話になっております。△△商事の佐藤です。\n先日ご注文いたしました商品A（50個）につきまして、数量を80個に変更させていただけますでしょうか。なお、納期は11月20日のままでお願いいたします。追加分の代金につきましては、従来どおり、月末締め・翌月末払いにてお支払いいたします。\nお手数をおかけしますが、変更の可否について、11月6日までにご返信いただけますと幸いです。\nよろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "10月の売上合計はいくらですか。",
+   "opts": [
+    "1,020万円",
+    "1,100万円",
+    "1,170万円",
+    "800万円"
+   ],
+   "ans": "2",
+   "trap": "Cộng 3 chi nhánh tháng 10 (420+380+300)",
+   "explain": "420 + 380 + 300 = 1,100万円; 1,170 là dự báo tháng 11, 1,020 là doanh số tháng 9 suy ra từ mức tăng 80万円 (1,100 − 80).",
+   "explain_en": "420 + 380 + 300 = 1,100万円; 1,170 is the November forecast, 1,020 is September's sales derived from the 80万円 increase (1,100 − 80).",
+   "explain_ja": "420 + 380 + 300 = 1,100万円です。1,170は11月の見込み、1,020は80万円の増加から逆算した9月の売上です（1,100 − 80）。",
+   "subject": "10月度　営業報告書（抜粋）",
+   "body": "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 4.200.000 yên, chi nhánh Osaka 3.800.000 yên, chi nhánh Nagoya 3.000.000 yên, tổng cộng 11.000.000 yên, tăng 800.000 yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 4.500.000 yên, chi nhánh Osaka 4.000.000 yên, chi nhánh Nagoya 3.200.000 yên, tổng cộng 11.700.000 yên. Kế hoạch mở cửa hàng mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên không tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 4,200,000 yen, Osaka branch 3,800,000 yen, Nagoya branch 3,000,000 yen, for a total of 11,000,000 yen, an increase of 800,000 yen over the previous month. The November sales forecast is: Tokyo branch 4,500,000 yen, Osaka branch 4,000,000 yen, Nagoya branch 3,200,000 yen, for a total of 11,700,000 yen. The plan to open a new store in Fukuoka has not yet received internal approval, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "11月の見込みについて正しいものはどれですか。",
+   "opts": [
+    "福岡の新規出店を含めている",
+    "福岡の新規出店は含めていない（まだ社内承認を得ていないため）",
+    "名古屋の見込みは300万円である",
+    "大阪の見込みは450万円である"
+   ],
+   "ans": "2",
+   "trap": "「まだ承認を得ていないため含めていない」",
+   "explain": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていない. 300万円 là doanh số tháng 10 của 名古屋 (dự báo là 320万円); 450万円 là dự báo của 東京, không phải 大阪.",
+   "explain_en": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていない. 300万円 is 名古屋's October sales (the forecast was 320万円); 450万円 is 東京's forecast, not 大阪's.",
+   "explain_ja": "福岡の新規出店計画はまだ社内承認を得ていないため、見込みには含めていません。300万円は名古屋の10月の売上（見込みは320万円）で、450万円は東京の見込みであり、大阪のものではありません。",
+   "subject": "10月度　営業報告書（抜粋）",
+   "body": "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 4.200.000 yên, chi nhánh Osaka 3.800.000 yên, chi nhánh Nagoya 3.000.000 yên, tổng cộng 11.000.000 yên, tăng 800.000 yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 4.500.000 yên, chi nhánh Osaka 4.000.000 yên, chi nhánh Nagoya 3.200.000 yên, tổng cộng 11.700.000 yên. Kế hoạch mở cửa hàng mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên không tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 4,200,000 yen, Osaka branch 3,800,000 yen, Nagoya branch 3,000,000 yen, for a total of 11,000,000 yen, an increase of 800,000 yen over the previous month. The November sales forecast is: Tokyo branch 4,500,000 yen, Osaka branch 4,000,000 yen, Nagoya branch 3,200,000 yen, for a total of 11,700,000 yen. The plan to open a new store in Fukuoka has not yet received internal approval, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "11月の見込みは、10月の実績と比べてどうなりますか。",
+   "opts": [
+    "70万円増える",
+    "80万円増える",
+    "70万円減る",
+    "変わらない"
+   ],
+   "ans": "1",
+   "trap": "So tháng 11 với tháng 10, không phải tháng 10 với tháng 9",
+   "explain": "1,170 − 1,100 = 70万円の増加; 80万円 là mức tăng của tháng 10 so với tháng 9, không phải tháng 11 so với tháng 10.",
+   "explain_en": "1,170 − 1,100 = 70万円の増加; 80万円 is October's increase over September, not November's over October.",
+   "explain_ja": "1,170 − 1,100 = 70万円の増加です。80万円は9月に対する10月の増加であり、10月に対する11月の増加ではありません。",
+   "subject": "10月度　営業報告書（抜粋）",
+   "body": "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Doanh số tháng 10: chi nhánh Tokyo 4.200.000 yên, chi nhánh Osaka 3.800.000 yên, chi nhánh Nagoya 3.000.000 yên, tổng cộng 11.000.000 yên, tăng 800.000 yên so với tháng trước. Dự báo doanh số tháng 11: chi nhánh Tokyo 4.500.000 yên, chi nhánh Osaka 4.000.000 yên, chi nhánh Nagoya 3.200.000 yên, tổng cộng 11.700.000 yên. Kế hoạch mở cửa hàng mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên không tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October sales: Tokyo branch 4,200,000 yen, Osaka branch 3,800,000 yen, Nagoya branch 3,000,000 yen, for a total of 11,000,000 yen, an increase of 800,000 yen over the previous month. The November sales forecast is: Tokyo branch 4,500,000 yen, Osaka branch 4,000,000 yen, Nagoya branch 3,200,000 yen, for a total of 11,700,000 yen. The plan to open a new store in Fukuoka has not yet received internal approval, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の売上は、東京支店420万円、大阪支店380万円、名古屋支店300万円、合計1,100万円で、前月比80万円の増加となりました。\n11月の売上見込みは、東京支店450万円、大阪支店400万円、名古屋支店320万円、合計1,170万円です。なお、福岡の新規出店計画は、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "在宅勤務の申請の締め切りはいつですか。",
+   "opts": [
+    "当日の朝まで",
+    "前週の金曜日まで",
+    "前週の月曜日まで",
+    "会議の前日まで"
+   ],
+   "ans": "2",
+   "trap": "Hạn 申請 = thứ Sáu tuần trước （前週の金曜日）",
+   "explain": "前週の金曜日までに、直属の上司に申請する.",
+   "explain_en": "前週の金曜日までに、直属の上司に申請する。 — Apply to your immediate supervisor by Friday of the previous week.",
+   "explain_ja": "前週の金曜日までに、直属の上司に申請する。",
+   "subject": "社内通知：在宅勤務の申請について",
+   "body": "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。",
+   "lines": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ],
+   "vi": [
+    "Trường hợp muốn làm việc tại nhà, xin đăng ký với cấp trên trực tiếp trước thứ Sáu của tuần trước. Đăng ký qua biểu mẫu chuyên dụng. Không nhận đăng ký qua email. Ngày có cuộc họp, về nguyên tắc xin đến công ty. Tuy nhiên, nếu được cấp trên cho phép, có thể tham dự cuộc họp khi làm việc tại nhà."
+   ],
+   "en": [
+    "If you wish to work from home, please apply to your immediate supervisor by Friday of the previous week. Apply using the dedicated form. Applications by email are not accepted. On days when there is a meeting, in principle please come to the office. However, with your supervisor’s permission, you may join the meeting while working from home."
+   ],
+   "ja": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ]
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "申請方法について正しいものはどれですか。",
+   "opts": [
+    "メールで申請する",
+    "専用フォームから申請する",
+    "口頭で申請する",
+    "申請は不要である"
+   ],
+   "ans": "2",
+   "trap": "メールでの申請は受け付けない",
+   "explain": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている.",
+   "explain_en": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている. — It must be done via the dedicated form; it is explicitly stated that applications by email are not accepted.",
+   "explain_ja": "専用フォームから行うこと; メールでの申請は受け付けないと明記されている。",
+   "subject": "社内通知：在宅勤務の申請について",
+   "body": "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。",
+   "lines": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ],
+   "vi": [
+    "Trường hợp muốn làm việc tại nhà, xin đăng ký với cấp trên trực tiếp trước thứ Sáu của tuần trước. Đăng ký qua biểu mẫu chuyên dụng. Không nhận đăng ký qua email. Ngày có cuộc họp, về nguyên tắc xin đến công ty. Tuy nhiên, nếu được cấp trên cho phép, có thể tham dự cuộc họp khi làm việc tại nhà."
+   ],
+   "en": [
+    "If you wish to work from home, please apply to your immediate supervisor by Friday of the previous week. Apply using the dedicated form. Applications by email are not accepted. On days when there is a meeting, in principle please come to the office. However, with your supervisor’s permission, you may join the meeting while working from home."
+   ],
+   "ja": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ]
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "会議がある日の在宅勤務について正しいものはどれですか。",
+   "opts": [
+    "原則として出社するが、上司の許可があれば在宅勤務でも会議に参加できる",
+    "会議がある日は必ず出社しなければならない",
+    "会議がある日は申請が不要である",
+    "在宅勤務の日は会議に参加できない"
+   ],
+   "ans": "1",
+   "trap": "Nguyên tắc + ngoại lệ （ただし）— giữ cả hai vế",
+   "explain": "原則として出社, ただし上司の許可があれば在宅でも参加できる — phải giữ cả hai vế (nguyên tắc + ngoại lệ), không tuyệt đối hóa vế nào.",
+   "explain_en": "原則として出社, ただし上司の許可があれば在宅でも参加できる — both parts must be kept (the principle + the exception); neither should be made absolute.",
+   "explain_ja": "原則として出社、ただし上司の許可があれば在宅でも参加できます。原則と例外の両方を押さえ、どちらか一方を絶対化しないことが大切です。",
+   "subject": "社内通知：在宅勤務の申請について",
+   "body": "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。",
+   "lines": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ],
+   "vi": [
+    "Trường hợp muốn làm việc tại nhà, xin đăng ký với cấp trên trực tiếp trước thứ Sáu của tuần trước. Đăng ký qua biểu mẫu chuyên dụng. Không nhận đăng ký qua email. Ngày có cuộc họp, về nguyên tắc xin đến công ty. Tuy nhiên, nếu được cấp trên cho phép, có thể tham dự cuộc họp khi làm việc tại nhà."
+   ],
+   "en": [
+    "If you wish to work from home, please apply to your immediate supervisor by Friday of the previous week. Apply using the dedicated form. Applications by email are not accepted. On days when there is a meeting, in principle please come to the office. However, with your supervisor’s permission, you may join the meeting while working from home."
+   ],
+   "ja": [
+    "在宅勤務を希望する場合は、前週の金曜日までに、直属の上司に申請してください。\n申請は、専用フォームから行ってください。メールでの申請は受け付けません。\n会議がある日は、原則として出社してください。ただし、上司の許可があれば、在宅勤務でも会議に参加できます。"
+   ]
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "（　1　）に入るものはどれですか。",
+   "opts": [
+    "ご確認させてください",
+    "ご確認してください",
+    "確認してあげる",
+    "確認させてもらう"
+   ],
+   "ans": "1",
+   "trap": "Hướng kính ngữ: xin phép xác nhận = ご確認させてください",
+   "explain": "ご確認させてください là 謙譲語 đúng khi xin phép xác nhận; ご確認してください là dạng mệnh lệnh, không dùng với cấp trên; 確認してあげる・確認させてもらう sai hướng kính ngữ và thiếu lịch sự trong email công việc.",
+   "explain_en": "ご確認させてください is the correct 謙譲語 when asking permission to confirm; ご確認してください is an imperative form and is not used to a superior; 確認してあげる・確認させてもらう use keigo in the wrong direction and lack politeness in a business email.",
+   "explain_ja": "ご確認させてくださいは、確認の許可を求めるときに使う正しい謙譲語です。ご確認してくださいは命令形で、上司には使いません。確認してあげる・確認させてもらうは敬語の方向が誤っており、ビジネスメールでは失礼にあたります。",
+   "subject": "社内メール：来週の会議資料について",
+   "body": "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。",
+   "lines": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ],
+   "vi": [
+    "Mọi người vất vả rồi. Về tài liệu cuộc họp tuần tới, (1). Người tham dự là 20 người, tài liệu dự kiến chuẩn bị mỗi người 2 bản. Ngay khi xác nhận cuối cùng xong (2), chúng tôi sẽ in. Nếu có điểm nào chưa rõ, xin (3)."
+   ],
+   "en": [
+    "Thank you for your hard work. Regarding next week’s meeting materials, (1). There will be 20 participants, and we plan to prepare 2 copies of the materials per person. As soon as the final confirmation is finished (2), we will print them. If anything is unclear, please (3)."
+   ],
+   "ja": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ]
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "（　2　）に入るものはどれですか。",
+   "opts": [
+    "次第",
+    "までに",
+    "ながら",
+    "たら"
+   ],
+   "ans": "1",
+   "trap": "Cụm cố định 〜終わり次第",
+   "explain": "最終確認が終わり次第、印刷いたします là cụm cố định (ngay khi xong xác nhận cuối thì in); までに・ながら không hợp nghĩa ở đây; たら đứng sau dạng ます không thành câu đúng (phải là 終わったら).",
+   "explain_en": "最終確認が終わり次第、印刷いたします is a set phrase (print as soon as the final confirmation is finished); までに・ながら do not fit the meaning here; たら after a ます form does not make a correct sentence (it must be 終わったら).",
+   "explain_ja": "最終確認が終わり次第、印刷いたしますは定型の表現です（最終確認が終わったらすぐに印刷する）。までに・ながらはここでは意味が合いません。たらをます形の後に付けるのは正しい文にならず、終わったらが正しい形です。",
+   "subject": "社内メール：来週の会議資料について",
+   "body": "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。",
+   "lines": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ],
+   "vi": [
+    "Mọi người vất vả rồi. Về tài liệu cuộc họp tuần tới, (1). Người tham dự là 20 người, tài liệu dự kiến chuẩn bị mỗi người 2 bản. Ngay khi xác nhận cuối cùng xong (2), chúng tôi sẽ in. Nếu có điểm nào chưa rõ, xin (3)."
+   ],
+   "en": [
+    "Thank you for your hard work. Regarding next week’s meeting materials, (1). There will be 20 participants, and we plan to prepare 2 copies of the materials per person. As soon as the final confirmation is finished (2), we will print them. If anything is unclear, please (3)."
+   ],
+   "ja": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ]
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "（　3　）に入るものはどれですか。",
+   "opts": [
+    "お気軽にお問い合わせ",
+    "気軽に問い合わせてあげ",
+    "問い合わせてやっ",
+    "問い合わせてちょうだい"
+   ],
+   "ans": "1",
+   "trap": "Mẫu lịch sự chuẩn お気軽にお問い合わせください",
+   "explain": "お気軽にお問い合わせください là mẫu câu lịch sự chuẩn khi mời liên hệ; các đáp án còn lại đều là cách nói suồng sã/thiếu lịch sự, không dùng trong email công việc.",
+   "explain_en": "お気軽にお問い合わせください is the standard polite pattern when inviting someone to contact you; all the other answers are casual / insufficiently polite phrasing and are not used in business emails.",
+   "explain_ja": "お気軽にお問い合わせくださいは、問い合わせを促すときの標準的な丁寧表現です。他の選択肢はいずれもくだけた、または丁寧さに欠ける言い方で、ビジネスメールでは使いません。",
+   "subject": "社内メール：来週の会議資料について",
+   "body": "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。",
+   "lines": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ],
+   "vi": [
+    "Mọi người vất vả rồi. Về tài liệu cuộc họp tuần tới, (1). Người tham dự là 20 người, tài liệu dự kiến chuẩn bị mỗi người 2 bản. Ngay khi xác nhận cuối cùng xong (2), chúng tôi sẽ in. Nếu có điểm nào chưa rõ, xin (3)."
+   ],
+   "en": [
+    "Thank you for your hard work. Regarding next week’s meeting materials, (1). There will be 20 participants, and we plan to prepare 2 copies of the materials per person. As soon as the final confirmation is finished (2), we will print them. If anything is unclear, please (3)."
+   ],
+   "ja": [
+    "お疲れさまです。来週の会議の資料について、（　1　）。参加者は20名で、資料は1人2部ずつ用意する予定です。なお、最終確認が終わり（　2　）、印刷いたします。ご不明な点がございましたら、（　3　）ください。"
+   ]
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は注文数量を変更するお客様のメール、セット2は加算と照合が必要な数字の多い10月の <span class=\"jp\">営業報告書</span>、セット3は <span class=\"jp\">在宅勤務</span> の規則についての社内通知、セット4は <strong>新形式の <span class=\"jp\">語彙・文法</span></strong>：社内メールの3つの空欄に正しい敬語の語句を入れます。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答えとベトナム語の解説は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第9回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約40分",
+  "format": "業務メール · 営業報告書 · 社内通知 · 語彙・文法"
+ },
+ "tips": "セット2では、数字ごとに項目名（10月／11月の予測／9月）をメモに書いてから加算しましょう。セット4では、文型を選ぶ前に敬語の方向 — 誰が誰のために何をするか — を確認しましょう。",
+ "footerNote": "第9回 — 練習 読解：業務メール、売上報告書、社内通知、敬語の語彙・文法。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 詳細と数値をしっかり読めています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 日時、条件、数値に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にテキストを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "詳細の読み方を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このお知らせによると、食堂は来週の火曜日にどうなりますか。",
+   "opts": [
+    "いつもより早く閉まる",
+    "休みになる",
+    "いつもより遅く開く",
+    "無料になる"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — thông báo ghi thứ Ba tuần tới nhà ăn đóng cửa sớm hơn thường lệ.",
+   "explain_en": "Answer 1 — the notice says the cafeteria closes earlier than usual next Tuesday.",
+   "explain_ja": "答えは1です。来週火曜日は食堂が早く閉まります。",
+   "lines": [
+    "食堂のお知らせ"
+   ],
+   "vi": [
+    "Thông báo về nhà ăn"
+   ],
+   "en": [
+    "Notice about the cafeteria"
+   ],
+   "ja": [
+    "食堂のお知らせ"
+   ],
+   "subject": "お知らせ：食堂の営業時間について",
+   "body": "お知らせ\n来週の火曜日、食堂は清掃のため、午後1時に閉まります。いつもは午後2時までです。ご理解をお願いいたします。\n総務課"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このメモによると、会議室の予約は誰に頼みますか。",
+   "opts": [
+    "課長",
+    "受付",
+    "総務課",
+    "警備室"
+   ],
+   "ans": "3",
+   "explain": "Đáp án 3 — memo ghi đặt phòng họp nhờ phòng Tổng vụ.",
+   "explain_en": "Answer 3 — the memo says to ask General Affairs to book meeting rooms.",
+   "explain_ja": "答えは3です。会議室の予約は総務課に頼みます。",
+   "lines": [
+    "会議室の予約について"
+   ],
+   "vi": [
+    "Về việc đặt phòng họp"
+   ],
+   "en": [
+    "About booking meeting rooms"
+   ],
+   "ja": [
+    "会議室の予約について"
+   ],
+   "subject": "メモ：会議室の予約について",
+   "body": "メモ\n会議室を使いたいときは、前日までに総務課へ連絡してください。当日の予約はできません。"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "この掲示によると、健康診断の結果はいつ届きますか。",
+   "opts": [
+    "今週の金曜日",
+    "来週の金曜日",
+    "来月の初め",
+    "健康診断の日"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — bảng thông báo ghi kết quả khám sức khỏe đến vào thứ Sáu tuần tới.",
+   "explain_en": "Answer 2 — the notice says the health check results arrive next Friday.",
+   "explain_ja": "答えは2です。結果は来週金曜日に届きます。",
+   "lines": [
+    "健康診断の結果について"
+   ],
+   "vi": [
+    "Về kết quả khám sức khỏe"
+   ],
+   "en": [
+    "About the health check results"
+   ],
+   "ja": [
+    "健康診断の結果について"
+   ],
+   "subject": "掲示：健康診断の結果について",
+   "body": "掲示\n健康診断の結果は、来週の金曜日に各部署へ届きます。結果を受け取ったら、内容をよく確認してください。\n人事課"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "q": "見積もりができ（　　）、すぐにご連絡いたします。",
+   "opts": [
+    "次第に",
+    "次第",
+    "次第で",
+    "次第は"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — cụm 〜でき次第 (ngay khi làm xong).",
+   "explain_en": "Answer 2 — the expression 〜でき次第 (as soon as it is ready).",
+   "explain_ja": "答えは2です。「でき次第、すぐにご連絡いたします」が正しい言い方です。",
+   "lines": [
+    "見積もりができ（　　）、すぐにご連絡いたします。"
+   ],
+   "vi": [
+    "Ngay khi làm xong báo giá, tôi sẽ liên lạc ngay ạ."
+   ],
+   "en": [
+    "As soon as the estimate is ready, I will contact you right away."
+   ],
+   "ja": [
+    "見積もりができ（　　）、すぐにご連絡いたします。"
+   ],
+   "subject": "語彙・文法",
+   "body": "見積もりができ（　　）、すぐにご連絡いたします。"
+  }
+ ]
 }
