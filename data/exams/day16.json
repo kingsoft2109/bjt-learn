@@ -1,386 +1,936 @@
 {
-  "id": "day16",
-  "type": "choudokkai",
-  "title": "第16回 — 練習 <span class=\"jp\">聴読解</span>",
-  "subtitle": "4セット · 12問 · 各セットに表／グラフ／メール／フォームと会話の音声 · 2026年11月11日（水）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 売上表：10月の支店別売上",
-      "mp3": "assets/ngay16-doan1.mp3",
-      "desc": "売上表を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "lines": [
-        "課長、10月の売上報告です。東京支店480万円、大阪支店350万円、名古屋支店290万円、福岡支店180万円です。",
-        "ちょっと待って。東京支店の数字が違うよ。最終的には520万円だったはずだ。",
-        "あ、そうですね。東京支店は520万円でした。失礼いたしました。",
-        "では、合計をもう一度計算してくれるかな。",
-        "はい。520万円に350万円、290万円、180万円を足すと、合計1,340万円です。",
-        "分かった。では、その数字で報告書を作ってくれ。"
-      ],
-      "vi": [
-        "Thưa trưởng phòng, đây là báo cáo doanh số tháng 10 ạ. Chi nhánh Tokyo 480 vạn yên, Osaka 350 vạn yên, Nagoya 290 vạn yên, Fukuoka 180 vạn yên.",
-        "Khoan đã. Con số của chi nhánh Tokyo sai rồi. Cuối cùng là 520 vạn yên mới đúng.",
-        "À, đúng vậy ạ. Chi nhánh Tokyo là 520 vạn yên. Em xin lỗi.",
-        "Vậy tính lại tổng giúp tôi nhé.",
-        "Vâng. 520 vạn yên cộng 350 vạn yên, 290 vạn yên và 180 vạn yên thì tổng là 1.340 vạn yên ạ.",
-        "Rõ rồi. Vậy làm báo cáo theo con số đó nhé."
-      ],
-      "en": [
-        "Manager, here is the October sales report. Tokyo branch 480 ten thousand yen, Osaka 350 ten thousand yen, Nagoya 290 ten thousand yen, Fukuoka 180 ten thousand yen.",
-        "Wait a moment. The figure for the Tokyo branch is wrong. In the end, 520 ten-thousand yen is correct.",
-        "Ah, that's right. The Tokyo branch is 520 ten-thousand yen. I'm sorry.",
-        "Then please recalculate the total for me.",
-        "Yes. 520 ten-thousand yen plus 350 ten-thousand yen, 290 ten-thousand yen and 180 ten-thousand yen gives a total of 1,340 ten-thousand yen.",
-        "Understood. Then please prepare the report using those figures."
-      ],
-      "ja": [
-        "部長、10月の売上報告です。東京支店480万円、大阪350万円、名古屋290万円、福岡180万円です。",
-        "ちょっと待ってください。東京支店の数字が間違っています。最終的には520万円が正しいです。",
-        "あ、そうですね。東京支店は520万円です。申し訳ございません。",
-        "では、合計を計算し直してください。",
-        "はい。520万円に350万円、290万円、180万円を加えると、合計は1,340万円です。",
-        "分かりました。では、その数字で報告書を作成してください。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 棒グラフ：製品Xの月別生産台数",
-      "mp3": "assets/ngay16-doan2.mp3",
-      "desc": "棒グラフを見ながら、音声を聞いてください。音声とグラフが違う場合は、音声が正しいです。",
-      "lines": [
-        "製品Xの生産台数について、7月から10月まで確認しよう。",
-        "はい。7月は120台、8月は150台、9月は180台、10月は160台でした。",
-        "一番多かったのは9月だね。7月から9月までの合計はどうなるかな。",
-        "120台に150台、180台を足すと、合計450台です。",
-        "10月は9月より少し減ったね。",
-        "はい。180台から160台に、20台減りました。"
-      ],
-      "vi": [
-        "Cùng xác nhận số lượng sản xuất của sản phẩm X từ tháng 7 đến tháng 10 nhé.",
-        "Vâng. Tháng 7 là 120 chiếc, tháng 8 là 150 chiếc, tháng 9 là 180 chiếc, tháng 10 là 160 chiếc ạ.",
-        "Nhiều nhất là tháng 9 nhỉ. Tổng từ tháng 7 đến tháng 9 là bao nhiêu?",
-        "120 chiếc cộng 150 chiếc và 180 chiếc thì tổng là 450 chiếc ạ.",
-        "Tháng 10 giảm một chút so với tháng 9 nhỉ.",
-        "Vâng. Giảm 20 chiếc, từ 180 chiếc xuống còn 160 chiếc ạ."
-      ],
-      "en": [
-        "Let's confirm the production quantity of Product X from July to October.",
-        "Yes. July was 120 units, August was 150 units, September was 180 units, and October was 160 units.",
-        "September was the highest, wasn't it? What is the total from July to September?",
-        "120 units plus 150 units and 180 units gives a total of 450 units.",
-        "October decreased a little compared with September, didn't it?",
-        "Yes. It decreased by 20 units, from 180 units down to 160 units."
-      ],
-      "ja": [
-        "製品Xの7月から10月までの生産数量を確認しましょう。",
-        "はい。7月は120個、8月は150個、9月は180個、10月は160個です。",
-        "一番多いのは9月ですね。7月から9月までの合計はいくつですか。",
-        "120個に150個と180個を加えると、合計は450個です。",
-        "10月は9月に比べて少し減りましたね。",
-        "はい。180個から160個へ、20個減りました。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — メール：納品と請求書について",
-      "mp3": "assets/ngay16-doan3.mp3",
-      "desc": "メールを見ながら、音声を聞いてください。音声とメールが違う場合は、音声が正しいです。",
-      "lines": [
-        "納品の件でご連絡します。11月13日金曜日に、商品100個をお届けします。",
-        "ありがとうございます。請求書も一緒にお送りいただけますか。",
-        "申し訳ありません。請求書はまだ発行していませんので、納品後に発行いたします。",
-        "分かりました。お支払いはいつまででしょうか。",
-        "11月末までにお願いいたします。"
-      ],
-      "vi": [
-        "Tôi liên hệ về việc giao hàng. Thứ Sáu ngày 13 tháng 11, chúng tôi sẽ giao 100 sản phẩm.",
-        "Cảm ơn anh. Anh gửi kèm hóa đơn cùng được không ạ?",
-        "Xin lỗi chị. Hóa đơn vẫn chưa phát hành nên chúng tôi sẽ phát hành sau khi giao hàng.",
-        "Tôi hiểu rồi. Hạn thanh toán là đến khi nào ạ?",
-        "Xin vui lòng thanh toán trước cuối tháng 11 ạ."
-      ],
-      "en": [
-        "I'm contacting you about the delivery. On Friday, November 13, we will deliver 100 products.",
-        "Thank you. Could you send the invoice together with it?",
-        "I'm sorry. The invoice has not been issued yet, so we will issue it after delivery.",
-        "I understand. What is the payment deadline?",
-        "Please pay by the end of November."
-      ],
-      "ja": [
-        "納品の件でご連絡しています。11月13日金曜日に、製品を100個納品いたします。",
-        "ありがとうございます。請求書も一緒に送っていただけますか。",
-        "申し訳ございません。請求書はまだ発行されていないため、納品後に発行いたします。",
-        "分かりました。支払期限はいつまでですか。",
-        "11月末までにお支払いください。"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 出張申請書：大阪出張",
-      "mp3": "assets/ngay16-doan4.mp3",
-      "desc": "出張申請書を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "lines": [
-        "課長、11月18日水曜日からの大阪出張についてご相談があります。",
-        "打ち合わせの時間は、午前10時からだったね。",
-        "はい。ただ、取引先の都合で、午後2時からに変更になりました。",
-        "分かった。帰りはどうするのかな。",
-        "11月19日木曜日の午後5時の新幹線で帰ります。宿泊はホテルAの予定です。",
-        "了解した。では、その内容で進めてくれ。"
-      ],
-      "vi": [
-        "Thưa trưởng phòng, em muốn trao đổi về chuyến công tác Osaka từ thứ Tư ngày 18 tháng 11 ạ.",
-        "Buổi họp là từ 10 giờ sáng đúng không.",
-        "Vâng. Tuy nhiên, vì lý do của đối tác nên đã đổi sang 2 giờ chiều ạ.",
-        "Rõ rồi. Chuyến về thì thế nào?",
-        "Em về bằng chuyến shinkansen lúc 5 giờ chiều thứ Năm ngày 19 tháng 11. Chỗ ở dự kiến là khách sạn A ạ.",
-        "Đã rõ. Vậy cứ tiến hành theo nội dung đó nhé."
-      ],
-      "en": [
-        "Manager, I would like to consult you about the business trip to Osaka from Wednesday, November 18.",
-        "The meeting is from 10 a.m., right?",
-        "Yes. However, due to the other party's circumstances, it has been changed to 2 p.m.",
-        "Understood. What about the return trip?",
-        "I will return on the shinkansen at 5 p.m. on Thursday, November 19. My accommodation is scheduled to be Hotel A.",
-        "Understood. Then please proceed on that basis."
-      ],
-      "ja": [
-        "課長、大阪出張の件でご相談があります。11月18日水曜日からの出張です。",
-        "会議は午前10時からですよね。",
-        "はい。しかし、先方の都合により、午後2時に変更になりました。",
-        "分かりました。帰りはどうなりますか。",
-        "11月19日木曜日の午後5時の新幹線で帰ります。宿泊先はホテルAの予定です。",
-        "分かりました。では、その内容で進めてください。"
-      ]
-    }
+ "id": "day16",
+ "type": "choudokkai",
+ "title": "第16回 — 練習 <span class=\"jp\">聴読解</span>",
+ "subtitle": "4セット · 12問 · 各セットに表／グラフ／メール／フォームと会話の音声 · 2026年11月11日（水）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "10月の売上の合計はいくらですか。",
-      "opts": [
-        "1,300万円",
-        "1,340万円",
-        "1,260万円",
-        "1,380万円"
-      ],
-      "ans": "2",
-      "trap": "Số cũ trên bảng vs số đã đính chính trong hội thoại",
-      "explain": "東京は480万円ではなく520万円に訂正 → 520+350+290+180=1,340万円.",
-      "explain_en": "東京 was corrected from 480万円 to 520万円 → 520+350+290+180=1,340万円.",
-      "explain_ja": "東京は480万円ではなく520万円に訂正されました → 520+350+290+180=1,340万円です。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "売上が一番多い支店はどこですか。",
-      "opts": [
-        "東京支店",
-        "大阪支店",
-        "名古屋支店",
-        "福岡支店"
-      ],
-      "ans": "1",
-      "trap": "Chi nhánh cao nhất — theo số sau đính chính",
-      "explain": "東京支店520万円が一番多い.",
-      "explain_en": "東京支店520万円が一番多い.",
-      "explain_ja": "東京支店520万円が一番多い."
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "東京支店と福岡支店の売上の差はいくらですか。",
-      "opts": [
-        "300万円",
-        "340万円",
-        "360万円",
-        "240万円"
-      ],
-      "ans": "2",
-      "trap": "Hiệu số phải tính theo số mới của Tokyo",
-      "explain": "520−180=340万円； 300万円 là lấy số cũ 480−180.",
-      "explain_en": "520−180=340万円; 300万円 comes from using the old figure, 480−180.",
-      "explain_ja": "520−180=340万円です。300万円は古い数字を使ったものです（480−180）。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "生産台数が一番多かったのは何月ですか。",
-      "opts": [
-        "7月",
-        "8月",
-        "9月",
-        "10月"
-      ],
-      "ans": "3",
-      "trap": "Tháng sản xuất nhiều nhất trên biểu đồ",
-      "explain": "9月180台が一番多い.",
-      "explain_en": "9月180台が一番多い.",
-      "explain_ja": "9月180台が一番多い."
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "7月から9月までの生産台数の合計は何台ですか。",
-      "opts": [
-        "450台",
-        "610台",
-        "430台",
-        "470台"
-      ],
-      "ans": "1",
-      "trap": "Tổng đúng 3 tháng — không cộng tháng 10",
-      "explain": "120+150+180=450台； 610台 là cộng cả tháng 10.",
-      "explain_en": "120+150+180=450台; 610台 includes October as well.",
-      "explain_ja": "120+150+180=450台です。610台は10月まで含めたものです。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "10月の生産台数は9月と比べてどうなりましたか。",
-      "opts": [
-        "20台増えた",
-        "20台減った",
-        "30台減った",
-        "変わらない"
-      ],
-      "ans": "2",
-      "trap": "Chiều thay đổi — tăng hay giảm",
-      "explain": "180−160=20台の減少.",
-      "explain_en": "180−160=20台の減少.",
-      "explain_ja": "180−160=20台の減少."
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "請求書について正しいものはどれですか。",
-      "opts": [
-        "納品と一緒に送る",
-        "すでに発行している",
-        "まだ発行していないので、納品後に発行する",
-        "発行しない"
-      ],
-      "ans": "3",
-      "trap": "「まだ発行していない」— chưa phát hành",
-      "explain": "請求書はまだ発行していませんので、納品後に発行いたします.",
-      "explain_en": "請求書はまだ発行していませんので、納品後に発行いたします.",
-      "explain_ja": "請求書はまだ発行していませんので、納品後に発行いたします."
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "商品の納品日はいつですか。",
-      "opts": [
-        "11月12日木曜日",
-        "11月13日金曜日",
-        "11月末",
-        "12月13日金曜日"
-      ],
-      "ans": "2",
-      "trap": "Ngày giao hàng vs hạn thanh toán",
-      "explain": "11月13日金曜日に納品する； 11月末 là hạn thanh toán, không phải ngày giao.",
-      "explain_en": "11月13日金曜日に納品する; 11月末 is the payment deadline, not the delivery date.",
-      "explain_ja": "11月13日金曜日に納品します。11月末は支払期限であり、納品日ではありません。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "お支払いの期限はいつまでですか。",
-      "opts": [
-        "11月末まで",
-        "納品日まで",
-        "12月末まで",
-        "期限はない"
-      ],
-      "ans": "1",
-      "trap": "Hạn thanh toán vs ngày giao hàng",
-      "explain": "お支払いは11月末までにお願いいたします.",
-      "explain_en": "お支払いは11月末までにお願いいたします.",
-      "explain_ja": "お支払いは11月末までにお願いいたします."
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "取引先との打ち合わせは何時からですか。",
-      "opts": [
-        "11月18日午前10時",
-        "11月18日午前11時",
-        "11月18日午後2時",
-        "11月19日午後2時"
-      ],
-      "ans": "3",
-      "trap": "Giờ họp cũ vs giờ họp mới sau khi đổi",
-      "explain": "打ち合わせは午後2時からに変更になった； 午前10時 là giờ cũ trước khi đổi.",
-      "explain_en": "打ち合わせは午後2時からに変更になった; 午前10時 is the old time before the change.",
-      "explain_ja": "打ち合わせは午後2時からに変更になりました。午前10時は変更前の古い時刻です。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "帰りの新幹線は何時ですか。",
-      "opts": [
-        "11月18日午後5時",
-        "11月19日午前10時",
-        "11月19日午後2時",
-        "11月19日午後5時"
-      ],
-      "ans": "4",
-      "trap": "Ngày về và giờ về — không ghép chéo",
-      "explain": "11月19日木曜日の午後5時の新幹線で帰る； 午後2時 ngày 19 là giờ họp đã đổi (ở lựa chọn C của câu 10), không phải giờ tàu.",
-      "explain_en": "11月19日木曜日の午後5時の新幹線で帰る; 午後2時 on the 19th is the changed meeting time (in option C of question 10), not the train time.",
-      "explain_ja": "11月19日木曜日の午後5時の新幹線で帰ります。19日の午後2時は変更された会議の時刻（問10の選択肢C）であり、電車の時刻ではありません。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "宿泊先はどこですか。",
-      "opts": [
-        "ホテルA",
-        "ホテルB",
-        "取引先の会社",
-        "自宅"
-      ],
-      "ans": "1",
-      "trap": "Nơi ở ghi trong đơn và được xác nhận trong hội thoại",
-      "explain": "宿泊はホテルAの予定です.",
-      "explain_en": "宿泊はホテルAの予定です.",
-      "explain_ja": "宿泊はホテルAの予定です."
-    }
-  ],
-  "instructions": "<li>聴読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットには読む資料（売上表／棒グラフ／メール／出張申請書）と <strong>会話の音声</strong> があり、<strong>セットの3問はすべて一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、会話の声が2つ使われ、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li>セット1は <strong>10月の売上表</strong>：表に印刷された <span class=\"jp\">東京支店</span> の数字（480<span class=\"jp\">万円</span>）は古い数字です — 会話では520<span class=\"jp\">万円</span>に訂正されます。計算（合計、差額）はすべて新しい数字を使います。セット2は <strong><span class=\"jp\">製品X</span> の生産棒グラフ</strong>：合計の問題は7–9月だけを加算し、10月は入れません。10月は9月より20<span class=\"jp\">台</span>減ります。セット3は <strong>納品のメール</strong>：<span class=\"jp\">請求書</span> は <span class=\"jp\">まだ発行していない</span> ので納品後に発行します — 納品日（11/13）と支払期限（11月末）をはっきり分けましょう。セット4は <strong><span class=\"jp\">出張申請書</span></strong>：会議の時刻は、取引先の都合で11/18の午前10時から午後2時に変更されました。帰りは11/19の午後5時の新幹線で、ホテルAに泊まります。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、翻訳付きのトランスクリプト、ミスノートが表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 聴読解 — 第16回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "約40分",
-    "format": "売上表 · 棒グラフ · 納品メール · 出張申請書"
+  "2": {
+   "title": "セット2 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
   },
-  "tips": "",
-  "footerNote": "第16回 — 練習 聴読解：10月の売上表、製品Xの生産本数棒グラフ、納品と請求書のメール、大阪出張の申請書 — 各セットに会話が1つずつ付きます。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第16回の聴読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 注意点をほぼ回避できています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 資料の中の古い情報と変更された数字に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 資料の古い情報を取る注意点にまだ負けています"
-    },
-    {
-      "min": 0,
-      "text": "聞き取り＋読み取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
+  },
+  "4": {
+   "title": "セット4 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "資料聴読解"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "10月の売上の合計はいくらですか。",
+   "opts": [
+    "1,300万円",
+    "1,340万円",
+    "1,260万円",
+    "1,380万円"
+   ],
+   "ans": "2",
+   "trap": "Số cũ trên bảng vs số đã đính chính trong hội thoại",
+   "explain": "東京は480万円ではなく520万円に訂正 → 520+350+290+180=1,340万円.",
+   "explain_en": "東京 was corrected from 480万円 to 520万円 → 520+350+290+180=1,340万円.",
+   "explain_ja": "東京は480万円ではなく520万円に訂正されました → 520+350+290+180=1,340万円です。",
+   "lines": [
+    "課長、10月の売上報告です。東京支店480万円、大阪支店350万円、名古屋支店290万円、福岡支店180万円です。",
+    "ちょっと待って。東京支店の数字が違うよ。最終的には520万円だったはずだ。",
+    "あ、そうですね。東京支店は520万円でした。失礼いたしました。",
+    "では、合計をもう一度計算してくれるかな。",
+    "はい。520万円に350万円、290万円、180万円を足すと、合計1,340万円です。",
+    "分かった。では、その数字で報告書を作ってくれ。",
+    "10月の売上の合計はいくらですか。"
+   ],
+   "vi": [
+    "Thưa trưởng phòng, đây là báo cáo doanh số tháng 10 ạ. Chi nhánh Tokyo 480 vạn yên, Osaka 350 vạn yên, Nagoya 290 vạn yên, Fukuoka 180 vạn yên.",
+    "Khoan đã. Con số của chi nhánh Tokyo sai rồi. Cuối cùng là 520 vạn yên mới đúng.",
+    "À, đúng vậy ạ. Chi nhánh Tokyo là 520 vạn yên. Em xin lỗi.",
+    "Vậy tính lại tổng giúp tôi nhé.",
+    "Vâng. 520 vạn yên cộng 350 vạn yên, 290 vạn yên và 180 vạn yên thì tổng là 1.340 vạn yên ạ.",
+    "Rõ rồi. Vậy làm báo cáo theo con số đó nhé.",
+    "Tổng doanh số tháng 10 là bao nhiêu?"
+   ],
+   "en": [
+    "Manager, here is the October sales report. Tokyo branch 480 ten thousand yen, Osaka 350 ten thousand yen, Nagoya 290 ten thousand yen, Fukuoka 180 ten thousand yen.",
+    "Wait a moment. The figure for the Tokyo branch is wrong. In the end, 520 ten-thousand yen is correct.",
+    "Ah, that's right. The Tokyo branch is 520 ten-thousand yen. I'm sorry.",
+    "Then please recalculate the total for me.",
+    "Yes. 520 ten-thousand yen plus 350 ten-thousand yen, 290 ten-thousand yen and 180 ten-thousand yen gives a total of 1,340 ten-thousand yen.",
+    "Understood. Then please prepare the report using those figures.",
+    "What is the total sales for October?"
+   ],
+   "ja": [
+    "課長、10月の売上報告です。東京支店480万円、大阪支店350万円、名古屋支店290万円、福岡支店180万円です。",
+    "ちょっと待って。東京支店の数字が違うよ。最終的には520万円だったはずだ。",
+    "あ、そうですね。東京支店は520万円でした。失礼いたしました。",
+    "では、合計をもう一度計算してくれるかな。",
+    "はい。520万円に350万円、290万円、180万円を足すと、合計1,340万円です。",
+    "分かった。では、その数字で報告書を作ってくれ。",
+    "10月の売上の合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>10月の支店別売上表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">支店</td><td style=\"border:1px solid #999;padding:4px 10px\">売上</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">東京支店</td><td style=\"border:1px solid #999;padding:4px 10px\">480万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td><td style=\"border:1px solid #999;padding:4px 10px\">350万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">名古屋支店</td><td style=\"border:1px solid #999;padding:4px 10px\">290万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">福岡支店</td><td style=\"border:1px solid #999;padding:4px 10px\">180万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">合計</td><td style=\"border:1px solid #999;padding:4px 10px\">1,300万円</td></tr></table></div>",
+   "audio": "assets/day16-q1-v2.mp3"
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "売上が一番多い支店はどこですか。",
+   "opts": [
+    "東京支店",
+    "大阪支店",
+    "名古屋支店",
+    "福岡支店"
+   ],
+   "ans": "1",
+   "trap": "Chi nhánh cao nhất — theo số sau đính chính",
+   "explain": "東京支店520万円が一番多い.",
+   "explain_en": "東京支店520万円が一番多い.",
+   "explain_ja": "東京支店520万円が一番多い.",
+   "lines": [
+    "売上表で、一番多い支店はどこですか。",
+    "東京支店です。520万円で、大阪支店の350万円より多いです。",
+    "分かりました。東京支店ですね。",
+    "売上が一番多い支店はどこですか。"
+   ],
+   "vi": [
+    "Trong bảng doanh số, chi nhánh nào nhiều nhất ạ?",
+    "Chi nhánh Tokyo ạ. 5.200.000 yên, nhiều hơn 3.500.000 yên của chi nhánh Osaka ạ.",
+    "Tôi hiểu rồi. Chi nhánh Tokyo nhỉ.",
+    "Chi nhánh có doanh số nhiều nhất là ở đâu?"
+   ],
+   "en": [
+    "In the sales table, which branch has the highest sales?",
+    "The Tokyo branch. At 5,200,000 yen, it is more than the Osaka branch’s 3,500,000 yen.",
+    "Understood. The Tokyo branch.",
+    "Which branch has the highest sales?"
+   ],
+   "ja": [
+    "売上表で、一番多い支店はどこですか。",
+    "東京支店です。520万円で、大阪支店の350万円より多いです。",
+    "分かりました。東京支店ですね。",
+    "売上が一番多い支店はどこですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>10月の支店別売上表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">支店</td><td style=\"border:1px solid #999;padding:4px 10px\">売上</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">東京支店</td><td style=\"border:1px solid #999;padding:4px 10px\">480万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td><td style=\"border:1px solid #999;padding:4px 10px\">350万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">名古屋支店</td><td style=\"border:1px solid #999;padding:4px 10px\">290万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">福岡支店</td><td style=\"border:1px solid #999;padding:4px 10px\">180万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">合計</td><td style=\"border:1px solid #999;padding:4px 10px\">1,300万円</td></tr></table></div>",
+   "audio": "assets/day16-q2-v2.mp3"
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "東京支店と福岡支店の売上の差はいくらですか。",
+   "opts": [
+    "300万円",
+    "340万円",
+    "360万円",
+    "240万円"
+   ],
+   "ans": "2",
+   "trap": "Hiệu số phải tính theo số mới của Tokyo",
+   "explain": "520−180=340万円； 300万円 là lấy số cũ 480−180.",
+   "explain_en": "520−180=340万円; 300万円 comes from using the old figure, 480−180.",
+   "explain_ja": "520−180=340万円です。300万円は古い数字を使ったものです（480−180）。",
+   "lines": [
+    "東京支店と福岡支店の差を計算しました。",
+    "いくらですか。",
+    "東京支店は520万円、福岡支店は180万円ですので、差は340万円です。",
+    "東京支店と福岡支店の売上の差はいくらですか。"
+   ],
+   "vi": [
+    "Tôi đã tính chênh lệch giữa chi nhánh Tokyo và chi nhánh Fukuoka ạ.",
+    "Bao nhiêu?",
+    "Chi nhánh Tokyo là 5.200.000 yên, chi nhánh Fukuoka là 1.800.000 yên nên chênh lệch là 3.400.000 yên ạ.",
+    "Chênh lệch doanh số giữa chi nhánh Tokyo và chi nhánh Fukuoka là bao nhiêu?"
+   ],
+   "en": [
+    "I calculated the difference between the Tokyo and Fukuoka branches.",
+    "How much is it?",
+    "The Tokyo branch is 5,200,000 yen and the Fukuoka branch is 1,800,000 yen, so the difference is 3,400,000 yen.",
+    "What is the difference in sales between the Tokyo and Fukuoka branches?"
+   ],
+   "ja": [
+    "東京支店と福岡支店の差を計算しました。",
+    "いくらですか。",
+    "東京支店は520万円、福岡支店は180万円ですので、差は340万円です。",
+    "東京支店と福岡支店の売上の差はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>10月の支店別売上表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">支店</td><td style=\"border:1px solid #999;padding:4px 10px\">売上</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">東京支店</td><td style=\"border:1px solid #999;padding:4px 10px\">480万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td><td style=\"border:1px solid #999;padding:4px 10px\">350万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">名古屋支店</td><td style=\"border:1px solid #999;padding:4px 10px\">290万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">福岡支店</td><td style=\"border:1px solid #999;padding:4px 10px\">180万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">合計</td><td style=\"border:1px solid #999;padding:4px 10px\">1,300万円</td></tr></table></div>",
+   "audio": "assets/day16-q3-v2.mp3"
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "生産台数が一番多かったのは何月ですか。",
+   "opts": [
+    "7月",
+    "8月",
+    "9月",
+    "10月"
+   ],
+   "ans": "3",
+   "trap": "Tháng sản xuất nhiều nhất trên biểu đồ",
+   "explain": "9月180台が一番多い.",
+   "explain_en": "9月180台が一番多い.",
+   "explain_ja": "9月180台が一番多い.",
+   "lines": [
+    "製品Xの生産台数について、7月から10月まで確認しよう。",
+    "はい。7月は120台、8月は150台、9月は180台、10月は160台でした。",
+    "一番多かったのは9月だね。7月から9月までの合計はどうなるかな。",
+    "120台に150台、180台を足すと、合計450台です。",
+    "10月は9月より少し減ったね。",
+    "はい。180台から160台に、20台減りました。",
+    "生産台数が一番多かったのは何月ですか。"
+   ],
+   "vi": [
+    "Cùng xác nhận số lượng sản xuất của sản phẩm X từ tháng 7 đến tháng 10 nhé.",
+    "Vâng. Tháng 7 là 120 chiếc, tháng 8 là 150 chiếc, tháng 9 là 180 chiếc, tháng 10 là 160 chiếc ạ.",
+    "Nhiều nhất là tháng 9 nhỉ. Tổng từ tháng 7 đến tháng 9 là bao nhiêu?",
+    "120 chiếc cộng 150 chiếc và 180 chiếc thì tổng là 450 chiếc ạ.",
+    "Tháng 10 giảm một chút so với tháng 9 nhỉ.",
+    "Vâng. Giảm 20 chiếc, từ 180 chiếc xuống còn 160 chiếc ạ.",
+    "Số lượng sản xuất nhiều nhất là tháng mấy?"
+   ],
+   "en": [
+    "Let's confirm the production quantity of Product X from July to October.",
+    "Yes. July was 120 units, August was 150 units, September was 180 units, and October was 160 units.",
+    "September was the highest, wasn't it? What is the total from July to September?",
+    "120 units plus 150 units and 180 units gives a total of 450 units.",
+    "October decreased a little compared with September, didn't it?",
+    "Yes. It decreased by 20 units, from 180 units down to 160 units.",
+    "In which month was the production quantity highest?"
+   ],
+   "ja": [
+    "製品Xの生産台数について、7月から10月まで確認しよう。",
+    "はい。7月は120台、8月は150台、9月は180台、10月は160台でした。",
+    "一番多かったのは9月だね。7月から9月までの合計はどうなるかな。",
+    "120台に150台、180台を足すと、合計450台です。",
+    "10月は9月より少し減ったね。",
+    "はい。180台から160台に、20台減りました。",
+    "生産台数が一番多かったのは何月ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>製品Xの月別生産台数（棒グラフ）</strong><div style=\"margin-top:8px\">7月 <span style=\"display:inline-block;background:#888;height:14px;width:120px;vertical-align:middle\"></span> 120台</div><div>8月 <span style=\"display:inline-block;background:#888;height:14px;width:150px;vertical-align:middle\"></span> 150台</div><div>9月 <span style=\"display:inline-block;background:#888;height:14px;width:180px;vertical-align:middle\"></span> 180台</div><div>10月 <span style=\"display:inline-block;background:#888;height:14px;width:160px;vertical-align:middle\"></span> 160台</div></div>",
+   "audio": "assets/day16-q4-v2.mp3"
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "7月から9月までの生産台数の合計は何台ですか。",
+   "opts": [
+    "450台",
+    "610台",
+    "430台",
+    "470台"
+   ],
+   "ans": "1",
+   "trap": "Tổng đúng 3 tháng — không cộng tháng 10",
+   "explain": "120+150+180=450台； 610台 là cộng cả tháng 10.",
+   "explain_en": "120+150+180=450台; 610台 includes October as well.",
+   "explain_ja": "120+150+180=450台です。610台は10月まで含めたものです。",
+   "lines": [
+    "7月から9月までの生産台数の合計を教えてください。",
+    "7月120台、8月150台、9月180台ですので、合計450台です。10月は160台でした。",
+    "分かりました。450台ですね。",
+    "7月から9月までの生産台数の合計は何台ですか。"
+   ],
+   "vi": [
+    "Xin cho tôi biết tổng số lượng sản xuất từ tháng 7 đến tháng 9 ạ.",
+    "Tháng 7 là 120 chiếc, tháng 8 là 150 chiếc, tháng 9 là 180 chiếc nên tổng cộng là 450 chiếc ạ. Tháng 10 là 160 chiếc ạ.",
+    "Tôi hiểu rồi ạ. 450 chiếc nhỉ.",
+    "Tổng số lượng sản xuất từ tháng 7 đến tháng 9 là bao nhiêu chiếc?"
+   ],
+   "en": [
+    "Please tell me the total production quantity from July to September.",
+    "July was 120 units, August 150 units and September 180 units, so the total is 450 units. October was 160 units.",
+    "Understood. 450 units.",
+    "What is the total production quantity from July to September?"
+   ],
+   "ja": [
+    "7月から9月までの生産台数の合計を教えてください。",
+    "7月120台、8月150台、9月180台ですので、合計450台です。10月は160台でした。",
+    "分かりました。450台ですね。",
+    "7月から9月までの生産台数の合計は何台ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>製品Xの月別生産台数（棒グラフ）</strong><div style=\"margin-top:8px\">7月 <span style=\"display:inline-block;background:#888;height:14px;width:120px;vertical-align:middle\"></span> 120台</div><div>8月 <span style=\"display:inline-block;background:#888;height:14px;width:150px;vertical-align:middle\"></span> 150台</div><div>9月 <span style=\"display:inline-block;background:#888;height:14px;width:180px;vertical-align:middle\"></span> 180台</div><div>10月 <span style=\"display:inline-block;background:#888;height:14px;width:160px;vertical-align:middle\"></span> 160台</div></div>",
+   "audio": "assets/day16-q5-v2.mp3"
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "10月の生産台数は9月と比べてどうなりましたか。",
+   "opts": [
+    "20台増えた",
+    "20台減った",
+    "30台減った",
+    "変わらない"
+   ],
+   "ans": "2",
+   "trap": "Chiều thay đổi — tăng hay giảm",
+   "explain": "180−160=20台の減少.",
+   "explain_en": "180−160=20台の減少.",
+   "explain_ja": "180−160=20台の減少.",
+   "lines": [
+    "10月の生産台数は、9月と比べてどうなりましたか。",
+    "9月は180台、10月は160台ですので、20台減りました。",
+    "分かりました。20台減ったんですね。",
+    "10月の生産台数は9月と比べてどうなりましたか。"
+   ],
+   "vi": [
+    "Số lượng sản xuất tháng 10 so với tháng 9 thế nào ạ?",
+    "Tháng 9 là 180 chiếc, tháng 10 là 160 chiếc nên đã giảm 20 chiếc ạ.",
+    "Tôi hiểu rồi ạ. Giảm 20 chiếc nhỉ.",
+    "Số lượng sản xuất tháng 10 so với tháng 9 thế nào?"
+   ],
+   "en": [
+    "How did the October production quantity compare with September?",
+    "September was 180 units and October was 160 units, so it decreased by 20 units.",
+    "Understood. It decreased by 20 units.",
+    "How did the October production quantity compare with September?"
+   ],
+   "ja": [
+    "10月の生産台数は、9月と比べてどうなりましたか。",
+    "9月は180台、10月は160台ですので、20台減りました。",
+    "分かりました。20台減ったんですね。",
+    "10月の生産台数は9月と比べてどうなりましたか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>製品Xの月別生産台数（棒グラフ）</strong><div style=\"margin-top:8px\">7月 <span style=\"display:inline-block;background:#888;height:14px;width:120px;vertical-align:middle\"></span> 120台</div><div>8月 <span style=\"display:inline-block;background:#888;height:14px;width:150px;vertical-align:middle\"></span> 150台</div><div>9月 <span style=\"display:inline-block;background:#888;height:14px;width:180px;vertical-align:middle\"></span> 180台</div><div>10月 <span style=\"display:inline-block;background:#888;height:14px;width:160px;vertical-align:middle\"></span> 160台</div></div>",
+   "audio": "assets/day16-q6-v2.mp3"
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "請求書について正しいものはどれですか。",
+   "opts": [
+    "納品と一緒に送る",
+    "すでに発行している",
+    "まだ発行していないので、納品後に発行する",
+    "発行しない"
+   ],
+   "ans": "3",
+   "trap": "「まだ発行していない」— chưa phát hành",
+   "explain": "請求書はまだ発行していませんので、納品後に発行いたします.",
+   "explain_en": "請求書はまだ発行していませんので、納品後に発行いたします.",
+   "explain_ja": "請求書はまだ発行していませんので、納品後に発行いたします.",
+   "lines": [
+    "納品の件でご連絡します。11月13日金曜日に、商品100個をお届けします。",
+    "ありがとうございます。請求書も一緒にお送りいただけますか。",
+    "申し訳ありません。請求書はまだ発行していませんので、納品後に発行いたします。",
+    "分かりました。お支払いはいつまででしょうか。",
+    "11月末までにお願いいたします。",
+    "請求書について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Tôi liên hệ về việc giao hàng. Thứ Sáu ngày 13 tháng 11, chúng tôi sẽ giao 100 sản phẩm.",
+    "Cảm ơn anh. Anh gửi kèm hóa đơn cùng được không ạ?",
+    "Xin lỗi chị. Hóa đơn vẫn chưa phát hành nên chúng tôi sẽ phát hành sau khi giao hàng.",
+    "Tôi hiểu rồi. Hạn thanh toán là đến khi nào ạ?",
+    "Xin vui lòng thanh toán trước cuối tháng 11 ạ.",
+    "Về hóa đơn, điều nào đúng?"
+   ],
+   "en": [
+    "I'm contacting you about the delivery. On Friday, November 13, we will deliver 100 products.",
+    "Thank you. Could you send the invoice together with it?",
+    "I'm sorry. The invoice has not been issued yet, so we will issue it after delivery.",
+    "I understand. What is the payment deadline?",
+    "Please pay by the end of November.",
+    "Which statement about the invoice is correct?"
+   ],
+   "ja": [
+    "納品の件でご連絡します。11月13日金曜日に、商品100個をお届けします。",
+    "ありがとうございます。請求書も一緒にお送りいただけますか。",
+    "申し訳ありません。請求書はまだ発行していませんので、納品後に発行いたします。",
+    "分かりました。お支払いはいつまででしょうか。",
+    "11月末までにお願いいたします。",
+    "請求書について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：納品のご連絡</strong><p style=\"margin-top:8px\">11月13日金曜日に、商品100個をお届けいたします。請求書は、納品と一緒にお送りいたします。お支払いは11月末までにお願いいたします。</p></div>",
+   "audio": "assets/day16-q7-v2.mp3"
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "商品の納品日はいつですか。",
+   "opts": [
+    "11月12日木曜日",
+    "11月13日金曜日",
+    "11月末",
+    "12月13日金曜日"
+   ],
+   "ans": "2",
+   "trap": "Ngày giao hàng vs hạn thanh toán",
+   "explain": "11月13日金曜日に納品する； 11月末 là hạn thanh toán, không phải ngày giao.",
+   "explain_en": "11月13日金曜日に納品する; 11月末 is the payment deadline, not the delivery date.",
+   "explain_ja": "11月13日金曜日に納品します。11月末は支払期限であり、納品日ではありません。",
+   "lines": [
+    "商品の納品日を確認させてください。",
+    "11月13日金曜日にお届けいたします。商品は100個です。",
+    "分かりました。11月13日金曜日ですね。",
+    "商品の納品日はいつですか。"
+   ],
+   "vi": [
+    "Xin cho tôi xác nhận ngày giao hàng ạ.",
+    "Chúng tôi sẽ giao vào thứ Sáu ngày 13 tháng 11 ạ. Sản phẩm là 100 chiếc ạ.",
+    "Tôi hiểu rồi ạ. Thứ Sáu ngày 13 tháng 11 nhỉ.",
+    "Ngày giao sản phẩm là khi nào?"
+   ],
+   "en": [
+    "Please let me confirm the delivery date for the products.",
+    "We will deliver on Friday, November 13. The products are 100 units.",
+    "Understood. Friday, November 13.",
+    "When is the product delivery date?"
+   ],
+   "ja": [
+    "商品の納品日を確認させてください。",
+    "11月13日金曜日にお届けいたします。商品は100個です。",
+    "分かりました。11月13日金曜日ですね。",
+    "商品の納品日はいつですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：納品のご連絡</strong><p style=\"margin-top:8px\">11月13日金曜日に、商品100個をお届けいたします。請求書は、納品と一緒にお送りいたします。お支払いは11月末までにお願いいたします。</p></div>",
+   "audio": "assets/day16-q8-v2.mp3"
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "お支払いの期限はいつまでですか。",
+   "opts": [
+    "11月末まで",
+    "納品日まで",
+    "12月末まで",
+    "期限はない"
+   ],
+   "ans": "1",
+   "trap": "Hạn thanh toán vs ngày giao hàng",
+   "explain": "お支払いは11月末までにお願いいたします.",
+   "explain_en": "お支払いは11月末までにお願いいたします.",
+   "explain_ja": "お支払いは11月末までにお願いいたします.",
+   "lines": [
+    "お支払いの期限はいつまでですか。",
+    "納品は11月13日金曜日です。お支払いは11月末までにお願いいたします。",
+    "承知いたしました。11月末までですね。",
+    "お支払いの期限はいつまでですか。"
+   ],
+   "vi": [
+    "Hạn thanh toán là đến khi nào ạ?",
+    "Giao hàng là thứ Sáu ngày 13 tháng 11 ạ. Xin vui lòng thanh toán trước cuối tháng 11 ạ.",
+    "Tôi đã rõ ạ. Trước cuối tháng 11 nhỉ.",
+    "Hạn thanh toán là đến khi nào?"
+   ],
+   "en": [
+    "What is the payment deadline?",
+    "Delivery is on Friday, November 13. Please pay by the end of November.",
+    "Certainly. By the end of November.",
+    "What is the payment deadline?"
+   ],
+   "ja": [
+    "お支払いの期限はいつまでですか。",
+    "納品は11月13日金曜日です。お支払いは11月末までにお願いいたします。",
+    "承知いたしました。11月末までですね。",
+    "お支払いの期限はいつまでですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：納品のご連絡</strong><p style=\"margin-top:8px\">11月13日金曜日に、商品100個をお届けいたします。請求書は、納品と一緒にお送りいたします。お支払いは11月末までにお願いいたします。</p></div>",
+   "audio": "assets/day16-q9-v2.mp3"
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "取引先との打ち合わせは何時からですか。",
+   "opts": [
+    "11月18日午前10時",
+    "11月18日午前11時",
+    "11月18日午後2時",
+    "11月19日午後2時"
+   ],
+   "ans": "3",
+   "trap": "Giờ họp cũ vs giờ họp mới sau khi đổi",
+   "explain": "打ち合わせは午後2時からに変更になった； 午前10時 là giờ cũ trước khi đổi.",
+   "explain_en": "打ち合わせは午後2時からに変更になった; 午前10時 is the old time before the change.",
+   "explain_ja": "打ち合わせは午後2時からに変更になりました。午前10時は変更前の古い時刻です。",
+   "lines": [
+    "課長、11月18日水曜日からの大阪出張についてご相談があります。",
+    "打ち合わせの時間は、午前10時からだったね。",
+    "はい。ただ、取引先の都合で、午後2時からに変更になりました。",
+    "分かった。帰りはどうするのかな。",
+    "11月19日木曜日の午後5時の新幹線で帰ります。宿泊はホテルAの予定です。",
+    "了解した。では、その内容で進めてくれ。",
+    "取引先との打ち合わせは何時からですか。"
+   ],
+   "vi": [
+    "Thưa trưởng phòng, em muốn trao đổi về chuyến công tác Osaka từ thứ Tư ngày 18 tháng 11 ạ.",
+    "Buổi họp là từ 10 giờ sáng đúng không.",
+    "Vâng. Tuy nhiên, vì lý do của đối tác nên đã đổi sang 2 giờ chiều ạ.",
+    "Rõ rồi. Chuyến về thì thế nào?",
+    "Em về bằng chuyến shinkansen lúc 5 giờ chiều thứ Năm ngày 19 tháng 11. Chỗ ở dự kiến là khách sạn A ạ.",
+    "Đã rõ. Vậy cứ tiến hành theo nội dung đó nhé.",
+    "Buổi họp với đối tác từ mấy giờ?"
+   ],
+   "en": [
+    "Manager, I would like to consult you about the business trip to Osaka from Wednesday, November 18.",
+    "The meeting is from 10 a.m., right?",
+    "Yes. However, due to the other party's circumstances, it has been changed to 2 p.m.",
+    "Understood. What about the return trip?",
+    "I will return on the shinkansen at 5 p.m. on Thursday, November 19. My accommodation is scheduled to be Hotel A.",
+    "Understood. Then please proceed on that basis.",
+    "From what time is the meeting with the client?"
+   ],
+   "ja": [
+    "課長、11月18日水曜日からの大阪出張についてご相談があります。",
+    "打ち合わせの時間は、午前10時からだったね。",
+    "はい。ただ、取引先の都合で、午後2時からに変更になりました。",
+    "分かった。帰りはどうするのかな。",
+    "11月19日木曜日の午後5時の新幹線で帰ります。宿泊はホテルAの予定です。",
+    "了解した。では、その内容で進めてくれ。",
+    "取引先との打ち合わせは何時からですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>出張申請書（大阪出張）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">内容</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">出張日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日水曜日から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">打ち合わせ</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日 午前10時から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">帰りの新幹線</td><td style=\"border:1px solid #999;padding:4px 10px\">11月19日木曜日 午後5時</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">宿泊先</td><td style=\"border:1px solid #999;padding:4px 10px\">ホテルA</td></tr></table></div>",
+   "audio": "assets/day16-q10-v2.mp3"
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "帰りの新幹線は何時ですか。",
+   "opts": [
+    "11月18日午後5時",
+    "11月19日午前10時",
+    "11月19日午後2時",
+    "11月19日午後5時"
+   ],
+   "ans": "4",
+   "trap": "Ngày về và giờ về — không ghép chéo",
+   "explain": "11月19日木曜日の午後5時の新幹線で帰る； 午後2時 ngày 19 là giờ họp đã đổi (ở lựa chọn C của câu 10), không phải giờ tàu.",
+   "explain_en": "11月19日木曜日の午後5時の新幹線で帰る; 午後2時 on the 19th is the changed meeting time (in option C of question 10), not the train time.",
+   "explain_ja": "11月19日木曜日の午後5時の新幹線で帰ります。19日の午後2時は変更された会議の時刻（問10の選択肢C）であり、電車の時刻ではありません。",
+   "lines": [
+    "帰りの新幹線を確認させてください。",
+    "11月19日木曜日の午後5時の新幹線です。打ち合わせは18日の午後2時からです。",
+    "分かりました。19日の午後5時ですね。",
+    "帰りの新幹線は何時ですか。"
+   ],
+   "vi": [
+    "Xin cho tôi xác nhận chuyến shinkansen về ạ.",
+    "Là chuyến shinkansen lúc 5 giờ chiều thứ Năm ngày 19 tháng 11 ạ. Buổi họp từ 2 giờ chiều ngày 18 ạ.",
+    "Tôi hiểu rồi ạ. 5 giờ chiều ngày 19 nhỉ.",
+    "Chuyến shinkansen về lúc mấy giờ?"
+   ],
+   "en": [
+    "Please let me confirm the return shinkansen.",
+    "It is the shinkansen at 5 p.m. on Thursday, November 19. The meeting is from 2 p.m. on the 18th.",
+    "Understood. 5 p.m. on the 19th.",
+    "What time is the return shinkansen?"
+   ],
+   "ja": [
+    "帰りの新幹線を確認させてください。",
+    "11月19日木曜日の午後5時の新幹線です。打ち合わせは18日の午後2時からです。",
+    "分かりました。19日の午後5時ですね。",
+    "帰りの新幹線は何時ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>出張申請書（大阪出張）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">内容</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">出張日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日水曜日から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">打ち合わせ</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日 午前10時から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">帰りの新幹線</td><td style=\"border:1px solid #999;padding:4px 10px\">11月19日木曜日 午後5時</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">宿泊先</td><td style=\"border:1px solid #999;padding:4px 10px\">ホテルA</td></tr></table></div>",
+   "audio": "assets/day16-q11-v2.mp3"
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "宿泊先はどこですか。",
+   "opts": [
+    "ホテルA",
+    "ホテルB",
+    "取引先の会社",
+    "自宅"
+   ],
+   "ans": "1",
+   "trap": "Nơi ở ghi trong đơn và được xác nhận trong hội thoại",
+   "explain": "宿泊はホテルAの予定です.",
+   "explain_en": "宿泊はホテルAの予定です.",
+   "explain_ja": "宿泊はホテルAの予定です.",
+   "lines": [
+    "大阪出張の宿泊先は、もう決まりましたか。",
+    "はい、ホテルAの予定です。ホテルBではありません。",
+    "分かりました。ホテルAですね。",
+    "宿泊先はどこですか。"
+   ],
+   "vi": [
+    "Chỗ ở cho chuyến công tác Osaka đã quyết định chưa ạ?",
+    "Vâng, dự kiến là khách sạn A ạ. Không phải khách sạn B ạ.",
+    "Tôi hiểu rồi ạ. Khách sạn A nhỉ.",
+    "Chỗ ở là ở đâu?"
+   ],
+   "en": [
+    "Has the accommodation for the Osaka business trip been decided yet?",
+    "Yes, it is scheduled to be Hotel A. Not Hotel B.",
+    "Understood. Hotel A.",
+    "Where is the accommodation?"
+   ],
+   "ja": [
+    "大阪出張の宿泊先は、もう決まりましたか。",
+    "はい、ホテルAの予定です。ホテルBではありません。",
+    "分かりました。ホテルAですね。",
+    "宿泊先はどこですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>出張申請書（大阪出張）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">内容</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">出張日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日水曜日から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">打ち合わせ</td><td style=\"border:1px solid #999;padding:4px 10px\">11月18日 午前10時から</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">帰りの新幹線</td><td style=\"border:1px solid #999;padding:4px 10px\">11月19日木曜日 午後5時</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">宿泊先</td><td style=\"border:1px solid #999;padding:4px 10px\">ホテルA</td></tr></table></div>",
+   "audio": "assets/day16-q12-v2.mp3"
+  }
+ ],
+ "instructions": "<li>聴読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットには読む資料（売上表／棒グラフ／メール／出張申請書）と <strong>会話の音声</strong> があり、<strong>セットの3問はすべて一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、会話の声が2つ使われ、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li>セット1は <strong>10月の売上表</strong>：表に印刷された <span class=\"jp\">東京支店</span> の数字（480<span class=\"jp\">万円</span>）は古い数字です — 会話では520<span class=\"jp\">万円</span>に訂正されます。計算（合計、差額）はすべて新しい数字を使います。セット2は <strong><span class=\"jp\">製品X</span> の生産棒グラフ</strong>：合計の問題は7–9月だけを加算し、10月は入れません。10月は9月より20<span class=\"jp\">台</span>減ります。セット3は <strong>納品のメール</strong>：<span class=\"jp\">請求書</span> は <span class=\"jp\">まだ発行していない</span> ので納品後に発行します — 納品日（11/13）と支払期限（11月末）をはっきり分けましょう。セット4は <strong><span class=\"jp\">出張申請書</span></strong>：会議の時刻は、取引先の都合で11/18の午前10時から午後2時に変更されました。帰りは11/19の午後5時の新幹線で、ホテルAに泊まります。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、翻訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴読解 — 第16回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約40分",
+  "format": "売上表 · 棒グラフ · 納品メール · 出張申請書"
+ },
+ "tips": "",
+ "footerNote": "第16回 — 練習 聴読解：10月の売上表、製品Xの生産本数棒グラフ、納品と請求書のメール、大阪出張の申請書 — 各セットに会話が1つずつ付きます。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第16回の聴読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 注意点をほぼ回避できています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 資料の中の古い情報と変更された数字に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 資料の古い情報を取る注意点にまだ負けています"
+  },
+  {
+   "min": 0,
+   "text": "聞き取り＋読み取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "会議室を午後に使う場合、料金はいくらですか。",
+   "opts": [
+    "3,000円",
+    "5,000円",
+    "8,000円",
+    "無料"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — buổi chiều 5.000 yên.",
+   "explain_en": "Answer 2 — the afternoon fee is 5,000 yen.",
+   "explain_ja": "答えは2です。午後は5,000円です。",
+   "lines": [
+    "会議室を午後、使いたいのですが、料金はいくらですか。",
+    "午後は5,000円です。午前は3,000円です。",
+    "会議室を午後に使う場合、料金はいくらですか。",
+    "1。",
+    "3,000円",
+    "2。",
+    "5,000円",
+    "3。",
+    "8,000円",
+    "4。",
+    "無料",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Tôi muốn dùng phòng họp vào buổi chiều, phí là bao nhiêu ạ?",
+    "Buổi chiều là 5.000 yên ạ. Buổi sáng là 3.000 yên ạ.",
+    "Nếu dùng phòng họp vào buổi chiều, phí là bao nhiêu?",
+    "1.",
+    "3.000 yên",
+    "2.",
+    "5.000 yên",
+    "3.",
+    "8.000 yên",
+    "4.",
+    "Miễn phí",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "I would like to use the meeting room in the afternoon. How much is the fee?",
+    "The afternoon is 5,000 yen. The morning is 3,000 yen.",
+    "How much is the fee for using the meeting room in the afternoon?",
+    "1.",
+    "3,000 yen",
+    "2.",
+    "5,000 yen",
+    "3.",
+    "8,000 yen",
+    "4.",
+    "Free",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "会議室を午後、使いたいのですが、料金はいくらですか。",
+    "午後は5,000円です。午前は3,000円です。",
+    "会議室を午後に使う場合、料金はいくらですか。",
+    "1。",
+    "3,000円",
+    "2。",
+    "5,000円",
+    "3。",
+    "8,000円",
+    "4。",
+    "無料",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>会議室料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">時間帯</td><td style=\"border:1px solid #999;padding:4px 10px\">料金</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">午前</td><td style=\"border:1px solid #999;padding:4px 10px\">3,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">午後</td><td style=\"border:1px solid #999;padding:4px 10px\">5,000円</td></tr></table></div>",
+   "audio": "assets/day16-ren1.mp3"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "研修はいつになりましたか。",
+   "opts": [
+    "来週の月曜日",
+    "来週の火曜日",
+    "来週の水曜日",
+    "来週の木曜日"
+   ],
+   "ans": "3",
+   "explain": "Đáp án 3 — đào tạo đổi sang thứ Tư tuần tới.",
+   "explain_en": "Answer 3 — the training was changed to next Wednesday.",
+   "explain_ja": "答えは3です。来週の水曜日になりました。",
+   "lines": [
+    "来週の研修ですが、月曜日から水曜日に変更になりました。",
+    "分かりました。水曜日ですね。場所は同じですか。",
+    "はい、場所は研修室のままです。",
+    "研修はいつになりましたか。",
+    "1。",
+    "来週の月曜日",
+    "2。",
+    "来週の火曜日",
+    "3。",
+    "来週の水曜日",
+    "4。",
+    "来週の木曜日",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Về buổi đào tạo tuần tới, đã đổi từ thứ Hai sang thứ Tư ạ.",
+    "Tôi hiểu rồi ạ. Thứ Tư nhỉ. Địa điểm vẫn như cũ ạ?",
+    "Vâng, địa điểm vẫn là phòng đào tạo ạ.",
+    "Buổi đào tạo đã đổi sang khi nào?",
+    "1.",
+    "Thứ Hai tuần tới",
+    "2.",
+    "Thứ Ba tuần tới",
+    "3.",
+    "Thứ Tư tuần tới",
+    "4.",
+    "Thứ Năm tuần tới",
+    "Đáp án đúng là số 3.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "About next week’s training, it has been changed from Monday to Wednesday.",
+    "Understood. Wednesday. Is the venue the same?",
+    "Yes, the venue remains the training room.",
+    "When has the training been changed to?",
+    "1.",
+    "Next Monday",
+    "2.",
+    "Next Tuesday",
+    "3.",
+    "Next Wednesday",
+    "4.",
+    "Next Thursday",
+    "The correct answer is number 3.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "来週の研修ですが、月曜日から水曜日に変更になりました。",
+    "分かりました。水曜日ですね。場所は同じですか。",
+    "はい、場所は研修室のままです。",
+    "研修はいつになりましたか。",
+    "1。",
+    "来週の月曜日",
+    "2。",
+    "来週の火曜日",
+    "3。",
+    "来週の水曜日",
+    "4。",
+    "来週の木曜日",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>研修スケジュール</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">内容</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">日程</td><td style=\"border:1px solid #999;padding:4px 10px\">来週の月曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">場所</td><td style=\"border:1px solid #999;padding:4px 10px\">研修室</td></tr></table></div>",
+   "audio": "assets/day16-ren2.mp3"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "納品の数量は何個になりましたか。",
+   "opts": [
+    "50個",
+    "60個",
+    "110個",
+    "10個"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — số lượng đổi thành 60 sản phẩm.",
+   "explain_en": "Answer 2 — the quantity was changed to 60 units.",
+   "explain_ja": "答えは2です。60個になりました。",
+   "lines": [
+    "納品の数量ですが、50個から60個に変更していただけますか。",
+    "はい、60個で承りました。納品日は金曜日のままです。",
+    "納品の数量は何個になりましたか。",
+    "1。",
+    "50個",
+    "2。",
+    "60個",
+    "3。",
+    "110個",
+    "4。",
+    "10個",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Về số lượng giao hàng, anh/chị đổi từ 50 thành 60 sản phẩm giúp tôi được không ạ?",
+    "Vâng, tôi đã nhận 60 sản phẩm ạ. Ngày giao hàng vẫn là thứ Sáu ạ.",
+    "Số lượng giao hàng đã thành bao nhiêu sản phẩm?",
+    "1.",
+    "50 sản phẩm",
+    "2.",
+    "60 sản phẩm",
+    "3.",
+    "110 sản phẩm",
+    "4.",
+    "10 sản phẩm",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Regarding the delivery quantity, could you change it from 50 to 60 units?",
+    "Yes, I have accepted 60 units. The delivery day remains Friday.",
+    "How many units is the delivery quantity now?",
+    "1.",
+    "50 units",
+    "2.",
+    "60 units",
+    "3.",
+    "110 units",
+    "4.",
+    "10 units",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "納品の数量ですが、50個から60個に変更していただけますか。",
+    "はい、60個で承りました。納品日は金曜日のままです。",
+    "納品の数量は何個になりましたか。",
+    "1。",
+    "50個",
+    "2。",
+    "60個",
+    "3。",
+    "110個",
+    "4。",
+    "10個",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：納品のお願い</strong><p style=\"margin-top:8px\">商品50個を、金曜日にお届けください。</p></div>",
+   "audio": "assets/day16-ren3.mp3"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "参加者は、当日何を持っていかなければなりませんか。",
+   "opts": [
+    "参加費",
+    "資料",
+    "名刺",
+    "申込書"
+   ],
+   "ans": "3",
+   "explain": "Đáp án 3 — người tham dự mang danh thiếp.",
+   "explain_en": "Answer 3 — participants must bring a business card.",
+   "explain_ja": "答えは3です。名刺を持っていきます。",
+   "lines": [
+    "セミナーに参加したいのですが、当日は何を持っていけばいいですか。",
+    "申込書に書いてあるとおり、名刺をお持ちください。参加費は無料です。",
+    "参加者は、当日何を持っていかなければなりませんか。",
+    "1。",
+    "参加費",
+    "2。",
+    "資料",
+    "3。",
+    "名刺",
+    "4。",
+    "申込書",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Tôi muốn tham dự hội thảo, hôm đó tôi nên mang theo gì ạ?",
+    "Như ghi trong đơn đăng ký, xin mang theo danh thiếp ạ. Phí tham dự miễn phí ạ.",
+    "Người tham dự phải mang gì vào hôm đó?",
+    "1.",
+    "Phí tham dự",
+    "2.",
+    "Tài liệu",
+    "3.",
+    "Danh thiếp",
+    "4.",
+    "Đơn đăng ký",
+    "Đáp án đúng là số 3.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "I would like to attend the seminar. What should I bring on the day?",
+    "As written on the application form, please bring your business card. The participation fee is free.",
+    "What must participants bring on the day?",
+    "1.",
+    "Participation fee",
+    "2.",
+    "Materials",
+    "3.",
+    "Business card",
+    "4.",
+    "Application form",
+    "The correct answer is number 3.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "セミナーに参加したいのですが、当日は何を持っていけばいいですか。",
+    "申込書に書いてあるとおり、名刺をお持ちください。参加費は無料です。",
+    "参加者は、当日何を持っていかなければなりませんか。",
+    "1。",
+    "参加費",
+    "2。",
+    "資料",
+    "3。",
+    "名刺",
+    "4。",
+    "申込書",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>セミナー申込書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">項目</td><td style=\"border:1px solid #999;padding:4px 10px\">内容</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">参加費</td><td style=\"border:1px solid #999;padding:4px 10px\">無料</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">持ち物</td><td style=\"border:1px solid #999;padding:4px 10px\">名刺</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">申込期限</td><td style=\"border:1px solid #999;padding:4px 10px\">金曜日まで</td></tr></table></div>",
+   "audio": "assets/day16-ren4.mp3"
+  }
+ ]
 }
