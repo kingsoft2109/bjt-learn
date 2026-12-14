@@ -1,325 +1,619 @@
 {
-  "id": "day21",
-  "type": "dokkai",
-  "title": "第21回 — 練習 <span class=\"jp\">読解</span>",
-  "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月17日（火）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 語彙・文法：社内連絡 — 新システムの導入について",
-      "desc": "新しい販売管理システムの導入についての社内通知 — 各文の（　　）に入る最も正しい語句を選びましょう：〜にあたって、ご連絡いたします、固定表現の よろしくお願い申し上げます。",
-      "subject": "社内連絡：新システムの導入について",
-      "body": "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。",
-      "vi": [
-        "Từ tháng sau, công ty sẽ triển khai hệ thống quản lý bán hàng mới. Nhân dịp triển khai hệ thống mới, vào tuần tới chúng tôi sẽ tổ chức buổi đào tạo cho toàn bộ các phòng ban. Về lịch trình buổi đào tạo, người phụ trách sẽ liên lạc lại sau.",
-        "Về việc này, rất mong nhận được sự thông cảm và hợp tác của quý vị. Trân trọng cảm ơn."
-      ],
-      "en": [
-        "From next month, the company will introduce a new sales management system. On the occasion of introducing the new system, next week we will hold a training session for all departments. The person in charge will contact you later about the training schedule.",
-        "Regarding this matter, we kindly ask for your understanding and cooperation. Thank you very much."
-      ],
-      "ja": [
-        "来月から、会社では新しい販売管理システムを導入します。新しいシステムの導入にあたり、来週、全ての部署を対象に研修を行います。研修の日程については、担当者から改めてご連絡いたします。",
-        "この件につきまして、ご理解とご協力を賜りますようお願い申し上げます。よろしくお願いいたします。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 表現力：会話の穴埋め — 丁寧で柔らかい言い方",
-      "desc": "短い会話が3つ、各会話に穴埋めが1つ — 最も正しい丁寧で柔らかい言い方を選びましょう：断る前に共感する、電話に出られる時刻を現在形で聞く、尊敬語で資料を見るよう勧める。",
-      "subject": "表現力 — 会話の穴埋め",
-      "body": "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。\n\n「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」\n\n「それでは、さっそくですが、お手元の資料を（　　6　　）。」",
-      "vi": [
-        "A: Anh/chị có thể tăng thêm một chút ngân sách được không ạ? B: Tôi rất hiểu điều anh/chị nói, nhưng vì ngân sách có giới hạn nên lần này e là khó.",
-        "“Có phải số điện thoại của ông Tanaka không ạ? Tôi là Sato ở công ty IS Shoji, hiện tại bây giờ có tiện nghe điện thoại không ạ?”",
-        "“Vậy thì, xin đi thẳng vào vấn đề, mời anh/chị xem tài liệu trước mặt.”"
-      ],
-      "en": [
-        "A: Could you increase the budget a little? B: I fully understand what you're saying, but since the budget is limited, I'm afraid it will be difficult this time.",
-        "“Is this Mr. Tanaka's phone number? This is Sato from IS Shoji Company. Is now a convenient time to talk?”",
-        "“Well then, let's get straight to the point. Please look at the document in front of you.”"
-      ],
-      "ja": [
-        "A：予算をもう少し増やしていただけませんか。B：おっしゃることはよくわかりますが、予算に限りがありますので、今回は難しいと思います。",
-        "“田中様の電話番号でしょうか。IS商事の佐藤と申します。今、お電話よろしいでしょうか。”",
-        "“それでは、早速本題に入ります。お手元の資料をご覧ください。”"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 短文読解：社内メール — 10月度 広告費報告",
-      "desc": "10月の広告費報告と11月の予測のメール — 数字ごとに項目名（10月の実績／予算／11月の予測）をメモに書いてから加減しましょう。札幌の新しいキャンペーンは まだ社内承認を得ていない ので、11月の予測には入れません。",
-      "subject": "件名：10月度 広告費報告",
-      "body": "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。",
-      "vi": [
-        "Chi phí quảng cáo tháng 10: phí sản xuất 42 vạn yên, phí phương tiện truyền thông 68 vạn yên, phí sự kiện 35 vạn yên, tổng cộng 145 vạn yên. Ngân sách là 160 vạn yên nên còn dư 15 vạn yên.",
-        "Dự báo chi phí quảng cáo tháng 11 là 150 vạn yên. Ngoài ra, chiến dịch mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 11."
-      ],
-      "en": [
-        "October advertising expenses: production costs 420,000 yen, media costs 680,000 yen, event costs 350,000 yen, for a total of 1,450,000 yen. The budget is 1,600,000 yen, so there is 150,000 yen remaining.",
-        "The forecast for November advertising expenses is 1,500,000 yen. In addition, the new campaign in Sapporo has not yet been approved internally, so it is not included in the November forecast."
-      ],
-      "ja": [
-        "10月の広告費：制作費42万円、媒体費68万円、イベント費35万円、合計145万円です。予算は160万円ですので、15万円残っています。",
-        "11月の広告費の見通しは150万円です。また、札幌での新しいキャンペーンはまだ社内の承認が得られていないため、11月の見通しには含まれていません。"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 長文読解：報告書 — 11月度 販売促進活動の報告",
-      "desc": "販売促進活動の報告書 — TX-300の10月の売上は目標を60台上回りました。キャンペーンのチラシは まだ印刷が終わっていない ので、印刷が終わってから送ります。2人の担当者は別々の仕事を担当しています — 「仕事 → 担当者」のペアを正確に保ちましょう。",
-      "subject": "報告書：11月度 販売促進活動の報告",
-      "body": "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。",
-      "vi": [
-        "1. Về kết quả bán hàng tháng 10: Số lượng bán ra trong tháng 10 của sản phẩm mới “TX-300” là 860 chiếc so với mục tiêu 800 chiếc, vượt 60 chiếc. Chi tiết: khu vực Tokyo 480 chiếc, khu vực Osaka 380 chiếc.",
-        "2. Về chiến dịch tháng 11: Từ thứ Sáu ngày 20 tháng 11, chiến dịch sẽ được triển khai tại các cửa hàng bán lẻ trên toàn quốc. Tuy nhiên, vì tờ rơi của chiến dịch vẫn chưa in xong, nên đã quyết định sẽ gửi đến từng cửa hàng ngay khi in xong.",
-        "3. Về phân công: Anh/chị Yamada của phòng Kinh doanh phụ trách chiến dịch, anh/chị Takahashi của phòng Tổng vụ phụ trách việc gửi tờ rơi."
-      ],
-      "en": [
-        "1. Regarding October sales results: The number of units of the new product “TX-300” sold in October was 860 units against a target of 800 units, exceeding it by 60 units. Details: Tokyo area 480 units, Osaka area 380 units.",
-        "2. Regarding the November campaign: From Friday, November 20, the campaign will be rolled out at retail stores nationwide. However, since the campaign flyers have not yet finished printing, it has been decided that they will be sent to each store as soon as printing is complete.",
-        "3. Regarding assignments: Yamada from the Sales Department is in charge of the campaign, and Takahashi from the General Affairs Department is in charge of sending the flyers."
-      ],
-      "ja": [
-        "1. 10月の販売実績について：新製品「TX-300」の10月の販売数は、目標800台に対して860台で、60台上回りました。内訳は、東京地区480台、大阪地区380台です。",
-        "2. 11月のキャンペーンについて：11月20日金曜日から、全国の小売店でキャンペーンを実施します。ただし、キャンペーンのチラシがまだ印刷できていないため、印刷が終わり次第、各店舗へ送ることになりました。",
-        "3. 担当について：営業部の山田さんがキャンペーンを担当し、総務部の高橋さんがチラシの発送を担当します。"
-      ]
-    }
+ "id": "day21",
+ "type": "dokkai",
+ "title": "第21回 — 練習 <span class=\"jp\">読解</span>",
+ "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月17日（火）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "subject": "社内連絡：新システムの導入について",
+   "body": "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。",
+   "vi": [
+    "Từ tháng sau, công ty sẽ triển khai hệ thống quản lý bán hàng mới. Nhân dịp triển khai hệ thống mới, vào tuần tới chúng tôi sẽ tổ chức buổi đào tạo cho toàn bộ các phòng ban. Về lịch trình buổi đào tạo, người phụ trách sẽ liên lạc lại sau.",
+    "Về việc này, rất mong nhận được sự thông cảm và hợp tác của quý vị. Trân trọng cảm ơn."
+   ],
+   "en": [
+    "From next month, the company will introduce a new sales management system. On the occasion of introducing the new system, next week we will hold a training session for all departments. The person in charge will contact you later about the training schedule.",
+    "Regarding this matter, we kindly ask for your understanding and cooperation. Thank you very much."
+   ],
+   "ja": [
+    "来月から、会社では新しい販売管理システムを導入します。新しいシステムの導入にあたり、来週、全ての部署を対象に研修を行います。研修の日程については、担当者から改めてご連絡いたします。",
+    "この件につきまして、ご理解とご協力を賜りますようお願い申し上げます。よろしくお願いいたします。"
+   ],
+   "format": "語彙・文法"
   },
-  "segNames": {
-    "1": "語彙・文法",
-    "2": "表現力 — 丁寧な言い方",
-    "3": "短文読解 — 広告費報告",
-    "4": "長文読解 — 販売促進活動の報告"
+  "2": {
+   "title": "セット2 — 表現読解",
+   "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+   "subject": "表現力 — 会話の穴埋め",
+   "body": "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。\n\n「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」\n\n「それでは、さっそくですが、お手元の資料を（　　6　　）。」",
+   "vi": [
+    "A: Anh/chị có thể tăng thêm một chút ngân sách được không ạ? B: Tôi rất hiểu điều anh/chị nói, nhưng vì ngân sách có giới hạn nên lần này e là khó.",
+    "“Có phải số điện thoại của ông Tanaka không ạ? Tôi là Sato ở công ty IS Shoji, hiện tại bây giờ có tiện nghe điện thoại không ạ?”",
+    "“Vậy thì, xin đi thẳng vào vấn đề, mời anh/chị xem tài liệu trước mặt.”"
+   ],
+   "en": [
+    "A: Could you increase the budget a little? B: I fully understand what you're saying, but since the budget is limited, I'm afraid it will be difficult this time.",
+    "“Is this Mr. Tanaka's phone number? This is Sato from IS Shoji Company. Is now a convenient time to talk?”",
+    "“Well then, let's get straight to the point. Please look at the document in front of you.”"
+   ],
+   "ja": [
+    "A：予算をもう少し増やしていただけませんか。B：おっしゃることはよくわかりますが、予算に限りがありますので、今回は難しいと思います。",
+    "“田中様の電話番号でしょうか。IS商事の佐藤と申します。今、お電話よろしいでしょうか。”",
+    "“それでは、早速本題に入ります。お手元の資料をご覧ください。”"
+   ],
+   "format": "表現読解"
   },
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "新システムの導入（　　）、来週、全部署を対象とした研修を実施いたします。",
-      "opts": [
-        "あたり",
-        "にあたって",
-        "あたっては",
-        "あたりに"
-      ],
-      "ans": "2",
-      "trap": "「導入にあたって」= nhân dịp, khi tiến hành việc導入; 「あたり」 là \"mỗi/khoảng\", không đi với dạng này",
-      "explain": "「導入にあたって」= nhân dịp, khi tiến hành việc導入; 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với dạng này; 「あたっては」 thiếu に và mang nghĩa điều kiện; 「あたりに」 không phải dạng đúng.",
-      "explain_en": "「導入にあたって」 = on the occasion of / when carrying out the 導入; 「あたり」 means \"per / approximately\" (1人あたり) and does not go with this form; 「あたっては」 lacks に and carries a conditional meaning; 「あたりに」 is not the correct form.",
-      "explain_ja": "「導入にあたって」は「導入をする際に」という意味です。「あたり」は「1人あたり」のように「～ごとに・約」を表し、この形には付きません。「あたっては」は「に」が欠けており、条件の意味になります。「あたりに」は正しい形ではありません。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "研修の日程につきましては、後日、担当者よりご連絡（　　）。",
-      "opts": [
-        "します",
-        "いたします",
-        "になります",
-        "されます"
-      ],
-      "ans": "2",
-      "trap": "「ご連絡いたします」 là khiêm nhường ngữ chuẩn (phía mình liên lạc); になります là tôn kính ngữ — sai hướng",
-      "explain": "「ご連絡いたします」 là dạng khiêm nhường ngữ chuẩn (phía mình liên lạc); 1 là thể thường, sai văn phong trang trọng; 3 là tôn kính ngữ (hành động của đối phương), sai hướng; 4 là bị động, sai nghĩa.",
-      "explain_en": "「ご連絡いたします」 is the standard humble form (one's own side making contact); 1 is the plain form, wrong for a formal register; 3 is honorific (the other party's action), wrong direction; 4 is passive, wrong in meaning.",
-      "explain_ja": "「ご連絡いたします」が標準的な謙譲表現です（自分の側が連絡します）。1は普通体で、改まった文体には合いません。3は尊敬語（相手の行動）で、方向が違います。4は受身で、意味が違います。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　）。",
-      "opts": [
-        "申し上げます",
-        "いたします",
-        "くださいます",
-        "いただきます"
-      ],
-      "ans": "1",
-      "trap": "Cụm cố định 「よろしくお願い申し上げます」 trong văn bản trang trọng",
-      "explain": "Cụm cố định 「よろしくお願い申し上げます」; 「お願いいたします」 cũng nghe được nhưng không phải cụm chuẩn trong văn bản trang trọng này; 「お願いくださいます」 sai hướng (nhờ đối phương làm); 「お願いいただきます」 sai nghĩa.",
-      "explain_en": "The fixed phrase 「よろしくお願い申し上げます」; 「お願いいたします」 is also heard, but is not the standard phrase in this formal text; 「お願いくださいます」 is the wrong direction (asking the other party to do it); 「お願いいただきます」 is wrong in meaning.",
-      "explain_ja": "決まった言い方「よろしくお願い申し上げます」です。「お願いいたします」も聞かれますが、この改まった文章での標準的な言い方ではありません。「お願いくださいます」は方向が違います（相手にしてもらうよう頼む形）。「お願いいただきます」は意味が違います。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "A：予算をもう少し増やしていただけないでしょうか。 B：おっしゃることはよく（　　）が、予算の上限がありますので、今回は難しいと思います。",
-      "opts": [
-        "わかります",
-        "わかりません",
-        "わかるはずです",
-        "わかっていません"
-      ],
-      "ans": "1",
-      "trap": "Đồng cảm trước rồi mới từ chối: 「よくわかりますが」; わかりません mâu thuẫn với vế sau",
-      "explain": "「おっしゃることはよくわかりますが」 là cách mềm mỏng để từ chối sau khi tỏ ý đồng cảm; 2 mâu thuẫn với vế sau; 3 là suy đoán, không phải lời đáp lịch sự; 4 sai nghĩa.",
-      "explain_en": "「おっしゃることはよくわかりますが」 is a soft way to decline after showing empathy; 2 contradicts the following clause; 3 is a conjecture, not a polite reply; 4 is wrong in meaning.",
-      "explain_ja": "「おっしゃることはよくわかりますが」は、共感を示したうえでやんわり断る言い方です。2は後ろの節と矛盾します。3は推測で、丁寧な返答ではありません。4は意味が違います。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　）。」",
-      "opts": [
-        "お電話結構だったでしょうか",
-        "お電話失礼でしょうか",
-        "お電話よろしかったでしょうか",
-        "お電話よろしいでしょうか"
-      ],
-      "ans": "4",
-      "trap": "Hỏi về hiện tại phải dùng thì hiện tại よろしい; だった／よろしかった là quá khứ — sai thì",
-      "explain": "Khi gọi điện cho người khác, hỏi 「今、お電話よろしいでしょうか」= bây giờ tiện nghe điện thoại không; 1/3 sai thì (quá khứ, không dùng để hỏi hiện tại); 2 sai nghĩa.",
-      "explain_en": "When phoning someone else, ask 「今、お電話よろしいでしょうか」 = is it convenient to talk on the phone now; 1/3 are the wrong tense (past, not used to ask about the present); 2 is wrong in meaning.",
-      "explain_ja": "他の人に電話をかけるときは「今、お電話よろしいでしょうか」と聞きます（今、電話に出ても差し支えないかという意味です）。1/3は時制が違います（過去形で、今のことを聞くときには使いません）。2は意味が違います。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "「それでは、さっそくですが、お手元の資料を（　　）。」",
-      "opts": [
-        "拝見してください",
-        "ご覧ください",
-        "ご拝読ください",
-        "見られてください"
-      ],
-      "ans": "2",
-      "trap": "ご覧ください là tôn kính ngữ của 見る (mời đối phương xem); 拝見 là khiêm nhường — phía mình xem, sai hướng",
-      "explain": "「お手元の資料をご覧ください」= xin mời xem tài liệu trước mặt (tôn kính ngữ của 見る); 1 sai hướng (拝見 là khiêm nhường ngữ — phía mình xem); 3 là dạng sai; 4 là bị động, sai văn phong.",
-      "explain_en": "「お手元の資料をご覧ください」 = please look at the materials in front of you (the honorific of 見る); 1 is the wrong direction (拝見 is humble — one's own side looking); 3 is an incorrect form; 4 is passive, wrong in style.",
-      "explain_ja": "「お手元の資料をご覧ください」は「手元の資料を見てください」という意味です（見るの尊敬語）。1は方向が違います（拝見は謙譲語 — 自分の側が見る場合）。3は間違った形です。4は受身で、文体に合いません。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "10月の広告費の合計はいくらですか。",
-      "opts": [
-        "160万円",
-        "145万円",
-        "150万円",
-        "110万円"
-      ],
-      "ans": "2",
-      "trap": "Cộng 3 khoản tháng 10 (42+68+35); 160万円 là予算, 150万円 là見込み tháng 11",
-      "explain": "42+68+35=145万円; 160万円 là予算, 150万円 là見込み11月, 110万円 là cộng thiếu 1 khoản (42+68).",
-      "explain_en": "42+68+35=145万円; 160万円 is the 予算, 150万円 is the 見込み for 11月, and 110万円 is adding only two items (42+68).",
-      "explain_ja": "42+68+35=145万円です。160万円は予算、150万円は11月の見込み、110万円は1項目足りない計算です（42+68）。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "10月の広告費は、予算と比べてどうなりますか。",
-      "opts": [
-        "15万円余った",
-        "5万円余った",
-        "10万円余った",
-        "15万円不足した"
-      ],
-      "ans": "1",
-      "trap": "予算160−実績145=15万円余った; 5万円 và 10万円 đều lấy cặp số sai",
-      "explain": "予算160−実績145=15万円余った; 5万円 là見込み11月150−実績145 (cặp sai), 10万円 là予算160−見込み150 (cặp sai).",
-      "explain_en": "予算160−実績145=15万円 left over; 5万円 is 見込み11月150−実績145 (the wrong pair), and 10万円 is 予算160−見込み150 (the wrong pair).",
-      "explain_ja": "予算160−実績145=15万円余りました。5万円は見込み11月150−実績145（間違った組み合わせ）、10万円は予算160−見込み150（間違った組み合わせ）です。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "札幌での新規キャンペーンについて正しいものはどれですか。",
-      "opts": [
-        "11月の見込みに含めている",
-        "すでに社内承認を得ている",
-        "11月の見込みに含めていない（まだ社内承認を得ていないため）",
-        "10月の広告費に含めている"
-      ],
-      "ans": "3",
-      "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
-      "explain": "札幌の新規キャンペーンはまだ社内承認を得ていないため、11月の見込みには含めていない.",
-      "explain_en": "The new campaign in Sapporo has not yet received internal approval, so it is not included in the November forecast.",
-      "explain_ja": "札幌の新規キャンペーンはまだ社内承認を得ていないため、11月の見込みには含めていない。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "新製品「TX-300」の10月の販売台数は、目標と比べてどうなりますか。",
-      "opts": [
-        "60台上回った",
-        "60台下回った",
-        "860台上回った",
-        "100台上回った"
-      ],
-      "ans": "1",
-      "trap": "実績860−目標800=60台上回った; 860 là実績, 100 là hiệu Tokyo−Osaka — đều không phải hiệu được hỏi",
-      "explain": "実績860−目標800=60台上回った; 3 lấy nhầm実績860 làm hiệu số; 4 là 480−380=100 (hiệu số Tokyo vs Osaka — cặp sai).",
-      "explain_en": "実績860−目標800=60台 above target; 3 wrongly takes 実績860 as the difference; 4 is 480−380=100 (the Tokyo vs Osaka difference — the wrong pair).",
-      "explain_ja": "実績860−目標800=60台上回りました。3は実績860を差そのものと取り違えています。4は480−380=100（東京と大阪の差 — 間違った組み合わせ）です。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "キャンペーンのチラシについて正しいものはどれですか。",
-      "opts": [
-        "すでに各販売店に送った",
-        "まだ印刷が終わっていないので、印刷が終わり次第送る",
-        "送らないことになった",
-        "11月20日に印刷する"
-      ],
-      "ans": "2",
-      "trap": "まだ印刷が終わっていない → in xong mới gửi (終わり次第); không phải hủy gửi, 11月20日 là ngày bắt đầuキャンペーン",
-      "explain": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — chưa xong → hoãn hành động tới khi xong, không phải hủy bỏ (3) hay làm ngay (1); 4 không được nêu (11月20日 là ngày bắt đầuキャンペーン).",
-      "explain_en": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — not yet done → postpone the action until it is done, not cancel it (3) or do it right away (1); 4 is not stated (11月20日 is the date the キャンペーン starts).",
-      "explain_ja": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — まだ終わっていないので、終わるまで行動を先延ばしします。中止する（3）のではなく、すぐに行う（1）のでもありません。4は述べられていません（11月20日はキャンペーンの開始日です）。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "チラシの発送は誰が担当しますか。",
-      "opts": [
-        "営業部の山田さん",
-        "総務部の高橋さん",
-        "営業部長",
-        "総務部長"
-      ],
-      "ans": "2",
-      "trap": "Hoán đổi vai trò hai người: チラシの発送＝高橋さん (総務部); 山田さん phụ tráchキャンペーン",
-      "explain": "チラシの発送は総務部の高橋さんが担当; キャンペーンの担当は営業部の山田さん — bẫy hoán đổi vai trò hai người.",
-      "explain_en": "チラシの発送は総務部の高橋さんが担当; キャンペーンの担当は営業部の山田さん — the trap swapping the two people's roles.",
-      "explain_ja": "チラシの発送は総務部の高橋さんが担当です。キャンペーンの担当は営業部の山田さんです — 2人の役割を取り違えるわなです。"
-    }
-  ],
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（お知らせ文の穴埋め）1セット、<span class=\"jp\">表現力</span>（会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">短文読解</span>（短い報告メール）1セット、長文（報告書）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 尊敬か謙譲かはその関係に合っていなければなりません。<span class=\"jp\">表現力</span> のセットでは、質問の <strong>時制</strong> にも注意しましょう（現在について聞いている場合は過去形を使いません）。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) 各行動の <strong>主体</strong> — 業務文書にはたいてい、別々の仕事を担当する2人の担当者がいます。一方の仕事を他方に帰属させないこと。(2) <strong>済み／未</strong> の状態 — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかと、それに伴う結果（終わるまで延期であり、中止ではない）を明確にすること。(3) <strong>数値</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（どの月か、どの項目か、実績か予算か予測か）メモに書いてから、問われたペアを正確に加減すること。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 読解 — 第21回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "約40分",
-    "format": "語彙・文法 · 表現力 · 短文読解 · 長文読解"
+  "3": {
+   "title": "セット3 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "件名：10月度 広告費報告",
+   "body": "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "vi": [
+    "Chi phí quảng cáo tháng 10: phí sản xuất 42 vạn yên, phí phương tiện truyền thông 68 vạn yên, phí sự kiện 35 vạn yên, tổng cộng 145 vạn yên. Ngân sách là 160 vạn yên nên còn dư 15 vạn yên.",
+    "Dự báo chi phí quảng cáo tháng 11 là 150 vạn yên. Ngoài ra, chiến dịch mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October advertising expenses: production costs 420,000 yen, media costs 680,000 yen, event costs 350,000 yen, for a total of 1,450,000 yen. The budget is 1,600,000 yen, so there is 150,000 yen remaining.",
+    "The forecast for November advertising expenses is 1,500,000 yen. In addition, the new campaign in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の広告費：制作費42万円、媒体費68万円、イベント費35万円、合計145万円です。予算は160万円ですので、15万円残っています。",
+    "11月の広告費の見通しは150万円です。また、札幌での新しいキャンペーンはまだ社内の承認が得られていないため、11月の見通しには含まれていません。"
+   ],
+   "format": "総合読解"
   },
-  "tips": "文章を最後まで読んでから選択肢を見ましょう。計算問題では、数字ごとに項目名（どの月か、どの項目か、実績か予算か予測か）をメモに書いてから、問われたペアを正確に引きましょう。「未承認／印刷未完了」という状態を表す表現が出たら、選ぶ前にそれがどの項目に当てはまるかと、その結果が何かを明確にしましょう。そして、答えを決める前に、行動の主体 — 誰がして、誰が受けるか — を必ず確認しましょう。",
-  "footerNote": "第21回 — 練習 読解：新しい販売管理システムの社内通知、丁寧で柔らかい言い方の会話、10月の広告費報告メール、11月の販売促進活動の報告書。音声はありません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第21回の読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 文法、丁寧な言い方、数値、報告書が安定しています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 敬語、数値、条件に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "敬語と数値の読み方を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "4": {
+   "title": "セット4 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "報告書：11月度 販売促進活動の報告",
+   "body": "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。",
+   "vi": [
+    "1. Về kết quả bán hàng tháng 10: Số lượng bán ra trong tháng 10 của sản phẩm mới “TX-300” là 860 chiếc so với mục tiêu 800 chiếc, vượt 60 chiếc. Chi tiết: khu vực Tokyo 480 chiếc, khu vực Osaka 380 chiếc.",
+    "2. Về chiến dịch tháng 11: Từ thứ Sáu ngày 20 tháng 11, chiến dịch sẽ được triển khai tại các cửa hàng bán lẻ trên toàn quốc. Tuy nhiên, vì tờ rơi của chiến dịch vẫn chưa in xong, nên đã quyết định sẽ gửi đến từng cửa hàng ngay khi in xong.",
+    "3. Về phân công: Anh/chị Yamada của phòng Kinh doanh phụ trách chiến dịch, anh/chị Takahashi của phòng Tổng vụ phụ trách việc gửi tờ rơi."
+   ],
+   "en": [
+    "1. Regarding October sales results: The number of units of the new product “TX-300” sold in October was 860 units against a target of 800 units, exceeding it by 60 units. Details: Tokyo area 480 units, Osaka area 380 units.",
+    "2. Regarding the November campaign: From Friday, November 20, the campaign will be rolled out at retail stores nationwide. However, since the campaign flyers have not yet finished printing, it has been decided that they will be sent to each store as soon as printing is complete.",
+    "3. Regarding assignments: Yamada from the Sales Department is in charge of the campaign, and Takahashi from the General Affairs Department is in charge of sending the flyers."
+   ],
+   "ja": [
+    "1. 10月の販売実績について：新製品「TX-300」の10月の販売数は、目標800台に対して860台で、60台上回りました。内訳は、東京地区480台、大阪地区380台です。",
+    "2. 11月のキャンペーンについて：11月20日金曜日から、全国の小売店でキャンペーンを実施します。ただし、キャンペーンのチラシがまだ印刷できていないため、印刷が終わり次第、各店舗へ送ることになりました。",
+    "3. 担当について：営業部の山田さんがキャンペーンを担当し、総務部の高橋さんがチラシの発送を担当します。"
+   ],
+   "format": "総合読解"
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "表現力 — 丁寧な言い方",
+  "3": "短文読解 — 広告費報告",
+  "4": "長文読解 — 販売促進活動の報告"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "新システムの導入（　　）、来週、全部署を対象とした研修を実施いたします。",
+   "opts": [
+    "あたり",
+    "にあたって",
+    "あたっては",
+    "あたりに"
+   ],
+   "ans": "2",
+   "trap": "「導入にあたって」= nhân dịp, khi tiến hành việc導入; 「あたり」 là \"mỗi/khoảng\", không đi với dạng này",
+   "explain": "「導入にあたって」= nhân dịp, khi tiến hành việc導入; 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với dạng này; 「あたっては」 thiếu に và mang nghĩa điều kiện; 「あたりに」 không phải dạng đúng.",
+   "explain_en": "「導入にあたって」 = on the occasion of / when carrying out the 導入; 「あたり」 means \"per / approximately\" (1人あたり) and does not go with this form; 「あたっては」 lacks に and carries a conditional meaning; 「あたりに」 is not the correct form.",
+   "explain_ja": "「導入にあたって」は「導入をする際に」という意味です。「あたり」は「1人あたり」のように「～ごとに・約」を表し、この形には付きません。「あたっては」は「に」が欠けており、条件の意味になります。「あたりに」は正しい形ではありません。",
+   "subject": "社内連絡：新システムの導入について",
+   "body": "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。",
+   "lines": [
+    "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。"
+   ],
+   "vi": [
+    "Từ tháng sau, công ty sẽ triển khai hệ thống quản lý bán hàng mới. Nhân dịp triển khai hệ thống mới, vào tuần tới chúng tôi sẽ tổ chức buổi đào tạo cho toàn bộ các phòng ban. Về lịch trình buổi đào tạo, người phụ trách sẽ liên lạc lại sau. Về việc này, rất mong nhận được sự thông cảm và hợp tác của quý vị. Trân trọng cảm ơn."
+   ],
+   "en": [
+    "From next month, the company will introduce a new sales management system. On the occasion of introducing the new system, next week we will hold a training session for all departments. The person in charge will contact you later about the training schedule. Regarding this matter, we kindly ask for your understanding and cooperation. Thank you very much."
+   ],
+   "ja": [
+    "来月から、会社では新しい販売管理システムを導入します。新しいシステムの導入にあたり、来週、全ての部署を対象に研修を行います。研修の日程については、担当者から改めてご連絡いたします。 この件につきまして、ご理解とご協力を賜りますようお願い申し上げます。よろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "研修の日程につきましては、後日、担当者よりご連絡（　　）。",
+   "opts": [
+    "します",
+    "いたします",
+    "になります",
+    "されます"
+   ],
+   "ans": "2",
+   "trap": "「ご連絡いたします」 là khiêm nhường ngữ chuẩn (phía mình liên lạc); になります là tôn kính ngữ — sai hướng",
+   "explain": "「ご連絡いたします」 là dạng khiêm nhường ngữ chuẩn (phía mình liên lạc); 1 là thể thường, sai văn phong trang trọng; 3 là tôn kính ngữ (hành động của đối phương), sai hướng; 4 là bị động, sai nghĩa.",
+   "explain_en": "「ご連絡いたします」 is the standard humble form (one's own side making contact); 1 is the plain form, wrong for a formal register; 3 is honorific (the other party's action), wrong direction; 4 is passive, wrong in meaning.",
+   "explain_ja": "「ご連絡いたします」が標準的な謙譲表現です（自分の側が連絡します）。1は普通体で、改まった文体には合いません。3は尊敬語（相手の行動）で、方向が違います。4は受身で、意味が違います。",
+   "subject": "社内連絡：新システムの導入について",
+   "body": "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。",
+   "lines": [
+    "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。"
+   ],
+   "vi": [
+    "Từ tháng sau, công ty sẽ triển khai hệ thống quản lý bán hàng mới. Nhân dịp triển khai hệ thống mới, vào tuần tới chúng tôi sẽ tổ chức buổi đào tạo cho toàn bộ các phòng ban. Về lịch trình buổi đào tạo, người phụ trách sẽ liên lạc lại sau. Về việc này, rất mong nhận được sự thông cảm và hợp tác của quý vị. Trân trọng cảm ơn."
+   ],
+   "en": [
+    "From next month, the company will introduce a new sales management system. On the occasion of introducing the new system, next week we will hold a training session for all departments. The person in charge will contact you later about the training schedule. Regarding this matter, we kindly ask for your understanding and cooperation. Thank you very much."
+   ],
+   "ja": [
+    "来月から、会社では新しい販売管理システムを導入します。新しいシステムの導入にあたり、来週、全ての部署を対象に研修を行います。研修の日程については、担当者から改めてご連絡いたします。 この件につきまして、ご理解とご協力を賜りますようお願い申し上げます。よろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　）。",
+   "opts": [
+    "申し上げます",
+    "いたします",
+    "くださいます",
+    "いただきます"
+   ],
+   "ans": "1",
+   "trap": "Cụm cố định 「よろしくお願い申し上げます」 trong văn bản trang trọng",
+   "explain": "Cụm cố định 「よろしくお願い申し上げます」; 「お願いいたします」 cũng nghe được nhưng không phải cụm chuẩn trong văn bản trang trọng này; 「お願いくださいます」 sai hướng (nhờ đối phương làm); 「お願いいただきます」 sai nghĩa.",
+   "explain_en": "The fixed phrase 「よろしくお願い申し上げます」; 「お願いいたします」 is also heard, but is not the standard phrase in this formal text; 「お願いくださいます」 is the wrong direction (asking the other party to do it); 「お願いいただきます」 is wrong in meaning.",
+   "explain_ja": "決まった言い方「よろしくお願い申し上げます」です。「お願いいたします」も聞かれますが、この改まった文章での標準的な言い方ではありません。「お願いくださいます」は方向が違います（相手にしてもらうよう頼む形）。「お願いいただきます」は意味が違います。",
+   "subject": "社内連絡：新システムの導入について",
+   "body": "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。",
+   "lines": [
+    "来月から新しい販売管理システムを導入することになりました。新システムの導入（　　1　　）、来週、全部署を対象とした研修を実施いたします。研修の日程につきましては、後日、担当者よりご連絡（　　2　　）。今回の件につきましては、ご理解とご協力のほど、よろしくお願い（　　3　　）。"
+   ],
+   "vi": [
+    "Từ tháng sau, công ty sẽ triển khai hệ thống quản lý bán hàng mới. Nhân dịp triển khai hệ thống mới, vào tuần tới chúng tôi sẽ tổ chức buổi đào tạo cho toàn bộ các phòng ban. Về lịch trình buổi đào tạo, người phụ trách sẽ liên lạc lại sau. Về việc này, rất mong nhận được sự thông cảm và hợp tác của quý vị. Trân trọng cảm ơn."
+   ],
+   "en": [
+    "From next month, the company will introduce a new sales management system. On the occasion of introducing the new system, next week we will hold a training session for all departments. The person in charge will contact you later about the training schedule. Regarding this matter, we kindly ask for your understanding and cooperation. Thank you very much."
+   ],
+   "ja": [
+    "来月から、会社では新しい販売管理システムを導入します。新しいシステムの導入にあたり、来週、全ての部署を対象に研修を行います。研修の日程については、担当者から改めてご連絡いたします。 この件につきまして、ご理解とご協力を賜りますようお願い申し上げます。よろしくお願いいたします。"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "A：予算をもう少し増やしていただけないでしょうか。 B：おっしゃることはよく（　　）が、予算の上限がありますので、今回は難しいと思います。",
+   "opts": [
+    "わかります",
+    "わかりません",
+    "わかるはずです",
+    "わかっていません"
+   ],
+   "ans": "1",
+   "trap": "Đồng cảm trước rồi mới từ chối: 「よくわかりますが」; わかりません mâu thuẫn với vế sau",
+   "explain": "「おっしゃることはよくわかりますが」 là cách mềm mỏng để từ chối sau khi tỏ ý đồng cảm; 2 mâu thuẫn với vế sau; 3 là suy đoán, không phải lời đáp lịch sự; 4 sai nghĩa.",
+   "explain_en": "「おっしゃることはよくわかりますが」 is a soft way to decline after showing empathy; 2 contradicts the following clause; 3 is a conjecture, not a polite reply; 4 is wrong in meaning.",
+   "explain_ja": "「おっしゃることはよくわかりますが」は、共感を示したうえでやんわり断る言い方です。2は後ろの節と矛盾します。3は推測で、丁寧な返答ではありません。4は意味が違います。",
+   "subject": "表現力 — 会話の穴埋め",
+   "body": "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。\n\n「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」\n\n「それでは、さっそくですが、お手元の資料を（　　6　　）。」",
+   "lines": [
+    "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。"
+   ],
+   "vi": [
+    "A: Anh/chị có thể tăng thêm một chút ngân sách được không ạ? B: Tôi rất hiểu điều anh/chị nói, nhưng vì ngân sách có giới hạn nên lần này e là khó."
+   ],
+   "en": [
+    "A: Could you increase the budget a little? B: I fully understand what you're saying, but since the budget is limited, I'm afraid it will be difficult this time."
+   ],
+   "ja": [
+    "A：予算をもう少し増やしていただけませんか。B：おっしゃることはよくわかりますが、予算に限りがありますので、今回は難しいと思います。"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　）。」",
+   "opts": [
+    "お電話結構だったでしょうか",
+    "お電話失礼でしょうか",
+    "お電話よろしかったでしょうか",
+    "お電話よろしいでしょうか"
+   ],
+   "ans": "4",
+   "trap": "Hỏi về hiện tại phải dùng thì hiện tại よろしい; だった／よろしかった là quá khứ — sai thì",
+   "explain": "Khi gọi điện cho người khác, hỏi 「今、お電話よろしいでしょうか」= bây giờ tiện nghe điện thoại không; 1/3 sai thì (quá khứ, không dùng để hỏi hiện tại); 2 sai nghĩa.",
+   "explain_en": "When phoning someone else, ask 「今、お電話よろしいでしょうか」 = is it convenient to talk on the phone now; 1/3 are the wrong tense (past, not used to ask about the present); 2 is wrong in meaning.",
+   "explain_ja": "他の人に電話をかけるときは「今、お電話よろしいでしょうか」と聞きます（今、電話に出ても差し支えないかという意味です）。1/3は時制が違います（過去形で、今のことを聞くときには使いません）。2は意味が違います。",
+   "subject": "表現力 — 会話の穴埋め",
+   "body": "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。\n\n「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」\n\n「それでは、さっそくですが、お手元の資料を（　　6　　）。」",
+   "lines": [
+    "「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」"
+   ],
+   "vi": [
+    "“Có phải số điện thoại của ông Tanaka không ạ? Tôi là Sato ở công ty IS Shoji, hiện tại bây giờ có tiện nghe điện thoại không ạ?”"
+   ],
+   "en": [
+    "“Is this Mr. Tanaka's phone number? This is Sato from IS Shoji Company. Is now a convenient time to talk?”"
+   ],
+   "ja": [
+    "“田中様の電話番号でしょうか。IS商事の佐藤と申します。今、お電話よろしいでしょうか。”"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "「それでは、さっそくですが、お手元の資料を（　　）。」",
+   "opts": [
+    "拝見してください",
+    "ご覧ください",
+    "ご拝読ください",
+    "見られてください"
+   ],
+   "ans": "2",
+   "trap": "ご覧ください là tôn kính ngữ của 見る (mời đối phương xem); 拝見 là khiêm nhường — phía mình xem, sai hướng",
+   "explain": "「お手元の資料をご覧ください」= xin mời xem tài liệu trước mặt (tôn kính ngữ của 見る); 1 sai hướng (拝見 là khiêm nhường ngữ — phía mình xem); 3 là dạng sai; 4 là bị động, sai văn phong.",
+   "explain_en": "「お手元の資料をご覧ください」 = please look at the materials in front of you (the honorific of 見る); 1 is the wrong direction (拝見 is humble — one's own side looking); 3 is an incorrect form; 4 is passive, wrong in style.",
+   "explain_ja": "「お手元の資料をご覧ください」は「手元の資料を見てください」という意味です（見るの尊敬語）。1は方向が違います（拝見は謙譲語 — 自分の側が見る場合）。3は間違った形です。4は受身で、文体に合いません。",
+   "subject": "表現力 — 会話の穴埋め",
+   "body": "A：予算をもう少し増やしていただけないでしょうか。\nB：おっしゃることはよく（　　4　　）が、予算の上限がありますので、今回は難しいと思います。\n\n「田中様のお電話でしょうか。私、アイエス商事の佐藤と申しますが、今、（　　5　　）。」\n\n「それでは、さっそくですが、お手元の資料を（　　6　　）。」",
+   "lines": [
+    "「それでは、さっそくですが、お手元の資料を（　　6　　）。」"
+   ],
+   "vi": [
+    "“Vậy thì, xin đi thẳng vào vấn đề, mời anh/chị xem tài liệu trước mặt.”"
+   ],
+   "en": [
+    "“Well then, let's get straight to the point. Please look at the document in front of you.”"
+   ],
+   "ja": [
+    "“それでは、早速本題に入ります。お手元の資料をご覧ください。”"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "10月の広告費の合計はいくらですか。",
+   "opts": [
+    "160万円",
+    "145万円",
+    "150万円",
+    "110万円"
+   ],
+   "ans": "2",
+   "trap": "Cộng 3 khoản tháng 10 (42+68+35); 160万円 là予算, 150万円 là見込み tháng 11",
+   "explain": "42+68+35=145万円; 160万円 là予算, 150万円 là見込み11月, 110万円 là cộng thiếu 1 khoản (42+68).",
+   "explain_en": "42+68+35=145万円; 160万円 is the 予算, 150万円 is the 見込み for 11月, and 110万円 is adding only two items (42+68).",
+   "explain_ja": "42+68+35=145万円です。160万円は予算、150万円は11月の見込み、110万円は1項目足りない計算です（42+68）。",
+   "subject": "件名：10月度 広告費報告",
+   "body": "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí quảng cáo tháng 10: phí sản xuất 42 vạn yên, phí phương tiện truyền thông 68 vạn yên, phí sự kiện 35 vạn yên, tổng cộng 145 vạn yên. Ngân sách là 160 vạn yên nên còn dư 15 vạn yên. Dự báo chi phí quảng cáo tháng 11 là 150 vạn yên. Ngoài ra, chiến dịch mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October advertising expenses: production costs 420,000 yen, media costs 680,000 yen, event costs 350,000 yen, for a total of 1,450,000 yen. The budget is 1,600,000 yen, so there is 150,000 yen remaining. The forecast for November advertising expenses is 1,500,000 yen. In addition, the new campaign in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の広告費：制作費42万円、媒体費68万円、イベント費35万円、合計145万円です。予算は160万円ですので、15万円残っています。 11月の広告費の見通しは150万円です。また、札幌での新しいキャンペーンはまだ社内の承認が得られていないため、11月の見通しには含まれていません。"
+   ]
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "10月の広告費は、予算と比べてどうなりますか。",
+   "opts": [
+    "15万円余った",
+    "5万円余った",
+    "10万円余った",
+    "15万円不足した"
+   ],
+   "ans": "1",
+   "trap": "予算160−実績145=15万円余った; 5万円 và 10万円 đều lấy cặp số sai",
+   "explain": "予算160−実績145=15万円余った; 5万円 là見込み11月150−実績145 (cặp sai), 10万円 là予算160−見込み150 (cặp sai).",
+   "explain_en": "予算160−実績145=15万円 left over; 5万円 is 見込み11月150−実績145 (the wrong pair), and 10万円 is 予算160−見込み150 (the wrong pair).",
+   "explain_ja": "予算160−実績145=15万円余りました。5万円は見込み11月150−実績145（間違った組み合わせ）、10万円は予算160−見込み150（間違った組み合わせ）です。",
+   "subject": "件名：10月度 広告費報告",
+   "body": "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí quảng cáo tháng 10: phí sản xuất 42 vạn yên, phí phương tiện truyền thông 68 vạn yên, phí sự kiện 35 vạn yên, tổng cộng 145 vạn yên. Ngân sách là 160 vạn yên nên còn dư 15 vạn yên. Dự báo chi phí quảng cáo tháng 11 là 150 vạn yên. Ngoài ra, chiến dịch mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October advertising expenses: production costs 420,000 yen, media costs 680,000 yen, event costs 350,000 yen, for a total of 1,450,000 yen. The budget is 1,600,000 yen, so there is 150,000 yen remaining. The forecast for November advertising expenses is 1,500,000 yen. In addition, the new campaign in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の広告費：制作費42万円、媒体費68万円、イベント費35万円、合計145万円です。予算は160万円ですので、15万円残っています。 11月の広告費の見通しは150万円です。また、札幌での新しいキャンペーンはまだ社内の承認が得られていないため、11月の見通しには含まれていません。"
+   ]
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "札幌での新規キャンペーンについて正しいものはどれですか。",
+   "opts": [
+    "11月の見込みに含めている",
+    "すでに社内承認を得ている",
+    "11月の見込みに含めていない（まだ社内承認を得ていないため）",
+    "10月の広告費に含めている"
+   ],
+   "ans": "3",
+   "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
+   "explain": "札幌の新規キャンペーンはまだ社内承認を得ていないため、11月の見込みには含めていない.",
+   "explain_en": "The new campaign in Sapporo has not yet received internal approval, so it is not included in the November forecast.",
+   "explain_ja": "札幌の新規キャンペーンはまだ社内承認を得ていないため、11月の見込みには含めていない。",
+   "subject": "件名：10月度 広告費報告",
+   "body": "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。",
+   "lines": [
+    "10月の広告費は、制作費42万円、媒体費68万円、イベント費35万円、合計145万円でした。予算は160万円でしたので、15万円余りました。\n11月の広告費の見込みは150万円です。なお、札幌での新規キャンペーンは、まだ社内承認を得ていないため、11月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí quảng cáo tháng 10: phí sản xuất 42 vạn yên, phí phương tiện truyền thông 68 vạn yên, phí sự kiện 35 vạn yên, tổng cộng 145 vạn yên. Ngân sách là 160 vạn yên nên còn dư 15 vạn yên. Dự báo chi phí quảng cáo tháng 11 là 150 vạn yên. Ngoài ra, chiến dịch mới ở Sapporo vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 11."
+   ],
+   "en": [
+    "October advertising expenses: production costs 420,000 yen, media costs 680,000 yen, event costs 350,000 yen, for a total of 1,450,000 yen. The budget is 1,600,000 yen, so there is 150,000 yen remaining. The forecast for November advertising expenses is 1,500,000 yen. In addition, the new campaign in Sapporo has not yet been approved internally, so it is not included in the November forecast."
+   ],
+   "ja": [
+    "10月の広告費：制作費42万円、媒体費68万円、イベント費35万円、合計145万円です。予算は160万円ですので、15万円残っています。 11月の広告費の見通しは150万円です。また、札幌での新しいキャンペーンはまだ社内の承認が得られていないため、11月の見通しには含まれていません。"
+   ]
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "新製品「TX-300」の10月の販売台数は、目標と比べてどうなりますか。",
+   "opts": [
+    "60台上回った",
+    "60台下回った",
+    "860台上回った",
+    "100台上回った"
+   ],
+   "ans": "1",
+   "trap": "実績860−目標800=60台上回った; 860 là実績, 100 là hiệu Tokyo−Osaka — đều không phải hiệu được hỏi",
+   "explain": "実績860−目標800=60台上回った; 3 lấy nhầm実績860 làm hiệu số; 4 là 480−380=100 (hiệu số Tokyo vs Osaka — cặp sai).",
+   "explain_en": "実績860−目標800=60台 above target; 3 wrongly takes 実績860 as the difference; 4 is 480−380=100 (the Tokyo vs Osaka difference — the wrong pair).",
+   "explain_ja": "実績860−目標800=60台上回りました。3は実績860を差そのものと取り違えています。4は480−380=100（東京と大阪の差 — 間違った組み合わせ）です。",
+   "subject": "報告書：11月度 販売促進活動の報告",
+   "body": "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。",
+   "lines": [
+    "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。"
+   ],
+   "vi": [
+    "1. Về kết quả bán hàng tháng 10: Số lượng bán ra trong tháng 10 của sản phẩm mới “TX-300” là 860 chiếc so với mục tiêu 800 chiếc, vượt 60 chiếc. Chi tiết: khu vực Tokyo 480 chiếc, khu vực Osaka 380 chiếc. 2. Về chiến dịch tháng 11: Từ thứ Sáu ngày 20 tháng 11, chiến dịch sẽ được triển khai tại các cửa hàng bán lẻ trên toàn quốc. Tuy nhiên, vì tờ rơi của chiến dịch vẫn chưa in xong, nên đã quyết định sẽ gửi đến từng cửa hàng ngay khi in xong. 3. Về phân công: Anh/chị Yamada của phòng Kinh doanh phụ trách chiến dịch, anh/chị Takahashi của phòng Tổng vụ phụ trách việc gửi tờ rơi."
+   ],
+   "en": [
+    "1. Regarding October sales results: The number of units of the new product “TX-300” sold in October was 860 units against a target of 800 units, exceeding it by 60 units. Details: Tokyo area 480 units, Osaka area 380 units. 2. Regarding the November campaign: From Friday, November 20, the campaign will be rolled out at retail stores nationwide. However, since the campaign flyers have not yet finished printing, it has been decided that they will be sent to each store as soon as printing is complete. 3. Regarding assignments: Yamada from the Sales Department is in charge of the campaign, and Takahashi from the General Affairs Department is in charge of sending the flyers."
+   ],
+   "ja": [
+    "1. 10月の販売実績について：新製品「TX-300」の10月の販売数は、目標800台に対して860台で、60台上回りました。内訳は、東京地区480台、大阪地区380台です。 2. 11月のキャンペーンについて：11月20日金曜日から、全国の小売店でキャンペーンを実施します。ただし、キャンペーンのチラシがまだ印刷できていないため、印刷が終わり次第、各店舗へ送ることになりました。 3. 担当について：営業部の山田さんがキャンペーンを担当し、総務部の高橋さんがチラシの発送を担当します。"
+   ]
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "キャンペーンのチラシについて正しいものはどれですか。",
+   "opts": [
+    "すでに各販売店に送った",
+    "まだ印刷が終わっていないので、印刷が終わり次第送る",
+    "送らないことになった",
+    "11月20日に印刷する"
+   ],
+   "ans": "2",
+   "trap": "まだ印刷が終わっていない → in xong mới gửi (終わり次第); không phải hủy gửi, 11月20日 là ngày bắt đầuキャンペーン",
+   "explain": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — chưa xong → hoãn hành động tới khi xong, không phải hủy bỏ (3) hay làm ngay (1); 4 không được nêu (11月20日 là ngày bắt đầuキャンペーン).",
+   "explain_en": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — not yet done → postpone the action until it is done, not cancel it (3) or do it right away (1); 4 is not stated (11月20日 is the date the キャンペーン starts).",
+   "explain_ja": "チラシはまだ印刷が終わっていないため、印刷が終わり次第、各販売店に送る — まだ終わっていないので、終わるまで行動を先延ばしします。中止する（3）のではなく、すぐに行う（1）のでもありません。4は述べられていません（11月20日はキャンペーンの開始日です）。",
+   "subject": "報告書：11月度 販売促進活動の報告",
+   "body": "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。",
+   "lines": [
+    "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。"
+   ],
+   "vi": [
+    "1. Về kết quả bán hàng tháng 10: Số lượng bán ra trong tháng 10 của sản phẩm mới “TX-300” là 860 chiếc so với mục tiêu 800 chiếc, vượt 60 chiếc. Chi tiết: khu vực Tokyo 480 chiếc, khu vực Osaka 380 chiếc. 2. Về chiến dịch tháng 11: Từ thứ Sáu ngày 20 tháng 11, chiến dịch sẽ được triển khai tại các cửa hàng bán lẻ trên toàn quốc. Tuy nhiên, vì tờ rơi của chiến dịch vẫn chưa in xong, nên đã quyết định sẽ gửi đến từng cửa hàng ngay khi in xong. 3. Về phân công: Anh/chị Yamada của phòng Kinh doanh phụ trách chiến dịch, anh/chị Takahashi của phòng Tổng vụ phụ trách việc gửi tờ rơi."
+   ],
+   "en": [
+    "1. Regarding October sales results: The number of units of the new product “TX-300” sold in October was 860 units against a target of 800 units, exceeding it by 60 units. Details: Tokyo area 480 units, Osaka area 380 units. 2. Regarding the November campaign: From Friday, November 20, the campaign will be rolled out at retail stores nationwide. However, since the campaign flyers have not yet finished printing, it has been decided that they will be sent to each store as soon as printing is complete. 3. Regarding assignments: Yamada from the Sales Department is in charge of the campaign, and Takahashi from the General Affairs Department is in charge of sending the flyers."
+   ],
+   "ja": [
+    "1. 10月の販売実績について：新製品「TX-300」の10月の販売数は、目標800台に対して860台で、60台上回りました。内訳は、東京地区480台、大阪地区380台です。 2. 11月のキャンペーンについて：11月20日金曜日から、全国の小売店でキャンペーンを実施します。ただし、キャンペーンのチラシがまだ印刷できていないため、印刷が終わり次第、各店舗へ送ることになりました。 3. 担当について：営業部の山田さんがキャンペーンを担当し、総務部の高橋さんがチラシの発送を担当します。"
+   ]
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "チラシの発送は誰が担当しますか。",
+   "opts": [
+    "営業部の山田さん",
+    "総務部の高橋さん",
+    "営業部長",
+    "総務部長"
+   ],
+   "ans": "2",
+   "trap": "Hoán đổi vai trò hai người: チラシの発送＝高橋さん (総務部); 山田さん phụ tráchキャンペーン",
+   "explain": "チラシの発送は総務部の高橋さんが担当; キャンペーンの担当は営業部の山田さん — bẫy hoán đổi vai trò hai người.",
+   "explain_en": "チラシの発送は総務部の高橋さんが担当; キャンペーンの担当は営業部の山田さん — the trap swapping the two people's roles.",
+   "explain_ja": "チラシの発送は総務部の高橋さんが担当です。キャンペーンの担当は営業部の山田さんです — 2人の役割を取り違えるわなです。",
+   "subject": "報告書：11月度 販売促進活動の報告",
+   "body": "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。",
+   "lines": [
+    "1．10月の販売実績について\n新製品「TX-300」の10月の販売台数は、目標800台に対して860台となり、60台上回った。内訳は、東京地区480台、大阪地区380台であった。\n2．11月のキャンペーンについて\n11月20日金曜日から、全国の販売店でキャンペーンを実施する。ただし、キャンペーンのチラシは、まだ印刷が終わっていないため、印刷が終わり次第、各販売店に送ることになった。\n3．担当について\nキャンペーンの担当は営業部の山田さん、チラシの発送は総務部の高橋さんが担当することになった。"
+   ],
+   "vi": [
+    "1. Về kết quả bán hàng tháng 10: Số lượng bán ra trong tháng 10 của sản phẩm mới “TX-300” là 860 chiếc so với mục tiêu 800 chiếc, vượt 60 chiếc. Chi tiết: khu vực Tokyo 480 chiếc, khu vực Osaka 380 chiếc. 2. Về chiến dịch tháng 11: Từ thứ Sáu ngày 20 tháng 11, chiến dịch sẽ được triển khai tại các cửa hàng bán lẻ trên toàn quốc. Tuy nhiên, vì tờ rơi của chiến dịch vẫn chưa in xong, nên đã quyết định sẽ gửi đến từng cửa hàng ngay khi in xong. 3. Về phân công: Anh/chị Yamada của phòng Kinh doanh phụ trách chiến dịch, anh/chị Takahashi của phòng Tổng vụ phụ trách việc gửi tờ rơi."
+   ],
+   "en": [
+    "1. Regarding October sales results: The number of units of the new product “TX-300” sold in October was 860 units against a target of 800 units, exceeding it by 60 units. Details: Tokyo area 480 units, Osaka area 380 units. 2. Regarding the November campaign: From Friday, November 20, the campaign will be rolled out at retail stores nationwide. However, since the campaign flyers have not yet finished printing, it has been decided that they will be sent to each store as soon as printing is complete. 3. Regarding assignments: Yamada from the Sales Department is in charge of the campaign, and Takahashi from the General Affairs Department is in charge of sending the flyers."
+   ],
+   "ja": [
+    "1. 10月の販売実績について：新製品「TX-300」の10月の販売数は、目標800台に対して860台で、60台上回りました。内訳は、東京地区480台、大阪地区380台です。 2. 11月のキャンペーンについて：11月20日金曜日から、全国の小売店でキャンペーンを実施します。ただし、キャンペーンのチラシがまだ印刷できていないため、印刷が終わり次第、各店舗へ送ることになりました。 3. 担当について：営業部の山田さんがキャンペーンを担当し、総務部の高橋さんがチラシの発送を担当します。"
+   ]
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（お知らせ文の穴埋め）1セット、<span class=\"jp\">表現力</span>（会話の穴埋め — 丁寧で柔らかい言い方）1セット、<span class=\"jp\">短文読解</span>（短い報告メール）1セット、長文（報告書）1セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 尊敬か謙譲かはその関係に合っていなければなりません。<span class=\"jp\">表現力</span> のセットでは、質問の <strong>時制</strong> にも注意しましょう（現在について聞いている場合は過去形を使いません）。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) 各行動の <strong>主体</strong> — 業務文書にはたいてい、別々の仕事を担当する2人の担当者がいます。一方の仕事を他方に帰属させないこと。(2) <strong>済み／未</strong> の状態 — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかと、それに伴う結果（終わるまで延期であり、中止ではない）を明確にすること。(3) <strong>数値</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（どの月か、どの項目か、実績か予算か予測か）メモに書いてから、問われたペアを正確に加減すること。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第21回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約40分",
+  "format": "語彙・文法 · 表現力 · 短文読解 · 長文読解"
+ },
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。計算問題では、数字ごとに項目名（どの月か、どの項目か、実績か予算か予測か）をメモに書いてから、問われたペアを正確に引きましょう。「未承認／印刷未完了」という状態を表す表現が出たら、選ぶ前にそれがどの項目に当てはまるかと、その結果が何かを明確にしましょう。そして、答えを決める前に、行動の主体 — 誰がして、誰が受けるか — を必ず確認しましょう。",
+ "footerNote": "第21回 — 練習 読解：新しい販売管理システムの社内通知、丁寧で柔らかい言い方の会話、10月の広告費報告メール、11月の販売促進活動の報告書。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第21回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 文法、丁寧な言い方、数値、報告書が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 敬語、数値、条件に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "敬語と数値の読み方を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "q": "新製品の発売（　　）、広告を出すことになりました。",
+   "opts": [
+    "あたり",
+    "にあたって",
+    "あたっては",
+    "あたりに"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — cụm 〜にあたって (nhân dịp/khi tiến hành).",
+   "explain_en": "Answer 2 — the expression 〜にあたって.",
+   "explain_ja": "答えは2です。「発売にあたって」が正しい言い方です。",
+   "lines": [
+    "新製品の発売（　　）、広告を出すことになりました。"
+   ],
+   "vi": [
+    "Nhân dịp phát hành sản phẩm mới, chúng tôi sẽ đăng quảng cáo."
+   ],
+   "en": [
+    "On the occasion of the new product launch, we will run advertisements."
+   ],
+   "ja": [
+    "新製品の発売（　　）、広告を出すことになりました。"
+   ],
+   "subject": "語彙・文法",
+   "body": "新製品の発売（　　）、広告を出すことになりました。"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 表現読解",
+   "desc": "文章を読んで、（　）に入るいちばんよい表現を1つ選びなさい。",
+   "q": "納期の延長をお願いするとき、何と言いますか。",
+   "opts": [
+    "納期を延ばしてください。",
+    "恐れ入りますが、納期を1週間ほど延ばしていただくことは可能でしょうか。",
+    "納期は守れません。",
+    "納期を延ばします。"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — xin gia hạn lịch sự: 恐れ入りますが、〜していただくことは可能でしょうか.",
+   "explain_en": "Answer 2 — politely requesting an extension.",
+   "explain_ja": "答えは2です。丁寧に納期の延長をお願いする言い方です。",
+   "lines": [
+    "社員：恐れ入りますが、納期を1週間ほど延ばしていただくことは可能でしょうか。"
+   ],
+   "vi": [
+    "Nhân viên: Xin lỗi đã làm phiền, liệu có thể gia hạn thời hạn giao hàng thêm khoảng 1 tuần giúp chúng tôi được không ạ?"
+   ],
+   "en": [
+    "Employee: I am sorry to trouble you, but would it be possible to extend the delivery deadline by about one week?"
+   ],
+   "ja": [
+    "社員：恐れ入りますが、納期を1週間ほど延ばしていただくことは可能でしょうか。"
+   ],
+   "subject": "表現読解 — 納期延長の相談",
+   "body": "社員：（　　）\n取引先：理由を聞かせていただけますか。"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このお知らせによると、駐車場はいつ使えませんか。",
+   "opts": [
+    "今週の土曜日",
+    "今週の日曜日",
+    "来週の月曜日",
+    "来週の土曜日"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — thông báo ghi thứ Bảy tuần này sửa chữa bãi đỗ xe nên không dùng được.",
+   "explain_en": "Answer 1 — the notice says the car park cannot be used this Saturday.",
+   "explain_ja": "答えは1です。今週土曜日は工事のため駐車場が使えません。",
+   "lines": [
+    "駐車場工事のお知らせ"
+   ],
+   "vi": [
+    "Thông báo thi công bãi đỗ xe"
+   ],
+   "en": [
+    "Notice about car park repairs"
+   ],
+   "ja": [
+    "駐車場工事のお知らせ"
+   ],
+   "subject": "お知らせ：駐車場の工事について",
+   "body": "お知らせ\n今週の土曜日、駐車場の工事を行います。工事の日は駐車場を使うことができません。近くの有料駐車場をご利用ください。\n総務課"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "この回覧によると、忘れ物はどこで受け取れますか。",
+   "opts": [
+    "受付",
+    "会議室",
+    "総務課",
+    "警備室"
+   ],
+   "ans": "4",
+   "explain": "Đáp án 4 — thông báo vòng ghi đồ thất lạc nhận tại phòng bảo vệ.",
+   "explain_en": "Answer 4 — the circular says lost property can be collected at the security office.",
+   "explain_ja": "答えは4です。忘れ物は警備室で受け取れます。",
+   "lines": [
+    "忘れ物について"
+   ],
+   "vi": [
+    "Về đồ thất lạc"
+   ],
+   "en": [
+    "About lost property"
+   ],
+   "ja": [
+    "忘れ物について"
+   ],
+   "subject": "回覧：忘れ物の受け取りについて",
+   "body": "回覧\n社内で見つかった忘れ物は、警備室で保管しています。心当たりのある方は、警備室までお越しください。1か月を過ぎたものは処分いたします。"
+  }
+ ]
 }
