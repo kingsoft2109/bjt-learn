@@ -1,334 +1,628 @@
 {
-  "id": "day18",
-  "type": "dokkai",
-  "title": "第18回 — 練習 <span class=\"jp\">読解</span>",
-  "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月13日（金）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 語彙・文法：社内連絡 — 出張申請の手続きについて",
-      "desc": "12月の出張申請手続きについての社内通知 — 各文の（　　）に入る最も正しい語句を選びましょう：〜にあたって、お問い合わせください、謙譲語の ご案内いたします。",
-      "subject": "社内連絡：出張申請の手続きについて",
-      "body": "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。",
-      "vi": [
-        "Về chuyến công tác tháng 12, vui lòng nộp đơn trước ngày khởi hành 2 tuần. Nhân dịp đi công tác, việc nộp đơn là cần thiết. Xin lưu ý trước rằng nếu nộp đơn trễ, có thể sẽ không đặt được chuyến bay mong muốn.",
-        "Nếu có điểm nào chưa rõ, xin vui lòng liên hệ phòng Tổng vụ. Ngoài ra, chi tiết về chuyến công tác sẽ được phòng Tổng vụ thông báo sau."
-      ],
-      "en": [
-        "Regarding business trips in December, please submit your application 2 weeks before the departure date. An application is required when going on a business trip. Please note in advance that if you submit your application late, it may not be possible to book your desired flight.",
-        "If anything is unclear, please contact the General Affairs Department. In addition, details of the business trip will be announced later by the General Affairs Department."
-      ],
-      "ja": [
-        "12月の出張については、出発日の2週間前までに申請書を提出してください。出張の際には申請が必要です。申請が遅れると、希望の航空便を予約できない場合がありますので、あらかじめご注意ください。",
-        "不明な点があれば、総務部までお問い合わせください。また、出張の詳細は後日、総務部からお知らせします。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 短文読解：社内メール — 11月度 研修費報告",
-      "desc": "11月の研修費報告と12月の予測のメール — 数字ごとに項目名（11月の実績／予算／12月の予測）をメモに書いてから加減しましょう。福岡の新しい研修計画は まだ社内承認を得ていない ので、12月の予測には入れません。",
-      "subject": "件名：11月度 研修費報告",
-      "body": "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。",
-      "vi": [
-        "Chi phí đào tạo tháng 11: phí địa điểm 30 vạn yên, phí giảng viên 26 vạn yên, phí tài liệu 20 vạn yên, tổng cộng 76 vạn yên. Ngân sách là 90 vạn yên nên còn dư 14 vạn yên.",
-        "Dự báo chi phí đào tạo tháng 12 là 85 vạn yên. Ngoài ra, kế hoạch đào tạo mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 12."
-      ],
-      "en": [
-        "November training costs: venue fee 30 ten-thousand yen, lecturer fee 26 ten-thousand yen, materials fee 20 ten-thousand yen, for a total of 76 ten-thousand yen. The budget is 90 ten-thousand yen, so there is 14 ten-thousand yen remaining.",
-        "The forecast for December training costs is 85 ten-thousand yen. In addition, the new training plan in Fukuoka has not yet been internally approved, so it is not included in the December forecast."
-      ],
-      "ja": [
-        "11月の研修費用は、会場費30万円、講師費26万円、資料費20万円で、合計76万円です。予算は90万円ですので、14万円余ります。",
-        "12月の研修費用の見込みは85万円です。また、福岡での新しい研修計画はまだ社内承認されていないため、12月の見込みには含まれていません。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 短文読解：手紙 — パッケージデザインの検討依頼",
-      "desc": "パッケージ「KK-200」のデザインの検討と適切な対応を求める丁寧な手紙 — 回答期限11月25日（水）に注意し、主体を取り違えないこと：送り手は「AA-100」の会社、受け手は「KK-200」の会社です。",
-      "subject": "手紙 — パッケージデザインの検討依頼",
-      "body": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具",
-      "vi": [
-        "Kính gửi: Xin chúc mừng quý công ty ngày càng phát đạt.",
-        "Chúng tôi xin được hỏi về thiết kế bao bì của sản phẩm 「KK-200」 mà quý công ty đang bán.",
-        "Chúng tôi đã nhận được phản ánh từ khách hàng rằng thiết kế này rất giống bao bì của sản phẩm 「AA-100」 của công ty chúng tôi. Vì vậy, kính mong quý công ty khẩn trương xem xét và có biện pháp xử lý thích đáng.",
-        "Kính mong quý công ty gửi kết quả xem xét cho chúng tôi trước thứ Tư, ngày 25 tháng 11.",
-        "Kính thư"
-      ],
-      "en": [
-        "Dear Sir/Madam: We wish your company continued prosperity.",
-        "We would like to inquire about the packaging design of the product 「KK-200」 that your company is selling.",
-        "We have received feedback from customers that this design is very similar to the packaging of our company's product 「AA-100」. Therefore, we respectfully ask your company to promptly review this matter and take appropriate measures.",
-        "We respectfully ask that you send us the results of your review by Wednesday, November 25.",
-        "Yours sincerely"
-      ],
-      "ja": [
-        "拝啓：貴社ますますご繁栄のこととお慶び申し上げます。",
-        "貴社が販売している製品「KK-200」のパッケージデザインについてお伺いいたします。",
-        "このデザインが弊社の製品「AA-100」のパッケージに非常によく似ているというご指摘をお客様からいただいております。つきましては、貴社におかれましては早急にご検討の上、適切なご対応をいただきますようお願い申し上げます。",
-        "ご検討の結果を、11月25日水曜日までに弊社へお送りいただきますようお願い申し上げます。",
-        "敬具"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 短文読解：議事録 — 11月10日 新製品販売会議",
-      "desc": "11/10の新製品販売会議の議事録 — 発売日は12月15日（火）に決まりました。最終確認がまだなのは広告の掲載だけです（延期であり、中止ではありません）。2人の担当者は別々の仕事を担当しています — 「仕事 → 担当者」のペアを正確に保ちましょう。",
-      "subject": "議事録：11月10日 新製品販売会議",
-      "body": "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。",
-      "vi": [
-        "Người tham dự: Trưởng phòng Kinh doanh, Trưởng phòng Phát triển, Trưởng phòng Tổng vụ.",
-        "1. Về ngày phát hành sản phẩm mới 「SV-600」: Ngày phát hành đã được quyết định là thứ Ba, ngày 15 tháng 12. Tuy nhiên, vì vẫn chưa nhận được xác nhận cuối cùng từ Trưởng phòng Phát triển, nên đã quyết định tạm hoãn việc đăng quảng cáo cho đến khi xác nhận xong.",
-        "2. Về mục tiêu bán hàng: Mục tiêu bán hàng tháng đầu tiên đã được quyết định là 500 chiếc. Ngoài ra, tình hình đạt được mục tiêu sẽ do phòng Kinh doanh kiểm tra vào mỗi thứ Hai hằng tuần.",
-        "3. Về phân công: Anh/chị Sato của phòng Kinh doanh phụ trách quảng cáo, anh/chị Suzuki của phòng Tổng vụ phụ trách việc thông báo đến các cửa hàng bán lẻ."
-      ],
-      "en": [
-        "Attendees: Sales Department Manager, Development Department Manager, General Affairs Department Manager.",
-        "1. Regarding the release date of the new product 「SV-600」: The release date has been decided as Tuesday, December 15. However, since the final confirmation from the Development Department Manager has not yet been received, it has been decided to temporarily postpone posting the advertisement until the confirmation is complete.",
-        "2. Regarding the sales target: The sales target for the first month has been decided as 500 units. In addition, the status of achievement of the target will be checked by the Sales Department every Monday.",
-        "3. Regarding the assignment of responsibilities: Mr./Ms. Sato of the Sales Department is in charge of advertising, and Mr./Ms. Suzuki of the General Affairs Department is in charge of notifying retail stores."
-      ],
-      "ja": [
-        "出席者：営業部長、開発部長、総務部長。",
-        "1. 新製品「SV-600」の発売日について：発売日は12月15日火曜日に決定しました。しかし、開発部長からの最終確認をまだいただいていないため、確認が終わるまで広告の掲載を一時的に延期することになりました。",
-        "2. 販売目標について：初月の販売目標は500個に決定しました。また、目標の達成状況は、営業部が毎週月曜日に確認します。",
-        "3. 担当分担について：営業部の佐藤さんが広告を担当し、総務部の鈴木さんが小売店への通知を担当します。"
-      ]
-    }
+ "id": "day18",
+ "type": "dokkai",
+ "title": "第18回 — 練習 <span class=\"jp\">読解</span>",
+ "subtitle": "4セット · 12問 · 読解のみ、音声なし · 2026年11月13日（金）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "subject": "社内連絡：出張申請の手続きについて",
+   "body": "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。",
+   "vi": [
+    "Về chuyến công tác tháng 12, vui lòng nộp đơn trước ngày khởi hành 2 tuần. Nhân dịp đi công tác, việc nộp đơn là cần thiết. Xin lưu ý trước rằng nếu nộp đơn trễ, có thể sẽ không đặt được chuyến bay mong muốn.",
+    "Nếu có điểm nào chưa rõ, xin vui lòng liên hệ phòng Tổng vụ. Ngoài ra, chi tiết về chuyến công tác sẽ được phòng Tổng vụ thông báo sau."
+   ],
+   "en": [
+    "Regarding business trips in December, please submit your application 2 weeks before the departure date. An application is required when going on a business trip. Please note in advance that if you submit your application late, it may not be possible to book your desired flight.",
+    "If anything is unclear, please contact the General Affairs Department. In addition, details of the business trip will be announced later by the General Affairs Department."
+   ],
+   "ja": [
+    "12月の出張については、出発日の2週間前までに申請書を提出してください。出張の際には申請が必要です。申請が遅れると、希望の航空便を予約できない場合がありますので、あらかじめご注意ください。",
+    "不明な点があれば、総務部までお問い合わせください。また、出張の詳細は後日、総務部からお知らせします。"
+   ],
+   "format": "語彙・文法"
   },
-  "segNames": {
-    "1": "語彙・文法",
-    "2": "短文読解 — 研修費報告",
-    "3": "短文読解 — 手紙",
-    "4": "短文読解 — 議事録"
+  "2": {
+   "title": "セット2 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "件名：11月度 研修費報告",
+   "body": "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。",
+   "vi": [
+    "Chi phí đào tạo tháng 11: phí địa điểm 30 vạn yên, phí giảng viên 26 vạn yên, phí tài liệu 20 vạn yên, tổng cộng 76 vạn yên. Ngân sách là 90 vạn yên nên còn dư 14 vạn yên.",
+    "Dự báo chi phí đào tạo tháng 12 là 85 vạn yên. Ngoài ra, kế hoạch đào tạo mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 12."
+   ],
+   "en": [
+    "November training costs: venue fee 30 ten-thousand yen, lecturer fee 26 ten-thousand yen, materials fee 20 ten-thousand yen, for a total of 76 ten-thousand yen. The budget is 90 ten-thousand yen, so there is 14 ten-thousand yen remaining.",
+    "The forecast for December training costs is 85 ten-thousand yen. In addition, the new training plan in Fukuoka has not yet been internally approved, so it is not included in the December forecast."
+   ],
+   "ja": [
+    "11月の研修費用は、会場費30万円、講師費26万円、資料費20万円で、合計76万円です。予算は90万円ですので、14万円余ります。",
+    "12月の研修費用の見込みは85万円です。また、福岡での新しい研修計画はまだ社内承認されていないため、12月の見込みには含まれていません。"
+   ],
+   "format": "総合読解"
   },
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "出張（　　）、申請書の提出が必要です。",
-      "opts": [
-        "あたり",
-        "にあたって",
-        "あたっては",
-        "あたりに"
-      ],
-      "ans": "2",
-      "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với dạng này",
-      "explain": "「出張にあたって」= nhân dịp, khi tiến hành chuyến công tác; 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với dạng này; 「あたっては」 thiếu に và mang nghĩa điều kiện \"khi nói đến…\"; 「あたりに」 không phải dạng đúng.",
-      "explain_en": "「出張にあたって」 = on the occasion of / when undertaking the business trip; 「あたり」 means \"per / approximately\" (1人あたり) and does not go with this form; 「あたっては」 lacks に and carries a conditional meaning, \"when it comes to…\"; 「あたりに」 is not the correct form.",
-      "explain_ja": "「出張にあたって」は「出張をする際に」という意味です。「あたり」は「1人あたり」のように「～ごとに・約」を表し、この形には付きません。「あたっては」は「に」が欠けており、「～ということになれば」という条件の意味になります。「あたりに」は正しい形ではありません。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "ご不明な点がございましたら、総務部までお問い合わせ（　　）。",
-      "opts": [
-        "ください",
-        "いただきます",
-        "なさいます",
-        "くださいませ"
-      ],
-      "ans": "1",
-      "trap": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận — sai hướng nhờ vả",
-      "explain": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận (sai hướng — người hỏi là phía đọc văn bản); なさいます là câu trần thuật tôn kính, không phải câu nhờ; くださいませ là dạng cổ, sai văn phong.",
-      "explain_en": "お問い合わせください is the standard request form; いただきます is what one's own side receives (wrong direction — the person asking is the reader of the text); なさいます is an honorific declarative statement, not a request; くださいませ is an old-fashioned form, wrong in style.",
-      "explain_ja": "お問い合わせくださいが標準的な依頼の形です。いただきますは自分の側が受け取る場合に使い、方向が違います（質問する側は文章を読む人です）。なさいますは尊敬の陳述文で、依頼ではありません。くださいませは古い形で、文体に合いません。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "出張の詳細につきましては、後日、総務部よりご案内（　　）。",
-      "opts": [
-        "して",
-        "いたし",
-        "いたします",
-        "する"
-      ],
-      "ans": "3",
-      "trap": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo cho đối phương)",
-      "explain": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo); A dở dang, B sai dạng, D là thể thường, sai văn phong trang trọng.",
-      "explain_en": "「ご案内いたします」 is the standard humble form (one's own side giving notice); A is incomplete, B is the wrong form, D is the plain form, wrong for a formal register.",
-      "explain_ja": "「ご案内いたします」が標準的な謙譲表現です（自分の側が案内します）。Aは未完成、Bは形が間違い、Dは普通体で、改まった文体には合いません。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "11月の研修費の合計はいくらですか。",
-      "opts": [
-        "90万円",
-        "76万円",
-        "85万円",
-        "66万円"
-      ],
-      "ans": "2",
-      "trap": "Cộng 3 khoản tháng 11 (30+26+20); 90万円 là予算, 85万円 là見込み tháng 12",
-      "explain": "30+26+20=76万円; 90万円 là予算, 85万円 là見込み12月, 66万円 là cộng nhầm (30+26+10 — lấy nhầm教材費).",
-      "explain_en": "30+26+20=76万円; 90万円 is the 予算, 85万円 is the 見込み for 12月, and 66万円 is a miscalculation (30+26+10 — taking the wrong 教材費).",
-      "explain_ja": "30+26+20=76万円です。90万円は予算、85万円は12月の見込み、66万円は計算ミスです（30+26+10 — 教材費を取り違えています）。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "11月の研修費は、予算と比べてどうなりますか。",
-      "opts": [
-        "14万円余った",
-        "9万円余った",
-        "5万円余った",
-        "14万円不足した"
-      ],
-      "ans": "1",
-      "trap": "予算90−実績76=14万円余った; 9万円 và 5万円 đều lấy cặp số sai (không phải hai vế của câu hỏi)",
-      "explain": "予算90−実績76=14万円余った; 9万円 là見込み12月85−実績76 (cặp sai — không phải hai vế câu hỏi), 5万円 là予算90−見込み85 (cặp sai).",
-      "explain_en": "予算90−実績76=14万円 left over; 9万円 is 見込み12月85−実績76 (the wrong pair — not the two sides the question asks for), and 5万円 is 予算90−見込み85 (the wrong pair).",
-      "explain_ja": "予算90−実績76=14万円余りました。9万円は見込み12月85−実績76（間違った組み合わせ — 質問の2つの項目ではありません）、5万円は予算90−見込み85（間違った組み合わせ）です。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "福岡での新規研修計画について正しいものはどれですか。",
-      "opts": [
-        "12月の見込みに含めている",
-        "すでに社内承認を得ている",
-        "12月の見込みに含めていない（まだ社内承認を得ていないため）",
-        "11月の研修費に含めている"
-      ],
-      "ans": "3",
-      "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
-      "explain": "福岡の新規研修計画はまだ社内承認を得ていないため、12月の見込みには含めていない.",
-      "explain_en": "The new training plan in Fukuoka has not yet received internal approval, so it is not included in the December forecast.",
-      "explain_ja": "福岡の新規研修計画はまだ社内承認を得ていないため、12月の見込みには含めていない。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "この手紙の用件は何ですか。",
-      "opts": [
-        "KK-200の不具合の原因を調べてほしい",
-        "KK-200のパッケージについて検討し、しかるべき措置を取ってほしい",
-        "KK-200の製品名を変更してほしい",
-        "AA-100のパッケージを変えてほしい"
-      ],
-      "ans": "2",
-      "trap": "Việc chính là検討 bao bì KK-200 +措置 thích đáng; 不具合・製品名 không hề được nhắc tới; D đảo chủ thể",
-      "explain": "手紙はKK-200のパッケージがAA-100と似ていると指摘し、至急検討してしかるべき措置を取るよう求めている; A 不具合 không được nhắc tới, C 製品名 không được nhắc tới, D đảo chủ thể (AA-100 là sản phẩm của bên gửi, không phải bên bị yêu cầu đổi).",
-      "explain_en": "The letter points out that KK-200's packaging resembles AA-100's and asks that it be examined urgently and appropriate measures taken; A, 不具合, is not mentioned; C, 製品名, is not mentioned; D reverses the subjects (AA-100 is the sender's product, not the one asked to change).",
-      "explain_ja": "手紙はKK-200のパッケージがAA-100と似ていると指摘し、至急検討してしかるべき措置を取るよう求めている。Aの不具合は触れられていません。Cの製品名は触れられていません。Dは主体が逆です（AA-100は送り主の製品で、変更を求められている側ではありません）。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "回答はいつまでですか。",
-      "opts": [
-        "11月25日水曜日まで",
-        "11月20日金曜日まで",
-        "12月25日金曜日まで",
-        "決まっていない"
-      ],
-      "ans": "1",
-      "trap": "Hạn trả lời ghi rõ trong thư: 11月25日水曜日まで; hai ngày còn lại không xuất hiện trong thư",
-      "explain": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 không xuất hiện trong thư; 期限 đã nêu rõ nên D sai.",
-      "explain_en": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 do not appear in the letter; the 期限 is clearly stated, so D is wrong.",
-      "explain_ja": "ご検討の結果を11月25日水曜日までにご回答ください。11月20日・12月25日は手紙に出てきません。期限がはっきり書かれているので、Dは間違いです。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "手紙を送った会社について正しいものはどれですか。",
-      "opts": [
-        "AA-100を販売している",
-        "KK-200を販売している",
-        "KK-200のパッケージを作った",
-        "お客様から指摘を受けたのはKK-200の会社だ"
-      ],
-      "ans": "1",
-      "trap": "Bên gửi là công ty của AA-100 (当社); KK-200 là của bên nhận (貴社); 指摘を受けたのも当社 — D đảo chủ thể",
-      "explain": "送り主はAA-100の会社 (当社の商品「AA-100」); KK-200 là sản phẩm của貴社 (bên nhận thư); 指摘を受けたのは当社 (bên gửi) chứ không phải KK-200の会社 — D đảo chủ thể.",
-      "explain_en": "The sender is AA-100's company (当社の商品「AA-100」); KK-200 is 貴社's product (the letter's recipient); the one who received the 指摘 is 当社 (the sender), not KK-200の会社 — D reverses the subjects.",
-      "explain_ja": "送り主はAA-100の会社です（当社の商品「AA-100」）。KK-200は貴社（手紙の受け手）の製品です。指摘を受けたのは当社（送り主）で、KK-200の会社ではありません — Dは主体が逆です。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "新製品「SV-600」の発売日はいつですか。",
-      "opts": [
-        "12月15日火曜日",
-        "12月10日木曜日",
-        "11月15日日曜日",
-        "まだ決まっていない"
-      ],
-      "ans": "1",
-      "trap": "発売日 đã決定 (12月15日火曜日); cái \"chưa xác nhận\" chỉ áp cho広告掲載, không phải発売日",
-      "explain": "発売日は12月15日火曜日と決定した; 11月10日 là ngày họp; D sai vì発売日 đã決定 — chỉ広告掲載 là chờ最終確認, không phải発売日. Phải phân biệt \"chưa xác nhận\" áp cho hạng mục nào.",
-      "explain_en": "発売日は12月15日火曜日と決定した; 11月10日 is the date of the meeting; D is wrong because the 発売日 has been decided — only the 広告掲載 awaits 最終確認, not the 発売日. You must distinguish which item \"not yet confirmed\" applies to.",
-      "explain_ja": "発売日は12月15日火曜日と決定した。11月10日は会議の日です。発売日はすでに決まっているのでDは間違いです — 最終確認を待っているのは広告掲載だけで、発売日ではありません。「まだ確認されていない」がどの項目にかかるかを区別しなければなりません。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "広告の掲載について正しいものはどれですか。",
-      "opts": [
-        "すぐに掲載する",
-        "最終確認が終わるまで掲載を控える",
-        "掲載しないことになった",
-        "開発部長が担当する"
-      ],
-      "ans": "2",
-      "trap": "まだ〜ていない dạng Đọc: 最終確認 chưa xong → hoãn掲載 (控える), không phải hủy bỏ hẳn",
-      "explain": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — bẫy まだ〜ていない dạng Đọc: chưa xong → hoãn hành động, không phải hủy bỏ (C) hay làm ngay (A).",
-      "explain_en": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — the まだ〜ていない trap in Reading form: not yet done → postpone the action, not cancel it (C) or do it right away (A).",
-      "explain_ja": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — 読解でのまだ〜ていないのわなです。まだ終わっていないので行動を先延ばしします。中止する（C）のではなく、すぐに行う（A）のでもありません。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "販売店への案内は誰が担当しますか。",
-      "opts": [
-        "営業部の佐藤さん",
-        "総務部の鈴木さん",
-        "営業部長",
-        "開発部長"
-      ],
-      "ans": "2",
-      "trap": "Hoán đổi vai trò hai người: 販売店への案内＝鈴木さん (総務部); 佐藤さん phụ trách広告",
-      "explain": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — bẫy hoán đổi vai trò hai người (giữ đúng cặp \"việc → người\").",
-      "explain_en": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — the trap swapping the two people's roles (keep the correct \"task → person\" pairing).",
-      "explain_ja": "販売店への案内は総務部の鈴木さんが担当です。広告の担当は営業部の佐藤さんです — 2人の役割を取り違えるわなです（「仕事→担当者」の組み合わせを正しく押さえます）。"
-    }
-  ],
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（穴埋め）1セットと <span class=\"jp\">短文読解</span>（短い文章を読んで答える）3セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 尊敬か謙譲かはその関係に合っていなければなりません。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) 各行動の <strong>主体</strong> — 業務文書にはたいてい2つの当事者がやり取りしています。一方の仕事を他方に帰属させないこと。(2) <strong>確認済み／未確認</strong> の状態 — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかを明確にし、文章全体に広げて解釈しないこと。(3) <strong>数値と期限</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（どの月か、どの項目か、実績か予測か）メモに書いてから、問われたペアを正確に加減すること。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 読解 — 第18回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "約40分",
-    "format": "語彙・文法 · 短文読解（メール・手紙・議事録）"
+  "3": {
+   "title": "セット3 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "手紙 — パッケージデザインの検討依頼",
+   "body": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具",
+   "vi": [
+    "Kính gửi: Xin chúc mừng quý công ty ngày càng phát đạt.",
+    "Chúng tôi xin được hỏi về thiết kế bao bì của sản phẩm 「KK-200」 mà quý công ty đang bán.",
+    "Chúng tôi đã nhận được phản ánh từ khách hàng rằng thiết kế này rất giống bao bì của sản phẩm 「AA-100」 của công ty chúng tôi. Vì vậy, kính mong quý công ty khẩn trương xem xét và có biện pháp xử lý thích đáng.",
+    "Kính mong quý công ty gửi kết quả xem xét cho chúng tôi trước thứ Tư, ngày 25 tháng 11.",
+    "Kính thư"
+   ],
+   "en": [
+    "Dear Sir/Madam: We wish your company continued prosperity.",
+    "We would like to inquire about the packaging design of the product 「KK-200」 that your company is selling.",
+    "We have received feedback from customers that this design is very similar to the packaging of our company's product 「AA-100」. Therefore, we respectfully ask your company to promptly review this matter and take appropriate measures.",
+    "We respectfully ask that you send us the results of your review by Wednesday, November 25.",
+    "Yours sincerely"
+   ],
+   "ja": [
+    "拝啓：貴社ますますご繁栄のこととお慶び申し上げます。",
+    "貴社が販売している製品「KK-200」のパッケージデザインについてお伺いいたします。",
+    "このデザインが弊社の製品「AA-100」のパッケージに非常によく似ているというご指摘をお客様からいただいております。つきましては、貴社におかれましては早急にご検討の上、適切なご対応をいただきますようお願い申し上げます。",
+    "ご検討の結果を、11月25日水曜日までに弊社へお送りいただきますようお願い申し上げます。",
+    "敬具"
+   ],
+   "format": "総合読解"
   },
-  "tips": "文章を最後まで読んでから選択肢を見ましょう。計算問題では、数字ごとに項目名（どの月か、どの項目か、実績か予測か）をメモに書いてから、問われたペアを正確に引きましょう。「未確認／未決定」という状態を表す表現が出たら、選ぶ前にそれがどの項目に当てはまるかを明確にしましょう。そして、答えを決める前に、行動の主体 — 誰がして、誰が受けるか — を必ず確認しましょう。",
-  "footerNote": "第18回 — 練習 読解：出張申請手続きの社内通知、11月の研修費報告メール、パッケージデザインに関する丁寧な手紙、新製品販売の会議の議事録。音声はありません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第18回の読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 文法、数値、手紙、議事録が安定しています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 数値、条件、敬語に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "数値の読み方と条件文を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "4": {
+   "title": "セット4 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "議事録：11月10日 新製品販売会議",
+   "body": "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。",
+   "vi": [
+    "Người tham dự: Trưởng phòng Kinh doanh, Trưởng phòng Phát triển, Trưởng phòng Tổng vụ.",
+    "1. Về ngày phát hành sản phẩm mới 「SV-600」: Ngày phát hành đã được quyết định là thứ Ba, ngày 15 tháng 12. Tuy nhiên, vì vẫn chưa nhận được xác nhận cuối cùng từ Trưởng phòng Phát triển, nên đã quyết định tạm hoãn việc đăng quảng cáo cho đến khi xác nhận xong.",
+    "2. Về mục tiêu bán hàng: Mục tiêu bán hàng tháng đầu tiên đã được quyết định là 500 chiếc. Ngoài ra, tình hình đạt được mục tiêu sẽ do phòng Kinh doanh kiểm tra vào mỗi thứ Hai hằng tuần.",
+    "3. Về phân công: Anh/chị Sato của phòng Kinh doanh phụ trách quảng cáo, anh/chị Suzuki của phòng Tổng vụ phụ trách việc thông báo đến các cửa hàng bán lẻ."
+   ],
+   "en": [
+    "Attendees: Sales Department Manager, Development Department Manager, General Affairs Department Manager.",
+    "1. Regarding the release date of the new product 「SV-600」: The release date has been decided as Tuesday, December 15. However, since the final confirmation from the Development Department Manager has not yet been received, it has been decided to temporarily postpone posting the advertisement until the confirmation is complete.",
+    "2. Regarding the sales target: The sales target for the first month has been decided as 500 units. In addition, the status of achievement of the target will be checked by the Sales Department every Monday.",
+    "3. Regarding the assignment of responsibilities: Mr./Ms. Sato of the Sales Department is in charge of advertising, and Mr./Ms. Suzuki of the General Affairs Department is in charge of notifying retail stores."
+   ],
+   "ja": [
+    "出席者：営業部長、開発部長、総務部長。",
+    "1. 新製品「SV-600」の発売日について：発売日は12月15日火曜日に決定しました。しかし、開発部長からの最終確認をまだいただいていないため、確認が終わるまで広告の掲載を一時的に延期することになりました。",
+    "2. 販売目標について：初月の販売目標は500個に決定しました。また、目標の達成状況は、営業部が毎週月曜日に確認します。",
+    "3. 担当分担について：営業部の佐藤さんが広告を担当し、総務部の鈴木さんが小売店への通知を担当します。"
+   ],
+   "format": "総合読解"
+  }
+ },
+ "segNames": {
+  "1": "語彙・文法",
+  "2": "短文読解 — 研修費報告",
+  "3": "短文読解 — 手紙",
+  "4": "短文読解 — 議事録"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "出張（　　）、申請書の提出が必要です。",
+   "opts": [
+    "あたり",
+    "にあたって",
+    "あたっては",
+    "あたりに"
+   ],
+   "ans": "2",
+   "trap": "「〜にあたって」= nhân dịp, khi tiến hành việc gì; 「あたり」 là \"mỗi/khoảng\", không đi với dạng này",
+   "explain": "「出張にあたって」= nhân dịp, khi tiến hành chuyến công tác; 「あたり」 là \"mỗi/khoảng\" (1人あたり), không đi với dạng này; 「あたっては」 thiếu に và mang nghĩa điều kiện \"khi nói đến…\"; 「あたりに」 không phải dạng đúng.",
+   "explain_en": "「出張にあたって」 = on the occasion of / when undertaking the business trip; 「あたり」 means \"per / approximately\" (1人あたり) and does not go with this form; 「あたっては」 lacks に and carries a conditional meaning, \"when it comes to…\"; 「あたりに」 is not the correct form.",
+   "explain_ja": "「出張にあたって」は「出張をする際に」という意味です。「あたり」は「1人あたり」のように「～ごとに・約」を表し、この形には付きません。「あたっては」は「に」が欠けており、「～ということになれば」という条件の意味になります。「あたりに」は正しい形ではありません。",
+   "subject": "社内連絡：出張申請の手続きについて",
+   "body": "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。",
+   "lines": [
+    "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。"
+   ],
+   "vi": [
+    "Về chuyến công tác tháng 12, vui lòng nộp đơn trước ngày khởi hành 2 tuần. Nhân dịp đi công tác, việc nộp đơn là cần thiết. Xin lưu ý trước rằng nếu nộp đơn trễ, có thể sẽ không đặt được chuyến bay mong muốn. Nếu có điểm nào chưa rõ, xin vui lòng liên hệ phòng Tổng vụ. Ngoài ra, chi tiết về chuyến công tác sẽ được phòng Tổng vụ thông báo sau."
+   ],
+   "en": [
+    "Regarding business trips in December, please submit your application 2 weeks before the departure date. An application is required when going on a business trip. Please note in advance that if you submit your application late, it may not be possible to book your desired flight. If anything is unclear, please contact the General Affairs Department. In addition, details of the business trip will be announced later by the General Affairs Department."
+   ],
+   "ja": [
+    "12月の出張については、出発日の2週間前までに申請書を提出してください。出張の際には申請が必要です。申請が遅れると、希望の航空便を予約できない場合がありますので、あらかじめご注意ください。 不明な点があれば、総務部までお問い合わせください。また、出張の詳細は後日、総務部からお知らせします。"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "ご不明な点がございましたら、総務部までお問い合わせ（　　）。",
+   "opts": [
+    "ください",
+    "いただきます",
+    "なさいます",
+    "くださいませ"
+   ],
+   "ans": "1",
+   "trap": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận — sai hướng nhờ vả",
+   "explain": "お問い合わせください là dạng nhờ vả chuẩn; いただきます là phía mình nhận (sai hướng — người hỏi là phía đọc văn bản); なさいます là câu trần thuật tôn kính, không phải câu nhờ; くださいませ là dạng cổ, sai văn phong.",
+   "explain_en": "お問い合わせください is the standard request form; いただきます is what one's own side receives (wrong direction — the person asking is the reader of the text); なさいます is an honorific declarative statement, not a request; くださいませ is an old-fashioned form, wrong in style.",
+   "explain_ja": "お問い合わせくださいが標準的な依頼の形です。いただきますは自分の側が受け取る場合に使い、方向が違います（質問する側は文章を読む人です）。なさいますは尊敬の陳述文で、依頼ではありません。くださいませは古い形で、文体に合いません。",
+   "subject": "社内連絡：出張申請の手続きについて",
+   "body": "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。",
+   "lines": [
+    "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。"
+   ],
+   "vi": [
+    "Về chuyến công tác tháng 12, vui lòng nộp đơn trước ngày khởi hành 2 tuần. Nhân dịp đi công tác, việc nộp đơn là cần thiết. Xin lưu ý trước rằng nếu nộp đơn trễ, có thể sẽ không đặt được chuyến bay mong muốn. Nếu có điểm nào chưa rõ, xin vui lòng liên hệ phòng Tổng vụ. Ngoài ra, chi tiết về chuyến công tác sẽ được phòng Tổng vụ thông báo sau."
+   ],
+   "en": [
+    "Regarding business trips in December, please submit your application 2 weeks before the departure date. An application is required when going on a business trip. Please note in advance that if you submit your application late, it may not be possible to book your desired flight. If anything is unclear, please contact the General Affairs Department. In addition, details of the business trip will be announced later by the General Affairs Department."
+   ],
+   "ja": [
+    "12月の出張については、出発日の2週間前までに申請書を提出してください。出張の際には申請が必要です。申請が遅れると、希望の航空便を予約できない場合がありますので、あらかじめご注意ください。 不明な点があれば、総務部までお問い合わせください。また、出張の詳細は後日、総務部からお知らせします。"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "出張の詳細につきましては、後日、総務部よりご案内（　　）。",
+   "opts": [
+    "して",
+    "いたし",
+    "いたします",
+    "する"
+   ],
+   "ans": "3",
+   "trap": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo cho đối phương)",
+   "explain": "「ご案内いたします」 là dạng khiêm nhường chuẩn (phía mình thông báo); A dở dang, B sai dạng, D là thể thường, sai văn phong trang trọng.",
+   "explain_en": "「ご案内いたします」 is the standard humble form (one's own side giving notice); A is incomplete, B is the wrong form, D is the plain form, wrong for a formal register.",
+   "explain_ja": "「ご案内いたします」が標準的な謙譲表現です（自分の側が案内します）。Aは未完成、Bは形が間違い、Dは普通体で、改まった文体には合いません。",
+   "subject": "社内連絡：出張申請の手続きについて",
+   "body": "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。",
+   "lines": [
+    "12月の出張につきましては、出発の2週間前までに申請書を提出してください。出張（　　1　　）、申請書の提出が必要です。申請が遅れた場合は、ご希望の便が取れないことがありますので、あらかじめご承知おきください。ご不明な点がございましたら、総務部までお問い合わせ（　　2　　）。なお、出張の詳細につきましては、後日、総務部よりご案内（　　3　　）。"
+   ],
+   "vi": [
+    "Về chuyến công tác tháng 12, vui lòng nộp đơn trước ngày khởi hành 2 tuần. Nhân dịp đi công tác, việc nộp đơn là cần thiết. Xin lưu ý trước rằng nếu nộp đơn trễ, có thể sẽ không đặt được chuyến bay mong muốn. Nếu có điểm nào chưa rõ, xin vui lòng liên hệ phòng Tổng vụ. Ngoài ra, chi tiết về chuyến công tác sẽ được phòng Tổng vụ thông báo sau."
+   ],
+   "en": [
+    "Regarding business trips in December, please submit your application 2 weeks before the departure date. An application is required when going on a business trip. Please note in advance that if you submit your application late, it may not be possible to book your desired flight. If anything is unclear, please contact the General Affairs Department. In addition, details of the business trip will be announced later by the General Affairs Department."
+   ],
+   "ja": [
+    "12月の出張については、出発日の2週間前までに申請書を提出してください。出張の際には申請が必要です。申請が遅れると、希望の航空便を予約できない場合がありますので、あらかじめご注意ください。 不明な点があれば、総務部までお問い合わせください。また、出張の詳細は後日、総務部からお知らせします。"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "11月の研修費の合計はいくらですか。",
+   "opts": [
+    "90万円",
+    "76万円",
+    "85万円",
+    "66万円"
+   ],
+   "ans": "2",
+   "trap": "Cộng 3 khoản tháng 11 (30+26+20); 90万円 là予算, 85万円 là見込み tháng 12",
+   "explain": "30+26+20=76万円; 90万円 là予算, 85万円 là見込み12月, 66万円 là cộng nhầm (30+26+10 — lấy nhầm教材費).",
+   "explain_en": "30+26+20=76万円; 90万円 is the 予算, 85万円 is the 見込み for 12月, and 66万円 is a miscalculation (30+26+10 — taking the wrong 教材費).",
+   "explain_ja": "30+26+20=76万円です。90万円は予算、85万円は12月の見込み、66万円は計算ミスです（30+26+10 — 教材費を取り違えています）。",
+   "subject": "件名：11月度 研修費報告",
+   "body": "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。",
+   "lines": [
+    "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí đào tạo tháng 11: phí địa điểm 30 vạn yên, phí giảng viên 26 vạn yên, phí tài liệu 20 vạn yên, tổng cộng 76 vạn yên. Ngân sách là 90 vạn yên nên còn dư 14 vạn yên. Dự báo chi phí đào tạo tháng 12 là 85 vạn yên. Ngoài ra, kế hoạch đào tạo mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 12."
+   ],
+   "en": [
+    "November training costs: venue fee 30 ten-thousand yen, lecturer fee 26 ten-thousand yen, materials fee 20 ten-thousand yen, for a total of 76 ten-thousand yen. The budget is 90 ten-thousand yen, so there is 14 ten-thousand yen remaining. The forecast for December training costs is 85 ten-thousand yen. In addition, the new training plan in Fukuoka has not yet been internally approved, so it is not included in the December forecast."
+   ],
+   "ja": [
+    "11月の研修費用は、会場費30万円、講師費26万円、資料費20万円で、合計76万円です。予算は90万円ですので、14万円余ります。 12月の研修費用の見込みは85万円です。また、福岡での新しい研修計画はまだ社内承認されていないため、12月の見込みには含まれていません。"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "11月の研修費は、予算と比べてどうなりますか。",
+   "opts": [
+    "14万円余った",
+    "9万円余った",
+    "5万円余った",
+    "14万円不足した"
+   ],
+   "ans": "1",
+   "trap": "予算90−実績76=14万円余った; 9万円 và 5万円 đều lấy cặp số sai (không phải hai vế của câu hỏi)",
+   "explain": "予算90−実績76=14万円余った; 9万円 là見込み12月85−実績76 (cặp sai — không phải hai vế câu hỏi), 5万円 là予算90−見込み85 (cặp sai).",
+   "explain_en": "予算90−実績76=14万円 left over; 9万円 is 見込み12月85−実績76 (the wrong pair — not the two sides the question asks for), and 5万円 is 予算90−見込み85 (the wrong pair).",
+   "explain_ja": "予算90−実績76=14万円余りました。9万円は見込み12月85−実績76（間違った組み合わせ — 質問の2つの項目ではありません）、5万円は予算90−見込み85（間違った組み合わせ）です。",
+   "subject": "件名：11月度 研修費報告",
+   "body": "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。",
+   "lines": [
+    "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí đào tạo tháng 11: phí địa điểm 30 vạn yên, phí giảng viên 26 vạn yên, phí tài liệu 20 vạn yên, tổng cộng 76 vạn yên. Ngân sách là 90 vạn yên nên còn dư 14 vạn yên. Dự báo chi phí đào tạo tháng 12 là 85 vạn yên. Ngoài ra, kế hoạch đào tạo mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 12."
+   ],
+   "en": [
+    "November training costs: venue fee 30 ten-thousand yen, lecturer fee 26 ten-thousand yen, materials fee 20 ten-thousand yen, for a total of 76 ten-thousand yen. The budget is 90 ten-thousand yen, so there is 14 ten-thousand yen remaining. The forecast for December training costs is 85 ten-thousand yen. In addition, the new training plan in Fukuoka has not yet been internally approved, so it is not included in the December forecast."
+   ],
+   "ja": [
+    "11月の研修費用は、会場費30万円、講師費26万円、資料費20万円で、合計76万円です。予算は90万円ですので、14万円余ります。 12月の研修費用の見込みは85万円です。また、福岡での新しい研修計画はまだ社内承認されていないため、12月の見込みには含まれていません。"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "福岡での新規研修計画について正しいものはどれですか。",
+   "opts": [
+    "12月の見込みに含めている",
+    "すでに社内承認を得ている",
+    "12月の見込みに含めていない（まだ社内承認を得ていないため）",
+    "11月の研修費に含めている"
+   ],
+   "ans": "3",
+   "trap": "「まだ社内承認を得ていないため、見込みには含めていない」— chưa duyệt = không tính vào dự báo",
+   "explain": "福岡の新規研修計画はまだ社内承認を得ていないため、12月の見込みには含めていない.",
+   "explain_en": "The new training plan in Fukuoka has not yet received internal approval, so it is not included in the December forecast.",
+   "explain_ja": "福岡の新規研修計画はまだ社内承認を得ていないため、12月の見込みには含めていない。",
+   "subject": "件名：11月度 研修費報告",
+   "body": "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。",
+   "lines": [
+    "11月の研修費は、会場費30万円、講師料26万円、教材費20万円、合計76万円でした。予算は90万円でしたので、14万円余りました。\n12月の研修費の見込みは85万円です。なお、福岡での新規研修計画は、まだ社内承認を得ていないため、12月の見込みには含めていません。"
+   ],
+   "vi": [
+    "Chi phí đào tạo tháng 11: phí địa điểm 30 vạn yên, phí giảng viên 26 vạn yên, phí tài liệu 20 vạn yên, tổng cộng 76 vạn yên. Ngân sách là 90 vạn yên nên còn dư 14 vạn yên. Dự báo chi phí đào tạo tháng 12 là 85 vạn yên. Ngoài ra, kế hoạch đào tạo mới ở Fukuoka vẫn chưa được phê duyệt nội bộ nên chưa được tính vào dự báo tháng 12."
+   ],
+   "en": [
+    "November training costs: venue fee 30 ten-thousand yen, lecturer fee 26 ten-thousand yen, materials fee 20 ten-thousand yen, for a total of 76 ten-thousand yen. The budget is 90 ten-thousand yen, so there is 14 ten-thousand yen remaining. The forecast for December training costs is 85 ten-thousand yen. In addition, the new training plan in Fukuoka has not yet been internally approved, so it is not included in the December forecast."
+   ],
+   "ja": [
+    "11月の研修費用は、会場費30万円、講師費26万円、資料費20万円で、合計76万円です。予算は90万円ですので、14万円余ります。 12月の研修費用の見込みは85万円です。また、福岡での新しい研修計画はまだ社内承認されていないため、12月の見込みには含まれていません。"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "この手紙の用件は何ですか。",
+   "opts": [
+    "KK-200の不具合の原因を調べてほしい",
+    "KK-200のパッケージについて検討し、しかるべき措置を取ってほしい",
+    "KK-200の製品名を変更してほしい",
+    "AA-100のパッケージを変えてほしい"
+   ],
+   "ans": "2",
+   "trap": "Việc chính là検討 bao bì KK-200 +措置 thích đáng; 不具合・製品名 không hề được nhắc tới; D đảo chủ thể",
+   "explain": "手紙はKK-200のパッケージがAA-100と似ていると指摘し、至急検討してしかるべき措置を取るよう求めている; A 不具合 không được nhắc tới, C 製品名 không được nhắc tới, D đảo chủ thể (AA-100 là sản phẩm của bên gửi, không phải bên bị yêu cầu đổi).",
+   "explain_en": "The letter points out that KK-200's packaging resembles AA-100's and asks that it be examined urgently and appropriate measures taken; A, 不具合, is not mentioned; C, 製品名, is not mentioned; D reverses the subjects (AA-100 is the sender's product, not the one asked to change).",
+   "explain_ja": "手紙はKK-200のパッケージがAA-100と似ていると指摘し、至急検討してしかるべき措置を取るよう求めている。Aの不具合は触れられていません。Cの製品名は触れられていません。Dは主体が逆です（AA-100は送り主の製品で、変更を求められている側ではありません）。",
+   "subject": "手紙 — パッケージデザインの検討依頼",
+   "body": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具",
+   "lines": [
+    "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具"
+   ],
+   "vi": [
+    "Kính gửi: Xin chúc mừng quý công ty ngày càng phát đạt. Chúng tôi xin được hỏi về thiết kế bao bì của sản phẩm 「KK-200」 mà quý công ty đang bán. Chúng tôi đã nhận được phản ánh từ khách hàng rằng thiết kế này rất giống bao bì của sản phẩm 「AA-100」 của công ty chúng tôi. Vì vậy, kính mong quý công ty khẩn trương xem xét và có biện pháp xử lý thích đáng. Kính mong quý công ty gửi kết quả xem xét cho chúng tôi trước thứ Tư, ngày 25 tháng 11. Kính thư"
+   ],
+   "en": [
+    "Dear Sir/Madam: We wish your company continued prosperity. We would like to inquire about the packaging design of the product 「KK-200」 that your company is selling. We have received feedback from customers that this design is very similar to the packaging of our company's product 「AA-100」. Therefore, we respectfully ask your company to promptly review this matter and take appropriate measures. We respectfully ask that you send us the results of your review by Wednesday, November 25. Yours sincerely"
+   ],
+   "ja": [
+    "拝啓：貴社ますますご繁栄のこととお慶び申し上げます。 貴社が販売している製品「KK-200」のパッケージデザインについてお伺いいたします。 このデザインが弊社の製品「AA-100」のパッケージに非常によく似ているというご指摘をお客様からいただいております。つきましては、貴社におかれましては早急にご検討の上、適切なご対応をいただきますようお願い申し上げます。 ご検討の結果を、11月25日水曜日までに弊社へお送りいただきますようお願い申し上げます。 敬具"
+   ]
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "回答はいつまでですか。",
+   "opts": [
+    "11月25日水曜日まで",
+    "11月20日金曜日まで",
+    "12月25日金曜日まで",
+    "決まっていない"
+   ],
+   "ans": "1",
+   "trap": "Hạn trả lời ghi rõ trong thư: 11月25日水曜日まで; hai ngày còn lại không xuất hiện trong thư",
+   "explain": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 không xuất hiện trong thư; 期限 đã nêu rõ nên D sai.",
+   "explain_en": "ご検討の結果を11月25日水曜日までにご回答ください; 11月20日・12月25日 do not appear in the letter; the 期限 is clearly stated, so D is wrong.",
+   "explain_ja": "ご検討の結果を11月25日水曜日までにご回答ください。11月20日・12月25日は手紙に出てきません。期限がはっきり書かれているので、Dは間違いです。",
+   "subject": "手紙 — パッケージデザインの検討依頼",
+   "body": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具",
+   "lines": [
+    "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具"
+   ],
+   "vi": [
+    "Kính gửi: Xin chúc mừng quý công ty ngày càng phát đạt. Chúng tôi xin được hỏi về thiết kế bao bì của sản phẩm 「KK-200」 mà quý công ty đang bán. Chúng tôi đã nhận được phản ánh từ khách hàng rằng thiết kế này rất giống bao bì của sản phẩm 「AA-100」 của công ty chúng tôi. Vì vậy, kính mong quý công ty khẩn trương xem xét và có biện pháp xử lý thích đáng. Kính mong quý công ty gửi kết quả xem xét cho chúng tôi trước thứ Tư, ngày 25 tháng 11. Kính thư"
+   ],
+   "en": [
+    "Dear Sir/Madam: We wish your company continued prosperity. We would like to inquire about the packaging design of the product 「KK-200」 that your company is selling. We have received feedback from customers that this design is very similar to the packaging of our company's product 「AA-100」. Therefore, we respectfully ask your company to promptly review this matter and take appropriate measures. We respectfully ask that you send us the results of your review by Wednesday, November 25. Yours sincerely"
+   ],
+   "ja": [
+    "拝啓：貴社ますますご繁栄のこととお慶び申し上げます。 貴社が販売している製品「KK-200」のパッケージデザインについてお伺いいたします。 このデザインが弊社の製品「AA-100」のパッケージに非常によく似ているというご指摘をお客様からいただいております。つきましては、貴社におかれましては早急にご検討の上、適切なご対応をいただきますようお願い申し上げます。 ご検討の結果を、11月25日水曜日までに弊社へお送りいただきますようお願い申し上げます。 敬具"
+   ]
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "手紙を送った会社について正しいものはどれですか。",
+   "opts": [
+    "AA-100を販売している",
+    "KK-200を販売している",
+    "KK-200のパッケージを作った",
+    "お客様から指摘を受けたのはKK-200の会社だ"
+   ],
+   "ans": "1",
+   "trap": "Bên gửi là công ty của AA-100 (当社); KK-200 là của bên nhận (貴社); 指摘を受けたのも当社 — D đảo chủ thể",
+   "explain": "送り主はAA-100の会社 (当社の商品「AA-100」); KK-200 là sản phẩm của貴社 (bên nhận thư); 指摘を受けたのは当社 (bên gửi) chứ không phải KK-200の会社 — D đảo chủ thể.",
+   "explain_en": "The sender is AA-100's company (当社の商品「AA-100」); KK-200 is 貴社's product (the letter's recipient); the one who received the 指摘 is 当社 (the sender), not KK-200の会社 — D reverses the subjects.",
+   "explain_ja": "送り主はAA-100の会社です（当社の商品「AA-100」）。KK-200は貴社（手紙の受け手）の製品です。指摘を受けたのは当社（送り主）で、KK-200の会社ではありません — Dは主体が逆です。",
+   "subject": "手紙 — パッケージデザインの検討依頼",
+   "body": "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具",
+   "lines": [
+    "拝啓　貴社ますますご清栄のこととお慶び申し上げます。\nさて、貴社で販売されている商品「KK-200」のパッケージデザインにつきまして、お尋ねいたします。\n当社の商品「AA-100」のパッケージとたいへんよく似ているとの指摘を、お客様から受けております。つきましては、至急ご検討いただき、しかるべき措置をお取りくださいますようお願い申し上げます。\nご検討の結果を、11月25日水曜日までに当社宛てにご回答くださいますようお願い申し上げます。\n敬具"
+   ],
+   "vi": [
+    "Kính gửi: Xin chúc mừng quý công ty ngày càng phát đạt. Chúng tôi xin được hỏi về thiết kế bao bì của sản phẩm 「KK-200」 mà quý công ty đang bán. Chúng tôi đã nhận được phản ánh từ khách hàng rằng thiết kế này rất giống bao bì của sản phẩm 「AA-100」 của công ty chúng tôi. Vì vậy, kính mong quý công ty khẩn trương xem xét và có biện pháp xử lý thích đáng. Kính mong quý công ty gửi kết quả xem xét cho chúng tôi trước thứ Tư, ngày 25 tháng 11. Kính thư"
+   ],
+   "en": [
+    "Dear Sir/Madam: We wish your company continued prosperity. We would like to inquire about the packaging design of the product 「KK-200」 that your company is selling. We have received feedback from customers that this design is very similar to the packaging of our company's product 「AA-100」. Therefore, we respectfully ask your company to promptly review this matter and take appropriate measures. We respectfully ask that you send us the results of your review by Wednesday, November 25. Yours sincerely"
+   ],
+   "ja": [
+    "拝啓：貴社ますますご繁栄のこととお慶び申し上げます。 貴社が販売している製品「KK-200」のパッケージデザインについてお伺いいたします。 このデザインが弊社の製品「AA-100」のパッケージに非常によく似ているというご指摘をお客様からいただいております。つきましては、貴社におかれましては早急にご検討の上、適切なご対応をいただきますようお願い申し上げます。 ご検討の結果を、11月25日水曜日までに弊社へお送りいただきますようお願い申し上げます。 敬具"
+   ]
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "新製品「SV-600」の発売日はいつですか。",
+   "opts": [
+    "12月15日火曜日",
+    "12月10日木曜日",
+    "11月15日日曜日",
+    "まだ決まっていない"
+   ],
+   "ans": "1",
+   "trap": "発売日 đã決定 (12月15日火曜日); cái \"chưa xác nhận\" chỉ áp cho広告掲載, không phải発売日",
+   "explain": "発売日は12月15日火曜日と決定した; 11月10日 là ngày họp; D sai vì発売日 đã決定 — chỉ広告掲載 là chờ最終確認, không phải発売日. Phải phân biệt \"chưa xác nhận\" áp cho hạng mục nào.",
+   "explain_en": "発売日は12月15日火曜日と決定した; 11月10日 is the date of the meeting; D is wrong because the 発売日 has been decided — only the 広告掲載 awaits 最終確認, not the 発売日. You must distinguish which item \"not yet confirmed\" applies to.",
+   "explain_ja": "発売日は12月15日火曜日と決定した。11月10日は会議の日です。発売日はすでに決まっているのでDは間違いです — 最終確認を待っているのは広告掲載だけで、発売日ではありません。「まだ確認されていない」がどの項目にかかるかを区別しなければなりません。",
+   "subject": "議事録：11月10日 新製品販売会議",
+   "body": "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。",
+   "lines": [
+    "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。"
+   ],
+   "vi": [
+    "Người tham dự: Trưởng phòng Kinh doanh, Trưởng phòng Phát triển, Trưởng phòng Tổng vụ. 1. Về ngày phát hành sản phẩm mới 「SV-600」: Ngày phát hành đã được quyết định là thứ Ba, ngày 15 tháng 12. Tuy nhiên, vì vẫn chưa nhận được xác nhận cuối cùng từ Trưởng phòng Phát triển, nên đã quyết định tạm hoãn việc đăng quảng cáo cho đến khi xác nhận xong. 2. Về mục tiêu bán hàng: Mục tiêu bán hàng tháng đầu tiên đã được quyết định là 500 chiếc. Ngoài ra, tình hình đạt được mục tiêu sẽ do phòng Kinh doanh kiểm tra vào mỗi thứ Hai hằng tuần. 3. Về phân công: Anh/chị Sato của phòng Kinh doanh phụ trách quảng cáo, anh/chị Suzuki của phòng Tổng vụ phụ trách việc thông báo đến các cửa hàng bán lẻ."
+   ],
+   "en": [
+    "Attendees: Sales Department Manager, Development Department Manager, General Affairs Department Manager. 1. Regarding the release date of the new product 「SV-600」: The release date has been decided as Tuesday, December 15. However, since the final confirmation from the Development Department Manager has not yet been received, it has been decided to temporarily postpone posting the advertisement until the confirmation is complete. 2. Regarding the sales target: The sales target for the first month has been decided as 500 units. In addition, the status of achievement of the target will be checked by the Sales Department every Monday. 3. Regarding the assignment of responsibilities: Mr./Ms. Sato of the Sales Department is in charge of advertising, and Mr./Ms. Suzuki of the General Affairs Department is in charge of notifying retail stores."
+   ],
+   "ja": [
+    "出席者：営業部長、開発部長、総務部長。 1. 新製品「SV-600」の発売日について：発売日は12月15日火曜日に決定しました。しかし、開発部長からの最終確認をまだいただいていないため、確認が終わるまで広告の掲載を一時的に延期することになりました。 2. 販売目標について：初月の販売目標は500個に決定しました。また、目標の達成状況は、営業部が毎週月曜日に確認します。 3. 担当分担について：営業部の佐藤さんが広告を担当し、総務部の鈴木さんが小売店への通知を担当します。"
+   ]
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "広告の掲載について正しいものはどれですか。",
+   "opts": [
+    "すぐに掲載する",
+    "最終確認が終わるまで掲載を控える",
+    "掲載しないことになった",
+    "開発部長が担当する"
+   ],
+   "ans": "2",
+   "trap": "まだ〜ていない dạng Đọc: 最終確認 chưa xong → hoãn掲載 (控える), không phải hủy bỏ hẳn",
+   "explain": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — bẫy まだ〜ていない dạng Đọc: chưa xong → hoãn hành động, không phải hủy bỏ (C) hay làm ngay (A).",
+   "explain_en": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — the まだ〜ていない trap in Reading form: not yet done → postpone the action, not cancel it (C) or do it right away (A).",
+   "explain_ja": "最終確認はまだ開発部長から得ていないため、確認が終わるまでは広告の掲載を控える — 読解でのまだ〜ていないのわなです。まだ終わっていないので行動を先延ばしします。中止する（C）のではなく、すぐに行う（A）のでもありません。",
+   "subject": "議事録：11月10日 新製品販売会議",
+   "body": "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。",
+   "lines": [
+    "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。"
+   ],
+   "vi": [
+    "Người tham dự: Trưởng phòng Kinh doanh, Trưởng phòng Phát triển, Trưởng phòng Tổng vụ. 1. Về ngày phát hành sản phẩm mới 「SV-600」: Ngày phát hành đã được quyết định là thứ Ba, ngày 15 tháng 12. Tuy nhiên, vì vẫn chưa nhận được xác nhận cuối cùng từ Trưởng phòng Phát triển, nên đã quyết định tạm hoãn việc đăng quảng cáo cho đến khi xác nhận xong. 2. Về mục tiêu bán hàng: Mục tiêu bán hàng tháng đầu tiên đã được quyết định là 500 chiếc. Ngoài ra, tình hình đạt được mục tiêu sẽ do phòng Kinh doanh kiểm tra vào mỗi thứ Hai hằng tuần. 3. Về phân công: Anh/chị Sato của phòng Kinh doanh phụ trách quảng cáo, anh/chị Suzuki của phòng Tổng vụ phụ trách việc thông báo đến các cửa hàng bán lẻ."
+   ],
+   "en": [
+    "Attendees: Sales Department Manager, Development Department Manager, General Affairs Department Manager. 1. Regarding the release date of the new product 「SV-600」: The release date has been decided as Tuesday, December 15. However, since the final confirmation from the Development Department Manager has not yet been received, it has been decided to temporarily postpone posting the advertisement until the confirmation is complete. 2. Regarding the sales target: The sales target for the first month has been decided as 500 units. In addition, the status of achievement of the target will be checked by the Sales Department every Monday. 3. Regarding the assignment of responsibilities: Mr./Ms. Sato of the Sales Department is in charge of advertising, and Mr./Ms. Suzuki of the General Affairs Department is in charge of notifying retail stores."
+   ],
+   "ja": [
+    "出席者：営業部長、開発部長、総務部長。 1. 新製品「SV-600」の発売日について：発売日は12月15日火曜日に決定しました。しかし、開発部長からの最終確認をまだいただいていないため、確認が終わるまで広告の掲載を一時的に延期することになりました。 2. 販売目標について：初月の販売目標は500個に決定しました。また、目標の達成状況は、営業部が毎週月曜日に確認します。 3. 担当分担について：営業部の佐藤さんが広告を担当し、総務部の鈴木さんが小売店への通知を担当します。"
+   ]
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "販売店への案内は誰が担当しますか。",
+   "opts": [
+    "営業部の佐藤さん",
+    "総務部の鈴木さん",
+    "営業部長",
+    "開発部長"
+   ],
+   "ans": "2",
+   "trap": "Hoán đổi vai trò hai người: 販売店への案内＝鈴木さん (総務部); 佐藤さん phụ trách広告",
+   "explain": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — bẫy hoán đổi vai trò hai người (giữ đúng cặp \"việc → người\").",
+   "explain_en": "販売店への案内は総務部の鈴木さんが担当; 広告の担当は営業部の佐藤さん — the trap swapping the two people's roles (keep the correct \"task → person\" pairing).",
+   "explain_ja": "販売店への案内は総務部の鈴木さんが担当です。広告の担当は営業部の佐藤さんです — 2人の役割を取り違えるわなです（「仕事→担当者」の組み合わせを正しく押さえます）。",
+   "subject": "議事録：11月10日 新製品販売会議",
+   "body": "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。",
+   "lines": [
+    "出席者：営業部長、開発部長、総務部長\n1．新製品「SV-600」の発売日について\n発売日は、12月15日火曜日と決定した。ただし、最終確認は、まだ開発部長から得ていないため、確認が終わるまでは、広告の掲載を控えることになった。\n2．販売目標について\n初月の販売目標は、500台と決定した。なお、目標の達成状況は、毎週月曜日に営業部で確認する。\n3．担当について\n広告の担当は営業部の佐藤さん、販売店への案内は総務部の鈴木さんが担当することになった。"
+   ],
+   "vi": [
+    "Người tham dự: Trưởng phòng Kinh doanh, Trưởng phòng Phát triển, Trưởng phòng Tổng vụ. 1. Về ngày phát hành sản phẩm mới 「SV-600」: Ngày phát hành đã được quyết định là thứ Ba, ngày 15 tháng 12. Tuy nhiên, vì vẫn chưa nhận được xác nhận cuối cùng từ Trưởng phòng Phát triển, nên đã quyết định tạm hoãn việc đăng quảng cáo cho đến khi xác nhận xong. 2. Về mục tiêu bán hàng: Mục tiêu bán hàng tháng đầu tiên đã được quyết định là 500 chiếc. Ngoài ra, tình hình đạt được mục tiêu sẽ do phòng Kinh doanh kiểm tra vào mỗi thứ Hai hằng tuần. 3. Về phân công: Anh/chị Sato của phòng Kinh doanh phụ trách quảng cáo, anh/chị Suzuki của phòng Tổng vụ phụ trách việc thông báo đến các cửa hàng bán lẻ."
+   ],
+   "en": [
+    "Attendees: Sales Department Manager, Development Department Manager, General Affairs Department Manager. 1. Regarding the release date of the new product 「SV-600」: The release date has been decided as Tuesday, December 15. However, since the final confirmation from the Development Department Manager has not yet been received, it has been decided to temporarily postpone posting the advertisement until the confirmation is complete. 2. Regarding the sales target: The sales target for the first month has been decided as 500 units. In addition, the status of achievement of the target will be checked by the Sales Department every Monday. 3. Regarding the assignment of responsibilities: Mr./Ms. Sato of the Sales Department is in charge of advertising, and Mr./Ms. Suzuki of the General Affairs Department is in charge of notifying retail stores."
+   ],
+   "ja": [
+    "出席者：営業部長、開発部長、総務部長。 1. 新製品「SV-600」の発売日について：発売日は12月15日火曜日に決定しました。しかし、開発部長からの最終確認をまだいただいていないため、確認が終わるまで広告の掲載を一時的に延期することになりました。 2. 販売目標について：初月の販売目標は500個に決定しました。また、目標の達成状況は、営業部が毎週月曜日に確認します。 3. 担当分担について：営業部の佐藤さんが広告を担当し、総務部の鈴木さんが小売店への通知を担当します。"
+   ]
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットはテキスト1つ + 問題3問です。<strong>セットの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>全体は <span class=\"jp\">語彙・文法</span>（穴埋め）1セットと <span class=\"jp\">短文読解</span>（短い文章を読んで答える）3セットです。すべてのセットで、<strong>選ぶ前に文章全体をよく読みましょう</strong> — 最初の行に見覚えのある表現が出たからといって、すぐ選ばないこと。</li>\n          <li>穴埋めのセットでは、空欄の前後の構造と一緒に使われる <strong>固定表現</strong> と <strong>敬語の方向</strong> に注意しましょう：誰が行動をして、誰が受けるのか — 尊敬か謙譲かはその関係に合っていなければなりません。</li>\n          <li>読解のセットでは、注意点が置かれやすい3点に注意しましょう：(1) 各行動の <strong>主体</strong> — 業務文書にはたいてい2つの当事者がやり取りしています。一方の仕事を他方に帰属させないこと。(2) <strong>確認済み／未確認</strong> の状態 — 「まだ…」が出たら、その状態が <em>どの項目</em> に当てはまるかを明確にし、文章全体に広げて解釈しないこと。(3) <strong>数値と期限</strong> — 比較や計算の問題では、数字ごとに <em>項目名を付けて</em>（どの月か、どの項目か、実績か予測か）メモに書いてから、問われたペアを正確に加減すること。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答え、ベトナム語の解説、<strong>各テキストの参考訳</strong> は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第18回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "約40分",
+  "format": "語彙・文法 · 短文読解（メール・手紙・議事録）"
+ },
+ "tips": "文章を最後まで読んでから選択肢を見ましょう。計算問題では、数字ごとに項目名（どの月か、どの項目か、実績か予測か）をメモに書いてから、問われたペアを正確に引きましょう。「未確認／未決定」という状態を表す表現が出たら、選ぶ前にそれがどの項目に当てはまるかを明確にしましょう。そして、答えを決める前に、行動の主体 — 誰がして、誰が受けるか — を必ず確認しましょう。",
+ "footerNote": "第18回 — 練習 読解：出張申請手続きの社内通知、11月の研修費報告メール、パッケージデザインに関する丁寧な手紙、新製品販売の会議の議事録。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第18回の読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 文法、数値、手紙、議事録が安定しています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数値、条件、敬語に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にセットを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "数値の読み方と条件文を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 語彙・文法",
+   "desc": "文の（　）に入るいちばんよい言葉を1つ選びなさい。",
+   "q": "会議の資料は、事前に（　　）ください。",
+   "opts": [
+    "お目通し",
+    "目通し",
+    "お目通しに",
+    "目を通して"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — cụm cố định お目通しください (xin xem qua trước).",
+   "explain_en": "Answer 1 — the fixed expression お目通しください.",
+   "explain_ja": "答えは1です。「事前にお目通しください」が決まった言い方です。",
+   "lines": [
+    "会議の資料は、事前に（　　）ください。"
+   ],
+   "vi": [
+    "Xin xem qua tài liệu họp trước ạ."
+   ],
+   "en": [
+    "Please look over the meeting materials beforehand."
+   ],
+   "ja": [
+    "会議の資料は、事前に（　　）ください。"
+   ],
+   "subject": "語彙・文法",
+   "body": "会議の資料は、事前に（　　）ください。"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このメモによると、会議室の予約は誰に頼みますか。",
+   "opts": [
+    "課長",
+    "総務課",
+    "受付",
+    "警備室"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — memo ghi đặt phòng họp nhờ phòng Tổng vụ.",
+   "explain_en": "Answer 2 — the memo says to ask General Affairs to book meeting rooms.",
+   "explain_ja": "答えは2です。会議室の予約は総務課に頼みます。",
+   "lines": [
+    "会議室の予約について"
+   ],
+   "vi": [
+    "Về việc đặt phòng họp"
+   ],
+   "en": [
+    "About booking meeting rooms"
+   ],
+   "ja": [
+    "会議室の予約について"
+   ],
+   "subject": "メモ：会議室の予約について",
+   "body": "メモ\n会議室を使いたいときは、前日までに総務課へ連絡してください。当日の予約はできません。"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "このお知らせによると、食堂は来週の月曜日にどうなりますか。",
+   "opts": [
+    "いつもより早く閉まる",
+    "休みになる",
+    "いつもより遅く開く",
+    "無料になる"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — thông báo ghi thứ Hai tuần tới nhà ăn đóng cửa sớm hơn thường lệ.",
+   "explain_en": "Answer 1 — the notice says the cafeteria closes earlier than usual next Monday.",
+   "explain_ja": "答えは1です。来週月曜日は食堂が早く閉まります。",
+   "lines": [
+    "食堂のお知らせ"
+   ],
+   "vi": [
+    "Thông báo về nhà ăn"
+   ],
+   "en": [
+    "Notice about the cafeteria"
+   ],
+   "ja": [
+    "食堂のお知らせ"
+   ],
+   "subject": "お知らせ：食堂の営業時間について",
+   "body": "お知らせ\n来週の月曜日、食堂は清掃のため、午後1時に閉まります。いつもは午後2時までです。ご理解をお願いいたします。\n総務課"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "この掲示によると、健康診断の結果はいつ届きますか。",
+   "opts": [
+    "来週の金曜日",
+    "今週の金曜日",
+    "来月の初め",
+    "健康診断の日"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — bảng thông báo ghi kết quả khám sức khỏe đến vào thứ Sáu tuần tới.",
+   "explain_en": "Answer 1 — the notice says the health check results arrive next Friday.",
+   "explain_ja": "答えは1です。結果は来週金曜日に届きます。",
+   "lines": [
+    "健康診断の結果について"
+   ],
+   "vi": [
+    "Về kết quả khám sức khỏe"
+   ],
+   "en": [
+    "About the health check results"
+   ],
+   "ja": [
+    "健康診断の結果について"
+   ],
+   "subject": "掲示：健康診断の結果について",
+   "body": "掲示\n健康診断の結果は、来週の金曜日に各部署へ届きます。結果を受け取ったら、内容をよく確認してください。\n人事課"
+  }
+ ]
 }
