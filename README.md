@@ -1,4 +1,4 @@
-> **Trạng thái hiện tại — 11/12/2026:** Site https://kingsoft2109.github.io/bjt-learn/ hiện có 77 video tình huống, 9 đề thi thử (Mock 01–09; Mock 06 là đề 35 câu riêng), 38 ngày luyện tập, 884 thẻ từ vựng và 80 thẻ ngữ pháp. Từ 11/12/2026 toàn bộ media (video/audio/ảnh) đã chuyển sang Cloudflare R2 (bucket `bjt-media`, địa chỉ trong `data/config.json`), repo chỉ còn code + JSON (~10 MB) nên không còn chạm giới hạn 1 GB của GitHub Pages. Nội dung bên dưới là hồ sơ triển khai đóng băng của gói 17/11/2026, giữ nguyên làm lịch sử — số liệu trong đó (49 video, 112 file, ~525 MB) đúng với thời điểm 17/11/2026, không phải hiện tại.
+> **Trạng thái hiện tại — 11/12/2026:** Site https://bjtstudy.com/ hiện có 77 video tình huống, 9 đề thi thử (Mock 01–09; Mock 06 là đề 35 câu riêng), 38 ngày luyện tập, 884 thẻ từ vựng và 80 thẻ ngữ pháp. Từ 11/12/2026 toàn bộ media (video/audio/ảnh) đã chuyển sang Cloudflare R2 (bucket `bjt-media`, địa chỉ trong `data/config.json`), repo chỉ còn code + JSON (~10 MB) nên không còn chạm giới hạn 1 GB của GitHub Pages. Nội dung bên dưới là hồ sơ triển khai đóng băng của gói 17/11/2026, giữ nguyên làm lịch sử — số liệu trong đó (49 video, 112 file, ~525 MB) đúng với thời điểm 17/11/2026, không phải hiện tại.
 
 # Cập nhật trang luyện thi BJT lên GitHub Pages — bản 17/11/2026 (đủ 49 video)
 
@@ -52,7 +52,7 @@ git push
 
 ## Kiểm tra sau khi push
 
-Đợi ~1–2 phút rồi mở https://kingsoft2109.github.io/bjt-learn/ và kiểm tra:
+Đợi ~1–2 phút rồi mở https://bjtstudy.com/ và kiểm tra:
 
 - Ô "Chọn đề thi" mặc định hiện **Ngày 21**, danh sách có 25 mục
 - Mở Thư viện video: đủ **49 video**; phát thử 許可しない (video mới nhất)
