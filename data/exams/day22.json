@@ -1,369 +1,919 @@
 {
-  "id": "day22",
-  "type": "choudokkai",
-  "title": "第22回 — 練習 <span class=\"jp\">聴読解</span>",
-  "subtitle": "4セット · 12問 · <span class=\"jp\">製品A / 製品B</span>の売上棒グラフ · 同じ日の2つのイベント：<span class=\"jp\">研修 + 商談</span> · <span class=\"jp\">大会議室</span>のレンタル料金表（1割引） · <span class=\"jp\">納品依頼書</span>フォーム + 項目を修正する音声（セット4はローテーション） · 2026年11月18日（水）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 棒グラフ：製品A・製品Bの売上（10–12月）",
-      "mp3": "assets/ngay22-doan1.mp3",
-      "desc": "棒グラフを見ながら、音声を聞いてください。音声とグラフが違う場合は、音声が正しいです。",
-      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
-      "lines": [
-        "10月から12月までの売上についてご報告します。製品Aの売上は、10月が320万円、11月が350万円、12月が380万円でした。",
-        "製品Bはどうでしたか。",
-        "製品Bは、10月が210万円、11月が240万円、12月が260万円です。ただし、12月の製品Bの数字は、まだ確定していません。見込みの数字です。",
-        "分かりました。では、製品Aの10月から12月までの合計はいくらですか。",
-        "320万円と350万円と380万円で、合計1,050万円です。"
-      ],
-      "vi": [
-        "Tôi xin báo cáo về doanh số từ tháng 10 đến tháng 12. Doanh số sản phẩm A: tháng 10 là 320 vạn yên, tháng 11 là 350 vạn yên, tháng 12 là 380 vạn yên.",
-        "Sản phẩm B thì thế nào?",
-        "Sản phẩm B: tháng 10 là 210 vạn yên, tháng 11 là 240 vạn yên, tháng 12 là 260 vạn yên. Tuy nhiên, con số tháng 12 của sản phẩm B vẫn chưa được xác nhận chính thức. Đó là con số dự kiến.",
-        "Tôi hiểu rồi. Vậy tổng doanh số sản phẩm A từ tháng 10 đến tháng 12 là bao nhiêu?",
-        "320 vạn yên cộng 350 vạn yên và 380 vạn yên, tổng cộng là 1.050 vạn yên."
-      ],
-      "en": [
-        "I would like to report on sales from October to December. Sales of Product A: October was 3,200,000 yen, November was 3,500,000 yen, and December was 3,800,000 yen.",
-        "What about Product B?",
-        "Product B: October was 2,100,000 yen, November was 2,400,000 yen, and December was 2,600,000 yen. However, the December figure for Product B has not yet been officially confirmed. It is a projected figure.",
-        "I understand. Then what is the total sales of Product A from October to December?",
-        "3,200,000 yen plus 3,500,000 yen and 3,800,000 yen, for a total of 10,500,000 yen."
-      ],
-      "ja": [
-        "10月から12月までの売上についてご報告します。製品Aの売上は、10月320万円、11月350万円、12月380万円です。",
-        "製品Bはいかがですか。",
-        "製品Bは、10月210万円、11月240万円、12月260万円です。ただし、製品Bの12月の数字はまだ正式に確定していません。見込みの数字です。",
-        "わかりました。それでは、製品Aの10月から12月までの売上合計はいくらですか。",
-        "320万円に350万円と380万円を加えて、合計1,050万円です。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 同じ日の2つのイベント：社内研修 + 商談",
-      "mp3": "assets/ngay22-doan2.mp3",
-      "desc": "会話を聞いて、質問に答えなさい。",
-      "lines": [
-        "11月26日木曜日の予定を確認します。",
-        "はい。午前10時から社内研修が本社3階の会議室Aでありますね。",
-        "研修は、11月27日金曜日の午前10時に変更になりました。場所は、本社3階の会議室Aのままです。商談は、11月26日木曜日の午後3時から、本社5階の会議室Bで行います。",
-        "分かりました。商談の資料ですが、まだ承認を得ていませんので、26日は口頭での説明のみになりますね。",
-        "はい。よろしくお願いします。"
-      ],
-      "vi": [
-        "Tôi xác nhận lịch ngày thứ Năm 26 tháng 11.",
-        "Vâng. Từ 10 giờ sáng có buổi đào tạo nội bộ tại phòng họp A tầng 3 trụ sở chính phải không ạ.",
-        "Buổi đào tạo đã đổi sang 10 giờ sáng thứ Sáu ngày 27 tháng 11. Địa điểm vẫn là phòng họp A tầng 3 trụ sở chính. Buổi đàm phán thương mại sẽ diễn ra từ 3 giờ chiều thứ Năm ngày 26 tháng 11 tại phòng họp B tầng 5 trụ sở chính.",
-        "Tôi hiểu rồi. Về tài liệu buổi đàm phán, vì vẫn chưa được phê duyệt nên ngày 26 chỉ giải thích bằng miệng thôi phải không ạ.",
-        "Ừ, nhờ em nhé."
-      ],
-      "en": [
-        "I will confirm the schedule for Thursday, November 26.",
-        "Yes. There is internal training from 10 a.m. in Meeting Room A on the 3rd floor of the head office, isn't there?",
-        "The training has been changed to 10 a.m. on Friday, November 27. The venue remains Meeting Room A on the 3rd floor of the head office. The business negotiation will be held from 3 p.m. on Thursday, November 26 in Meeting Room B on the 5th floor of the head office.",
-        "I understand. As for the materials for the business negotiation, since they have not yet been approved, on the 26th you will only explain verbally, is that right?",
-        "Yeah, I'm counting on you."
-      ],
-      "ja": [
-        "11月26日木曜日の予定を確認します。",
-        "はい。午前10時から本社3階の会議室Aで社内研修がありますね。",
-        "研修は11月27日金曜日午前10時に変更になりました。場所は本社3階の会議室Aのままです。商談は11月26日木曜日午後3時から本社5階の会議室Bで行われます。",
-        "わかりました。商談の資料については、まだ承認されていないため、26日は口頭での説明のみになるということですね。",
-        "うん、頼んだよ。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 料金表：大会議室レンタル + プロジェクター",
-      "mp3": "assets/ngay22-doan3.mp3",
-      "desc": "料金表を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
-      "lines": [
-        "大会議室の利用についてご連絡します。大会議室を3日間借りたいのですが、利用料はいくらになりますか。",
-        "大会議室は、1日8万円です。3日間ですので、24万円になります。3日以上のご利用ですので、1割引で21万6千円になります。",
-        "プロジェクターも2台お願いします。",
-        "プロジェクターは、1台1万円です。2台で2万円です。合計で23万6千円になります。なお、請求書は、まだ発行していませんので、ご利用後に発行いたします。"
-      ],
-      "vi": [
-        "Tôi liên hệ về việc sử dụng phòng họp lớn. Tôi muốn thuê phòng họp lớn trong 3 ngày, phí sử dụng là bao nhiêu ạ?",
-        "Phòng họp lớn là 80.000 yên một ngày. 3 ngày sẽ là 240.000 yên. Vì sử dụng từ 3 ngày trở lên nên được giảm 10%, còn 216.000 yên.",
-        "Cho tôi thuê thêm 2 máy chiếu nữa.",
-        "Máy chiếu là 10.000 yên một máy. 2 máy là 20.000 yên. Tổng cộng là 236.000 yên. Ngoài ra, hóa đơn vẫn chưa được phát hành nên chúng tôi sẽ phát hành sau khi quý khách sử dụng."
-      ],
-      "en": [
-        "I'm contacting you about using the large meeting room. I would like to rent the large meeting room for 3 days; how much is the usage fee?",
-        "The large meeting room is 80,000 yen per day. For 3 days it will be 240,000 yen. Since you will use it for 3 days or more, there is a 10% discount, bringing it to 216,000 yen.",
-        "Please let me rent 2 additional projectors as well.",
-        "A projector is 10,000 yen per unit. 2 units are 20,000 yen. The total is 236,000 yen. In addition, the invoice has not yet been issued, so we will issue it after you use the room."
-      ],
-      "ja": [
-        "大会議室の利用についてご連絡します。大会議室を3日間借りたいのですが、使用料はいくらですか。",
-        "大会議室は1日80,000円です。3日間で240,000円になります。3日以上のご利用ですので10%割引となり、216,000円です。",
-        "プロジェクターも追加で2台お願いします。",
-        "プロジェクターは1台10,000円です。2台で20,000円です。合計236,000円です。また、請求書はまだ発行されておりませんので、ご利用後に発行いたします。"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 納品依頼書：納品フォーム + 項目を修正する音声（ローテーション形式）",
-      "mp3": "assets/ngay22-doan4.mp3",
-      "desc": "納品依頼書を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
-      "lines": [
-        "納品依頼書の件でご連絡します。納品日ですが、11月25日水曜日から11月27日金曜日に変更になりました。",
-        "分かりました。11月27日金曜日ですね。数量は20台のままでよろしいでしょうか。",
-        "はい。数量は20台のままです。なお、金額ですが、見積書はまだお客様の承認を得ていませんので、金額はまだ確定していません。",
-        "承知しました。"
-      ],
-      "vi": [
-        "Tôi liên hệ về phiếu yêu cầu giao hàng. Ngày giao hàng đã đổi từ thứ Tư ngày 25 tháng 11 sang thứ Sáu ngày 27 tháng 11.",
-        "Tôi hiểu rồi. Là thứ Sáu ngày 27 tháng 11 phải không ạ. Số lượng vẫn giữ nguyên 20 chiếc phải không ạ?",
-        "Đúng vậy. Số lượng vẫn là 20 chiếc. Ngoài ra, về số tiền, vì bản báo giá vẫn chưa được khách hàng phê duyệt nên số tiền vẫn chưa được xác nhận chính thức.",
-        "Tôi đã rõ."
-      ],
-      "en": [
-        "I'm contacting you about the delivery request form. The delivery date has been changed from Wednesday, November 25 to Friday, November 27.",
-        "I understand. It's Friday, November 27, isn't it? The quantity remains 20 units, doesn't it?",
-        "That's right. The quantity is still 20 units. In addition, regarding the amount, since the quotation has not yet been approved by the customer, the amount has not yet been officially confirmed.",
-        "Understood."
-      ],
-      "ja": [
-        "納品依頼書の件でご連絡します。納品日が11月25日水曜日から11月27日金曜日に変更になりました。",
-        "わかりました。11月27日金曜日ですね。数量は20台のままですね。",
-        "そのとおりです。数量は20台のままです。また、金額については、見積書がまだお客様に承認されていないため、正式には確定していません。",
-        "承知いたしました。"
-      ]
-    }
+ "id": "day22",
+ "type": "choudokkai",
+ "title": "第22回 — 練習 <span class=\"jp\">聴読解</span>",
+ "subtitle": "4セット · 12問 · <span class=\"jp\">製品A / 製品B</span>の売上棒グラフ · 同じ日の2つのイベント：<span class=\"jp\">研修 + 商談</span> · <span class=\"jp\">大会議室</span>のレンタル料金表（1割引） · <span class=\"jp\">納品依頼書</span>フォーム + 項目を修正する音声（セット4はローテーション） · 2026年11月18日（水）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
+   "format": "資料聴読解"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "製品Aの10月から12月までの合計はいくらですか。",
-      "opts": [
-        "1,000万円",
-        "1,050万円",
-        "710万円",
-        "1,760万円"
-      ],
-      "ans": "2",
-      "trap": "Tổng của A vs tổng của B vs tổng A+B",
-      "explain": "320+350+380=1,050万円; 710万円 là tổng 製品B (210+240+260); 1,760万円 là tổng A+B; 1,000万円 là số tròn nhiễu.",
-      "explain_en": "320+350+380=1,050万円; 710万円 is the total for 製品B (210+240+260); 1,760万円 is the total for A+B; 1,000万円 is a round-number distractor.",
-      "explain_ja": "320+350+380=1,050万円です。710万円は製品Bの合計（210+240+260）、1,760万円はA+Bの合計、1,000万円は切りのいい数字のひっかけです。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "製品Bの10月と11月の合計はいくらですか。",
-      "opts": [
-        "450万円",
-        "710万円",
-        "500万円",
-        "470万円"
-      ],
-      "ans": "1",
-      "trap": "Cộng đúng cặp tháng được hỏi",
-      "explain": "210+240=450万円; 710万円 là tổng 製品B cả quý (kể cả 12月見込み — không phải hai tháng được hỏi); 500万円 là 240+260 (11月+12月, cặp sai); 470万円 là 210+260 (10月+12月, cặp sai).",
-      "explain_en": "210+240=450万円; 710万円 is the total for 製品B for the whole quarter (including the 12月見込み — not the two months asked about); 500万円 is 240+260 (11月+12月, the wrong pair); 470万円 is 210+260 (10月+12月, the wrong pair).",
-      "explain_ja": "210+240=450万円です。710万円は製品Bの四半期全体の合計です（12月の見込みを含む — 質問された2か月ではありません）。500万円は240+260（11月+12月、間違った組み合わせ）、470万円は210+260（10月+12月、間違った組み合わせ）です。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "12月の製品Bの数字について正しいものはどれですか。",
-      "opts": [
-        "12月の数字はない",
-        "11月の数字と同じだ",
-        "まだ確定していないので、見込みの数字だ",
-        "すでに確定している"
-      ],
-      "ans": "3",
-      "trap": "「まだ確定していない」— số tháng 12 của B chưa chốt",
-      "explain": "12月の製品Bの数字はまだ確定していない、見込みの数字です — bẫy まだ〜ていない: nghe thấy まだ〜ていない thì ghi ngay “CHƯA + hệ quả”; đáp án 4 là bẫy “đã xong rồi” mặc định.",
-      "explain_en": "12月の製品Bの数字はまだ確定していない、見込みの数字です — the まだ〜ていない trap: when you hear まだ〜ていない, immediately note down \"NOT YET + consequence\"; answer 4 is the default \"already done\" trap.",
-      "explain_ja": "12月の製品Bの数字はまだ確定していない、見込みの数字です — まだ〜ていないのわなです。まだ〜ていないと聞いたら、すぐに「まだ〜ていない＋その結果」をメモします。答えの4は「もう終わった」という思い込みのわなです。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "社内研修はいつになりましたか。",
-      "opts": [
-        "11月26日木曜日午前10時",
-        "11月26日木曜日午後3時",
-        "11月27日金曜日午後3時",
-        "11月27日金曜日午前10時"
-      ],
-      "ans": "4",
-      "trap": "Ngày mới của 研修 vs giờ của 商談",
-      "explain": "研修 đổi sang 11月27日金曜日午前10時 (đổi ngày, giữ giờ); 11月26日午前10時 là lịch cũ; 午後3時 là giờ của 商談 cùng ngày cũ — bẫy gắn chéo giờ sự kiện khác.",
-      "explain_en": "研修 moves to 11月27日金曜日午前10時 (date changed, time kept); 11月26日午前10時 is the old schedule; 午後3時 is the time of the 商談 on the same old day — the trap cross-attaching another event's time.",
-      "explain_ja": "研修は11月27日金曜日午前10時に変わります（日は変更、時間はそのまま）。11月26日午前10時は変更前の予定です。午後3時は同じ変更前の日の商談の時間です — 別の行事の時間を結び付けるわなです。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "商談はどこで行われますか。",
-      "opts": [
-        "本社5階の会議室B",
-        "本社3階の会議室A",
-        "本社3階の会議室B",
-        "本社5階の会議室A"
-      ],
-      "ans": "1",
-      "trap": "Phòng của 商談 vs phòng của 研修",
-      "explain": "商談は本社5階の会議室B; 本社3階の会議室A là nơi tổ chức 研修 — bẫy hoán đổi phòng của hai sự kiện (giữ đúng cặp “sự kiện → phòng”).",
-      "explain_en": "商談は本社5階の会議室B; 本社3階の会議室A is where the 研修 will be held — the trap swapping the rooms of the two events (keep the correct \"event → room\" pairing).",
-      "explain_ja": "商談は本社5階の会議室Bです。本社3階の会議室Aは研修が行われる場所です — 2つの行事の部屋を取り違えるわなです（「行事→部屋」の組み合わせを正しく押さえます）。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "商談の資料について正しいものはどれですか。",
-      "opts": [
-        "27日に渡すことになった",
-        "資料は必要ない",
-        "まだ承認を得ていないので、26日は口頭での説明のみ",
-        "すでに承認を得ている"
-      ],
-      "ans": "3",
-      "trap": "「まだ承認を得ていない」— tài liệu chưa duyệt",
-      "explain": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみ — bẫy まだ〜ていない gắn với hệ quả + ngày cụ thể (26日); đáp án 4 là bẫy “đã xong rồi” mặc định.",
-      "explain_en": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみ — the まだ〜ていない trap tied to a consequence + a specific date (26日); answer 4 is the default \"already done\" trap.",
-      "explain_ja": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみです — まだ〜ていないのわなで、その結果と具体的な日（26日）が結び付いています。答えの4は「もう終わった」という思い込みのわなです。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "大会議室を3日間借りる場合、割引後の利用料はいくらですか。",
-      "opts": [
-        "8万円",
-        "16万円",
-        "21万6千円",
-        "24万円"
-      ],
-      "ans": "3",
-      "trap": "Giá sau giảm 1割 vs giá gốc 3 ngày",
-      "explain": "8万円×3日=24万円, 1割引 → 24×0.9=21万6千円; 24万円 là giá trước giảm; 8万円 là 1 ngày; 16万円 = 8万円×2日.",
-      "explain_en": "8万円×3日=24万円, 1割引 → 24×0.9=21万6千円; 24万円 is the price before the discount; 8万円 is 1 day; 16万円 = 8万円×2日.",
-      "explain_ja": "8万円×3日=24万円、1割引 → 24×0.9=21万6千円です。24万円は割引前の価格、8万円は1日分、16万円 = 8万円×2日です。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "プロジェクター2台と合わせて、合計でいくらになりますか。",
-      "opts": [
-        "23万6千円",
-        "21万6千円",
-        "26万円",
-        "25万6千円"
-      ],
-      "ans": "1",
-      "trap": "Tổng = giá phòng sau giảm + thuê 2 máy chiếu",
-      "explain": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円; 26万円 là 24万円 (chưa giảm) + 2万円; 25万6千円 là cộng trùng 2万円 hai lần.",
-      "explain_en": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円; 26万円 is 24万円 (before discount) + 2万円; 25万6千円 is adding the 2万円 twice.",
-      "explain_ja": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円です。26万円は24万円（割引前）+ 2万円、25万6千円は2万円を2回足した計算です。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "請求書について正しいものはどれですか。",
-      "opts": [
-        "発行しないことになった",
-        "すでに発行した",
-        "利用料と一緒に送った",
-        "まだ発行していないので、ご利用後に発行する"
-      ],
-      "ans": "4",
-      "trap": "「まだ発行していない」— hóa đơn chưa phát hành",
-      "explain": "請求書はまだ発行していませんので、ご利用後に発行いたします — bẫy まだ〜ていない; đáp án 2 là bẫy “đã xong rồi” mặc định.",
-      "explain_en": "請求書はまだ発行していませんので、ご利用後に発行いたします — the まだ〜ていない trap; answer 2 is the default \"already done\" trap.",
-      "explain_ja": "請求書はまだ発行していませんので、ご利用後に発行いたします — まだ〜ていないのわなです。答えの2は「もう終わった」という思い込みのわなです。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "納品日はいつになりましたか。",
-      "opts": [
-        "11月26日木曜日",
-        "11月28日土曜日",
-        "11月27日金曜日",
-        "11月25日水曜日"
-      ],
-      "ans": "3",
-      "trap": "Ngày giao mới trong audio vs ngày cũ trên form",
-      "explain": "納品日 đổi 11月25日水曜日 → 11月27日金曜日; 11月25日 là ngày cũ trên biểu mẫu (audio ghi đè biểu mẫu); 11月26日・11月28日 không được nhắc tới.",
-      "explain_en": "納品日 changes 11月25日水曜日 → 11月27日金曜日; 11月25日 is the old date on the form (the audio overrides the form); 11月26日・11月28日 are not mentioned.",
-      "explain_ja": "納品日は11月25日水曜日 → 11月27日金曜日に変わります。11月25日は書類に書かれた変更前の日です（音声が書類の内容を上書きします）。11月26日・11月28日は触れられていません。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "数量は何台ですか。",
-      "opts": [
-        "25台",
-        "10台",
-        "40台",
-        "20台"
-      ],
-      "ans": "4",
-      "trap": "Số lượng vs số tiền trên form (nhãn số)",
-      "explain": "数量は20台のまま (không đổi); 40 là 金額 (40万円) trên biểu mẫu — bẫy nhãn số: 40 thuộc về 金額, không phải 数量.",
-      "explain_en": "数量は20台のまま (unchanged); 40 is the 金額 (40万円) on the form — the number-label trap: 40 belongs to the 金額, not the 数量.",
-      "explain_ja": "数量は20台のままです（変更なし）。40は書類の金額（40万円）です — 数字のラベルのわなです。40は金額にかかるもので、数量ではありません。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "金額について正しいものはどれですか。",
-      "opts": [
-        "20万円に変更になった",
-        "金額は依頼書に書いていない",
-        "40万円で確定している",
-        "まだ確定していない（見積書はまだ承認を得ていないため）"
-      ],
-      "ans": "4",
-      "trap": "「まだ確定していない」— số tiền chưa chốt dù form ghi 40万円",
-      "explain": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — bẫy まだ〜ていない hai lớp (見積書 chưa duyệt → 金額 chưa chốt); đáp án 3 lấy số 40万円 trên biểu mẫu làm số đã chốt — sai vì trạng thái chưa xác nhận.",
-      "explain_en": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — a two-layer まだ〜ていない trap (見積書 not yet approved → 金額 not yet fixed); answer 3 takes the 40万円 figure on the form as the fixed amount — wrong, because the status is unconfirmed.",
-      "explain_ja": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — まだ〜ていないの二重のわなです（見積書が未承認 → 金額が未確定）。答えの3は書類の40万円を確定した金額としていますが、まだ確認されていない状態なので間違いです。"
-    }
-  ],
-  "instructions": "<li>聴読解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットには読む資料（棒グラフ／価格表／フォーム）と <strong>会話の音声</strong> があり、<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li>セット1は <strong><span class=\"jp\">製品A / 製品B</span> の10–12月の売上棒グラフ</strong>：聞いた瞬間に数字ごとに項目名を書き（A: 320・350・380; B: 210・240・260）、答えを見る前にペアごとに加算しましょう。Bの12月の数字は <span class=\"jp\">見込み</span>（未 <span class=\"jp\">確定</span>）なので、問題2は10月+11月だけを加算することに注意。セット2は <strong>日付の近い2つのイベント</strong>：<span class=\"jp\">研修</span> は日付が変わりますが時刻と部屋は同じ、<span class=\"jp\">商談</span> は元の日付の午後に行われます — 「<span class=\"jp\">研修</span>→11/27（金）10時・3F会議室A」「<span class=\"jp\">商談</span>→11/26（木）15時・5F会議室B」とすぐ書きましょう。セット3は <strong><span class=\"jp\">大会議室</span> のレンタル料金表</strong>：8<span class=\"jp\">万円</span>×3日=24<span class=\"jp\">万円</span> → 1割引 → 21<span class=\"jp\">万</span>6<span class=\"jp\">千円</span> にしてから、<span class=\"jp\">プロジェクター</span> 2<span class=\"jp\">万円</span> を加算します。割引前の価格を加算しないこと。セット4は <strong>ローテーション形式</strong> — <span class=\"jp\">納品依頼書</span> フォーム + 項目を修正する音声：フォームの納品日は音声で変更され、数量はそのまま（<span class=\"jp\">〜のまま</span>）、金額はフォームに数字があっても未 <span class=\"jp\">確定</span> です。</li>\n          <li>4セットすべてに <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題が1問あります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢2つは、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 聴読解 — 第22回 聴読解練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "40分",
-    "format": "棒グラフ · 予定確認 · 料金表 · 納品依頼書"
+  "2": {
+   "title": "セット2 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "状況把握"
   },
-  "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット1 — 聞いた瞬間に数字ごとに項目名を書き（A: 320・350・380; B: 210・240・260）、選択肢を見る前にペアごとに加算しましょう。Bの12月は見込み（未確定）なので、問題2は10月+11月だけを加算することに注意。セット3 — 「8万円×3日=24万円 → 1割引 → 21万6千円」と明記してからプロジェクター2万円を加算しましょう。24万円（割引前）と2万円を加算しないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット2 — イベントを聞いたらすぐ「研修→11/27（金）10時・3F会議室A（日付変更、時刻・部屋は同じ）」「商談→11/26（木）15時・5F会議室B」と書きましょう。選択肢がもう一方のイベントの時刻・部屋を使い回していたら、それは定番の引っかけです。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>第22回の4セットすべてに注意点の問題が1問ずつあります — 問題3（Bの12月は未確定 → 見込み）、問題6（資料は未承認 → 26日は口頭のみ）、問題9（請求書は未発行 → 利用後に発行）、問題12（見積書は未承認 → 金額は未確定）。まだ〜ていない が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。</p>\n          <p><strong>音声がフォームを上書きするテクニック：</strong>セット4 — フォームには納品日11月25日とありますが、音声では11月27日に変更されます。音声が最後に言った数字を取りましょう。音声が「〜のまま」と言った項目はフォームの数字をそのまま使います（数量20台）。音声が未確定と言った項目は、フォームの数字を答えにしません（金額40万円）。</p>",
-  "footerNote": "第22回 — 練習 聴読解：製品A・製品Bの10–12月の売上棒グラフ、同じ日の2つのイベント 研修 + 商談、大会議室 + プロジェクターのレンタル料金表、納品依頼書フォーム + 項目を修正する音声。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第22回の聴読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 注意点をほぼ回避できています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 数字の項目名、イベントの取り違え、未完了の件に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
-    },
-    {
-      "min": 0,
-      "text": "聞き取り＋読み取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
+   "format": "資料聴読解"
+  },
+  "4": {
+   "title": "セット4 — 総合聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
+   "format": "総合聴読解"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "製品Aの10月から12月までの合計はいくらですか。",
+   "opts": [
+    "1,000万円",
+    "1,050万円",
+    "710万円",
+    "1,760万円"
+   ],
+   "ans": "2",
+   "trap": "Tổng của A vs tổng của B vs tổng A+B",
+   "explain": "320+350+380=1,050万円; 710万円 là tổng 製品B (210+240+260); 1,760万円 là tổng A+B; 1,000万円 là số tròn nhiễu.",
+   "explain_en": "320+350+380=1,050万円; 710万円 is the total for 製品B (210+240+260); 1,760万円 is the total for A+B; 1,000万円 is a round-number distractor.",
+   "explain_ja": "320+350+380=1,050万円です。710万円は製品Bの合計（210+240+260）、1,760万円はA+Bの合計、1,000万円は切りのいい数字のひっかけです。",
+   "lines": [
+    "10月から12月までの売上についてご報告します。製品Aの売上は、10月が320万円、11月が350万円、12月が380万円でした。",
+    "製品Bはどうでしたか。",
+    "製品Bは、10月が210万円、11月が240万円、12月が260万円です。ただし、12月の製品Bの数字は、まだ確定していません。見込みの数字です。",
+    "分かりました。では、製品Aの10月から12月までの合計はいくらですか。",
+    "320万円と350万円と380万円で、合計1,050万円です。",
+    "製品Aの10月から12月までの合計はいくらですか。"
+   ],
+   "vi": [
+    "Tôi xin báo cáo về doanh số từ tháng 10 đến tháng 12. Doanh số sản phẩm A: tháng 10 là 320 vạn yên, tháng 11 là 350 vạn yên, tháng 12 là 380 vạn yên.",
+    "Sản phẩm B thì thế nào?",
+    "Sản phẩm B: tháng 10 là 210 vạn yên, tháng 11 là 240 vạn yên, tháng 12 là 260 vạn yên. Tuy nhiên, con số tháng 12 của sản phẩm B vẫn chưa được xác nhận chính thức. Đó là con số dự kiến.",
+    "Tôi hiểu rồi. Vậy tổng doanh số sản phẩm A từ tháng 10 đến tháng 12 là bao nhiêu?",
+    "320 vạn yên cộng 350 vạn yên và 380 vạn yên, tổng cộng là 1.050 vạn yên.",
+    "Tổng doanh số sản phẩm A từ tháng 10 đến tháng 12 là bao nhiêu?"
+   ],
+   "en": [
+    "I would like to report on sales from October to December. Sales of Product A: October was 3,200,000 yen, November was 3,500,000 yen, and December was 3,800,000 yen.",
+    "What about Product B?",
+    "Product B: October was 2,100,000 yen, November was 2,400,000 yen, and December was 2,600,000 yen. However, the December figure for Product B has not yet been officially confirmed. It is a projected figure.",
+    "I understand. Then what is the total sales of Product A from October to December?",
+    "3,200,000 yen plus 3,500,000 yen and 3,800,000 yen, for a total of 10,500,000 yen.",
+    "What is the total sales of Product A from October to December?"
+   ],
+   "ja": [
+    "10月から12月までの売上についてご報告します。製品Aの売上は、10月が320万円、11月が350万円、12月が380万円でした。",
+    "製品Bはどうでしたか。",
+    "製品Bは、10月が210万円、11月が240万円、12月が260万円です。ただし、12月の製品Bの数字は、まだ確定していません。見込みの数字です。",
+    "分かりました。では、製品Aの10月から12月までの合計はいくらですか。",
+    "320万円と350万円と380万円で、合計1,050万円です。",
+    "製品Aの10月から12月までの合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
+   "audio": "assets/day22-q1-v2.mp3"
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "製品Bの10月と11月の合計はいくらですか。",
+   "opts": [
+    "450万円",
+    "710万円",
+    "500万円",
+    "470万円"
+   ],
+   "ans": "1",
+   "trap": "Cộng đúng cặp tháng được hỏi",
+   "explain": "210+240=450万円; 710万円 là tổng 製品B cả quý (kể cả 12月見込み — không phải hai tháng được hỏi); 500万円 là 240+260 (11月+12月, cặp sai); 470万円 là 210+260 (10月+12月, cặp sai).",
+   "explain_en": "210+240=450万円; 710万円 is the total for 製品B for the whole quarter (including the 12月見込み — not the two months asked about); 500万円 is 240+260 (11月+12月, the wrong pair); 470万円 is 210+260 (10月+12月, the wrong pair).",
+   "explain_ja": "210+240=450万円です。710万円は製品Bの四半期全体の合計です（12月の見込みを含む — 質問された2か月ではありません）。500万円は240+260（11月+12月、間違った組み合わせ）、470万円は210+260（10月+12月、間違った組み合わせ）です。",
+   "lines": [
+    "製品Bの売上ですが、10月と11月の合計はいくらですか。",
+    "10月が210万円、11月が240万円ですので、合計450万円です。",
+    "分かりました。450万円ですね。",
+    "製品Bの10月と11月の合計はいくらですか。"
+   ],
+   "vi": [
+    "Về doanh số sản phẩm B, tổng tháng 10 và tháng 11 là bao nhiêu ạ?",
+    "Tháng 10 là 2.100.000 yên, tháng 11 là 2.400.000 yên nên tổng cộng là 4.500.000 yên ạ.",
+    "Tôi hiểu rồi ạ. 4.500.000 yên nhỉ.",
+    "Tổng doanh số sản phẩm B tháng 10 và tháng 11 là bao nhiêu?"
+   ],
+   "en": [
+    "Regarding Product B sales, what is the total for October and November?",
+    "October was 2,100,000 yen and November was 2,400,000 yen, so the total is 4,500,000 yen.",
+    "Understood. 4,500,000 yen.",
+    "What is the total sales of Product B for October and November?"
+   ],
+   "ja": [
+    "製品Bの売上ですが、10月と11月の合計はいくらですか。",
+    "10月が210万円、11月が240万円ですので、合計450万円です。",
+    "分かりました。450万円ですね。",
+    "製品Bの10月と11月の合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
+   "audio": "assets/day22-q2-v2.mp3"
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "12月の製品Bの数字について正しいものはどれですか。",
+   "opts": [
+    "12月の数字はない",
+    "11月の数字と同じだ",
+    "まだ確定していないので、見込みの数字だ",
+    "すでに確定している"
+   ],
+   "ans": "3",
+   "trap": "「まだ確定していない」— số tháng 12 của B chưa chốt",
+   "explain": "12月の製品Bの数字はまだ確定していない、見込みの数字です — bẫy まだ〜ていない: nghe thấy まだ〜ていない thì ghi ngay “CHƯA + hệ quả”; đáp án 4 là bẫy “đã xong rồi” mặc định.",
+   "explain_en": "12月の製品Bの数字はまだ確定していない、見込みの数字です — the まだ〜ていない trap: when you hear まだ〜ていない, immediately note down \"NOT YET + consequence\"; answer 4 is the default \"already done\" trap.",
+   "explain_ja": "12月の製品Bの数字はまだ確定していない、見込みの数字です — まだ〜ていないのわなです。まだ〜ていないと聞いたら、すぐに「まだ〜ていない＋その結果」をメモします。答えの4は「もう終わった」という思い込みのわなです。",
+   "lines": [
+    "12月の製品Bの数字は、もう確定していますか。",
+    "いいえ、まだ確定していません。260万円は見込みの数字です。",
+    "分かりました。確定したら教えてください。",
+    "12月の製品Bの数字について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Con số tháng 12 của sản phẩm B đã chốt chưa ạ?",
+    "Chưa ạ, vẫn chưa chốt ạ. 2.600.000 yên là con số dự kiến ạ.",
+    "Tôi hiểu rồi ạ. Chốt xong xin cho tôi biết ạ.",
+    "Về con số tháng 12 của sản phẩm B, điều nào đúng?"
+   ],
+   "en": [
+    "Has the December figure for Product B been finalised yet?",
+    "No, not yet. The 2,600,000 yen is a projected figure.",
+    "Understood. Please let me know when it is finalised.",
+    "Which statement about the December figure for Product B is correct?"
+   ],
+   "ja": [
+    "12月の製品Bの数字は、もう確定していますか。",
+    "いいえ、まだ確定していません。260万円は見込みの数字です。",
+    "分かりました。確定したら教えてください。",
+    "12月の製品Bの数字について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>棒グラフ：売上（万円）</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">10月</th><th style=\"border:1px solid #999;padding:4px 10px\">11月</th><th style=\"border:1px solid #999;padding:4px 10px\">12月</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品A</td><td style=\"border:1px solid #999;padding:4px 10px\">320</td><td style=\"border:1px solid #999;padding:4px 10px\">350</td><td style=\"border:1px solid #999;padding:4px 10px\">380</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">製品B</td><td style=\"border:1px solid #999;padding:4px 10px\">210</td><td style=\"border:1px solid #999;padding:4px 10px\">240</td><td style=\"border:1px solid #999;padding:4px 10px\">260</td></tr></table></div>",
+   "audio": "assets/day22-q3-v2.mp3"
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "社内研修はいつになりましたか。",
+   "opts": [
+    "11月26日木曜日午前10時",
+    "11月26日木曜日午後3時",
+    "11月27日金曜日午後3時",
+    "11月27日金曜日午前10時"
+   ],
+   "ans": "4",
+   "trap": "Ngày mới của 研修 vs giờ của 商談",
+   "explain": "研修 đổi sang 11月27日金曜日午前10時 (đổi ngày, giữ giờ); 11月26日午前10時 là lịch cũ; 午後3時 là giờ của 商談 cùng ngày cũ — bẫy gắn chéo giờ sự kiện khác.",
+   "explain_en": "研修 moves to 11月27日金曜日午前10時 (date changed, time kept); 11月26日午前10時 is the old schedule; 午後3時 is the time of the 商談 on the same old day — the trap cross-attaching another event's time.",
+   "explain_ja": "研修は11月27日金曜日午前10時に変わります（日は変更、時間はそのまま）。11月26日午前10時は変更前の予定です。午後3時は同じ変更前の日の商談の時間です — 別の行事の時間を結び付けるわなです。",
+   "lines": [
+    "11月26日木曜日の予定を確認します。",
+    "はい。午前10時から社内研修が本社3階の会議室Aでありますね。",
+    "研修は、11月27日金曜日の午前10時に変更になりました。場所は、本社3階の会議室Aのままです。商談は、11月26日木曜日の午後3時から、本社5階の会議室Bで行います。",
+    "分かりました。商談の資料ですが、まだ承認を得ていませんので、26日は口頭での説明のみになりますね。",
+    "はい。よろしくお願いします。",
+    "社内研修はいつになりましたか。"
+   ],
+   "vi": [
+    "Tôi xác nhận lịch ngày thứ Năm 26 tháng 11.",
+    "Vâng. Từ 10 giờ sáng có buổi đào tạo nội bộ tại phòng họp A tầng 3 trụ sở chính phải không ạ.",
+    "Buổi đào tạo đã đổi sang 10 giờ sáng thứ Sáu ngày 27 tháng 11. Địa điểm vẫn là phòng họp A tầng 3 trụ sở chính. Buổi đàm phán thương mại sẽ diễn ra từ 3 giờ chiều thứ Năm ngày 26 tháng 11 tại phòng họp B tầng 5 trụ sở chính.",
+    "Tôi hiểu rồi. Về tài liệu buổi đàm phán, vì vẫn chưa được phê duyệt nên ngày 26 chỉ giải thích bằng miệng thôi phải không ạ.",
+    "Ừ, nhờ em nhé.",
+    "Buổi đào tạo nội bộ đã đổi sang khi nào?"
+   ],
+   "en": [
+    "I will confirm the schedule for Thursday, November 26.",
+    "Yes. There is internal training from 10 a.m. in Meeting Room A on the 3rd floor of the head office, isn't there?",
+    "The training has been changed to 10 a.m. on Friday, November 27. The venue remains Meeting Room A on the 3rd floor of the head office. The business negotiation will be held from 3 p.m. on Thursday, November 26 in Meeting Room B on the 5th floor of the head office.",
+    "I understand. As for the materials for the business negotiation, since they have not yet been approved, on the 26th you will only explain verbally, is that right?",
+    "Yeah, I'm counting on you.",
+    "When has the internal training been changed to?"
+   ],
+   "ja": [
+    "11月26日木曜日の予定を確認します。",
+    "はい。午前10時から社内研修が本社3階の会議室Aでありますね。",
+    "研修は、11月27日金曜日の午前10時に変更になりました。場所は、本社3階の会議室Aのままです。商談は、11月26日木曜日の午後3時から、本社5階の会議室Bで行います。",
+    "分かりました。商談の資料ですが、まだ承認を得ていませんので、26日は口頭での説明のみになりますね。",
+    "はい。よろしくお願いします。",
+    "社内研修はいつになりましたか。"
+   ],
+   "img": "assets/mock7-LR1-Q26-scene.jpg",
+   "audio": "assets/day22-q4-v2.mp3"
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "商談はどこで行われますか。",
+   "opts": [
+    "本社5階の会議室B",
+    "本社3階の会議室A",
+    "本社3階の会議室B",
+    "本社5階の会議室A"
+   ],
+   "ans": "1",
+   "trap": "Phòng của 商談 vs phòng của 研修",
+   "explain": "商談は本社5階の会議室B; 本社3階の会議室A là nơi tổ chức 研修 — bẫy hoán đổi phòng của hai sự kiện (giữ đúng cặp “sự kiện → phòng”).",
+   "explain_en": "商談は本社5階の会議室B; 本社3階の会議室A is where the 研修 will be held — the trap swapping the rooms of the two events (keep the correct \"event → room\" pairing).",
+   "explain_ja": "商談は本社5階の会議室Bです。本社3階の会議室Aは研修が行われる場所です — 2つの行事の部屋を取り違えるわなです（「行事→部屋」の組み合わせを正しく押さえます）。",
+   "lines": [
+    "商談は、どこで行われますか。",
+    "本社5階の会議室Bで行います。研修は3階の会議室Aです。",
+    "分かりました。ありがとうございます。",
+    "商談はどこで行われますか。"
+   ],
+   "vi": [
+    "Buổi đàm phán thương mại diễn ra ở đâu ạ?",
+    "Diễn ra tại phòng họp B tầng 5 trụ sở chính ạ. Buổi đào tạo là phòng họp A tầng 3 ạ.",
+    "Tôi hiểu rồi ạ. Cảm ơn anh/chị ạ.",
+    "Buổi đàm phán thương mại diễn ra ở đâu?"
+   ],
+   "en": [
+    "Where will the business negotiation be held?",
+    "It will be held in Meeting Room B on the 5th floor. The training is in Meeting Room A on the 3rd floor.",
+    "Understood. Thank you.",
+    "Where will the business negotiation be held?"
+   ],
+   "ja": [
+    "商談は、どこで行われますか。",
+    "本社5階の会議室Bで行います。研修は3階の会議室Aです。",
+    "分かりました。ありがとうございます。",
+    "商談はどこで行われますか。"
+   ],
+   "img": "assets/mock7-LR1-Q27-scene.jpg",
+   "audio": "assets/day22-q5-v2.mp3"
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "商談の資料について正しいものはどれですか。",
+   "opts": [
+    "27日に渡すことになった",
+    "資料は必要ない",
+    "まだ承認を得ていないので、26日は口頭での説明のみ",
+    "すでに承認を得ている"
+   ],
+   "ans": "3",
+   "trap": "「まだ承認を得ていない」— tài liệu chưa duyệt",
+   "explain": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみ — bẫy まだ〜ていない gắn với hệ quả + ngày cụ thể (26日); đáp án 4 là bẫy “đã xong rồi” mặc định.",
+   "explain_en": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみ — the まだ〜ていない trap tied to a consequence + a specific date (26日); answer 4 is the default \"already done\" trap.",
+   "explain_ja": "商談の資料はまだ承認を得ていないので、26日は口頭での説明のみです — まだ〜ていないのわなで、その結果と具体的な日（26日）が結び付いています。答えの4は「もう終わった」という思い込みのわなです。",
+   "lines": [
+    "商談の資料は、もう承認を得ていますか。",
+    "いいえ、まだ承認を得ていません。26日は口頭での説明のみになります。",
+    "分かりました。口頭で説明します。",
+    "商談の資料について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Tài liệu buổi đàm phán đã được phê duyệt chưa ạ?",
+    "Chưa ạ, vẫn chưa được phê duyệt ạ. Ngày 26 chỉ giải thích bằng miệng ạ.",
+    "Tôi hiểu rồi ạ. Tôi sẽ giải thích bằng miệng ạ.",
+    "Về tài liệu buổi đàm phán, điều nào đúng?"
+   ],
+   "en": [
+    "Have the negotiation materials been approved yet?",
+    "No, not yet. On the 26th it will be an oral explanation only.",
+    "Understood. I will explain orally.",
+    "Which statement about the negotiation materials is correct?"
+   ],
+   "ja": [
+    "商談の資料は、もう承認を得ていますか。",
+    "いいえ、まだ承認を得ていません。26日は口頭での説明のみになります。",
+    "分かりました。口頭で説明します。",
+    "商談の資料について正しいものはどれですか。"
+   ],
+   "img": "assets/mock7-LR1-Q28-scene.jpg",
+   "audio": "assets/day22-q6-v2.mp3"
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "大会議室を3日間借りる場合、割引後の利用料はいくらですか。",
+   "opts": [
+    "8万円",
+    "16万円",
+    "21万6千円",
+    "24万円"
+   ],
+   "ans": "3",
+   "trap": "Giá sau giảm 1割 vs giá gốc 3 ngày",
+   "explain": "8万円×3日=24万円, 1割引 → 24×0.9=21万6千円; 24万円 là giá trước giảm; 8万円 là 1 ngày; 16万円 = 8万円×2日.",
+   "explain_en": "8万円×3日=24万円, 1割引 → 24×0.9=21万6千円; 24万円 is the price before the discount; 8万円 is 1 day; 16万円 = 8万円×2日.",
+   "explain_ja": "8万円×3日=24万円、1割引 → 24×0.9=21万6千円です。24万円は割引前の価格、8万円は1日分、16万円 = 8万円×2日です。",
+   "lines": [
+    "大会議室の利用についてご連絡します。大会議室を3日間借りたいのですが、利用料はいくらになりますか。",
+    "大会議室は、1日8万円です。3日間ですので、24万円になります。3日以上のご利用ですので、1割引で21万6千円になります。",
+    "プロジェクターも2台お願いします。",
+    "プロジェクターは、1台1万円です。2台で2万円です。合計で23万6千円になります。なお、請求書は、まだ発行していませんので、ご利用後に発行いたします。",
+    "大会議室を3日間借りる場合、割引後の利用料はいくらですか。"
+   ],
+   "vi": [
+    "Tôi liên hệ về việc sử dụng phòng họp lớn. Tôi muốn thuê phòng họp lớn trong 3 ngày, phí sử dụng là bao nhiêu ạ?",
+    "Phòng họp lớn là 80.000 yên một ngày. 3 ngày sẽ là 240.000 yên. Vì sử dụng từ 3 ngày trở lên nên được giảm 10%, còn 216.000 yên.",
+    "Cho tôi thuê thêm 2 máy chiếu nữa.",
+    "Máy chiếu là 10.000 yên một máy. 2 máy là 20.000 yên. Tổng cộng là 236.000 yên. Ngoài ra, hóa đơn vẫn chưa được phát hành nên chúng tôi sẽ phát hành sau khi quý khách sử dụng.",
+    "Nếu thuê phòng họp lớn 3 ngày, phí sau giảm giá là bao nhiêu?"
+   ],
+   "en": [
+    "I'm contacting you about using the large meeting room. I would like to rent the large meeting room for 3 days; how much is the usage fee?",
+    "The large meeting room is 80,000 yen per day. For 3 days it will be 240,000 yen. Since you will use it for 3 days or more, there is a 10% discount, bringing it to 216,000 yen.",
+    "Please let me rent 2 additional projectors as well.",
+    "A projector is 10,000 yen per unit. 2 units are 20,000 yen. The total is 236,000 yen. In addition, the invoice has not yet been issued, so we will issue it after you use the room.",
+    "When renting the large meeting room for 3 days, how much is the fee after discount?"
+   ],
+   "ja": [
+    "大会議室の利用についてご連絡します。大会議室を3日間借りたいのですが、利用料はいくらになりますか。",
+    "大会議室は、1日8万円です。3日間ですので、24万円になります。3日以上のご利用ですので、1割引で21万6千円になります。",
+    "プロジェクターも2台お願いします。",
+    "プロジェクターは、1台1万円です。2台で2万円です。合計で23万6千円になります。なお、請求書は、まだ発行していませんので、ご利用後に発行いたします。",
+    "大会議室を3日間借りる場合、割引後の利用料はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
+   "audio": "assets/day22-q7-v2.mp3"
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "プロジェクター2台と合わせて、合計でいくらになりますか。",
+   "opts": [
+    "23万6千円",
+    "21万6千円",
+    "26万円",
+    "25万6千円"
+   ],
+   "ans": "1",
+   "trap": "Tổng = giá phòng sau giảm + thuê 2 máy chiếu",
+   "explain": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円; 26万円 là 24万円 (chưa giảm) + 2万円; 25万6千円 là cộng trùng 2万円 hai lần.",
+   "explain_en": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円; 26万円 is 24万円 (before discount) + 2万円; 25万6千円 is adding the 2万円 twice.",
+   "explain_ja": "21万6千円 + プロジェクター1万円×2台=2万円 → 23万6千円です。26万円は24万円（割引前）+ 2万円、25万6千円は2万円を2回足した計算です。",
+   "lines": [
+    "プロジェクターを2台借りると、合計でいくらになりますか。",
+    "大会議室は、割引後21万6千円です。プロジェクターは2台で2万円です。合計は23万6千円です。",
+    "分かりました。23万6千円ですね。",
+    "プロジェクター2台と合わせて、合計でいくらになりますか。"
+   ],
+   "vi": [
+    "Nếu thuê thêm 2 máy chiếu, tổng cộng là bao nhiêu ạ?",
+    "Phòng họp lớn sau giảm giá là 216.000 yên, máy chiếu 2 máy là 20.000 yên nên tổng cộng là 236.000 yên ạ.",
+    "Tôi hiểu rồi ạ. 236.000 yên nhỉ.",
+    "Cộng thêm 2 máy chiếu, tổng cộng là bao nhiêu?"
+   ],
+   "en": [
+    "If renting 2 projectors as well, how much is the total?",
+    "The large meeting room after discount is 216,000 yen and 2 projectors are 20,000 yen, so the total is 236,000 yen.",
+    "Understood. 236,000 yen.",
+    "Including 2 projectors, how much is the total?"
+   ],
+   "ja": [
+    "プロジェクターを2台借りると、合計でいくらになりますか。",
+    "大会議室は、割引後21万6千円です。プロジェクターは2台で2万円です。合計は23万6千円です。",
+    "分かりました。23万6千円ですね。",
+    "プロジェクター2台と合わせて、合計でいくらになりますか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
+   "audio": "assets/day22-q8-v2.mp3"
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "請求書について正しいものはどれですか。",
+   "opts": [
+    "発行しないことになった",
+    "すでに発行した",
+    "利用料と一緒に送った",
+    "まだ発行していないので、ご利用後に発行する"
+   ],
+   "ans": "4",
+   "trap": "「まだ発行していない」— hóa đơn chưa phát hành",
+   "explain": "請求書はまだ発行していませんので、ご利用後に発行いたします — bẫy まだ〜ていない; đáp án 2 là bẫy “đã xong rồi” mặc định.",
+   "explain_en": "請求書はまだ発行していませんので、ご利用後に発行いたします — the まだ〜ていない trap; answer 2 is the default \"already done\" trap.",
+   "explain_ja": "請求書はまだ発行していませんので、ご利用後に発行いたします — まだ〜ていないのわなです。答えの2は「もう終わった」という思い込みのわなです。",
+   "lines": [
+    "請求書は、もう発行しましたか。",
+    "いいえ、まだ発行していません。ご利用後に発行いたします。",
+    "分かりました。利用後にお願いします。",
+    "請求書について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Hóa đơn đã phát hành chưa ạ?",
+    "Chưa ạ, vẫn chưa phát hành ạ. Sau khi sử dụng chúng tôi sẽ phát hành ạ.",
+    "Tôi hiểu rồi ạ. Sau khi sử dụng xin nhờ anh/chị ạ.",
+    "Về hóa đơn, điều nào đúng?"
+   ],
+   "en": [
+    "Has the invoice been issued yet?",
+    "No, not yet. We will issue it after use.",
+    "Understood. Please issue it after use.",
+    "Which statement about the invoice is correct?"
+   ],
+   "ja": [
+    "請求書は、もう発行しましたか。",
+    "いいえ、まだ発行していません。ご利用後に発行いたします。",
+    "分かりました。利用後にお願いします。",
+    "請求書について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>料金表 — 会議室利用料</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">大会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 8万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">中会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 5万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">小会議室</td><td style=\"border:1px solid #999;padding:4px 10px\">1日 3万円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プロジェクター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 1万円</td></tr></table><p style=\"margin:8px 0 0\">※3日以上利用の場合、利用料が1割引になります。</p></div>",
+   "audio": "assets/day22-q9-v2.mp3"
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "納品日はいつになりましたか。",
+   "opts": [
+    "11月26日木曜日",
+    "11月28日土曜日",
+    "11月27日金曜日",
+    "11月25日水曜日"
+   ],
+   "ans": "3",
+   "trap": "Ngày giao mới trong audio vs ngày cũ trên form",
+   "explain": "納品日 đổi 11月25日水曜日 → 11月27日金曜日; 11月25日 là ngày cũ trên biểu mẫu (audio ghi đè biểu mẫu); 11月26日・11月28日 không được nhắc tới.",
+   "explain_en": "納品日 changes 11月25日水曜日 → 11月27日金曜日; 11月25日 is the old date on the form (the audio overrides the form); 11月26日・11月28日 are not mentioned.",
+   "explain_ja": "納品日は11月25日水曜日 → 11月27日金曜日に変わります。11月25日は書類に書かれた変更前の日です（音声が書類の内容を上書きします）。11月26日・11月28日は触れられていません。",
+   "lines": [
+    "納品依頼書の件でご連絡します。納品日ですが、11月25日水曜日から11月27日金曜日に変更になりました。",
+    "分かりました。11月27日金曜日ですね。数量は20台のままでよろしいでしょうか。",
+    "はい。数量は20台のままです。なお、金額ですが、見積書はまだお客様の承認を得ていませんので、金額はまだ確定していません。",
+    "承知しました。",
+    "納品日はいつになりましたか。"
+   ],
+   "vi": [
+    "Tôi liên hệ về phiếu yêu cầu giao hàng. Ngày giao hàng đã đổi từ thứ Tư ngày 25 tháng 11 sang thứ Sáu ngày 27 tháng 11.",
+    "Tôi hiểu rồi. Là thứ Sáu ngày 27 tháng 11 phải không ạ. Số lượng vẫn giữ nguyên 20 chiếc phải không ạ?",
+    "Đúng vậy. Số lượng vẫn là 20 chiếc. Ngoài ra, về số tiền, vì bản báo giá vẫn chưa được khách hàng phê duyệt nên số tiền vẫn chưa được xác nhận chính thức.",
+    "Tôi đã rõ.",
+    "Ngày giao hàng đã đổi sang khi nào?"
+   ],
+   "en": [
+    "I'm contacting you about the delivery request form. The delivery date has been changed from Wednesday, November 25 to Friday, November 27.",
+    "I understand. It's Friday, November 27, isn't it? The quantity remains 20 units, doesn't it?",
+    "That's right. The quantity is still 20 units. In addition, regarding the amount, since the quotation has not yet been approved by the customer, the amount has not yet been officially confirmed.",
+    "Understood.",
+    "When has the delivery date been changed to?"
+   ],
+   "ja": [
+    "納品依頼書の件でご連絡します。納品日ですが、11月25日水曜日から11月27日金曜日に変更になりました。",
+    "分かりました。11月27日金曜日ですね。数量は20台のままでよろしいでしょうか。",
+    "はい。数量は20台のままです。なお、金額ですが、見積書はまだお客様の承認を得ていませんので、金額はまだ確定していません。",
+    "承知しました。",
+    "納品日はいつになりましたか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
+   "audio": "assets/day22-q10-v2.mp3"
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "数量は何台ですか。",
+   "opts": [
+    "25台",
+    "10台",
+    "40台",
+    "20台"
+   ],
+   "ans": "4",
+   "trap": "Số lượng vs số tiền trên form (nhãn số)",
+   "explain": "数量は20台のまま (không đổi); 40 là 金額 (40万円) trên biểu mẫu — bẫy nhãn số: 40 thuộc về 金額, không phải 数量.",
+   "explain_en": "数量は20台のまま (unchanged); 40 is the 金額 (40万円) on the form — the number-label trap: 40 belongs to the 金額, not the 数量.",
+   "explain_ja": "数量は20台のままです（変更なし）。40は書類の金額（40万円）です — 数字のラベルのわなです。40は金額にかかるもので、数量ではありません。",
+   "lines": [
+    "納品の数量は、何台ですか。",
+    "数量は20台のままです。変更はありません。",
+    "分かりました。20台ですね。",
+    "数量は何台ですか。"
+   ],
+   "vi": [
+    "Số lượng giao hàng là bao nhiêu máy ạ?",
+    "Số lượng vẫn là 20 máy ạ. Không thay đổi ạ.",
+    "Tôi hiểu rồi ạ. 20 máy nhỉ.",
+    "Số lượng là bao nhiêu máy?"
+   ],
+   "en": [
+    "How many units is the delivery quantity?",
+    "The quantity remains 20 units. There is no change.",
+    "Understood. 20 units.",
+    "How many units is the quantity?"
+   ],
+   "ja": [
+    "納品の数量は、何台ですか。",
+    "数量は20台のままです。変更はありません。",
+    "分かりました。20台ですね。",
+    "数量は何台ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
+   "audio": "assets/day22-q11-v2.mp3"
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "金額について正しいものはどれですか。",
+   "opts": [
+    "20万円に変更になった",
+    "金額は依頼書に書いていない",
+    "40万円で確定している",
+    "まだ確定していない（見積書はまだ承認を得ていないため）"
+   ],
+   "ans": "4",
+   "trap": "「まだ確定していない」— số tiền chưa chốt dù form ghi 40万円",
+   "explain": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — bẫy まだ〜ていない hai lớp (見積書 chưa duyệt → 金額 chưa chốt); đáp án 3 lấy số 40万円 trên biểu mẫu làm số đã chốt — sai vì trạng thái chưa xác nhận.",
+   "explain_en": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — a two-layer まだ〜ていない trap (見積書 not yet approved → 金額 not yet fixed); answer 3 takes the 40万円 figure on the form as the fixed amount — wrong, because the status is unconfirmed.",
+   "explain_ja": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していない — まだ〜ていないの二重のわなです（見積書が未承認 → 金額が未確定）。答えの3は書類の40万円を確定した金額としていますが、まだ確認されていない状態なので間違いです。",
+   "lines": [
+    "納品の金額は、もう確定していますか。",
+    "いいえ、まだ確定していません。見積書はまだお客様の承認を得ていないためです。",
+    "承知しました。承認してから連絡します。",
+    "金額について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Số tiền giao hàng đã chốt chưa ạ?",
+    "Chưa ạ, vẫn chưa chốt ạ. Vì báo giá vẫn chưa được quý khách phê duyệt ạ.",
+    "Tôi hiểu rồi ạ. Tôi sẽ liên lạc sau khi phê duyệt ạ.",
+    "Về số tiền, điều nào đúng?"
+   ],
+   "en": [
+    "Has the delivery amount been finalised yet?",
+    "No, not yet. Because the quotation has not yet been approved by you.",
+    "Understood. I will contact you after approving it.",
+    "Which statement about the amount is correct?"
+   ],
+   "ja": [
+    "納品の金額は、もう確定していますか。",
+    "いいえ、まだ確定していません。見積書はまだお客様の承認を得ていないためです。",
+    "承知しました。承認してから連絡します。",
+    "金額について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>納品依頼書</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><td style=\"border:1px solid #999;padding:4px 10px\">商品名</td><td style=\"border:1px solid #999;padding:4px 10px\">プリンター PX-200</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">数量</td><td style=\"border:1px solid #999;padding:4px 10px\">20台</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品日</td><td style=\"border:1px solid #999;padding:4px 10px\">11月25日水曜日</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">納品先</td><td style=\"border:1px solid #999;padding:4px 10px\">大阪支店</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">金額</td><td style=\"border:1px solid #999;padding:4px 10px\">40万円</td></tr></table></div>",
+   "audio": "assets/day22-q12-v2.mp3"
+  }
+ ],
+ "instructions": "<li>聴読解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットには読む資料（棒グラフ／価格表／フォーム）と <strong>会話の音声</strong> があり、<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。</li>\n          <li>セット1は <strong><span class=\"jp\">製品A / 製品B</span> の10–12月の売上棒グラフ</strong>：聞いた瞬間に数字ごとに項目名を書き（A: 320・350・380; B: 210・240・260）、答えを見る前にペアごとに加算しましょう。Bの12月の数字は <span class=\"jp\">見込み</span>（未 <span class=\"jp\">確定</span>）なので、問題2は10月+11月だけを加算することに注意。セット2は <strong>日付の近い2つのイベント</strong>：<span class=\"jp\">研修</span> は日付が変わりますが時刻と部屋は同じ、<span class=\"jp\">商談</span> は元の日付の午後に行われます — 「<span class=\"jp\">研修</span>→11/27（金）10時・3F会議室A」「<span class=\"jp\">商談</span>→11/26（木）15時・5F会議室B」とすぐ書きましょう。セット3は <strong><span class=\"jp\">大会議室</span> のレンタル料金表</strong>：8<span class=\"jp\">万円</span>×3日=24<span class=\"jp\">万円</span> → 1割引 → 21<span class=\"jp\">万</span>6<span class=\"jp\">千円</span> にしてから、<span class=\"jp\">プロジェクター</span> 2<span class=\"jp\">万円</span> を加算します。割引前の価格を加算しないこと。セット4は <strong>ローテーション形式</strong> — <span class=\"jp\">納品依頼書</span> フォーム + 項目を修正する音声：フォームの納品日は音声で変更され、数量はそのまま（<span class=\"jp\">〜のまま</span>）、金額はフォームに数字があっても未 <span class=\"jp\">確定</span> です。</li>\n          <li>4セットすべてに <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題が1問あります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢2つは、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴読解 — 第22回 聴読解練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "40分",
+  "format": "棒グラフ · 予定確認 · 料金表 · 納品依頼書"
+ },
+ "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット1 — 聞いた瞬間に数字ごとに項目名を書き（A: 320・350・380; B: 210・240・260）、選択肢を見る前にペアごとに加算しましょう。Bの12月は見込み（未確定）なので、問題2は10月+11月だけを加算することに注意。セット3 — 「8万円×3日=24万円 → 1割引 → 21万6千円」と明記してからプロジェクター2万円を加算しましょう。24万円（割引前）と2万円を加算しないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット2 — イベントを聞いたらすぐ「研修→11/27（金）10時・3F会議室A（日付変更、時刻・部屋は同じ）」「商談→11/26（木）15時・5F会議室B」と書きましょう。選択肢がもう一方のイベントの時刻・部屋を使い回していたら、それは定番の引っかけです。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>第22回の4セットすべてに注意点の問題が1問ずつあります — 問題3（Bの12月は未確定 → 見込み）、問題6（資料は未承認 → 26日は口頭のみ）、問題9（請求書は未発行 → 利用後に発行）、問題12（見積書は未承認 → 金額は未確定）。まだ〜ていない が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。</p>\n          <p><strong>音声がフォームを上書きするテクニック：</strong>セット4 — フォームには納品日11月25日とありますが、音声では11月27日に変更されます。音声が最後に言った数字を取りましょう。音声が「〜のまま」と言った項目はフォームの数字をそのまま使います（数量20台）。音声が未確定と言った項目は、フォームの数字を答えにしません（金額40万円）。</p>",
+ "footerNote": "第22回 — 練習 聴読解：製品A・製品Bの10–12月の売上棒グラフ、同じ日の2つのイベント 研修 + 商談、大会議室 + プロジェクターのレンタル料金表、納品依頼書フォーム + 項目を修正する音声。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第22回の聴読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 注意点をほぼ回避できています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数字の項目名、イベントの取り違え、未完了の件に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
+  },
+  {
+   "min": 0,
+   "text": "聞き取り＋読み取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "来場者数が多かったのは、どちらですか。",
+   "opts": [
+    "土曜日",
+    "日曜日",
+    "同じだった",
+    "分からない"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — Chủ Nhật 150 người, đông hơn thứ Bảy 120 người.",
+   "explain_en": "Answer 2 — Sunday had 150 visitors, more than Saturday's 120.",
+   "explain_ja": "答えは2です。日曜日は150人で、土曜日より多かったです。",
+   "lines": [
+    "週末の来場者数について報告します。土曜日は120人、日曜日は150人でした。",
+    "分かりました。日曜日のほうが多かったんですね。",
+    "来場者数が多かったのは、どちらですか。",
+    "1。",
+    "土曜日",
+    "2。",
+    "日曜日",
+    "3。",
+    "同じだった",
+    "4。",
+    "分からない",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Tôi báo cáo về số khách cuối tuần ạ. Thứ Bảy là 120 người, Chủ Nhật là 150 người ạ.",
+    "Tôi hiểu rồi. Chủ Nhật đông hơn nhỉ.",
+    "Số khách đông hơn là ngày nào?",
+    "1.",
+    "Thứ Bảy",
+    "2.",
+    "Chủ Nhật",
+    "3.",
+    "Bằng nhau",
+    "4.",
+    "Không biết",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "I will report on weekend visitor numbers. Saturday was 120 people and Sunday was 150 people.",
+    "Understood. Sunday had more visitors.",
+    "Which day had more visitors?",
+    "1.",
+    "Saturday",
+    "2.",
+    "Sunday",
+    "3.",
+    "The same",
+    "4.",
+    "Not known",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "週末の来場者数について報告します。土曜日は120人、日曜日は150人でした。",
+    "分かりました。日曜日のほうが多かったんですね。",
+    "来場者数が多かったのは、どちらですか。",
+    "1。",
+    "土曜日",
+    "2。",
+    "日曜日",
+    "3。",
+    "同じだった",
+    "4。",
+    "分からない",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>来場者数の表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\"></th><th style=\"border:1px solid #999;padding:4px 10px\">土曜日</th><th style=\"border:1px solid #999;padding:4px 10px\">日曜日</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">来場者数</td><td style=\"border:1px solid #999;padding:4px 10px\">120人</td><td style=\"border:1px solid #999;padding:4px 10px\">150人</td></tr></table></div>",
+   "audio": "assets/day22-ren1.mp3"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "社員はこのあと何をしますか。",
+   "opts": [
+    "担当者に電話で確認する",
+    "会議を中止する",
+    "資料を印刷する",
+    "家に帰る"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — tài liệu chưa đến nên gọi điện xác nhận với người phụ trách.",
+   "explain_en": "Answer 1 — the materials have not arrived, so the employee calls the person in charge.",
+   "explain_ja": "答えは1です。担当者に電話で確認します。",
+   "lines": [
+    "課長、明日の会議の資料が、まだ届いていません。",
+    "そうか。では、担当者に電話で確認してくれるかな。",
+    "かしこまりました。すぐ電話します。",
+    "社員はこのあと何をしますか。",
+    "1。",
+    "担当者に電話で確認する",
+    "2。",
+    "会議を中止する",
+    "3。",
+    "資料を印刷する",
+    "4。",
+    "家に帰る",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Trưởng phòng, tài liệu họp ngày mai vẫn chưa đến ạ.",
+    "Vậy à. Thế thì em gọi điện xác nhận với người phụ trách giúp anh nhé?",
+    "Em đã rõ ạ. Em sẽ gọi ngay ạ.",
+    "Nhân viên sau đó sẽ làm gì?",
+    "1.",
+    "Gọi điện xác nhận với người phụ trách",
+    "2.",
+    "Hủy cuộc họp",
+    "3.",
+    "In tài liệu",
+    "4.",
+    "Về nhà",
+    "Đáp án đúng là số 1.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Manager, the materials for tomorrow's meeting have not arrived yet.",
+    "I see. Then could you call the person in charge to check?",
+    "Certainly. I will call right away.",
+    "What will the employee do next?",
+    "1.",
+    "Call the person in charge to check",
+    "2.",
+    "Cancel the meeting",
+    "3.",
+    "Print the materials",
+    "4.",
+    "Go home",
+    "The correct answer is number 1.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "課長、明日の会議の資料が、まだ届いていません。",
+    "そうか。では、担当者に電話で確認してくれるかな。",
+    "かしこまりました。すぐ電話します。",
+    "社員はこのあと何をしますか。",
+    "1。",
+    "担当者に電話で確認する",
+    "2。",
+    "会議を中止する",
+    "3。",
+    "資料を印刷する",
+    "4。",
+    "家に帰る",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "img": "assets/mock9-LR1-renshu-scene.jpg",
+   "audio": "assets/day22-ren2.mp3"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "カラーコピーを10枚すると、料金はいくらですか。",
+   "opts": [
+    "100円",
+    "500円",
+    "50円",
+    "1,000円"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — 50 yên × 10 tờ = 500 yên.",
+   "explain_en": "Answer 2 — 50 yen × 10 sheets = 500 yen.",
+   "explain_ja": "答えは2です。50円×10枚で500円です。",
+   "lines": [
+    "カラーコピーを10枚お願いしたいのですが、料金はいくらですか。",
+    "カラーは1枚50円ですので、10枚で500円です。",
+    "カラーコピーを10枚すると、料金はいくらですか。",
+    "1。",
+    "100円",
+    "2。",
+    "500円",
+    "3。",
+    "50円",
+    "4。",
+    "1,000円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Tôi muốn photocopy màu 10 tờ, phí là bao nhiêu ạ?",
+    "Màu là 50 yên một tờ nên 10 tờ là 500 yên ạ.",
+    "Photocopy màu 10 tờ thì phí là bao nhiêu?",
+    "1.",
+    "100 yên",
+    "2.",
+    "500 yên",
+    "3.",
+    "50 yên",
+    "4.",
+    "1.000 yên",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "I would like 10 colour copies. How much is the fee?",
+    "Colour is 50 yen per sheet, so 10 sheets are 500 yen.",
+    "How much is it for 10 colour copies?",
+    "1.",
+    "100 yen",
+    "2.",
+    "500 yen",
+    "3.",
+    "50 yen",
+    "4.",
+    "1,000 yen",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "カラーコピーを10枚お願いしたいのですが、料金はいくらですか。",
+    "カラーは1枚50円ですので、10枚で500円です。",
+    "カラーコピーを10枚すると、料金はいくらですか。",
+    "1。",
+    "100円",
+    "2。",
+    "500円",
+    "3。",
+    "50円",
+    "4。",
+    "1,000円",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>コピー料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">種類</th><th style=\"border:1px solid #999;padding:4px 10px\">1枚の料金</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">白黒</td><td style=\"border:1px solid #999;padding:4px 10px\">10円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">カラー</td><td style=\"border:1px solid #999;padding:4px 10px\">50円</td></tr></table></div>",
+   "audio": "assets/day22-ren3.mp3"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "参加者は、研修に何を持っていかなければなりませんか。",
+   "opts": [
+    "筆記用具",
+    "資料",
+    "昼食",
+    "名刺"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — email/memo yêu cầu mang dụng cụ viết; tài liệu được phát tại địa điểm.",
+   "explain_en": "Answer 1 — participants must bring writing materials; materials are handed out there.",
+   "explain_ja": "答えは1です。筆記用具を持ってくるよう書かれています。",
+   "lines": [
+    "来週の研修ですが、会場は本社2階の研修室ですね。",
+    "はい。参加者には、筆記用具を持ってくるよう伝えてください。資料はこちらで配ります。",
+    "参加者は、研修に何を持っていかなければなりませんか。",
+    "1。",
+    "筆記用具",
+    "2。",
+    "資料",
+    "3。",
+    "昼食",
+    "4。",
+    "名刺",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Về buổi đào tạo tuần tới, địa điểm là phòng đào tạo tầng 2 trụ sở chính đúng không ạ?",
+    "Vâng. Hãy báo người tham dự mang theo dụng cụ viết nhé. Tài liệu chúng tôi sẽ phát tại đây ạ.",
+    "Người tham dự phải mang gì đến buổi đào tạo?",
+    "1.",
+    "Dụng cụ viết",
+    "2.",
+    "Tài liệu",
+    "3.",
+    "Bữa trưa",
+    "4.",
+    "Danh thiếp",
+    "Đáp án đúng là số 1.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "About next week's training, the venue is the training room on the 2nd floor, right?",
+    "Yes. Please tell participants to bring writing materials. We will hand out materials here.",
+    "What must participants bring to the training?",
+    "1.",
+    "Writing materials",
+    "2.",
+    "Materials",
+    "3.",
+    "Lunch",
+    "4.",
+    "Business cards",
+    "The correct answer is number 1.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "来週の研修ですが、会場は本社2階の研修室ですね。",
+    "はい。参加者には、筆記用具を持ってくるよう伝えてください。資料はこちらで配ります。",
+    "参加者は、研修に何を持っていかなければなりませんか。",
+    "1。",
+    "筆記用具",
+    "2。",
+    "資料",
+    "3。",
+    "昼食",
+    "4。",
+    "名刺",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：研修会場の変更について</strong><p style=\"margin-top:8px\">来週の研修は、本社2階の研修室で行います。資料は当日、会場で配ります。</p><p style=\"margin-top:10px\"><strong>メモ</strong></p><ul style=\"margin-top:4px\"><li>参加者は筆記用具を持ってくる。</li><li>昼食は各自で用意する。</li></ul></div>",
+   "audio": "assets/day22-ren4.mp3"
+  }
+ ]
 }
