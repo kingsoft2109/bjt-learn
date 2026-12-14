@@ -1,266 +1,560 @@
 {
-  "id": "day6",
-  "type": "dokkai",
-  "title": "第6回 — 練習 <span class=\"jp\">読解</span>",
-  "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年10月30日（金）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — メール：研修日程の変更",
-      "desc": "新入社員の研修日変更を知らせるメール。",
-      "subject": "件名：新入社員研修の日程変更について",
-      "body": "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
-    },
-    "2": {
-      "title": "セット2 — お知らせ：新しい経費精算ルール",
-      "desc": "11月1日から経費精算ルールが変わるお知らせ。",
-      "subject": "経費精算ルールの変更について（11月1日から）",
-      "body": "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
-    },
-    "3": {
-      "title": "セット3 — 議事録：発売新商品",
-      "desc": "新製品Xの発売日についての会議の議事録。",
-      "subject": "議事録：新商品Xの発売について",
-      "body": "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
-    },
-    "4": {
-      "title": "セット4 — 長文報告書：第3四半期営業報告",
-      "desc": "第3四半期（7〜9月）の売上報告 — 数字が多いので、数字ごとに項目名をメモに書いてから加算しましょう。",
-      "subject": "第3四半期（7〜9月）営業報告",
-      "body": "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
-    }
+ "id": "day6",
+ "type": "dokkai",
+ "title": "第6回 — 練習 <span class=\"jp\">読解</span>",
+ "subtitle": "4テキスト · 12問 · 読解のみ、音声なし · 2026年10月30日（金）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "件名：新入社員研修の日程変更について",
+   "body": "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部",
+   "format": "総合読解"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "研修はいつ行われますか。",
-      "opts": [
-        "11月10日",
-        "11月17日10時から",
-        "11月13日",
-        "11月14日"
-      ],
-      "ans": "2",
-      "trap": "Ngày mới vs ngày cũ đã đổi",
-      "explain": "Lịch mới là 11月17日（火）10時；11月10日 là lịch cũ đã đổi, 11月13日 là hạn liên hệ khi không tham dự.",
-      "explain_en": "The new schedule is 11月17日（火）10時; 11月10日 is the old schedule that was changed, 11月13日 is the deadline to contact them if you cannot attend.",
-      "explain_ja": "新しい予定は11月17日（火）10時です。11月10日は変更された古い予定、11月13日は参加できない場合の連絡期限です。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "資料の提出について正しいものはどれですか。",
-      "opts": [
-        "研修当日に提出する",
-        "提出は不要になった",
-        "11月10日までに提出する",
-        "新しい日程の3日前までに人事部へ提出する"
-      ],
-      "ans": "4",
-      "trap": "Hạn nộp = 3 ngày trước ngày mới",
-      "explain": "資料は研修の3日前までに人事部へ提出；資料 đã nộp cho lịch cũ vẫn dùng được, không phải nộp lại.",
-      "explain_en": "資料は研修の3日前までに人事部へ提出; the materials submitted for the old schedule can still be used, they do not need to be submitted again.",
-      "explain_ja": "資料は研修の3日前までに人事部へ提出します。古い予定のために提出した資料はそのまま使えるので、提出し直す必要はありません。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "参加できない場合、どうすればよいですか。",
-      "opts": [
-        "11月13日（金）までに人事部へ連絡する",
-        "11月17日までに講師へ連絡する",
-        "連絡は不要だ",
-        "会場を変更する"
-      ],
-      "ans": "1",
-      "trap": "Không tham dự → liên hệ人事部 trước 11月13日",
-      "explain": "参加できない方は11月13日（金）までに人事部まで連絡.",
-      "explain_en": "参加できない方は11月13日（金）までに人事部まで連絡 — Anyone who cannot attend should contact the HR department by 11月13日（金）.",
-      "explain_ja": "参加できない方は11月13日（金）までに人事部まで連絡。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "タクシーの利用について正しいものはどれですか。",
-      "opts": [
-        "自由に利用できる",
-        "精算できない",
-        "事前に申請が必要だ",
-        "上限は5,000円だ"
-      ],
-      "ans": "3",
-      "trap": "Taxi cần申請 trước (ただし)",
-      "explain": "タクシーは事前の申請が必要；交通費 nói chung mới là 実費精算.",
-      "explain_en": "タクシーは事前の申請が必要; general transportation expenses are the ones settled at actual cost (実費精算).",
-      "explain_ja": "タクシーは事前の申請が必要です。交通費全般が対象なのは実費精算の方です。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "飲食費が1回6,000円の場合、必要なものはどれですか。",
-      "opts": [
-        "領収書と参加者名簿の両方",
-        "領収書のみ",
-        "参加者名簿のみ",
-        "事前申請書"
-      ],
-      "ans": "1",
-      "trap": "Vượt 5,000円 → cần cả hai giấy tờ",
-      "explain": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要；6,000円 đã vượt ngưỡng.",
-      "explain_en": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要; 6,000円 has already exceeded the threshold.",
-      "explain_ja": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要です。6,000円はすでにその基準を超えています。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "精算書の提出期限はいつですか。",
-      "opts": [
-        "出張の前日まで",
-        "出張月の月末まで",
-        "出張終了後1か月以内",
-        "出張終了後2週間以内に経理部へ提出する"
-      ],
-      "ans": "4",
-      "trap": "Hạn nộp精算書 = 2 tuần sau chuyến đi",
-      "explain": "精算書は出張終了後2週間以内に経理部へ提出；không có領収書 thì không được精算.",
-      "explain_en": "精算書は出張終了後2週間以内に経理部へ提出; without a 領収書, expenses cannot be reimbursed (精算).",
-      "explain_ja": "精算書は出張終了後2週間以内に経理部へ提出します。領収書がない場合は精算できません。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "新商品Xの発売予定日はいつですか。",
-      "opts": [
-        "10月28日",
-        "12月1日",
-        "来年1月",
-        "まだ決まっていない"
-      ],
-      "ans": "2",
-      "trap": "Ngày họp vs ngày phát hành",
-      "explain": "発売日は12月1日を予定；10月28日 là ngày họp, 来年1月 là thời điểm検討関西.",
-      "explain_en": "発売日は12月1日を予定; 10月28日 is the meeting date, 来年1月 is when 関西 will be considered.",
-      "explain_ja": "発売日は12月1日を予定しています。10月28日は会議の日、来年1月は関西について検討する時期です。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "パッケージデザインについて正しいものはどれですか。",
-      "opts": [
-        "すでに最終承認を受けている",
-        "発売後に決めることになった",
-        "まだ最終承認を受けていない",
-        "広報部が承認した"
-      ],
-      "ans": "3",
-      "trap": "「まだ〜ていない」— chưa được duyệt cuối",
-      "explain": "パッケージデザインはまだ最終承認を受けていない；chỉ khi承認が得られ次第広報部 mới作成発表資料.",
-      "explain_en": "パッケージデザインはまだ最終承認を受けていない; only 承認が得られ次第 will 広報部 create the announcement materials.",
-      "explain_ja": "パッケージデザインはまだ最終承認を受けていません。承認が得られ次第、広報部が発表資料を作成します。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "販売地域について正しいものはどれですか。",
-      "opts": [
-        "まず関東のみ",
-        "全国同時",
-        "関西のみ",
-        "関東と関西同時"
-      ],
-      "ans": "1",
-      "trap": "Trước mắt chỉ関東；関西 mới là検討",
-      "explain": "まず関東のみ；関西は来年1月以降に検討, không phải bán đồng thời.",
-      "explain_en": "まず関東のみ; 関西は来年1月以降に検討 — it will not be sold at the same time.",
-      "explain_ja": "まず関東のみです。関西は来年1月以降に検討されるため、同時発売ではありません。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "第3四半期の売上合計はいくらですか。",
-      "opts": [
-        "1,150万円",
-        "1,210万円",
-        "1,300万円",
-        "1,260万円"
-      ],
-      "ans": "4",
-      "trap": "Cộng 3 tháng của quý 3 (420+380+460)",
-      "explain": "420 + 380 + 460 = 1,260万円；1,150万円 là quý trước, không phải quý 3.",
-      "explain_en": "420 + 380 + 460 = 1,260万円; 1,150万円 is the previous quarter, not Q3.",
-      "explain_ja": "420 + 380 + 460 = 1,260万円です。1,150万円は前四半期であり、第3四半期ではありません。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "地域別について正しいものはどれですか。",
-      "opts": [
-        "関西が最も大きい",
-        "九州は前四半期より50万円増加した",
-        "関東は300万円だった",
-        "九州が最も大きい"
-      ],
-      "ans": "2",
-      "trap": "Gắn đúng số với đúng khu vực",
-      "explain": "九州 tăng 50万円 so với quý trước；lớn nhất là関東580万円, 300万円 là九州.",
-      "explain_en": "九州 increased by 50万円 compared with the previous quarter; the largest is 関東 at 580万円, and 300万円 is 九州.",
-      "explain_ja": "九州は前四半期より50万円増えました。最も大きいのは関東の580万円で、300万円は九州です。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "来期の売上見込みについて正しいものはどれですか。",
-      "opts": [
-        "関西の新店舗計画を売上見込みに含めている",
-        "九州の新規開拓は来期の重点ではない",
-        "関西の新店舗計画はまだ承認を得ていないので、売上見込みに含めていない",
-        "営業担当の追加は関西である"
-      ],
-      "ans": "3",
-      "trap": "「まだ承認を得ていないため含めていない」",
-      "explain": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない；営業担当追加 là九州, 重点 gồm九州の新規開拓.",
-      "explain_en": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない; the additional sales staff is for 九州, and the focus includes 九州の新規開拓.",
-      "explain_ja": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていません。営業担当の追加は九州であり、重点には九州の新規開拓が含まれます。"
-    }
-  ],
-  "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4テキスト</strong> で、各テキストに問題が3問あり、<strong>テキストの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は <span class=\"jp\">研修</span> の日程変更のメール、セット2は新しい <span class=\"jp\">経費精算</span> ルールのお知らせ、セット3は新製品の発売日についての <span class=\"jp\">議事録</span>、セット4はローテーション形式：<span class=\"jp\">長文報告書</span> — 加算と照合が必要な数字の多い第3四半期の売上報告書です。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答えとベトナム語の解説は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 読解 — 第6回 練習",
-    "questionInfo": "12問 · 4テキスト",
-    "time": "約40分",
-    "format": "メール · お知らせ · 議事録 · 長文報告書"
+  "2": {
+   "title": "セット2 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "経費精算ルールの変更について（11月1日から）",
+   "body": "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部",
+   "format": "総合読解"
   },
-  "tips": "",
-  "footerNote": "第6回 — 練習 読解：メール、お知らせ、議事録、長文報告書。音声はありません。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 詳細と数値をしっかり読めています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 日時、条件、数値に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 解説と一緒にテキストを1つずつ読み直しましょう"
-    },
-    {
-      "min": 0,
-      "text": "詳細の読み方を復習しましょう — 下の各問題の解説をご覧ください"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "議事録：新商品Xの発売について",
+   "body": "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。",
+   "format": "総合読解"
+  },
+  "4": {
+   "title": "セット4 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "subject": "第3四半期（7〜9月）営業報告",
+   "body": "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。",
+   "format": "総合読解"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "研修はいつ行われますか。",
+   "opts": [
+    "11月10日",
+    "11月17日10時から",
+    "11月13日",
+    "11月14日"
+   ],
+   "ans": "2",
+   "trap": "Ngày mới vs ngày cũ đã đổi",
+   "explain": "Lịch mới là 11月17日（火）10時；11月10日 là lịch cũ đã đổi, 11月13日 là hạn liên hệ khi không tham dự.",
+   "explain_en": "The new schedule is 11月17日（火）10時; 11月10日 is the old schedule that was changed, 11月13日 is the deadline to contact them if you cannot attend.",
+   "explain_ja": "新しい予定は11月17日（火）10時です。11月10日は変更された古い予定、11月13日は参加できない場合の連絡期限です。",
+   "subject": "件名：新入社員研修の日程変更について",
+   "body": "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部",
+   "lines": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ],
+   "vi": [
+    "Kính gửi mọi người. Buổi đào tạo nhân viên mới dự kiến ngày 10 tháng 11 (thứ Ba), do giảng viên bận nên đổi sang ngày 17 tháng 11 (thứ Ba) từ 10 giờ. Địa điểm vẫn là phòng họp tầng 3 trụ sở chính. Ngoài ra, hãy nộp tài liệu cho phòng Nhân sự trước buổi đào tạo 3 ngày. Tài liệu đã nộp cho ngày 10 tháng 11 vẫn dùng nguyên được. Người không tham dự được hãy liên hệ phòng Nhân sự trước ngày 13 tháng 11 (thứ Sáu). Phòng Nhân sự."
+   ],
+   "en": [
+    "To all. The new employee training scheduled for November 10 (Tuesday) will be changed to November 17 (Tuesday) from 10:00 due to the instructor's circumstances. The venue remains the meeting room on the 3rd floor of the head office. Please submit materials to Human Resources by 3 days before the training. Materials already submitted for November 10 can be used as they are. Those unable to attend should contact Human Resources by November 13 (Friday). Human Resources Department."
+   ],
+   "ja": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ]
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "資料の提出について正しいものはどれですか。",
+   "opts": [
+    "研修当日に提出する",
+    "提出は不要になった",
+    "11月10日までに提出する",
+    "新しい日程の3日前までに人事部へ提出する"
+   ],
+   "ans": "4",
+   "trap": "Hạn nộp = 3 ngày trước ngày mới",
+   "explain": "資料は研修の3日前までに人事部へ提出；資料 đã nộp cho lịch cũ vẫn dùng được, không phải nộp lại.",
+   "explain_en": "資料は研修の3日前までに人事部へ提出; the materials submitted for the old schedule can still be used, they do not need to be submitted again.",
+   "explain_ja": "資料は研修の3日前までに人事部へ提出します。古い予定のために提出した資料はそのまま使えるので、提出し直す必要はありません。",
+   "subject": "件名：新入社員研修の日程変更について",
+   "body": "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部",
+   "lines": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ],
+   "vi": [
+    "Kính gửi mọi người. Buổi đào tạo nhân viên mới dự kiến ngày 10 tháng 11 (thứ Ba), do giảng viên bận nên đổi sang ngày 17 tháng 11 (thứ Ba) từ 10 giờ. Địa điểm vẫn là phòng họp tầng 3 trụ sở chính. Ngoài ra, hãy nộp tài liệu cho phòng Nhân sự trước buổi đào tạo 3 ngày. Tài liệu đã nộp cho ngày 10 tháng 11 vẫn dùng nguyên được. Người không tham dự được hãy liên hệ phòng Nhân sự trước ngày 13 tháng 11 (thứ Sáu). Phòng Nhân sự."
+   ],
+   "en": [
+    "To all. The new employee training scheduled for November 10 (Tuesday) will be changed to November 17 (Tuesday) from 10:00 due to the instructor's circumstances. The venue remains the meeting room on the 3rd floor of the head office. Please submit materials to Human Resources by 3 days before the training. Materials already submitted for November 10 can be used as they are. Those unable to attend should contact Human Resources by November 13 (Friday). Human Resources Department."
+   ],
+   "ja": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ]
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "参加できない場合、どうすればよいですか。",
+   "opts": [
+    "11月13日（金）までに人事部へ連絡する",
+    "11月17日までに講師へ連絡する",
+    "連絡は不要だ",
+    "会場を変更する"
+   ],
+   "ans": "1",
+   "trap": "Không tham dự → liên hệ人事部 trước 11月13日",
+   "explain": "参加できない方は11月13日（金）までに人事部まで連絡.",
+   "explain_en": "参加できない方は11月13日（金）までに人事部まで連絡 — Anyone who cannot attend should contact the HR department by 11月13日（金）.",
+   "explain_ja": "参加できない方は11月13日（金）までに人事部まで連絡。",
+   "subject": "件名：新入社員研修の日程変更について",
+   "body": "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部",
+   "lines": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ],
+   "vi": [
+    "Kính gửi mọi người. Buổi đào tạo nhân viên mới dự kiến ngày 10 tháng 11 (thứ Ba), do giảng viên bận nên đổi sang ngày 17 tháng 11 (thứ Ba) từ 10 giờ. Địa điểm vẫn là phòng họp tầng 3 trụ sở chính. Ngoài ra, hãy nộp tài liệu cho phòng Nhân sự trước buổi đào tạo 3 ngày. Tài liệu đã nộp cho ngày 10 tháng 11 vẫn dùng nguyên được. Người không tham dự được hãy liên hệ phòng Nhân sự trước ngày 13 tháng 11 (thứ Sáu). Phòng Nhân sự."
+   ],
+   "en": [
+    "To all. The new employee training scheduled for November 10 (Tuesday) will be changed to November 17 (Tuesday) from 10:00 due to the instructor's circumstances. The venue remains the meeting room on the 3rd floor of the head office. Please submit materials to Human Resources by 3 days before the training. Materials already submitted for November 10 can be used as they are. Those unable to attend should contact Human Resources by November 13 (Friday). Human Resources Department."
+   ],
+   "ja": [
+    "各位\n11月10日（火）に予定しておりました新入社員研修は、講師の都合により、11月17日（火）10時からに変更いたします。会場は本社3階会議室で変更ありません。なお、資料は研修の3日前までに人事部へご提出ください。すでに11月10日分として提出済みの資料は、そのままご利用いただけます。参加できない方は、11月13日（金）までに人事部までご連絡ください。\n人事部"
+   ]
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "タクシーの利用について正しいものはどれですか。",
+   "opts": [
+    "自由に利用できる",
+    "精算できない",
+    "事前に申請が必要だ",
+    "上限は5,000円だ"
+   ],
+   "ans": "3",
+   "trap": "Taxi cần申請 trước (ただし)",
+   "explain": "タクシーは事前の申請が必要；交通費 nói chung mới là 実費精算.",
+   "explain_en": "タクシーは事前の申請が必要; general transportation expenses are the ones settled at actual cost (実費精算).",
+   "explain_ja": "タクシーは事前の申請が必要です。交通費全般が対象なのは実費精算の方です。",
+   "subject": "経費精算ルールの変更について（11月1日から）",
+   "body": "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部",
+   "lines": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng 11, quy tắc thanh toán chi phí thay đổi như sau. Chi phí đi lại thanh toán theo thực chi. Tuy nhiên, khi dùng taxi cần đăng ký trước. Chi phí lưu trú tối đa 12.000 yên một đêm. Chi phí ăn uống nếu một lần vượt quá 5.000 yên phải nộp cả hóa đơn và danh sách người tham dự. Hãy nộp bản thanh toán cho phòng Kế toán trong vòng 2 tuần sau khi kết thúc công tác. Nếu không có hóa đơn sẽ không thanh toán được, xin lưu ý. Phòng Hành chính."
+   ],
+   "en": [
+    "From November 1, the expense reimbursement rules change as follows. Transportation expenses are reimbursed at actual cost. However, using a taxi requires advance application. Accommodation is capped at 12,000 yen per night. If meal expenses exceed 5,000 yen per occasion, both the receipt and the participant list must be submitted. Submit the expense report to Accounting within 2 weeks after the business trip ends. Please note that without a receipt, reimbursement is not possible. General Affairs Department."
+   ],
+   "ja": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ]
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "飲食費が1回6,000円の場合、必要なものはどれですか。",
+   "opts": [
+    "領収書と参加者名簿の両方",
+    "領収書のみ",
+    "参加者名簿のみ",
+    "事前申請書"
+   ],
+   "ans": "1",
+   "trap": "Vượt 5,000円 → cần cả hai giấy tờ",
+   "explain": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要；6,000円 đã vượt ngưỡng.",
+   "explain_en": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要; 6,000円 has already exceeded the threshold.",
+   "explain_ja": "5,000円を超える飲食費は領収書と参加者名簿の両方が必要です。6,000円はすでにその基準を超えています。",
+   "subject": "経費精算ルールの変更について（11月1日から）",
+   "body": "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部",
+   "lines": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng 11, quy tắc thanh toán chi phí thay đổi như sau. Chi phí đi lại thanh toán theo thực chi. Tuy nhiên, khi dùng taxi cần đăng ký trước. Chi phí lưu trú tối đa 12.000 yên một đêm. Chi phí ăn uống nếu một lần vượt quá 5.000 yên phải nộp cả hóa đơn và danh sách người tham dự. Hãy nộp bản thanh toán cho phòng Kế toán trong vòng 2 tuần sau khi kết thúc công tác. Nếu không có hóa đơn sẽ không thanh toán được, xin lưu ý. Phòng Hành chính."
+   ],
+   "en": [
+    "From November 1, the expense reimbursement rules change as follows. Transportation expenses are reimbursed at actual cost. However, using a taxi requires advance application. Accommodation is capped at 12,000 yen per night. If meal expenses exceed 5,000 yen per occasion, both the receipt and the participant list must be submitted. Submit the expense report to Accounting within 2 weeks after the business trip ends. Please note that without a receipt, reimbursement is not possible. General Affairs Department."
+   ],
+   "ja": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ]
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "精算書の提出期限はいつですか。",
+   "opts": [
+    "出張の前日まで",
+    "出張月の月末まで",
+    "出張終了後1か月以内",
+    "出張終了後2週間以内に経理部へ提出する"
+   ],
+   "ans": "4",
+   "trap": "Hạn nộp精算書 = 2 tuần sau chuyến đi",
+   "explain": "精算書は出張終了後2週間以内に経理部へ提出；không có領収書 thì không được精算.",
+   "explain_en": "精算書は出張終了後2週間以内に経理部へ提出; without a 領収書, expenses cannot be reimbursed (精算).",
+   "explain_ja": "精算書は出張終了後2週間以内に経理部へ提出します。領収書がない場合は精算できません。",
+   "subject": "経費精算ルールの変更について（11月1日から）",
+   "body": "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部",
+   "lines": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ],
+   "vi": [
+    "Từ ngày 1 tháng 11, quy tắc thanh toán chi phí thay đổi như sau. Chi phí đi lại thanh toán theo thực chi. Tuy nhiên, khi dùng taxi cần đăng ký trước. Chi phí lưu trú tối đa 12.000 yên một đêm. Chi phí ăn uống nếu một lần vượt quá 5.000 yên phải nộp cả hóa đơn và danh sách người tham dự. Hãy nộp bản thanh toán cho phòng Kế toán trong vòng 2 tuần sau khi kết thúc công tác. Nếu không có hóa đơn sẽ không thanh toán được, xin lưu ý. Phòng Hành chính."
+   ],
+   "en": [
+    "From November 1, the expense reimbursement rules change as follows. Transportation expenses are reimbursed at actual cost. However, using a taxi requires advance application. Accommodation is capped at 12,000 yen per night. If meal expenses exceed 5,000 yen per occasion, both the receipt and the participant list must be submitted. Submit the expense report to Accounting within 2 weeks after the business trip ends. Please note that without a receipt, reimbursement is not possible. General Affairs Department."
+   ],
+   "ja": [
+    "11月1日から、経費精算のルールが次のとおり変更になります。交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。宿泊費は1泊12,000円を上限とします。飲食費は1回5,000円を超える場合、領収書と参加者名簿の両方を提出しなければなりません。精算書は出張終了後2週間以内に経理部へ提出してください。領収書がない場合は精算できませんので、ご注意ください。\n総務部"
+   ]
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "新商品Xの発売予定日はいつですか。",
+   "opts": [
+    "10月28日",
+    "12月1日",
+    "来年1月",
+    "まだ決まっていない"
+   ],
+   "ans": "2",
+   "trap": "Ngày họp vs ngày phát hành",
+   "explain": "発売日は12月1日を予定；10月28日 là ngày họp, 来年1月 là thời điểm検討関西.",
+   "explain_en": "発売日は12月1日を予定; 10月28日 is the meeting date, 来年1月 is when 関西 will be considered.",
+   "explain_ja": "発売日は12月1日を予定しています。10月28日は会議の日、来年1月は関西について検討する時期です。",
+   "subject": "議事録：新商品Xの発売について",
+   "body": "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。",
+   "lines": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ],
+   "vi": [
+    "Ngày giờ họp: 28 tháng 10. Chương trình: về phát hành sản phẩm mới X. Ngày phát hành dự kiến 1 tháng 12. Tuy nhiên, thiết kế bao bì chưa được phê duyệt cuối cùng nên ngay khi được phê duyệt, phòng Quan hệ công chúng sẽ làm tài liệu công bố. Giá giữ như sản phẩm hiện tại. Khu vực bán hàng trước hết chỉ vùng Kanto, vùng Kansai sẽ xem xét từ tháng 1 năm sau."
+   ],
+   "en": [
+    "Meeting date: October 28. Agenda: launch of new product X. The launch date is planned for December 1. However, the package design has not yet received final approval, so as soon as approval is obtained, the PR Department will prepare announcement materials. The price will be the same as the current product. The sales region will initially be Kanto only; Kansai will be considered from January next year."
+   ],
+   "ja": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ]
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "パッケージデザインについて正しいものはどれですか。",
+   "opts": [
+    "すでに最終承認を受けている",
+    "発売後に決めることになった",
+    "まだ最終承認を受けていない",
+    "広報部が承認した"
+   ],
+   "ans": "3",
+   "trap": "「まだ〜ていない」— chưa được duyệt cuối",
+   "explain": "パッケージデザインはまだ最終承認を受けていない；chỉ khi承認が得られ次第広報部 mới作成発表資料.",
+   "explain_en": "パッケージデザインはまだ最終承認を受けていない; only 承認が得られ次第 will 広報部 create the announcement materials.",
+   "explain_ja": "パッケージデザインはまだ最終承認を受けていません。承認が得られ次第、広報部が発表資料を作成します。",
+   "subject": "議事録：新商品Xの発売について",
+   "body": "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。",
+   "lines": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ],
+   "vi": [
+    "Ngày giờ họp: 28 tháng 10. Chương trình: về phát hành sản phẩm mới X. Ngày phát hành dự kiến 1 tháng 12. Tuy nhiên, thiết kế bao bì chưa được phê duyệt cuối cùng nên ngay khi được phê duyệt, phòng Quan hệ công chúng sẽ làm tài liệu công bố. Giá giữ như sản phẩm hiện tại. Khu vực bán hàng trước hết chỉ vùng Kanto, vùng Kansai sẽ xem xét từ tháng 1 năm sau."
+   ],
+   "en": [
+    "Meeting date: October 28. Agenda: launch of new product X. The launch date is planned for December 1. However, the package design has not yet received final approval, so as soon as approval is obtained, the PR Department will prepare announcement materials. The price will be the same as the current product. The sales region will initially be Kanto only; Kansai will be considered from January next year."
+   ],
+   "ja": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ]
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "販売地域について正しいものはどれですか。",
+   "opts": [
+    "まず関東のみ",
+    "全国同時",
+    "関西のみ",
+    "関東と関西同時"
+   ],
+   "ans": "1",
+   "trap": "Trước mắt chỉ関東；関西 mới là検討",
+   "explain": "まず関東のみ；関西は来年1月以降に検討, không phải bán đồng thời.",
+   "explain_en": "まず関東のみ; 関西は来年1月以降に検討 — it will not be sold at the same time.",
+   "explain_ja": "まず関東のみです。関西は来年1月以降に検討されるため、同時発売ではありません。",
+   "subject": "議事録：新商品Xの発売について",
+   "body": "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。",
+   "lines": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ],
+   "vi": [
+    "Ngày giờ họp: 28 tháng 10. Chương trình: về phát hành sản phẩm mới X. Ngày phát hành dự kiến 1 tháng 12. Tuy nhiên, thiết kế bao bì chưa được phê duyệt cuối cùng nên ngay khi được phê duyệt, phòng Quan hệ công chúng sẽ làm tài liệu công bố. Giá giữ như sản phẩm hiện tại. Khu vực bán hàng trước hết chỉ vùng Kanto, vùng Kansai sẽ xem xét từ tháng 1 năm sau."
+   ],
+   "en": [
+    "Meeting date: October 28. Agenda: launch of new product X. The launch date is planned for December 1. However, the package design has not yet received final approval, so as soon as approval is obtained, the PR Department will prepare announcement materials. The price will be the same as the current product. The sales region will initially be Kanto only; Kansai will be considered from January next year."
+   ],
+   "ja": [
+    "会議日時：10月28日　議題：新商品Xの発売について\n発売日は12月1日を予定する。ただし、パッケージデザインはまだ最終承認を受けていないため、承認が得られ次第、広報部が発表資料を作成する。価格は従来品と同じとする。販売地域は、まず関東のみとし、関西は来年1月以降に検討する。"
+   ]
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "第3四半期の売上合計はいくらですか。",
+   "opts": [
+    "1,150万円",
+    "1,210万円",
+    "1,300万円",
+    "1,260万円"
+   ],
+   "ans": "4",
+   "trap": "Cộng 3 tháng của quý 3 (420+380+460)",
+   "explain": "420 + 380 + 460 = 1,260万円；1,150万円 là quý trước, không phải quý 3.",
+   "explain_en": "420 + 380 + 460 = 1,260万円; 1,150万円 is the previous quarter, not Q3.",
+   "explain_ja": "420 + 380 + 460 = 1,260万円です。1,150万円は前四半期であり、第3四半期ではありません。",
+   "subject": "第3四半期（7〜9月）営業報告",
+   "body": "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。",
+   "lines": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ],
+   "vi": [
+    "Đây là báo cáo kinh doanh quý 3 (tháng 7 đến tháng 9). Doanh số toàn bộ tháng 7 là 420万円, tháng 8 là 380万円, tháng 9 là 460万円, tổng cộng 1.260万円. Vượt quý trước 1.150万円 là 110万円. Theo khu vực, Kanto 580万円, Kansai 380万円, Kyushu 300万円, Kanto lớn nhất. Kyushu tăng 50万円 so với quý trước. Vấn đề là việc khai thác khách hàng mới ở Kyushu chỉ đạt 80% mục tiêu nên từ tháng 10 sẽ thêm 1 nhân viên kinh doanh ở Kyushu. Trọng điểm kỳ tới là chăm sóc khách hàng hiện có ở Kansai và khai thác mới ở Kyushu. Ngoài ra, kế hoạch cửa hàng mới ở Kansai chưa được phê duyệt nội bộ nên không tính vào dự kiến doanh số kỳ tới."
+   ],
+   "en": [
+    "This is the Q3 (July to September) business report. Overall sales were 4.2 million yen in July, 3.8 million in August and 4.6 million in September, totaling 12.6 million yen. This exceeds the previous quarter's 11.5 million yen by 1.1 million yen. By region, Kanto was 5.8 million yen, Kansai 3.8 million and Kyushu 3.0 million, with Kanto the largest. Kyushu increased by 500,000 yen from the previous quarter. As an issue, new customer acquisition in Kyushu reached only 80% of target, so from October one sales staff member will be added in Kyushu. Next period's focus is following up existing customers in Kansai and new development in Kyushu. Also, the new store plan in Kansai has not yet received internal approval, so it is not included in next period's sales outlook."
+   ],
+   "ja": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ]
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "地域別について正しいものはどれですか。",
+   "opts": [
+    "関西が最も大きい",
+    "九州は前四半期より50万円増加した",
+    "関東は300万円だった",
+    "九州が最も大きい"
+   ],
+   "ans": "2",
+   "trap": "Gắn đúng số với đúng khu vực",
+   "explain": "九州 tăng 50万円 so với quý trước；lớn nhất là関東580万円, 300万円 là九州.",
+   "explain_en": "九州 increased by 50万円 compared with the previous quarter; the largest is 関東 at 580万円, and 300万円 is 九州.",
+   "explain_ja": "九州は前四半期より50万円増えました。最も大きいのは関東の580万円で、300万円は九州です。",
+   "subject": "第3四半期（7〜9月）営業報告",
+   "body": "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。",
+   "lines": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ],
+   "vi": [
+    "Đây là báo cáo kinh doanh quý 3 (tháng 7 đến tháng 9). Doanh số toàn bộ tháng 7 là 420万円, tháng 8 là 380万円, tháng 9 là 460万円, tổng cộng 1.260万円. Vượt quý trước 1.150万円 là 110万円. Theo khu vực, Kanto 580万円, Kansai 380万円, Kyushu 300万円, Kanto lớn nhất. Kyushu tăng 50万円 so với quý trước. Vấn đề là việc khai thác khách hàng mới ở Kyushu chỉ đạt 80% mục tiêu nên từ tháng 10 sẽ thêm 1 nhân viên kinh doanh ở Kyushu. Trọng điểm kỳ tới là chăm sóc khách hàng hiện có ở Kansai và khai thác mới ở Kyushu. Ngoài ra, kế hoạch cửa hàng mới ở Kansai chưa được phê duyệt nội bộ nên không tính vào dự kiến doanh số kỳ tới."
+   ],
+   "en": [
+    "This is the Q3 (July to September) business report. Overall sales were 4.2 million yen in July, 3.8 million in August and 4.6 million in September, totaling 12.6 million yen. This exceeds the previous quarter's 11.5 million yen by 1.1 million yen. By region, Kanto was 5.8 million yen, Kansai 3.8 million and Kyushu 3.0 million, with Kanto the largest. Kyushu increased by 500,000 yen from the previous quarter. As an issue, new customer acquisition in Kyushu reached only 80% of target, so from October one sales staff member will be added in Kyushu. Next period's focus is following up existing customers in Kansai and new development in Kyushu. Also, the new store plan in Kansai has not yet received internal approval, so it is not included in next period's sales outlook."
+   ],
+   "ja": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ]
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "来期の売上見込みについて正しいものはどれですか。",
+   "opts": [
+    "関西の新店舗計画を売上見込みに含めている",
+    "九州の新規開拓は来期の重点ではない",
+    "関西の新店舗計画はまだ承認を得ていないので、売上見込みに含めていない",
+    "営業担当の追加は関西である"
+   ],
+   "ans": "3",
+   "trap": "「まだ承認を得ていないため含めていない」",
+   "explain": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない；営業担当追加 là九州, 重点 gồm九州の新規開拓.",
+   "explain_en": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていない; the additional sales staff is for 九州, and the focus includes 九州の新規開拓.",
+   "explain_ja": "関西の新店舗計画はまだ社内承認を得ていないため見込みに含めていません。営業担当の追加は九州であり、重点には九州の新規開拓が含まれます。",
+   "subject": "第3四半期（7〜9月）営業報告",
+   "body": "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。",
+   "lines": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ],
+   "vi": [
+    "Đây là báo cáo kinh doanh quý 3 (tháng 7 đến tháng 9). Doanh số toàn bộ tháng 7 là 420万円, tháng 8 là 380万円, tháng 9 là 460万円, tổng cộng 1.260万円. Vượt quý trước 1.150万円 là 110万円. Theo khu vực, Kanto 580万円, Kansai 380万円, Kyushu 300万円, Kanto lớn nhất. Kyushu tăng 50万円 so với quý trước. Vấn đề là việc khai thác khách hàng mới ở Kyushu chỉ đạt 80% mục tiêu nên từ tháng 10 sẽ thêm 1 nhân viên kinh doanh ở Kyushu. Trọng điểm kỳ tới là chăm sóc khách hàng hiện có ở Kansai và khai thác mới ở Kyushu. Ngoài ra, kế hoạch cửa hàng mới ở Kansai chưa được phê duyệt nội bộ nên không tính vào dự kiến doanh số kỳ tới."
+   ],
+   "en": [
+    "This is the Q3 (July to September) business report. Overall sales were 4.2 million yen in July, 3.8 million in August and 4.6 million in September, totaling 12.6 million yen. This exceeds the previous quarter's 11.5 million yen by 1.1 million yen. By region, Kanto was 5.8 million yen, Kansai 3.8 million and Kyushu 3.0 million, with Kanto the largest. Kyushu increased by 500,000 yen from the previous quarter. As an issue, new customer acquisition in Kyushu reached only 80% of target, so from October one sales staff member will be added in Kyushu. Next period's focus is following up existing customers in Kansai and new development in Kyushu. Also, the new store plan in Kansai has not yet received internal approval, so it is not included in next period's sales outlook."
+   ],
+   "ja": [
+    "第3四半期（7〜9月）の営業報告です。売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。前四半期の1,150万円を110万円上回っています。地域別では、関東580万円、関西380万円、九州300万円で、関東が最も大きくなっています。九州は前四半期より50万円増加しました。課題として、九州の新規顧客獲得は目標の80%にとどまったため、10月から九州の営業担当を1名追加します。来期の重点は、関西の既存顧客フォローと九州の新規開拓です。なお、関西の新店舗計画はまだ社内承認を得ていないため、来期の売上見込みには含めていません。"
+   ]
+  }
+ ],
+ "instructions": "<li>読解12問で <strong>約40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4テキスト</strong> で、各テキストに問題が3問あり、<strong>テキストの3問はすべて一緒に</strong>、そのテキストのすぐ下に、CBT試験室形式の解答画面で表示されます — 読んだら3問まとめて答えましょう。1問ずつ行き来する必要はありません。<strong>音声はありません</strong> — 今回は読解の練習だけです。</li>\n          <li>セット1は <span class=\"jp\">研修</span> の日程変更のメール、セット2は新しい <span class=\"jp\">経費精算</span> ルールのお知らせ、セット3は新製品の発売日についての <span class=\"jp\">議事録</span>、セット4はローテーション形式：<span class=\"jp\">長文報告書</span> — 加算と照合が必要な数字の多い第3四半期の売上報告書です。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>A</kbd>–<kbd>D</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。答えとベトナム語の解説は、ミスノートと一緒に、提出後にのみ表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 読解 — 第6回 練習",
+  "questionInfo": "12問 · 4テキスト",
+  "time": "約40分",
+  "format": "メール · お知らせ · 議事録 · 長文報告書"
+ },
+ "tips": "",
+ "footerNote": "第6回 — 練習 読解：メール、お知らせ、議事録、長文報告書。音声はありません。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 詳細と数値をしっかり読めています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 照合が必要な箇所がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 日時、条件、数値に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 解説と一緒にテキストを1つずつ読み直しましょう"
+  },
+  {
+   "min": 0,
+   "text": "詳細の読み方を復習しましょう — 下の各問題の解説をご覧ください"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "研修はいつ行われますか。",
+   "opts": [
+    "明日",
+    "明後日10時から",
+    "来週月曜日",
+    "今日"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — đào tạo ngày kia từ 10 giờ.",
+   "explain_en": "Answer 2 — training is the day after tomorrow from 10:00.",
+   "explain_ja": "答えは2です。明後日10時から行われます。",
+   "lines": [
+    "研修は明後日10時から、本社3階会議室で行います。"
+   ],
+   "vi": [
+    "Đào tạo sẽ tổ chức ngày kia từ 10 giờ tại phòng họp tầng 3 trụ sở chính."
+   ],
+   "en": [
+    "Training will be held the day after tomorrow from 10:00 in the meeting room on the 3rd floor of the head office."
+   ],
+   "ja": [
+    "研修は明後日10時から、本社3階会議室で行います。"
+   ],
+   "subject": "件名：研修の日程について",
+   "body": "各位\n研修は明後日10時から、本社3階会議室で行います。\n人事部"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "タクシーの利用について正しいものはどれですか。",
+   "opts": [
+    "自由に利用できる",
+    "事前に申請が必要だ",
+    "精算できない",
+    "上限は5,000円だ"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — dùng taxi cần đăng ký trước.",
+   "explain_en": "Answer 2 — taxi use requires advance application.",
+   "explain_ja": "答えは2です。タクシーは事前の申請が必要です。",
+   "lines": [
+    "交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。"
+   ],
+   "vi": [
+    "Chi phí đi lại thanh toán theo thực chi. Tuy nhiên, khi dùng taxi cần đăng ký trước."
+   ],
+   "en": [
+    "Transportation expenses are reimbursed at actual cost. However, using a taxi requires advance application."
+   ],
+   "ja": [
+    "交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。"
+   ],
+   "subject": "経費精算ルールについて",
+   "body": "交通費は実費で精算します。ただし、タクシーを利用する場合は、事前の申請が必要です。"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "新商品の発売予定日はいつですか。",
+   "opts": [
+    "10月28日",
+    "12月1日",
+    "来年1月",
+    "まだ決まっていない"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — ngày phát hành dự kiến 1 tháng 12.",
+   "explain_en": "Answer 2 — the planned launch date is December 1.",
+   "explain_ja": "答えは2です。発売日は12月1日を予定しています。",
+   "lines": [
+    "発売日は12月1日を予定する。販売地域は、まず関東のみとする。"
+   ],
+   "vi": [
+    "Ngày phát hành dự kiến 1 tháng 12. Khu vực bán hàng trước hết chỉ vùng Kanto."
+   ],
+   "en": [
+    "The launch date is planned for December 1. The sales region will initially be Kanto only."
+   ],
+   "ja": [
+    "発売日は12月1日を予定する。販売地域は、まず関東のみとする。"
+   ],
+   "subject": "議事録：新商品の発売について",
+   "body": "発売日は12月1日を予定する。販売地域は、まず関東のみとする。"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 総合読解",
+   "desc": "文章を読んで、質問に答えてください。いちばんよい答えを1つ選びなさい。",
+   "q": "売上合計はいくらですか。",
+   "opts": [
+    "1,150万円",
+    "1,260万円",
+    "1,300万円",
+    "1,210万円"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — tổng doanh số 1.260万円.",
+   "explain_en": "Answer 2 — total sales are 1,260万円.",
+   "explain_ja": "答えは2です。売上合計は1,260万円です。",
+   "lines": [
+    "売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。"
+   ],
+   "vi": [
+    "Doanh số toàn bộ tháng 7 là 420万円, tháng 8 là 380万円, tháng 9 là 460万円, tổng cộng 1.260万円."
+   ],
+   "en": [
+    "Overall sales were 4.2 million yen in July, 3.8 million in August and 4.6 million in September, totaling 12.6 million yen."
+   ],
+   "ja": [
+    "売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。"
+   ],
+   "subject": "営業報告",
+   "body": "売上全体は、7月420万円、8月380万円、9月460万円で、合計1,260万円となりました。"
+  }
+ ]
 }
