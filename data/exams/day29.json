@@ -1,372 +1,926 @@
 {
-  "id": "day29",
-  "type": "choudokkai",
-  "title": "第29回 — 練習 <span class=\"jp\">聴読解</span>",
-  "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（出張の予定変更 + プリンターの不具合） · <span class=\"jp\">資料聴読解</span>（備品カタログ） · <span class=\"jp\">総合聴読解</span>（採用面接スケジュール） · 2026年11月27日（金）",
-  "timeSeconds": 2400,
-  "questionCount": 12,
-  "segmentCount": 4,
-  "segLabel": "セット",
-  "segments": {
-    "1": {
-      "title": "セット1 — 状況把握（出張の予定変更 + 経費精算）",
-      "mp3": "assets/ngay29-doan1.mp3",
-      "desc": "会話を聞いて、質問に答えなさい。",
-      "lines": [
-        "課長、12月3日木曜日の出張の件でご相談があります。",
-        "どうしたのかな。",
-        "はい。飛行機の時間が変更になりまして、午前9時の便が、午後1時の便になりました。そのため、ホテルのチェックインも、午後3時以降になります。",
-        "分かった。では、現地での打ち合わせは、12月4日金曜日の午前10時からで大丈夫かな。",
-        "はい、問題ありません。なお、経費精算書は、12月7日月曜日までに提出いたします。",
-        "よろしく頼むよ。"
-      ],
-      "vi": [
-        "Thưa trưởng phòng, tôi có việc muốn trao đổi về chuyến công tác ngày thứ Năm 3 tháng 12 ạ.",
-        "Có chuyện gì vậy?",
-        "Vâng. Giờ bay đã thay đổi, chuyến 9 giờ sáng đổi thành chuyến 1 giờ chiều ạ. Vì vậy, giờ nhận phòng khách sạn cũng đổi thành từ 3 giờ chiều trở đi ạ.",
-        "Hiểu rồi. Vậy buổi họp tại hiện trường từ 10 giờ sáng thứ Sáu ngày 4 tháng 12 có ổn không?",
-        "Vâng, không có vấn đề gì ạ. Ngoài ra, tôi sẽ nộp bảng quyết toán chi phí trước thứ Hai ngày 7 tháng 12 ạ.",
-        "Nhờ em nhé."
-      ],
-      "en": [
-        "Manager, I have something I would like to discuss with you about the business trip on Thursday, December 3.",
-        "What is the matter?",
-        "Yes. The flight time has changed; the 9 a.m. flight has been changed to the 1 p.m. flight. Therefore, the hotel check-in time has also been changed to from 3 p.m. onwards.",
-        "Understood. Then is the meeting on site from 10 a.m. on Friday, December 4 all right?",
-        "Yes, there is no problem. In addition, I will submit the expense settlement sheet before Monday, December 7.",
-        "Please take care of it."
-      ],
-      "ja": [
-        "部長、12月3日木曜日の出張についてご相談があります。",
-        "どうしましたか。",
-        "はい。飛行機の時間が変更になり、午前9時の便が午後1時の便になりました。そのため、ホテルのチェックインも午後3時以降に変更になりました。",
-        "分かりました。では、12月4日金曜日午前10時からの現地での会議は大丈夫ですか。",
-        "はい、問題ありません。また、経費精算書は12月7日月曜日までに提出いたします。",
-        "よろしくお願いします。"
-      ]
-    },
-    "2": {
-      "title": "セット2 — 資料聴読解（新オフィス用備品カタログ）",
-      "mp3": "assets/ngay29-doan2.mp3",
-      "desc": "カタログを見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
-      "lines": [
-        "新オフィス用の備品についてご連絡します。デスクを6台、チェアを6脚お願いしたいのですが。",
-        "はい。デスクは1台45,000円で、6台で270,000円です。チェアは1脚18,000円で、6脚で108,000円です。",
-        "プリンターも1台お願いします。",
-        "プリンターは1台32,000円です。合計で410,000円になります。10点以上のご購入ですので、5%引きで389,500円になります。なお、見積書は、まだお客様の承認を得ていませんので、金額はまだ確定していません。"
-      ],
-      "vi": [
-        "Tôi xin liên hệ về đồ dùng cho văn phòng mới. Tôi muốn đặt 6 bàn làm việc và 6 ghế ạ.",
-        "Vâng. Bàn làm việc 45.000 yên một chiếc, 6 chiếc là 270.000 yên. Ghế 18.000 yên một chiếc, 6 chiếc là 108.000 yên ạ.",
-        "Cho tôi thêm 1 máy in nữa ạ.",
-        "Máy in 32.000 yên một chiếc ạ. Tổng cộng là 410.000 yên. Vì quý khách mua từ 10 món trở lên nên được giảm 5%, còn 389.500 yên ạ. Ngoài ra, báo giá vẫn chưa được quý khách phê duyệt nên số tiền vẫn chưa được chốt ạ."
-      ],
-      "en": [
-        "I am contacting you about supplies for the new office. I would like to order 6 desks and 6 chairs.",
-        "Yes. Desks are 45,000 yen each, so 6 desks are 270,000 yen. Chairs are 18,000 yen each, so 6 chairs are 108,000 yen.",
-        "Please add 1 more printer for me.",
-        "Printers are 32,000 yen each. The total is 410,000 yen. Because you are purchasing 10 items or more, there is a 5% discount, bringing it to 389,500 yen. In addition, the quotation has not yet been approved by you, so the amount has not yet been finalized."
-      ],
-      "ja": [
-        "新しいオフィス用の備品についてご連絡いたします。机を6台と椅子を6脚注文したいのですが。",
-        "はい。机は1台45,000円で、6台で270,000円です。椅子は1脚18,000円で、6脚で108,000円です。",
-        "プリンターをもう1台追加してください。",
-        "プリンターは1台32,000円です。合計は410,000円です。10点以上お買い上げのため5％割引となり、389,500円です。また、見積書はまだお客様に承認されていないため、金額はまだ確定しておりません。"
-      ]
-    },
-    "3": {
-      "title": "セット3 — 総合聴読解（採用面接スケジュール + 人事部メモ）",
-      "mp3": "assets/ngay29-doan3.mp3",
-      "desc": "資料を見ながら、音声を聞いてください。音声と資料が違う場合は、音声が正しいです。",
-      "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
-      "lines": [
-        "来月の採用面接の件で確認します。12月8日火曜日の午前10時は、佐藤健太さんの営業職の面接で、会議室Aですね。",
-        "はい。面接官は山田課長です。同じ日の午後2時は、鈴木美咲さんの事務職の面接で、会議室B、面接官は鈴木部長です。",
-        "12月9日水曜日の午前10時は、田中翔太さんの営業職の面接で、会議室A、面接官は山田課長ですね。",
-        "はい、そのとおりです。面接の結果は、12月11日金曜日までにメールで連絡することになっています。"
-      ],
-      "vi": [
-        "Tôi xin xác nhận về buổi phỏng vấn tuyển dụng tháng tới. 10 giờ sáng thứ Ba ngày 8 tháng 12 là buổi phỏng vấn vị trí kinh doanh của anh Sato Kenta, tại phòng họp A, đúng không ạ?",
-        "Vâng. Người phỏng vấn là trưởng phòng Yamada. Cùng ngày lúc 2 giờ chiều là buổi phỏng vấn vị trí văn phòng của chị Suzuki Misaki, tại phòng họp B, người phỏng vấn là giám đốc Suzuki ạ.",
-        "10 giờ sáng thứ Tư ngày 9 tháng 12 là buổi phỏng vấn vị trí kinh doanh của anh Tanaka Shota, tại phòng họp A, người phỏng vấn là trưởng phòng Yamada, đúng không ạ?",
-        "Vâng, đúng vậy ạ. Kết quả phỏng vấn sẽ được thông báo qua email trước thứ Sáu ngày 11 tháng 12 ạ."
-      ],
-      "en": [
-        "I would like to confirm the recruitment interviews for next month. The interview for the sales position of Mr. Sato Kenta is at 10 a.m. on Tuesday, December 8, in Meeting Room A, is that correct?",
-        "Yes. The interviewer is Manager Yamada. On the same day at 2 p.m. is the interview for the office position of Ms. Suzuki Misaki, in Meeting Room B, and the interviewer is President Suzuki.",
-        "The interview for the sales position of Mr. Tanaka Shota is at 10 a.m. on Wednesday, December 9, in Meeting Room A, and the interviewer is Manager Yamada, is that correct?",
-        "Yes, that is correct. The interview results will be notified by email before Friday, December 11."
-      ],
-      "ja": [
-        "来月の採用面接について確認いたします。12月8日火曜日午前10時は、営業職の佐藤健太さんの面接で、会議室Aでよろしいでしょうか。",
-        "はい。面接官は山田部長です。同日午後2時は、事務職の鈴木美咲さんの面接で、会議室B、面接官は鈴木社長です。",
-        "12月9日水曜日午前10時は、営業職の田中翔太さんの面接で、会議室A、面接官は山田部長でよろしいでしょうか。",
-        "はい、そのとおりです。面接結果は12月11日金曜日までにメールでお知らせいたします。"
-      ]
-    },
-    "4": {
-      "title": "セット4 — 状況把握（プリンターの不具合 — クレームの電話）",
-      "mp3": "assets/ngay29-doan4.mp3",
-      "desc": "会話を聞いて、質問に答えなさい。",
-      "lines": [
-        "12月1日火曜日に届いたプリンターの件でご連絡します。電源を入れても、画面に何も表示されないんです。",
-        "大変申し訳ございません。お手数ですが、電源コードがしっかり差し込まれているか、ご確認いただけますでしょうか。",
-        "確認しましたが、やはり表示されません。",
-        "承知いたしました。では、12月2日水曜日の午前中に、交換用の新しいプリンターをお届けいたします。故障したプリンターは、そのときに回収させていただきます。",
-        "分かりました。よろしくお願いします。"
-      ],
-      "vi": [
-        "Tôi xin liên hệ về chiếc máy in đã nhận được vào thứ Ba ngày 1 tháng 12. Bật nguồn lên mà màn hình không hiển thị gì cả ạ.",
-        "Chúng tôi thành thật xin lỗi. Phiền anh/chị kiểm tra giúp xem dây nguồn đã được cắm chặt chưa ạ.",
-        "Tôi đã kiểm tra rồi nhưng vẫn không hiển thị.",
-        "Tôi hiểu rồi ạ. Vậy vào buổi sáng thứ Tư ngày 2 tháng 12, chúng tôi sẽ giao máy in mới để đổi ạ. Chiếc máy in bị hỏng chúng tôi sẽ thu lại vào lúc đó ạ.",
-        "Tôi hiểu rồi. Nhờ anh/chị giúp ạ."
-      ],
-      "en": [
-        "I am contacting you about the printer received on Tuesday, December 1. When I turn on the power, nothing is displayed on the screen.",
-        "We sincerely apologize. Could you please check whether the power cord is plugged in firmly?",
-        "I have already checked, but it still does not display anything.",
-        "I understand. Then on the morning of Wednesday, December 2, we will deliver a new printer as a replacement. We will collect the broken printer at that time.",
-        "I understand. Thank you for your help."
-      ],
-      "ja": [
-        "12月1日火曜日に受け取ったプリンターについてご連絡いたします。電源を入れても、画面に何も表示されません。",
-        "誠に申し訳ございません。電源コードがしっかり差し込まれているか、ご確認いただけますでしょうか。",
-        "確認しましたが、やはり表示されません。",
-        "かしこまりました。それでは、12月2日水曜日の午前中に、新しいプリンターをお届けして交換いたします。故障したプリンターはその際に回収いたします。",
-        "分かりました。よろしくお願いいたします。"
-      ]
-    }
+ "id": "day29",
+ "type": "choudokkai",
+ "title": "第29回 — 練習 <span class=\"jp\">聴読解</span>",
+ "subtitle": "4セット · 12問 · <span class=\"jp\">状況把握</span>（出張の予定変更 + プリンターの不具合） · <span class=\"jp\">資料聴読解</span>（備品カタログ） · <span class=\"jp\">総合聴読解</span>（採用面接スケジュール） · 2026年11月27日（金）",
+ "timeSeconds": 2400,
+ "questionCount": 12,
+ "segmentCount": 4,
+ "segLabel": "セット",
+ "segments": {
+  "1": {
+   "title": "セット1 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "状況把握"
   },
-  "segNames": null,
-  "questions": [
-    {
-      "n": 1,
-      "seg": 1,
-      "q": "二人は何について話していますか。",
-      "opts": [
-        "出張の予定変更について",
-        "新製品の発表会について",
-        "研修の申し込みについて",
-        "会議室の予約について"
-      ],
-      "ans": "1",
-      "trap": "会話全体の話題 — 出張の予定変更",
-      "explain": "Cả cuộc hội thoại đều xoay quanh việc thay đổi lịch công tác (giờ bay đổi, giờ họp, hạn nộp bảng quyết toán); các lựa chọn 2/3/4 không hề được nhắc tới.",
-      "explain_en": "The whole conversation is about the change in the business-trip schedule (the flight time, the meeting time, and the deadline for the expense report); options 2/3/4 are never mentioned.",
-      "explain_ja": "会話全体が出張の予定変更（飛行機の時間変更・打ち合わせの日時・経費精算書の提出期限）についてです。2・3・4は話に出てきません。"
-    },
-    {
-      "n": 2,
-      "seg": 1,
-      "q": "打ち合わせはいつ行われますか。",
-      "opts": [
-        "12月3日木曜日午後1時",
-        "12月4日金曜日午前10時",
-        "12月7日月曜日",
-        "12月3日木曜日午前9時"
-      ],
-      "ans": "2",
-      "trap": "打ち合わせ→12月4日金曜日午前10時",
-      "explain": "Buổi họp là 10 giờ sáng thứ Sáu ngày 4 tháng 12; lựa chọn 1 là giờ bay MỚI (1 giờ chiều — bẫy gắn chéo giờ của sự kiện khác); 3 là hạn nộp bảng quyết toán; 4 là giờ bay CŨ.",
-      "explain_en": "The meeting is at 10 a.m. on Friday, December 4; option 1 is the NEW flight time (1 p.m. — a cross-binding trap using another event's time); 3 is the expense-report deadline; 4 is the OLD flight time.",
-      "explain_ja": "打ち合わせは12月4日金曜日午前10時です。1は新しい飛行機の時間（午後1時 — 他の予定の時間を使うひっかけ）、3は経費精算書の提出期限、4は古い飛行機の時間です。"
-    },
-    {
-      "n": 3,
-      "seg": 1,
-      "q": "社員はこのあと何をしなければなりませんか。",
-      "opts": [
-        "経費精算書を12月7日月曜日までに提出する",
-        "ホテルをキャンセルする",
-        "飛行機を午前9時の便に変更する",
-        "打ち合わせを12月3日に変更する"
-      ],
-      "ans": "1",
-      "trap": "〜までに提出いたします — 次にすること",
-      "explain": "Nhân viên phải nộp bảng quyết toán chi phí trước thứ Hai ngày 7 tháng 12 (「〜までに提出いたします」= việc phải làm tiếp theo); 2 không được nhắc; 3 lấy ngược (chuyến bay đã đổi sang 1 giờ chiều); 4 lấy ngược (buổi họp đã chốt ngày 4 tháng 12).",
-      "explain_en": "The employee must submit the expense report by Monday, December 7 (「〜までに提出いたします」 = the next thing to do); 2 is never mentioned; 3 is reversed (the flight has already changed to 1 p.m.); 4 is reversed (the meeting is already set for December 4).",
-      "explain_ja": "社員は経費精算書を12月7日月曜日までに提出しなければなりません（「〜までに提出いたします」= 次にすること）。2は話に出てきません。3は逆です（飛行機はすでに午後1時の便に変わっています）。4も逆です（打ち合わせはすでに12月4日に決まっています）。"
-    },
-    {
-      "n": 4,
-      "seg": 2,
-      "q": "デスク6台とチェア6脚の合計はいくらですか。",
-      "opts": [
-        "270,000円",
-        "378,000円",
-        "410,000円",
-        "108,000円"
-      ],
-      "ans": "2",
-      "trap": "デスク+チェアだけ — プリンターを足さないこと",
-      "explain": "270.000 yên (6 bàn) + 108.000 yên (6 ghế) = 378.000 yên; 1 chỉ tính bàn; 4 chỉ tính ghế; 3 là tổng đã cộng thêm máy in (chưa giảm giá) — bẫy cộng thừa.",
-      "explain_en": "270,000 yen (6 desks) + 108,000 yen (6 chairs) = 378,000 yen; 1 counts only the desks; 4 counts only the chairs; 3 is the total including the printer (before discount) — an over-adding trap.",
-      "explain_ja": "270,000円（デスク6台）+ 108,000円（チェア6脚）= 378,000円です。1はデスクだけ、4はチェアだけ、3はプリンターを足した合計（割引前）です — 足しすぎのひっかけです。"
-    },
-    {
-      "n": 5,
-      "seg": 2,
-      "q": "割引後の合計金額はいくらですか。",
-      "opts": [
-        "410,000円",
-        "369,000円",
-        "389,500円",
-        "378,000円"
-      ],
-      "ans": "3",
-      "trap": "13点 ≥ 10点 → 5%引き",
-      "explain": "Tổng 410.000 yên, 13 món (6+6+1) ≥ 10 món nên được giảm 5% → 410.000 × 0,95 = 389.500 yên; 1 là giá trước giảm; 2 là giảm 10% (410.000 × 0,9) — sai tỉ lệ; 4 là tổng chưa cộng máy in.",
-      "explain_en": "Total 410,000 yen; 13 items (6+6+1) is 10 or more, so a 5% discount applies → 410,000 × 0.95 = 389,500 yen; 1 is the price before the discount; 2 is a 10% discount (410,000 × 0.9) — the wrong rate; 4 is the total without the printer.",
-      "explain_ja": "合計410,000円、13点（6+6+1）は10点以上なので5%引き → 410,000×0.95=389,500円です。1は割引前の金額、2は10%引き（410,000×0.9）で割合が違います、4はプリンターを足していない合計です。"
-    },
-    {
-      "n": 6,
-      "seg": 2,
-      "q": "金額について正しいものはどれですか。",
-      "opts": [
-        "389,500円で確定している",
-        "見積書はすでに承認を得ている",
-        "金額はカタログに書いていない",
-        "まだ確定していない（見積書はまだ承認を得ていないため）"
-      ],
-      "ans": "4",
-      "trap": "まだ〜ていない（未＋結果）二重",
-      "explain": "Báo giá vẫn chưa được khách phê duyệt nên số tiền vẫn chưa được chốt — bẫy まだ〜ていない hai lớp (báo giá chưa duyệt → số tiền chưa chốt); 1 lấy con số 389.500 yên làm số đã chốt — sai vì trạng thái chưa xác nhận; 2 lấy ngược ý; 3 sai (giá có trong catalog).",
-      "explain_en": "The quotation has not yet been approved by the customer, so the amount is not yet fixed — a double まだ〜ていない trap (quotation not approved → amount not fixed); 1 treats 389,500 yen as a fixed amount, which is wrong because the status is unconfirmed; 2 reverses the meaning; 3 is wrong (the prices are in the catalog).",
-      "explain_ja": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していません — まだ〜ていないの二重のわなです（見積書が未承認 → 金額が未確定）。1は389,500円を確定した金額としていますが、状態が未確定なので間違いです。2は意味が逆です。3は間違いです（金額はカタログに書いてあります）。"
-    },
-    {
-      "n": 7,
-      "seg": 3,
-      "q": "12月8日火曜日の午前10時の面接について正しいものはどれですか。",
-      "opts": [
-        "佐藤健太さんの営業職の面接で、会議室A、面接官は山田課長",
-        "鈴木美咲さんの事務職の面接で、会議室A、面接官は山田課長",
-        "佐藤健太さんの営業職の面接で、会議室B、面接官は鈴木部長",
-        "田中翔太さんの営業職の面接で、会議室A、面接官は鈴木部長"
-      ],
-      "ans": "1",
-      "trap": "2つの資料を合わせて読むこと",
-      "explain": "Phải tổng hợp CẢ hai nguồn: lịch (Sato Kenta · vị trí kinh doanh · phòng họp A) + ghi chú (vị trí kinh doanh → trưởng phòng Yamada); 2 hoán đổi ứng viên (Suzuki Misaki là 2 giờ chiều · vị trí văn phòng); 3 hoán đổi phòng + người phỏng vấn; 4 hoán đổi ứng viên + người phỏng vấn (Tanaka Shota là ngày 9 tháng 12).",
-      "explain_en": "You must combine BOTH sources: the schedule (Sato Kenta · sales position · Room A) + the memo (sales position → Manager Yamada); 2 swaps in the wrong candidate (Suzuki Misaki is the 2 p.m. · office position interview); 3 swaps the room and the interviewer; 4 swaps the candidate and the interviewer (Tanaka Shota is on December 9).",
-      "explain_ja": "2つの資料を合わせて読まなければなりません：スケジュール表（佐藤健太・営業職・会議室A）+ メモ（営業職 → 山田課長）。2は応募者を入れ替えています（鈴木美咲は午後2時・事務職）。3は会議室と面接官を入れ替えています。4は応募者と面接官を入れ替えています（田中翔太は12月9日）。"
-    },
-    {
-      "n": 8,
-      "seg": 3,
-      "q": "鈴木部長が面接官を担当するのは誰の面接ですか。",
-      "opts": [
-        "佐藤健太さん",
-        "鈴木美咲さん",
-        "田中翔太さん",
-        "山田課長"
-      ],
-      "ans": "2",
-      "trap": "事務職の面接は鈴木部長",
-      "explain": "Phỏng vấn vị trí văn phòng do giám đốc Suzuki phụ trách → Suzuki Misaki (ngày 8 tháng 12 lúc 2 giờ chiều · phòng họp B); 1/3 là vị trí kinh doanh → trưởng phòng Yamada; 4 là một người phỏng vấn khác, không phải ứng viên.",
-      "explain_en": "Office-position interviews are handled by Director Suzuki → Suzuki Misaki (December 8, 2 p.m. · Room B); 1/3 are sales positions → Manager Yamada; 4 is another interviewer, not a candidate.",
-      "explain_ja": "事務職の面接は鈴木部長が担当します → 鈴木美咲さん（12月8日午後2時・会議室B）。1・3は営業職 → 山田課長です。4は別の面接官で、応募者ではありません。"
-    },
-    {
-      "n": 9,
-      "seg": 3,
-      "q": "面接の結果はいつまでに連絡しますか。",
-      "opts": [
-        "12月9日水曜日までにメールで",
-        "12月11日金曜日までに電話で",
-        "12月11日金曜日までにメールで",
-        "12月8日火曜日までにメールで"
-      ],
-      "ans": "3",
-      "trap": "12月11日金曜日までにメールで",
-      "explain": "Kết quả phỏng vấn sẽ được thông báo qua email trước thứ Sáu ngày 11 tháng 12; 1/4 hoán đổi ngày (ngày 9 và ngày 8 tháng 12 là ngày phỏng vấn); 2 hoán đổi phương tiện (điện thoại thay vì email).",
-      "explain_en": "Interview results will be sent by email by Friday, December 11; 1/4 swap in the wrong dates (December 9 and 8 are interview days); 2 swaps the means (phone instead of email).",
-      "explain_ja": "面接の結果は12月11日金曜日までにメールで連絡します。1・4は日を入れ替えています（12月9日・12月8日は面接の日です）。2は連絡方法を入れ替えています（電話ではなくメールです）。"
-    },
-    {
-      "n": 10,
-      "seg": 4,
-      "q": "お客様はどんな問題で連絡しましたか。",
-      "opts": [
-        "プリンターが紙を出さない",
-        "電源を入れても画面に何も表示されない",
-        "プリンターの音がうるさい",
-        "プリンターが届いていない"
-      ],
-      "ans": "2",
-      "trap": "音声に出てきた問題だけを選ぶこと",
-      "explain": "Bật nguồn lên mà màn hình không hiển thị gì; 1/3/4 không được nhắc tới (bẫy \"vấn đề máy in thường gặp\" — chỉ lấy đúng vấn đề trong audio).",
-      "explain_en": "The screen shows nothing even when the power is turned on; 1/3/4 are never mentioned (a \"common printer problem\" trap — take only the problem actually in the audio).",
-      "explain_ja": "電源を入れても画面に何も表示されません。1・3・4は話に出てきません（「よくあるプリンターの問題」というひっかけ — 音声に出てきた問題だけを選びます）。"
-    },
-    {
-      "n": 11,
-      "seg": 4,
-      "q": "社員はこのあと何をしますか。",
-      "opts": [
-        "修理のために技術者を派遣する",
-        "代金を返金する",
-        "交換用のプリンターを届けるが、故障したプリンターは回収しない",
-        "12月2日水曜日の午前中に交換用のプリンターを届け、故障したプリンターを回収する"
-      ],
-      "ans": "4",
-      "trap": "届ける + 回収する — 両方の行動と日付",
-      "explain": "Nhân viên sẽ mang máy in mới tới đổi VÀ thu lại máy in hỏng vào sáng ngày 2 tháng 12 — phải khớp CẢ hai hành động + ngày; 1/2 không được nêu; 3 bỏ mất hành động thu hồi.",
-      "explain_en": "The employee will deliver a replacement printer AND collect the faulty printer on the morning of December 2 — both actions and the date must match; 1/2 are never mentioned; 3 drops the collection action.",
-      "explain_ja": "社員は12月2日水曜日の午前中に交換用のプリンターを届け、故障したプリンターを回収します — 両方の行動と日付が合わなければなりません。1・2は話に出てきません。3は回収の行動が抜けています。"
-    },
-    {
-      "n": 12,
-      "seg": 4,
-      "q": "お客様はこの電話のあと何をしなければなりませんか。",
-      "opts": [
-        "交換用のプリンターが届くのを待つ（特に何もする必要はない）",
-        "電源コードを買いに行く",
-        "プリンターを店に持っていく",
-        "もう一度電話をかける"
-      ],
-      "ans": "1",
-      "trap": "推論 — 待つだけでいい",
-      "explain": "Câu suy luận — nhân viên đã hẹn mang hàng đổi tới + thu hàng hỏng, khách chỉ cần chờ; 2/3/4 đều là việc khách KHÔNG được yêu cầu làm (dây nguồn đã kiểm tra xong; không ai bảo mang máy đi hay gọi lại).",
-      "explain_en": "An inference question — the employee has already arranged to deliver the replacement and collect the faulty printer, so the customer only needs to wait; 2/3/4 are all things the customer was NOT asked to do (the power cord has already been checked; nobody asked them to bring the printer in or to call again).",
-      "explain_ja": "推論の問題です — 社員はすでに交換と回収を約束しているので、お客様は待つだけです。2・3・4はお客様が頼まれていないことです（電源コードは確認済みです。店に持っていくことも、もう一度電話をかけることも言われていません）。"
-    }
-  ],
-  "instructions": "<li>聴読解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットに会話の音声があり、セット2とセット3には読む資料（備品カタログ／面接スケジュール表＋人事部メモ）もあります。<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">状況把握</span>（出張の予定変更）</strong>：資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。飛行機の時間は午前9時から午後1時に変わります。セット2は <strong><span class=\"jp\">資料聴読解</span>（備品カタログ）</strong>：デスク45,000円×6台、チェア18,000円×6脚、プリンター32,000円×1台 — 10点以上で5%引きです。数字ごとに項目名を付けてから計算しましょう。セット3は <strong><span class=\"jp\">総合聴読解</span>（採用面接スケジュール＋人事部メモ）</strong>：2つの資料を合わせて読む問題です。営業職の面接は山田課長、事務職の面接は鈴木部長が担当します。セット4は <strong><span class=\"jp\">状況把握</span>（プリンターの不具合 — クレームの電話）</strong>：資料はありません — 問題の内容と、これからすることを推測しましょう。交換と回収は12月2日水曜日の午前中です。</li>\n          <li>セット2には <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
-  "candidateInfo": {
-    "subject": "BJT 聴読解 — 第29回 練習",
-    "questionInfo": "12問 · 4セット",
-    "time": "40分",
-    "format": "状況把握 · 資料聴読解（カタログ） · 総合聴読解（面接） · 状況把握"
+  "2": {
+   "title": "セット2 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
+   "format": "資料聴読解"
   },
-  "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット2 — 聞いた瞬間に数字ごとに項目名を書き（デスク45,000×6=270,000・チェア18,000×6=108,000・プリンター32,000・合計410,000・5%引き→389,500）、選択肢を見る前にペアごとに計算しましょう。問題4はデスク+チェア（378,000）だけ、問題5は割引後（389,500）だけ — プリンターを足した合計（410,000）や割引前の金額を取り違えないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット1 — 「飛行機→12/3（木）13時（9時から変更）」「打ち合わせ→12/4（金）10時」「経費精算書→12/7（月）までに提出」とすぐ書きましょう。セット3 — 「佐藤健太・営業職・12/8 10時・会議室A・山田課長」「鈴木美咲・事務職・12/8 14時・会議室B・鈴木部長」「田中翔太・営業職・12/9 10時・会議室A・山田課長」と、聞いたらすぐ3つの行を書きましょう。聞かれている人の行だけを読みます。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>セット2の問題6 — 見積書はまだ承認を得ていないので、金額はまだ確定していません。「まだ〜ていない」が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。「確定している」というタイプの選択肢は、最初に除外すべき定番の引っかけです。セット4の問題12は推論です — 社員が交換と回収を約束したら、お客様は待つだけです。</p>",
-  "footerNote": "第29回 — 練習 聴読解：状況把握 出張の予定変更（飛行機の時間変更・打ち合わせ12月4日金曜日午前10時・経費精算書12月7日月曜日まで）、資料聴読解 新オフィス用備品カタログ（デスク・チェア・プリンター、10点以上で5%引き）、総合聴読解 採用面接スケジュール＋人事部メモ（佐藤健太・鈴木美咲・田中翔太、面接官は山田課長と鈴木部長）、状況把握 プリンターの不具合（電源を入れても画面に何も表示されない、12月2日水曜日午前中に交換と回収）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
-  "scoreMessages": [
-    {
-      "min": 12,
-      "text": "優秀 — 第29回の聴読解12問すべて正解！"
-    },
-    {
-      "min": 10,
-      "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
-    },
-    {
-      "min": 8,
-      "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
-    },
-    {
-      "min": 5,
-      "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
-    },
-    {
-      "min": 1,
-      "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
-    },
-    {
-      "min": 0,
-      "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
-    }
-  ]
+  "3": {
+   "title": "セット3 — 総合聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
+   "format": "総合聴読解"
+  },
+  "4": {
+   "title": "セット4 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "format": "状況把握"
+  }
+ },
+ "segNames": null,
+ "questions": [
+  {
+   "n": 1,
+   "seg": 1,
+   "q": "二人は何について話していますか。",
+   "opts": [
+    "出張の予定変更について",
+    "新製品の発表会について",
+    "研修の申し込みについて",
+    "会議室の予約について"
+   ],
+   "ans": "1",
+   "trap": "会話全体の話題 — 出張の予定変更",
+   "explain": "Cả cuộc hội thoại đều xoay quanh việc thay đổi lịch công tác (giờ bay đổi, giờ họp, hạn nộp bảng quyết toán); các lựa chọn 2/3/4 không hề được nhắc tới.",
+   "explain_en": "The whole conversation is about the change in the business-trip schedule (the flight time, the meeting time, and the deadline for the expense report); options 2/3/4 are never mentioned.",
+   "explain_ja": "会話全体が出張の予定変更（飛行機の時間変更・打ち合わせの日時・経費精算書の提出期限）についてです。2・3・4は話に出てきません。",
+   "lines": [
+    "課長、12月3日木曜日の出張の件でご相談があります。",
+    "どうしたのかな。",
+    "はい。飛行機の時間が変更になりまして、午前9時の便が、午後1時の便になりました。そのため、ホテルのチェックインも、午後3時以降になります。",
+    "分かった。では、現地での打ち合わせは、12月4日金曜日の午前10時からで大丈夫かな。",
+    "はい、問題ありません。なお、経費精算書は、12月7日月曜日までに提出いたします。",
+    "よろしく頼むよ。",
+    "二人は何について話していますか。"
+   ],
+   "vi": [
+    "Thưa trưởng phòng, tôi có việc muốn trao đổi về chuyến công tác ngày thứ Năm 3 tháng 12 ạ.",
+    "Có chuyện gì vậy?",
+    "Vâng. Giờ bay đã thay đổi, chuyến 9 giờ sáng đổi thành chuyến 1 giờ chiều ạ. Vì vậy, giờ nhận phòng khách sạn cũng đổi thành từ 3 giờ chiều trở đi ạ.",
+    "Hiểu rồi. Vậy buổi họp tại hiện trường từ 10 giờ sáng thứ Sáu ngày 4 tháng 12 có ổn không?",
+    "Vâng, không có vấn đề gì ạ. Ngoài ra, tôi sẽ nộp bảng quyết toán chi phí trước thứ Hai ngày 7 tháng 12 ạ.",
+    "Nhờ em nhé.",
+    "Hai người đang nói về điều gì?"
+   ],
+   "en": [
+    "Manager, I have something I would like to discuss with you about the business trip on Thursday, December 3.",
+    "What is the matter?",
+    "Yes. The flight time has changed; the 9 a.m. flight has been changed to the 1 p.m. flight. Therefore, the hotel check-in time has also been changed to from 3 p.m. onwards.",
+    "Understood. Then is the meeting on site from 10 a.m. on Friday, December 4 all right?",
+    "Yes, there is no problem. In addition, I will submit the expense settlement sheet before Monday, December 7.",
+    "Please take care of it.",
+    "What are the two people talking about?"
+   ],
+   "ja": [
+    "部長、12月3日木曜日の出張についてご相談があります。",
+    "どうしましたか。",
+    "はい。飛行機の時間が変更になり、午前9時の便が午後1時の便になりました。そのため、ホテルのチェックインも午後3時以降に変更になりました。",
+    "分かりました。では、12月4日金曜日午前10時からの現地での会議は大丈夫ですか。",
+    "はい、問題ありません。また、経費精算書は12月7日月曜日までに提出いたします。",
+    "よろしくお願いします。",
+    "二人は何について話していますか。"
+   ],
+   "img": "assets/mock7-LR1-Q26-scene.jpg",
+   "audio": "assets/day29-q1-v2.mp3"
+  },
+  {
+   "n": 2,
+   "seg": 1,
+   "q": "打ち合わせはいつ行われますか。",
+   "opts": [
+    "12月3日木曜日午後1時",
+    "12月4日金曜日午前10時",
+    "12月7日月曜日",
+    "12月3日木曜日午前9時"
+   ],
+   "ans": "2",
+   "trap": "打ち合わせ→12月4日金曜日午前10時",
+   "explain": "Buổi họp là 10 giờ sáng thứ Sáu ngày 4 tháng 12; lựa chọn 1 là giờ bay MỚI (1 giờ chiều — bẫy gắn chéo giờ của sự kiện khác); 3 là hạn nộp bảng quyết toán; 4 là giờ bay CŨ.",
+   "explain_en": "The meeting is at 10 a.m. on Friday, December 4; option 1 is the NEW flight time (1 p.m. — a cross-binding trap using another event's time); 3 is the expense-report deadline; 4 is the OLD flight time.",
+   "explain_ja": "打ち合わせは12月4日金曜日午前10時です。1は新しい飛行機の時間（午後1時 — 他の予定の時間を使うひっかけ）、3は経費精算書の提出期限、4は古い飛行機の時間です。",
+   "lines": [
+    "出張の打ち合わせですが、12月3日木曜日の午後1時から、12月4日金曜日の午前10時に変更になりました。",
+    "分かった。では、打ち合わせは12月4日金曜日の午前10時からだね。",
+    "はい、そのとおりです。",
+    "打ち合わせはいつ行われますか。"
+   ],
+   "vi": [
+    "Về buổi họp trong chuyến công tác, đã đổi từ 1 giờ chiều thứ Năm ngày 3 tháng 12 sang 10 giờ sáng thứ Sáu ngày 4 tháng 12 ạ.",
+    "Tôi hiểu rồi. Vậy buổi họp từ 10 giờ sáng thứ Sáu ngày 4 tháng 12 nhỉ.",
+    "Vâng, đúng vậy ạ.",
+    "Buổi họp thực hiện khi nào?"
+   ],
+   "en": [
+    "The meeting on the business trip has been changed from 1 p.m. on Thursday, December 3 to 10 a.m. on Friday, December 4.",
+    "Understood. So the meeting is from 10 a.m. on Friday, December 4.",
+    "Yes, that is correct.",
+    "When will the meeting be held?"
+   ],
+   "ja": [
+    "出張の打ち合わせですが、12月3日木曜日の午後1時から、12月4日金曜日の午前10時に変更になりました。",
+    "分かった。では、打ち合わせは12月4日金曜日の午前10時からだね。",
+    "はい、そのとおりです。",
+    "打ち合わせはいつ行われますか。"
+   ],
+   "img": "assets/mock7-LR1-Q27-scene.jpg",
+   "audio": "assets/day29-q2-v2.mp3"
+  },
+  {
+   "n": 3,
+   "seg": 1,
+   "q": "社員はこのあと何をしなければなりませんか。",
+   "opts": [
+    "経費精算書を12月7日月曜日までに提出する",
+    "ホテルをキャンセルする",
+    "飛行機を午前9時の便に変更する",
+    "打ち合わせを12月3日に変更する"
+   ],
+   "ans": "1",
+   "trap": "〜までに提出いたします — 次にすること",
+   "explain": "Nhân viên phải nộp bảng quyết toán chi phí trước thứ Hai ngày 7 tháng 12 (「〜までに提出いたします」= việc phải làm tiếp theo); 2 không được nhắc; 3 lấy ngược (chuyến bay đã đổi sang 1 giờ chiều); 4 lấy ngược (buổi họp đã chốt ngày 4 tháng 12).",
+   "explain_en": "The employee must submit the expense report by Monday, December 7 (「〜までに提出いたします」 = the next thing to do); 2 is never mentioned; 3 is reversed (the flight has already changed to 1 p.m.); 4 is reversed (the meeting is already set for December 4).",
+   "explain_ja": "社員は経費精算書を12月7日月曜日までに提出しなければなりません（「〜までに提出いたします」= 次にすること）。2は話に出てきません。3は逆です（飛行機はすでに午後1時の便に変わっています）。4も逆です（打ち合わせはすでに12月4日に決まっています）。",
+   "lines": [
+    "出張が終わったら、経費精算書を提出しなければなりませんね。",
+    "うん、12月7日月曜日までに提出してくれ。領収書も一緒に頼むよ。",
+    "承知いたしました。12月7日月曜日までに提出いたします。",
+    "社員はこのあと何をしなければなりませんか。"
+   ],
+   "vi": [
+    "Khi chuyến công tác kết thúc, phải nộp bảng thanh toán chi phí đúng không ạ?",
+    "Ừ, nộp trước thứ Hai ngày 7 tháng 12 nhé. Biên lai cũng kèm theo nhé.",
+    "Em đã rõ ạ. Em sẽ nộp trước thứ Hai ngày 7 tháng 12 ạ.",
+    "Nhân viên sau đó phải làm gì?"
+   ],
+   "en": [
+    "After the business trip, I must submit the expense report, right?",
+    "Yes, submit it by Monday, December 7. Include the receipts too.",
+    "Understood. I will submit it by Monday, December 7.",
+    "What must the employee do next?"
+   ],
+   "ja": [
+    "出張が終わったら、経費精算書を提出しなければなりませんね。",
+    "うん、12月7日月曜日までに提出してくれ。領収書も一緒に頼むよ。",
+    "承知いたしました。12月7日月曜日までに提出いたします。",
+    "社員はこのあと何をしなければなりませんか。"
+   ],
+   "img": "assets/mock7-LR1-Q28-scene.jpg",
+   "audio": "assets/day29-q3-v2.mp3"
+  },
+  {
+   "n": 4,
+   "seg": 2,
+   "q": "デスク6台とチェア6脚の合計はいくらですか。",
+   "opts": [
+    "270,000円",
+    "378,000円",
+    "410,000円",
+    "108,000円"
+   ],
+   "ans": "2",
+   "trap": "デスク+チェアだけ — プリンターを足さないこと",
+   "explain": "270.000 yên (6 bàn) + 108.000 yên (6 ghế) = 378.000 yên; 1 chỉ tính bàn; 4 chỉ tính ghế; 3 là tổng đã cộng thêm máy in (chưa giảm giá) — bẫy cộng thừa.",
+   "explain_en": "270,000 yen (6 desks) + 108,000 yen (6 chairs) = 378,000 yen; 1 counts only the desks; 4 counts only the chairs; 3 is the total including the printer (before discount) — an over-adding trap.",
+   "explain_ja": "270,000円（デスク6台）+ 108,000円（チェア6脚）= 378,000円です。1はデスクだけ、4はチェアだけ、3はプリンターを足した合計（割引前）です — 足しすぎのひっかけです。",
+   "lines": [
+    "新オフィス用の備品についてご連絡します。デスクを6台、チェアを6脚お願いしたいのですが。",
+    "はい。デスクは1台45,000円で、6台で270,000円です。チェアは1脚18,000円で、6脚で108,000円です。",
+    "プリンターも1台お願いします。",
+    "プリンターは1台32,000円です。合計で410,000円になります。10点以上のご購入ですので、5%引きで389,500円になります。なお、見積書は、まだお客様の承認を得ていませんので、金額はまだ確定していません。",
+    "デスク6台とチェア6脚の合計はいくらですか。"
+   ],
+   "vi": [
+    "Tôi xin liên hệ về đồ dùng cho văn phòng mới. Tôi muốn đặt 6 bàn làm việc và 6 ghế ạ.",
+    "Vâng. Bàn làm việc 45.000 yên một chiếc, 6 chiếc là 270.000 yên. Ghế 18.000 yên một chiếc, 6 chiếc là 108.000 yên ạ.",
+    "Cho tôi thêm 1 máy in nữa ạ.",
+    "Máy in 32.000 yên một chiếc ạ. Tổng cộng là 410.000 yên. Vì quý khách mua từ 10 món trở lên nên được giảm 5%, còn 389.500 yên ạ. Ngoài ra, báo giá vẫn chưa được quý khách phê duyệt nên số tiền vẫn chưa được chốt ạ.",
+    "Tổng 6 bàn và 6 ghế là bao nhiêu?"
+   ],
+   "en": [
+    "I am contacting you about supplies for the new office. I would like to order 6 desks and 6 chairs.",
+    "Yes. Desks are 45,000 yen each, so 6 desks are 270,000 yen. Chairs are 18,000 yen each, so 6 chairs are 108,000 yen.",
+    "Please add 1 more printer for me.",
+    "Printers are 32,000 yen each. The total is 410,000 yen. Because you are purchasing 10 items or more, there is a 5% discount, bringing it to 389,500 yen. In addition, the quotation has not yet been approved by you, so the amount has not yet been finalized.",
+    "How much is the total for 6 desks and 6 chairs?"
+   ],
+   "ja": [
+    "新しいオフィス用の備品についてご連絡いたします。机を6台と椅子を6脚注文したいのですが。",
+    "はい。机は1台45,000円で、6台で270,000円です。椅子は1脚18,000円で、6脚で108,000円です。",
+    "プリンターをもう1台追加してください。",
+    "プリンターは1台32,000円です。合計は410,000円です。10点以上お買い上げのため5％割引となり、389,500円です。また、見積書はまだお客様に承認されていないため、金額はまだ確定しておりません。",
+    "デスク6台とチェア6脚の合計はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
+   "audio": "assets/day29-q4-v2.mp3"
+  },
+  {
+   "n": 5,
+   "seg": 2,
+   "q": "割引後の合計金額はいくらですか。",
+   "opts": [
+    "410,000円",
+    "369,000円",
+    "389,500円",
+    "378,000円"
+   ],
+   "ans": "3",
+   "trap": "13点 ≥ 10点 → 5%引き",
+   "explain": "Tổng 410.000 yên, 13 món (6+6+1) ≥ 10 món nên được giảm 5% → 410.000 × 0,95 = 389.500 yên; 1 là giá trước giảm; 2 là giảm 10% (410.000 × 0,9) — sai tỉ lệ; 4 là tổng chưa cộng máy in.",
+   "explain_en": "Total 410,000 yen; 13 items (6+6+1) is 10 or more, so a 5% discount applies → 410,000 × 0.95 = 389,500 yen; 1 is the price before the discount; 2 is a 10% discount (410,000 × 0.9) — the wrong rate; 4 is the total without the printer.",
+   "explain_ja": "合計410,000円、13点（6+6+1）は10点以上なので5%引き → 410,000×0.95=389,500円です。1は割引前の金額、2は10%引き（410,000×0.9）で割合が違います、4はプリンターを足していない合計です。",
+   "lines": [
+    "備品の合計ですが、デスクとチェアとプリンターで410,000円ですね。",
+    "はい。10点以上のご購入ですので、5%引きで389,500円になります。",
+    "分かりました。389,500円ですね。",
+    "割引後の合計金額はいくらですか。"
+   ],
+   "vi": [
+    "Về tổng đồ dùng, bàn, ghế và máy in là 410.000 yên đúng không ạ?",
+    "Vâng ạ. Vì mua từ 10 món trở lên nên giảm 5%, còn 389.500 yên ạ.",
+    "Tôi hiểu rồi. 389.500 yên nhỉ.",
+    "Tổng số tiền sau giảm giá là bao nhiêu?"
+   ],
+   "en": [
+    "The supplies total for desks, chairs and the printer is 410,000 yen, right?",
+    "Yes. As you are purchasing 10 items or more, there is a 5% discount, bringing it to 389,500 yen.",
+    "Understood. 389,500 yen.",
+    "What is the total amount after discount?"
+   ],
+   "ja": [
+    "備品の合計ですが、デスクとチェアとプリンターで410,000円ですね。",
+    "はい。10点以上のご購入ですので、5%引きで389,500円になります。",
+    "分かりました。389,500円ですね。",
+    "割引後の合計金額はいくらですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
+   "audio": "assets/day29-q5-v2.mp3"
+  },
+  {
+   "n": 6,
+   "seg": 2,
+   "q": "金額について正しいものはどれですか。",
+   "opts": [
+    "389,500円で確定している",
+    "見積書はすでに承認を得ている",
+    "金額はカタログに書いていない",
+    "まだ確定していない（見積書はまだ承認を得ていないため）"
+   ],
+   "ans": "4",
+   "trap": "まだ〜ていない（未＋結果）二重",
+   "explain": "Báo giá vẫn chưa được khách phê duyệt nên số tiền vẫn chưa được chốt — bẫy まだ〜ていない hai lớp (báo giá chưa duyệt → số tiền chưa chốt); 1 lấy con số 389.500 yên làm số đã chốt — sai vì trạng thái chưa xác nhận; 2 lấy ngược ý; 3 sai (giá có trong catalog).",
+   "explain_en": "The quotation has not yet been approved by the customer, so the amount is not yet fixed — a double まだ〜ていない trap (quotation not approved → amount not fixed); 1 treats 389,500 yen as a fixed amount, which is wrong because the status is unconfirmed; 2 reverses the meaning; 3 is wrong (the prices are in the catalog).",
+   "explain_ja": "見積書はまだお客様の承認を得ていないので、金額はまだ確定していません — まだ〜ていないの二重のわなです（見積書が未承認 → 金額が未確定）。1は389,500円を確定した金額としていますが、状態が未確定なので間違いです。2は意味が逆です。3は間違いです（金額はカタログに書いてあります）。",
+   "lines": [
+    "備品の金額は、389,500円で確定していますか。",
+    "いいえ、まだ確定していません。見積書はまだお客様の承認を得ていないためです。",
+    "承知しました。承認してから連絡します。",
+    "金額について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Số tiền đồ dùng đã chốt là 389.500 yên chưa ạ?",
+    "Chưa ạ, vẫn chưa chốt. Vì báo giá vẫn chưa được quý khách phê duyệt ạ.",
+    "Tôi hiểu rồi. Tôi sẽ liên lạc sau khi phê duyệt.",
+    "Về số tiền, điều nào đúng?"
+   ],
+   "en": [
+    "Has the supplies amount been finalised at 389,500 yen?",
+    "No, not yet. The quotation has not yet been approved by you.",
+    "Understood. I will contact you after approving it.",
+    "Which statement about the amount is correct?"
+   ],
+   "ja": [
+    "備品の金額は、389,500円で確定していますか。",
+    "いいえ、まだ確定していません。見積書はまだお客様の承認を得ていないためです。",
+    "承知しました。承認してから連絡します。",
+    "金額について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>オフィス用品カタログ — 新オフィス用</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">商品</th><th style=\"border:1px solid #999;padding:4px 10px\">価格</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">デスク</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 45,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">チェア</td><td style=\"border:1px solid #999;padding:4px 10px\">1脚 18,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">プリンター</td><td style=\"border:1px solid #999;padding:4px 10px\">1台 32,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">ホワイトボード</td><td style=\"border:1px solid #999;padding:4px 10px\">1枚 12,000円</td></tr></table><p style=\"margin-top:8px\">※10点以上まとめて購入の場合、合計金額から5%引きになります。</p></div>",
+   "audio": "assets/day29-q6-v2.mp3"
+  },
+  {
+   "n": 7,
+   "seg": 3,
+   "q": "12月8日火曜日の午前10時の面接について正しいものはどれですか。",
+   "opts": [
+    "佐藤健太さんの営業職の面接で、会議室A、面接官は山田課長",
+    "鈴木美咲さんの事務職の面接で、会議室A、面接官は山田課長",
+    "佐藤健太さんの営業職の面接で、会議室B、面接官は鈴木部長",
+    "田中翔太さんの営業職の面接で、会議室A、面接官は鈴木部長"
+   ],
+   "ans": "1",
+   "trap": "2つの資料を合わせて読むこと",
+   "explain": "Phải tổng hợp CẢ hai nguồn: lịch (Sato Kenta · vị trí kinh doanh · phòng họp A) + ghi chú (vị trí kinh doanh → trưởng phòng Yamada); 2 hoán đổi ứng viên (Suzuki Misaki là 2 giờ chiều · vị trí văn phòng); 3 hoán đổi phòng + người phỏng vấn; 4 hoán đổi ứng viên + người phỏng vấn (Tanaka Shota là ngày 9 tháng 12).",
+   "explain_en": "You must combine BOTH sources: the schedule (Sato Kenta · sales position · Room A) + the memo (sales position → Manager Yamada); 2 swaps in the wrong candidate (Suzuki Misaki is the 2 p.m. · office position interview); 3 swaps the room and the interviewer; 4 swaps the candidate and the interviewer (Tanaka Shota is on December 9).",
+   "explain_ja": "2つの資料を合わせて読まなければなりません：スケジュール表（佐藤健太・営業職・会議室A）+ メモ（営業職 → 山田課長）。2は応募者を入れ替えています（鈴木美咲は午後2時・事務職）。3は会議室と面接官を入れ替えています。4は応募者と面接官を入れ替えています（田中翔太は12月9日）。",
+   "lines": [
+    "来月の採用面接の件で確認します。12月8日火曜日の午前10時は、佐藤健太さんの営業職の面接で、会議室Aですね。",
+    "はい。面接官は山田課長です。同じ日の午後2時は、鈴木美咲さんの事務職の面接で、会議室B、面接官は鈴木部長です。",
+    "12月9日水曜日の午前10時は、田中翔太さんの営業職の面接で、会議室A、面接官は山田課長ですね。",
+    "はい、そのとおりです。面接の結果は、12月11日金曜日までにメールで連絡することになっています。",
+    "12月8日火曜日の午前10時の面接について正しいものはどれですか。"
+   ],
+   "vi": [
+    "Tôi xin xác nhận về buổi phỏng vấn tuyển dụng tháng tới. 10 giờ sáng thứ Ba ngày 8 tháng 12 là buổi phỏng vấn vị trí kinh doanh của anh Sato Kenta, tại phòng họp A, đúng không ạ?",
+    "Vâng. Người phỏng vấn là trưởng phòng Yamada. Cùng ngày lúc 2 giờ chiều là buổi phỏng vấn vị trí văn phòng của chị Suzuki Misaki, tại phòng họp B, người phỏng vấn là giám đốc Suzuki ạ.",
+    "10 giờ sáng thứ Tư ngày 9 tháng 12 là buổi phỏng vấn vị trí kinh doanh của anh Tanaka Shota, tại phòng họp A, người phỏng vấn là trưởng phòng Yamada, đúng không ạ?",
+    "Vâng, đúng vậy ạ. Kết quả phỏng vấn sẽ được thông báo qua email trước thứ Sáu ngày 11 tháng 12 ạ.",
+    "Về buổi phỏng vấn 10 giờ sáng thứ Ba ngày 8 tháng 12, điều nào đúng?"
+   ],
+   "en": [
+    "I would like to confirm the recruitment interviews for next month. The interview for the sales position of Mr. Sato Kenta is at 10 a.m. on Tuesday, December 8, in Meeting Room A, is that correct?",
+    "Yes. The interviewer is Manager Yamada. On the same day at 2 p.m. is the interview for the office position of Ms. Suzuki Misaki, in Meeting Room B, and the interviewer is President Suzuki.",
+    "The interview for the sales position of Mr. Tanaka Shota is at 10 a.m. on Wednesday, December 9, in Meeting Room A, and the interviewer is Manager Yamada, is that correct?",
+    "Yes, that is correct. The interview results will be notified by email before Friday, December 11.",
+    "Which statement about the 10 a.m. interview on Tuesday, December 8 is correct?"
+   ],
+   "ja": [
+    "来月の採用面接について確認いたします。12月8日火曜日午前10時は、営業職の佐藤健太さんの面接で、会議室Aでよろしいでしょうか。",
+    "はい。面接官は山田部長です。同日午後2時は、事務職の鈴木美咲さんの面接で、会議室B、面接官は鈴木社長です。",
+    "12月9日水曜日午前10時は、営業職の田中翔太さんの面接で、会議室A、面接官は山田部長でよろしいでしょうか。",
+    "はい、そのとおりです。面接結果は12月11日金曜日までにメールでお知らせいたします。",
+    "12月8日火曜日の午前10時の面接について正しいものはどれですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
+   "audio": "assets/day29-q7-v2.mp3"
+  },
+  {
+   "n": 8,
+   "seg": 3,
+   "q": "鈴木部長が面接官を担当するのは誰の面接ですか。",
+   "opts": [
+    "佐藤健太さん",
+    "鈴木美咲さん",
+    "田中翔太さん",
+    "山田課長"
+   ],
+   "ans": "2",
+   "trap": "事務職の面接は鈴木部長",
+   "explain": "Phỏng vấn vị trí văn phòng do giám đốc Suzuki phụ trách → Suzuki Misaki (ngày 8 tháng 12 lúc 2 giờ chiều · phòng họp B); 1/3 là vị trí kinh doanh → trưởng phòng Yamada; 4 là một người phỏng vấn khác, không phải ứng viên.",
+   "explain_en": "Office-position interviews are handled by Director Suzuki → Suzuki Misaki (December 8, 2 p.m. · Room B); 1/3 are sales positions → Manager Yamada; 4 is another interviewer, not a candidate.",
+   "explain_ja": "事務職の面接は鈴木部長が担当します → 鈴木美咲さん（12月8日午後2時・会議室B）。1・3は営業職 → 山田課長です。4は別の面接官で、応募者ではありません。",
+   "lines": [
+    "面接官の担当を確認したいのですが、事務職の面接はどなたが担当しますか。",
+    "事務職の鈴木美咲さんの面接は、鈴木部長が担当します。営業職は山田課長です。",
+    "分かりました。ありがとうございます。",
+    "鈴木部長が面接官を担当するのは誰の面接ですか。"
+   ],
+   "vi": [
+    "Tôi muốn xác nhận người phụ trách phỏng vấn, phỏng vấn vị trí văn phòng do ai phụ trách ạ?",
+    "Phỏng vấn vị trí văn phòng của chị Suzuki Misaki do giám đốc Suzuki phụ trách ạ. Vị trí kinh doanh là trưởng phòng Yamada ạ.",
+    "Tôi hiểu rồi. Cảm ơn anh/chị ạ.",
+    "Giám đốc Suzuki phụ trách phỏng vấn của ai?"
+   ],
+   "en": [
+    "I would like to confirm the interviewers. Who is in charge of the office position interview?",
+    "Director Suzuki is in charge of Ms. Suzuki Misaki's office position interview. Manager Yamada handles the sales positions.",
+    "Understood. Thank you.",
+    "Whose interview is Director Suzuki in charge of?"
+   ],
+   "ja": [
+    "面接官の担当を確認したいのですが、事務職の面接はどなたが担当しますか。",
+    "事務職の鈴木美咲さんの面接は、鈴木部長が担当します。営業職は山田課長です。",
+    "分かりました。ありがとうございます。",
+    "鈴木部長が面接官を担当するのは誰の面接ですか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
+   "audio": "assets/day29-q8-v2.mp3"
+  },
+  {
+   "n": 9,
+   "seg": 3,
+   "q": "面接の結果はいつまでに連絡しますか。",
+   "opts": [
+    "12月9日水曜日までにメールで",
+    "12月11日金曜日までに電話で",
+    "12月11日金曜日までにメールで",
+    "12月8日火曜日までにメールで"
+   ],
+   "ans": "3",
+   "trap": "12月11日金曜日までにメールで",
+   "explain": "Kết quả phỏng vấn sẽ được thông báo qua email trước thứ Sáu ngày 11 tháng 12; 1/4 hoán đổi ngày (ngày 9 và ngày 8 tháng 12 là ngày phỏng vấn); 2 hoán đổi phương tiện (điện thoại thay vì email).",
+   "explain_en": "Interview results will be sent by email by Friday, December 11; 1/4 swap in the wrong dates (December 9 and 8 are interview days); 2 swaps the means (phone instead of email).",
+   "explain_ja": "面接の結果は12月11日金曜日までにメールで連絡します。1・4は日を入れ替えています（12月9日・12月8日は面接の日です）。2は連絡方法を入れ替えています（電話ではなくメールです）。",
+   "lines": [
+    "面接の結果は、いつまでに連絡しますか。",
+    "12月11日金曜日までに、メールで連絡することになっています。電話では連絡しません。",
+    "承知いたしました。",
+    "面接の結果はいつまでに連絡しますか。"
+   ],
+   "vi": [
+    "Kết quả phỏng vấn thông báo trước khi nào ạ?",
+    "Sẽ thông báo qua email trước thứ Sáu ngày 11 tháng 12 ạ. Không thông báo qua điện thoại ạ.",
+    "Em đã rõ ạ.",
+    "Kết quả phỏng vấn thông báo trước khi nào?"
+   ],
+   "en": [
+    "By when will the interview results be notified?",
+    "They will be notified by email by Friday, December 11. Not by phone.",
+    "Understood.",
+    "By when will the interview results be notified?"
+   ],
+   "ja": [
+    "面接の結果は、いつまでに連絡しますか。",
+    "12月11日金曜日までに、メールで連絡することになっています。電話では連絡しません。",
+    "承知いたしました。",
+    "面接の結果はいつまでに連絡しますか。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>面接スケジュール表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:340px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">日時</th><th style=\"border:1px solid #999;padding:4px 10px\">応募者（職種）</th><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">佐藤 健太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月8日火曜日 午後2時</td><td style=\"border:1px solid #999;padding:4px 10px\">鈴木 美咲（事務職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室B</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">12月9日水曜日 午前10時</td><td style=\"border:1px solid #999;padding:4px 10px\">田中 翔太（営業職）</td><td style=\"border:1px solid #999;padding:4px 10px\">会議室A</td></tr></table><p style=\"margin-top:10px\"><strong>人事部メモ</strong><br>面接官は山田課長と鈴木部長。営業職の面接は山田課長、事務職の面接は鈴木部長が担当する。面接の結果は、12月11日金曜日までにメールで連絡する。</p></div>",
+   "audio": "assets/day29-q9-v2.mp3"
+  },
+  {
+   "n": 10,
+   "seg": 4,
+   "q": "お客様はどんな問題で連絡しましたか。",
+   "opts": [
+    "プリンターが紙を出さない",
+    "電源を入れても画面に何も表示されない",
+    "プリンターの音がうるさい",
+    "プリンターが届いていない"
+   ],
+   "ans": "2",
+   "trap": "音声に出てきた問題だけを選ぶこと",
+   "explain": "Bật nguồn lên mà màn hình không hiển thị gì; 1/3/4 không được nhắc tới (bẫy \"vấn đề máy in thường gặp\" — chỉ lấy đúng vấn đề trong audio).",
+   "explain_en": "The screen shows nothing even when the power is turned on; 1/3/4 are never mentioned (a \"common printer problem\" trap — take only the problem actually in the audio).",
+   "explain_ja": "電源を入れても画面に何も表示されません。1・3・4は話に出てきません（「よくあるプリンターの問題」というひっかけ — 音声に出てきた問題だけを選びます）。",
+   "lines": [
+    "12月1日火曜日に届いたプリンターの件でご連絡します。電源を入れても、画面に何も表示されないんです。",
+    "大変申し訳ございません。お手数ですが、電源コードがしっかり差し込まれているか、ご確認いただけますでしょうか。",
+    "確認しましたが、やはり表示されません。",
+    "承知いたしました。では、12月2日水曜日の午前中に、交換用の新しいプリンターをお届けいたします。故障したプリンターは、そのときに回収させていただきます。",
+    "分かりました。よろしくお願いします。",
+    "お客様はどんな問題で連絡しましたか。"
+   ],
+   "vi": [
+    "Tôi xin liên hệ về chiếc máy in đã nhận được vào thứ Ba ngày 1 tháng 12. Bật nguồn lên mà màn hình không hiển thị gì cả ạ.",
+    "Chúng tôi thành thật xin lỗi. Phiền anh/chị kiểm tra giúp xem dây nguồn đã được cắm chặt chưa ạ.",
+    "Tôi đã kiểm tra rồi nhưng vẫn không hiển thị.",
+    "Tôi hiểu rồi ạ. Vậy vào buổi sáng thứ Tư ngày 2 tháng 12, chúng tôi sẽ giao máy in mới để đổi ạ. Chiếc máy in bị hỏng chúng tôi sẽ thu lại vào lúc đó ạ.",
+    "Tôi hiểu rồi. Nhờ anh/chị giúp ạ.",
+    "Khách hàng liên lạc vì vấn đề gì?"
+   ],
+   "en": [
+    "I am contacting you about the printer received on Tuesday, December 1. When I turn on the power, nothing is displayed on the screen.",
+    "We sincerely apologize. Could you please check whether the power cord is plugged in firmly?",
+    "I have already checked, but it still does not display anything.",
+    "I understand. Then on the morning of Wednesday, December 2, we will deliver a new printer as a replacement. We will collect the broken printer at that time.",
+    "I understand. Thank you for your help.",
+    "What problem did the customer contact them about?"
+   ],
+   "ja": [
+    "12月1日火曜日に受け取ったプリンターについてご連絡いたします。電源を入れても、画面に何も表示されません。",
+    "誠に申し訳ございません。電源コードがしっかり差し込まれているか、ご確認いただけますでしょうか。",
+    "確認しましたが、やはり表示されません。",
+    "かしこまりました。それでは、12月2日水曜日の午前中に、新しいプリンターをお届けして交換いたします。故障したプリンターはその際に回収いたします。",
+    "分かりました。よろしくお願いいたします。",
+    "お客様はどんな問題で連絡しましたか。"
+   ],
+   "img": "assets/mock7-LR1-Q29-scene.jpg",
+   "audio": "assets/day29-q10-v2.mp3"
+  },
+  {
+   "n": 11,
+   "seg": 4,
+   "q": "社員はこのあと何をしますか。",
+   "opts": [
+    "修理のために技術者を派遣する",
+    "代金を返金する",
+    "交換用のプリンターを届けるが、故障したプリンターは回収しない",
+    "12月2日水曜日の午前中に交換用のプリンターを届け、故障したプリンターを回収する"
+   ],
+   "ans": "4",
+   "trap": "届ける + 回収する — 両方の行動と日付",
+   "explain": "Nhân viên sẽ mang máy in mới tới đổi VÀ thu lại máy in hỏng vào sáng ngày 2 tháng 12 — phải khớp CẢ hai hành động + ngày; 1/2 không được nêu; 3 bỏ mất hành động thu hồi.",
+   "explain_en": "The employee will deliver a replacement printer AND collect the faulty printer on the morning of December 2 — both actions and the date must match; 1/2 are never mentioned; 3 drops the collection action.",
+   "explain_ja": "社員は12月2日水曜日の午前中に交換用のプリンターを届け、故障したプリンターを回収します — 両方の行動と日付が合わなければなりません。1・2は話に出てきません。3は回収の行動が抜けています。",
+   "lines": [
+    "プリンターの交換ですが、いつ来ていただけますか。",
+    "12月2日水曜日の午前中に、交換用の新しいプリンターをお届けいたします。故障したプリンターは、そのときに回収いたします。",
+    "分かりました。よろしくお願いします。",
+    "社員はこのあと何をしますか。"
+   ],
+   "vi": [
+    "Về việc đổi máy in, khi nào anh/chị đến được ạ?",
+    "Vào buổi sáng thứ Tư ngày 2 tháng 12, chúng tôi sẽ giao máy in mới để đổi ạ. Máy in bị hỏng chúng tôi sẽ thu lại vào lúc đó ạ.",
+    "Tôi hiểu rồi. Nhờ anh/chị giúp ạ.",
+    "Nhân viên sau đó sẽ làm gì?"
+   ],
+   "en": [
+    "When can you come for the printer exchange?",
+    "On the morning of Wednesday, December 2, we will deliver a new printer as a replacement and collect the broken one then.",
+    "Understood. Thank you.",
+    "What will the employee do next?"
+   ],
+   "ja": [
+    "プリンターの交換ですが、いつ来ていただけますか。",
+    "12月2日水曜日の午前中に、交換用の新しいプリンターをお届けいたします。故障したプリンターは、そのときに回収いたします。",
+    "分かりました。よろしくお願いします。",
+    "社員はこのあと何をしますか。"
+   ],
+   "img": "assets/mock7-LR1-Q30-scene.jpg",
+   "audio": "assets/day29-q11-v2.mp3"
+  },
+  {
+   "n": 12,
+   "seg": 4,
+   "q": "お客様はこの電話のあと何をしなければなりませんか。",
+   "opts": [
+    "交換用のプリンターが届くのを待つ（特に何もする必要はない）",
+    "電源コードを買いに行く",
+    "プリンターを店に持っていく",
+    "もう一度電話をかける"
+   ],
+   "ans": "1",
+   "trap": "推論 — 待つだけでいい",
+   "explain": "Câu suy luận — nhân viên đã hẹn mang hàng đổi tới + thu hàng hỏng, khách chỉ cần chờ; 2/3/4 đều là việc khách KHÔNG được yêu cầu làm (dây nguồn đã kiểm tra xong; không ai bảo mang máy đi hay gọi lại).",
+   "explain_en": "An inference question — the employee has already arranged to deliver the replacement and collect the faulty printer, so the customer only needs to wait; 2/3/4 are all things the customer was NOT asked to do (the power cord has already been checked; nobody asked them to bring the printer in or to call again).",
+   "explain_ja": "推論の問題です — 社員はすでに交換と回収を約束しているので、お客様は待つだけです。2・3・4はお客様が頼まれていないことです（電源コードは確認済みです。店に持っていくことも、もう一度電話をかけることも言われていません）。",
+   "lines": [
+    "交換用のプリンターが届くまで、私は何をすればいいですか。",
+    "特に何もしていただく必要はありません。12月2日水曜日の午前中にお届けいたしますので、そのままお待ちください。",
+    "分かりました。待っています。",
+    "お客様はこの電話のあと何をしなければなりませんか。"
+   ],
+   "vi": [
+    "Cho đến khi máy in đổi đến, tôi cần làm gì ạ?",
+    "Anh/chị không cần làm gì đặc biệt ạ. Chúng tôi sẽ giao vào sáng thứ Tư ngày 2 tháng 12 nên xin cứ chờ ạ.",
+    "Tôi hiểu rồi. Tôi sẽ chờ ạ.",
+    "Khách hàng sau cuộc gọi này phải làm gì?"
+   ],
+   "en": [
+    "What should I do until the replacement printer arrives?",
+    "You do not need to do anything in particular. We will deliver it on the morning of Wednesday, December 2, so please just wait.",
+    "Understood. I will wait.",
+    "What must the customer do after this phone call?"
+   ],
+   "ja": [
+    "交換用のプリンターが届くまで、私は何をすればいいですか。",
+    "特に何もしていただく必要はありません。12月2日水曜日の午前中にお届けいたしますので、そのままお待ちください。",
+    "分かりました。待っています。",
+    "お客様はこの電話のあと何をしなければなりませんか。"
+   ],
+   "img": "assets/mock8-LR1-Q26-scene.jpg",
+   "audio": "assets/day29-q12-v2.mp3"
+  }
+ ],
+ "instructions": "<li>聴読解12問で <strong>40分</strong>。タイマーは <em>開始</em> を押したときにスタートします。時間が終わると自動で提出されます。</li>\n          <li>全体は <strong>4セット</strong> で、各セットに会話の音声があり、セット2とセット3には読む資料（備品カタログ／面接スケジュール表＋人事部メモ）もあります。<strong>セットの3問はすべて1画面に一緒に</strong>、その資料のすぐ下に、CBT試験室形式の解答画面で表示されます — 聞いたら3問まとめて答えましょう。1問ずつ行き来する必要はありません。各セットの先頭で <strong>▶ 音声を再生</strong> を押してください — 録音済みのMP3音声で、<strong>話者の名前は読み上げません</strong>。試験室と同じです。各セットの音声は、本番と同じ <strong>合図音（チャイム）</strong> から始まります。</li>\n          <li>セット1は <strong><span class=\"jp\">状況把握</span>（出張の予定変更）</strong>：資料はありません — 会話だけを聞いて、話の内容と、これからすることを推測しましょう。飛行機の時間は午前9時から午後1時に変わります。セット2は <strong><span class=\"jp\">資料聴読解</span>（備品カタログ）</strong>：デスク45,000円×6台、チェア18,000円×6脚、プリンター32,000円×1台 — 10点以上で5%引きです。数字ごとに項目名を付けてから計算しましょう。セット3は <strong><span class=\"jp\">総合聴読解</span>（採用面接スケジュール＋人事部メモ）</strong>：2つの資料を合わせて読む問題です。営業職の面接は山田課長、事務職の面接は鈴木部長が担当します。セット4は <strong><span class=\"jp\">状況把握</span>（プリンターの不具合 — クレームの電話）</strong>：資料はありません — 問題の内容と、これからすることを推測しましょう。交換と回収は12月2日水曜日の午前中です。</li>\n          <li>セット2には <strong><span class=\"jp\">まだ〜ていない</span></strong> の注意点の問題があります — この表現が聞こえたら、4つの選択肢を見る前に「未＋結果」をすぐメモしましょう。「もう終わった」というタイプの選択肢は、最初に除外すべき定番の引っかけです。</li>\n          <li><strong>本番モード</strong> では、各セットは <strong>1回だけ</strong> 再生されます。セットを最後まで聞いてから、そのセットの3問に答えましょう。</li>\n          <li>左側の <strong>問題一覧</strong> を使って任意の問題へジャンプできます（ページがその問題までスクロールします）。または <kbd>←</kbd> <kbd>→</kbd> キーで前／次の問題へスクロールします。<kbd>1</kbd>–<kbd>4</kbd> キーは、最後にクリックした問題の答えを選びます。各問題で選べる答えは <strong>1つ</strong> だけです — 別の答えを選ぶと前の答えが置き換わります。</li>\n          <li>自信のない問題は、その問題の <strong>⚑ フラグ</strong> を押して、後で戻ってきましょう。</li>\n          <li><strong>提出</strong> ボタンは常にページ下部のバー（と左側の列）にあります — 押すと確認ボックスが表示され、その中の <em>提出</em> を押して初めて採点されます。提出後にのみ、答え、ベトナム語の解説、ベトナム語訳付きのトランスクリプト、ミスノートが表示されます。</li>",
+ "candidateInfo": {
+  "subject": "BJT 聴読解 — 第29回 練習",
+  "questionInfo": "12問 · 4セット",
+  "time": "40分",
+  "format": "状況把握 · 資料聴読解（カタログ） · 総合聴読解（面接） · 状況把握"
+ },
+ "tips": "<p><strong>聞きながら数字に項目名を付けるテクニック：</strong>セット2 — 聞いた瞬間に数字ごとに項目名を書き（デスク45,000×6=270,000・チェア18,000×6=108,000・プリンター32,000・合計410,000・5%引き→389,500）、選択肢を見る前にペアごとに計算しましょう。問題4はデスク+チェア（378,000）だけ、問題5は割引後（389,500）だけ — プリンターを足した合計（410,000）や割引前の金額を取り違えないこと。</p>\n          <p><strong>イベント → 日付・時刻・部屋のテクニック：</strong>セット1 — 「飛行機→12/3（木）13時（9時から変更）」「打ち合わせ→12/4（金）10時」「経費精算書→12/7（月）までに提出」とすぐ書きましょう。セット3 — 「佐藤健太・営業職・12/8 10時・会議室A・山田課長」「鈴木美咲・事務職・12/8 14時・会議室B・鈴木部長」「田中翔太・営業職・12/9 10時・会議室A・山田課長」と、聞いたらすぐ3つの行を書きましょう。聞かれている人の行だけを読みます。</p>\n          <p><strong>聴解形式での まだ〜ていない の注意点：</strong>セット2の問題6 — 見積書はまだ承認を得ていないので、金額はまだ確定していません。「まだ〜ていない」が聞こえたら、選択肢を見る前に「未＋結果」をすぐメモしましょう。「確定している」というタイプの選択肢は、最初に除外すべき定番の引っかけです。セット4の問題12は推論です — 社員が交換と回収を約束したら、お客様は待つだけです。</p>",
+ "footerNote": "第29回 — 練習 聴読解：状況把握 出張の予定変更（飛行機の時間変更・打ち合わせ12月4日金曜日午前10時・経費精算書12月7日月曜日まで）、資料聴読解 新オフィス用備品カタログ（デスク・チェア・プリンター、10点以上で5%引き）、総合聴読解 採用面接スケジュール＋人事部メモ（佐藤健太・鈴木美咲・田中翔太、面接官は山田課長と鈴木部長）、状況把握 プリンターの不具合（電源を入れても画面に何も表示されない、12月2日水曜日午前中に交換と回収）。音声は録音済みのMP3ファイルで、話者の名前は読み上げません。各セットの音声は本番と同じ合図音（チャイム）から始まります。",
+ "scoreMessages": [
+  {
+   "min": 12,
+   "text": "優秀 — 第29回の聴読解12問すべて正解！"
+  },
+  {
+   "min": 10,
+   "text": "とても良い — 数字の項目名と取り違えをほぼ回避できています"
+  },
+  {
+   "min": 8,
+   "text": "まずまず安定 — 細部の注意点がまだいくつかあります"
+  },
+  {
+   "min": 5,
+   "text": "調子が出てきました — 数字の項目名、取り違え、未完了の件に注意しましょう"
+  },
+  {
+   "min": 1,
+   "text": "もう少し練習が必要です — 数字の項目名と取り違えにまだ負けています"
+  },
+  {
+   "min": 0,
+   "text": "聞き取りの基礎に穴があります — セットごとにトランスクリプトを聞き直しましょう"
+  }
+ ],
+ "practice": [
+  {
+   "seg": 1,
+   "title": "練習 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "社員はこのあと何をしますか。",
+   "opts": [
+    "資料を2部コピーする",
+    "会議を中止する",
+    "参加者に電話する",
+    "資料を捨てる"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — tài liệu thiếu 2 bộ nên nhân viên photocopy thêm 2 bộ.",
+   "explain_en": "Answer 1 — materials are 2 copies short, so the employee copies 2 more.",
+   "explain_ja": "答えは1です。資料が2部足りないのでコピーします。",
+   "lines": [
+    "課長、午後の会議の資料が足りません。参加者は10人ですが、資料は8部しかありません。",
+    "そうか。では、あと2部コピーしてくれるかな。",
+    "かしこまりました。すぐコピーします。",
+    "社員はこのあと何をしますか。",
+    "1。",
+    "資料を2部コピーする",
+    "2。",
+    "会議を中止する",
+    "3。",
+    "参加者に電話する",
+    "4。",
+    "資料を捨てる",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Trưởng phòng, tài liệu họp buổi chiều không đủ ạ. Người tham dự là 10 người nhưng tài liệu chỉ có 8 bộ ạ.",
+    "Vậy à. Thế thì em photocopy thêm 2 bộ giúp anh nhé?",
+    "Em đã rõ ạ. Em sẽ photocopy ngay ạ.",
+    "Nhân viên sau đó sẽ làm gì?",
+    "1.",
+    "Photocopy thêm 2 bộ tài liệu",
+    "2.",
+    "Hủy cuộc họp",
+    "3.",
+    "Gọi điện cho người tham dự",
+    "4.",
+    "Vứt tài liệu",
+    "Đáp án đúng là số 1.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Manager, there are not enough materials for the afternoon meeting. There are 10 participants but only 8 copies.",
+    "I see. Then could you copy 2 more sets?",
+    "Certainly. I will copy them right away.",
+    "What will the employee do next?",
+    "1.",
+    "Copy 2 more sets of materials",
+    "2.",
+    "Cancel the meeting",
+    "3.",
+    "Call the participants",
+    "4.",
+    "Throw away the materials",
+    "The correct answer is number 1.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "課長、午後の会議の資料が足りません。参加者は10人ですが、資料は8部しかありません。",
+    "そうか。では、あと2部コピーしてくれるかな。",
+    "かしこまりました。すぐコピーします。",
+    "社員はこのあと何をしますか。",
+    "1。",
+    "資料を2部コピーする",
+    "2。",
+    "会議を中止する",
+    "3。",
+    "参加者に電話する",
+    "4。",
+    "資料を捨てる",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "img": "assets/mock9-LR1-renshu-scene.jpg",
+   "audio": "assets/day29-ren1.mp3"
+  },
+  {
+   "seg": 2,
+   "title": "練習 — 資料聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "会議室Bを2時間借りると、料金はいくらですか。",
+   "opts": [
+    "2,000円",
+    "3,000円",
+    "4,000円",
+    "8,000円"
+   ],
+   "ans": "3",
+   "explain": "Đáp án 3 — 2.000 yên × 2 giờ = 4.000 yên, thứ Hai không gấp đôi.",
+   "explain_en": "Answer 3 — 2,000 yen × 2 hours = 4,000 yen, with no doubling on Monday.",
+   "explain_ja": "答えは3です。2,000円×2時間で4,000円です。",
+   "lines": [
+    "来週の月曜日に会議室Bを2時間借りたいのですが、料金はいくらですか。",
+    "会議室Bは1時間2,000円ですので、2時間で4,000円です。月曜日ですので、2倍にはなりません。",
+    "会議室Bを2時間借りると、料金はいくらですか。",
+    "1。",
+    "2,000円",
+    "2。",
+    "3,000円",
+    "3。",
+    "4,000円",
+    "4。",
+    "8,000円",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Tôi muốn thuê phòng họp B 2 giờ vào thứ Hai tuần tới, phí là bao nhiêu ạ?",
+    "Phòng họp B là 2.000 yên một giờ nên 2 giờ là 4.000 yên ạ. Vì là thứ Hai nên không gấp đôi ạ.",
+    "Thuê phòng họp B 2 giờ thì phí là bao nhiêu?",
+    "1.",
+    "2.000 yên",
+    "2.",
+    "3.000 yên",
+    "3.",
+    "4.000 yên",
+    "4.",
+    "8.000 yên",
+    "Đáp án đúng là số 3.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "I would like to rent Meeting Room B for 2 hours next Monday. How much is the fee?",
+    "Meeting Room B is 2,000 yen per hour, so 2 hours is 4,000 yen. As it is Monday, the fee does not double.",
+    "How much is it to rent Meeting Room B for 2 hours?",
+    "1.",
+    "2,000 yen",
+    "2.",
+    "3,000 yen",
+    "3.",
+    "4,000 yen",
+    "4.",
+    "8,000 yen",
+    "The correct answer is number 3.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "来週の月曜日に会議室Bを2時間借りたいのですが、料金はいくらですか。",
+    "会議室Bは1時間2,000円ですので、2時間で4,000円です。月曜日ですので、2倍にはなりません。",
+    "会議室Bを2時間借りると、料金はいくらですか。",
+    "1。",
+    "2,000円",
+    "2。",
+    "3,000円",
+    "3。",
+    "4,000円",
+    "4。",
+    "8,000円",
+    "正しい答えは3番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>会議室の料金表</strong><table style=\"border-collapse:collapse;margin-top:8px;min-width:320px\"><tr><th style=\"border:1px solid #999;padding:4px 10px\">会議室</th><th style=\"border:1px solid #999;padding:4px 10px\">1時間の料金</th></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室A（20人）</td><td style=\"border:1px solid #999;padding:4px 10px\">3,000円</td></tr><tr><td style=\"border:1px solid #999;padding:4px 10px\">会議室B（10人）</td><td style=\"border:1px solid #999;padding:4px 10px\">2,000円</td></tr></table><p style=\"margin-top:8px\">※土曜日と日曜日は、料金が2倍になります。</p></div>",
+   "audio": "assets/day29-ren2.mp3"
+  },
+  {
+   "seg": 3,
+   "title": "練習 — 総合聴読解",
+   "desc": "このセクションでは、音声を聴きながら、資料を見て答えてください。質問をよく聴いて、１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "参加者は、説明会に何を持っていかなければなりませんか。",
+   "opts": [
+    "名刺",
+    "カタログ",
+    "印鑑",
+    "パソコン"
+   ],
+   "ans": "1",
+   "explain": "Đáp án 1 — email yêu cầu mang danh thiếp; catalog được phát tại buổi giới thiệu.",
+   "explain_en": "Answer 1 — the email asks participants to bring business cards; catalogues are handed out there.",
+   "explain_ja": "答えは1です。名刺を持ってくるよう書かれています。",
+   "lines": [
+    "来週の説明会ですが、場所は第2会議室ですね。",
+    "はい。参加者には、名刺を持ってくるよう伝えてください。カタログはこちらで配ります。",
+    "参加者は、説明会に何を持っていかなければなりませんか。",
+    "1。",
+    "名刺",
+    "2。",
+    "カタログ",
+    "3。",
+    "印鑑",
+    "4。",
+    "パソコン",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Về buổi giới thiệu tuần tới, địa điểm là phòng họp số 2 đúng không ạ?",
+    "Vâng. Hãy báo người tham dự mang theo danh thiếp nhé. Catalog chúng tôi sẽ phát tại đây ạ.",
+    "Người tham dự phải mang gì đến buổi giới thiệu?",
+    "1.",
+    "Danh thiếp",
+    "2.",
+    "Catalog",
+    "3.",
+    "Con dấu",
+    "4.",
+    "Máy tính",
+    "Đáp án đúng là số 1.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "About next week's briefing, the venue is Meeting Room 2, right?",
+    "Yes. Please tell participants to bring business cards. We will hand out catalogues here.",
+    "What must participants bring to the briefing?",
+    "1.",
+    "Business cards",
+    "2.",
+    "A catalogue",
+    "3.",
+    "A personal seal",
+    "4.",
+    "A computer",
+    "The correct answer is number 1.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "来週の説明会ですが、場所は第2会議室ですね。",
+    "はい。参加者には、名刺を持ってくるよう伝えてください。カタログはこちらで配ります。",
+    "参加者は、説明会に何を持っていかなければなりませんか。",
+    "1。",
+    "名刺",
+    "2。",
+    "カタログ",
+    "3。",
+    "印鑑",
+    "4。",
+    "パソコン",
+    "正しい答えは1番です。",
+    "これで練習を終わります。"
+   ],
+   "visual": "<div class=\"jp\" style=\"font-size:15px;line-height:1.7\"><strong>件名：新製品説明会のお知らせ</strong><p style=\"margin-top:8px\">来週の水曜日に、新製品の説明会を行います。場所は第2会議室です。参加者は、名刺を持ってきてください。</p><p style=\"margin-top:10px\"><strong>メモ</strong></p><ul style=\"margin-top:4px\"><li>説明会の前に、カタログを配る。</li><li>質問は説明会の最後に受け付ける。</li></ul></div>",
+   "audio": "assets/day29-ren3.mp3"
+  },
+  {
+   "seg": 4,
+   "title": "練習 — 状況把握",
+   "desc": "このセクションでは、音声を聴きながら、写真を見て答えてください。質問をよく聴いて、問題用紙に書かれている１、２、３、４の中から最もよいものを１つ選んでください。",
+   "q": "お客様はなぜ電話をしましたか。",
+   "opts": [
+    "商品を注文するため",
+    "注文した商品が届いていないため",
+    "商品を返品するため",
+    "値段を聞くため"
+   ],
+   "ans": "2",
+   "explain": "Đáp án 2 — khách gọi vì sản phẩm đặt hôm qua chưa đến.",
+   "explain_en": "Answer 2 — the customer called because yesterday's order has not arrived.",
+   "explain_ja": "答えは2です。注文した商品がまだ届いていないためです。",
+   "lines": [
+    "もしもし、昨日注文した商品が、まだ届いていないのですが。",
+    "大変申し訳ございません。配送状況を確認いたしますので、少々お待ちください。",
+    "分かりました。お願いします。",
+    "お客様はなぜ電話をしましたか。",
+    "1。",
+    "商品を注文するため",
+    "2。",
+    "注文した商品が届いていないため",
+    "3。",
+    "商品を返品するため",
+    "4。",
+    "値段を聞くため",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "vi": [
+    "Alo, sản phẩm tôi đặt hôm qua vẫn chưa đến ạ.",
+    "Chúng tôi thành thật xin lỗi ạ. Tôi sẽ kiểm tra tình trạng giao hàng nên xin anh/chị chờ một lát ạ.",
+    "Tôi hiểu rồi ạ. Nhờ anh/chị giúp ạ.",
+    "Vì sao khách hàng gọi điện?",
+    "1.",
+    "Để đặt sản phẩm",
+    "2.",
+    "Vì sản phẩm đã đặt chưa đến",
+    "3.",
+    "Để trả lại sản phẩm",
+    "4.",
+    "Để hỏi giá",
+    "Đáp án đúng là số 2.",
+    "Phần luyện tập kết thúc tại đây."
+   ],
+   "en": [
+    "Hello, the product I ordered yesterday has not arrived yet.",
+    "We sincerely apologise. I will check the delivery status, so please wait a moment.",
+    "Understood. Please do.",
+    "Why did the customer call?",
+    "1.",
+    "To order a product",
+    "2.",
+    "Because the ordered product has not arrived",
+    "3.",
+    "To return a product",
+    "4.",
+    "To ask the price",
+    "The correct answer is number 2.",
+    "This is the end of the practice section."
+   ],
+   "ja": [
+    "もしもし、昨日注文した商品が、まだ届いていないのですが。",
+    "大変申し訳ございません。配送状況を確認いたしますので、少々お待ちください。",
+    "分かりました。お願いします。",
+    "お客様はなぜ電話をしましたか。",
+    "1。",
+    "商品を注文するため",
+    "2。",
+    "注文した商品が届いていないため",
+    "3。",
+    "商品を返品するため",
+    "4。",
+    "値段を聞くため",
+    "正しい答えは2番です。",
+    "これで練習を終わります。"
+   ],
+   "img": "assets/mock8-LR1-renshu-scene.jpg",
+   "audio": "assets/day29-ren4.mp3"
+  }
+ ]
 }
